@@ -3,250 +3,307 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ADVT HQ — Awake Dream Vision Team · 24/7 News HQ, Hourly Updates · TrevorGalactic.com</title>
-<meta name="description" content="ADVT is the Awake Dream Vision Team news station at TrevorGalactic.com: a 24/7 self-updating news radio and broadcast — GALA♾️ universe news, Green Bay, space and learning, hosted by Trevor Galactic and Isabella Muse Imagine.">
+<title>ADVT — Awake Dream Vision Team · News for Young Adults, Every Hour</title>
+<meta name="description" content="ADVT is the Awake Dream Vision Team news station: a 24/7 self-updating news broadcast for young adults — American politics, entertainment, good news and space, every story with its source named, hosted by Trevor Galactic and Isabella Muse Imagine.">
 <style>
-  :root{ --gold:#C9A227; --gold-hi:#e8c95a; --cyan:#39d5e8; --ink:#07090f; --panel:#10131c; --panel2:#0c0f16; --paper:#f5eeda; --dim:#9fb6bd; --red:#ff5347; }
+  :root{ --ink:#121212; --paper:#fff; --panel:#fff; --body:#121212; --soft:#121212; --gray:#121212; --faint:#121212; --hair:#c9c9c9; --hair2:#dcdcdc; --red:#121212; --link:#121212;
+    --serif:Georgia,'Times New Roman',Times,serif; --sans:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif; }
   *{ box-sizing:border-box; }
-  body{ margin:0; color:var(--paper); font-family:Georgia,'Times New Roman',serif; line-height:1.55;
-    background:
-      radial-gradient(900px 480px at 50% -120px, rgba(57,213,232,.16), transparent 60%),
-      radial-gradient(700px 420px at 88% 240px, rgba(201,162,39,.10), transparent 60%),
-      radial-gradient(700px 420px at 10% 640px, rgba(57,213,232,.07), transparent 60%),
-      linear-gradient(180deg, #0a1020 0%, #07090f 340px, #07090f 100%); }
-  .topbar{ display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:.7rem 1.1rem; border-bottom:2px solid var(--gold); background:#0a0d14; flex-wrap:wrap; position:sticky; top:0; z-index:10; }
-  .brand{ font-family:Orbitron,system-ui,sans-serif; font-weight:900; letter-spacing:.08em; color:var(--gold); font-size:1rem; }
-  .brand small{ display:block; color:var(--dim); font-weight:400; letter-spacing:.14em; font-size:.62rem; }
-  .topbar nav a{ color:var(--cyan); text-decoration:none; margin-left:1rem; font-size:.92rem; }
-  .topbar nav a:hover{ color:var(--gold-hi); }
-  main{ max-width:1080px; margin:0 auto; padding:1.2rem 1rem 3rem; }
-  h1{ font-family:Orbitron,system-ui,sans-serif; font-size:clamp(1.8rem,5.6vw,2.8rem); color:var(--gold); text-align:center; margin:.5rem 0 .1rem; letter-spacing:.05em; }
-  .sub{ text-align:center; font-family:Orbitron,system-ui,sans-serif; letter-spacing:.22em; color:var(--cyan); font-size:.85rem; margin:.1rem 0 .3rem; }
-  .lede{ text-align:center; font-size:1.08rem; max-width:640px; margin:.3rem auto 0; }
-  .livebar{ display:flex; justify-content:center; align-items:center; gap:.9rem; flex-wrap:wrap; margin:.9rem 0 0; }
-  .live{ display:inline-flex; align-items:center; gap:.45rem; background:#2a0a08; border:1.5px solid var(--red); color:#ffb3ad; border-radius:999px; padding:.3rem .85rem; font-family:Orbitron,system-ui,sans-serif; font-size:.85rem; letter-spacing:.12em; }
-  .live i{ width:10px; height:10px; border-radius:50%; background:var(--red); display:inline-block; animation:pulse 1.4s infinite; }
-  @keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.25; } }
-  .clock{ color:var(--dim); font-size:.98rem; }
-  .clock b{ color:var(--paper); }
-  .tickerwrap{ overflow:hidden; border-top:1.5px solid var(--gold); border-bottom:1.5px solid var(--gold); background:#141005; margin:1.1rem 0 0; white-space:nowrap; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:var(--serif); line-height:1.5; }
+  a{ color:var(--ink); }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 1rem 2.5rem; }
+
+  /* ===== utility top bar ===== */
+  .topbar{ display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding:.5rem 0; border-bottom:1px solid var(--hair2); font-family:var(--sans); }
+  .topbar .brand{ font-weight:700; letter-spacing:.16em; font-size:.82rem; }
+  .topbar .brand span{ font-weight:400; letter-spacing:.12em; color:var(--gray); font-size:.68rem; margin-left:.6rem; }
+  .topbar nav a{ text-decoration:none; margin-left:1.1rem; font-size:.82rem; color:var(--ink); }
+  .topbar nav a:hover{ text-decoration:underline; }
+
+  /* ===== masthead ===== */
+  .mast{ text-align:center; padding:1.5rem 0 0; }
+  .nameplate{ font-weight:900; font-size:clamp(2.3rem,6.8vw,4.3rem); line-height:1.02; letter-spacing:.01em; margin:0; }
+  .dateline{ font-family:var(--sans); font-size:.84rem; color:var(--ink); margin-top:.55rem; }
+  .lede{ text-align:center; font-style:italic; color:var(--soft); font-size:1.02rem; max-width:720px; margin:.55rem auto 0; }
+  .doublerule{ border-top:1px solid var(--ink); border-bottom:3px solid var(--ink); height:3px; margin-top:.85rem; }
+  .desknav{ display:flex; justify-content:center; gap:.4rem 1.7rem; flex-wrap:wrap; padding:.55rem 0; border-bottom:1px solid var(--ink); font-family:var(--sans); }
+  .desknav a{ text-transform:uppercase; letter-spacing:.13em; font-size:.78rem; font-weight:700; text-decoration:none; }
+  .desknav a:hover{ text-decoration:underline; }
+  .inforow{ display:flex; justify-content:space-between; align-items:baseline; gap:.5rem 1rem; flex-wrap:wrap; padding:.45rem 0; border-bottom:1px solid var(--hair2); font-size:.92rem; color:var(--gray); }
+  .inforow b{ color:var(--ink); }
+
+  /* ===== latest ticker ===== */
+  .tickerwrap{ display:flex; align-items:stretch; border-bottom:1px solid var(--hair2); margin-bottom:1.5rem; }
+  .latest{ font-family:var(--sans); font-weight:700; font-size:.74rem; letter-spacing:.15em; color:var(--red); display:flex; align-items:center; padding:.5rem .85rem .5rem 0; border-right:1px solid var(--hair2); white-space:nowrap; }
+  .tickscroll{ overflow:hidden; flex:1; display:flex; align-items:center; white-space:nowrap; }
   .ticker{ display:inline-block; padding:.45rem 0; animation:tick 60s linear infinite; will-change:transform; }
-  .ticker span{ margin:0 1.6rem; color:var(--gold-hi); font-size:.98rem; }
-  .ticker span::before{ content:'💫 '; }
+  .ticker span{ margin:0 1.5rem; font-size:.97rem; color:var(--ink); }
+  .ticker span::before{ content:'• '; color:var(--ink); }
   @keyframes tick{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
-  .card{ background:var(--panel); border:1.5px solid rgba(57,213,232,.4); border-radius:16px; padding:1.1rem 1.1rem 1.2rem; margin:1.6rem 0; }
-  .card.gold{ border-color:var(--gold); }
-  .card h2{ font-family:Orbitron,system-ui,sans-serif; color:var(--gold); font-size:1.25rem; margin:.1rem 0 .5rem; letter-spacing:.03em; }
-  .card p{ margin:.35rem 0; }
-  .hint{ color:var(--dim); font-size:.95rem; }
-  .fact{ background:var(--panel2); border-left:3px solid var(--cyan); border-radius:8px; padding:.6rem .8rem; margin:.7rem 0; font-size:.98rem; }
-  .fact b{ color:var(--cyan); }
-  .screen{ position:relative; border-radius:12px; overflow:hidden; border:1.5px solid var(--gold); background:#000; aspect-ratio:16/9; margin:.4rem 0 .8rem; }
+
+  /* ===== front-page grid: main column + rail ===== */
+  .frontgrid{ display:grid; grid-template-columns:minmax(0,1fr) 330px; grid-template-areas:'lead rail' 'stories rail'; gap:0 2rem; align-items:start; }
+  .leadwrap{ grid-area:lead; }
+  .stories{ grid-area:stories; }
+  .rail{ grid-area:rail; border-left:1px solid var(--hair2); padding-left:1.6rem; }
+  @media (max-width:900px){
+    .frontgrid{ grid-template-columns:1fr; grid-template-areas:'lead' 'rail' 'stories'; }
+    .rail{ border-left:0; padding-left:0; border-top:2px solid var(--ink); padding-top:1.3rem; margin-top:1.5rem; }
+  }
+
+  /* ===== stories ===== */
+  .s-desk{ font-family:var(--sans); color:var(--faint); font-size:.72rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; }
+  .s-sum{ color:var(--body); font-size:1.02rem; line-height:1.55; margin:.3rem 0 .5rem; }
+  .s-src{ font-family:var(--sans); color:var(--faint); font-size:.8rem; margin-top:.45rem; }
+  .lead{ border-bottom:1px solid var(--hair2); padding-bottom:1.15rem; }
+  .leadtag{ display:inline-block; font-family:var(--sans); font-size:.7rem; font-weight:700; letter-spacing:.17em; margin-bottom:.5rem; }
+  .lead h3{ font-size:clamp(2rem,4.8vw,3.15rem); line-height:1.07; font-weight:700; margin:.2rem 0 .5rem; }
+  .lead .s-sum{ font-size:1.15rem; }
+  .newshead{ display:flex; align-items:baseline; justify-content:space-between; gap:.5rem 1rem; flex-wrap:wrap; border-top:2px solid var(--ink); padding-top:.6rem; margin-top:1.7rem; }
+  .newstitle{ font-family:var(--sans); font-size:1rem; letter-spacing:.1em; margin:0; }
+  .hint{ color:var(--gray); font-size:.93rem; }
+  .chips{ display:flex; gap:.4rem 1.15rem; flex-wrap:wrap; margin:.55rem 0 0; font-family:var(--sans); }
+  .chip{ color:var(--ink); text-decoration:none; font-size:.76rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+  .chip:hover{ text-decoration:underline; }
+  .desksec{ margin-top:1.7rem; scroll-margin-top:1rem; }
+  .desksec > h3{ font-family:var(--sans); font-size:.86rem; letter-spacing:.15em; border-top:2px solid var(--ink); padding-top:.55rem; margin:0 0 .95rem; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.3rem; }
+  .story{ border-left:1px solid var(--hair2); padding-left:1.1rem; }
+  .story h4{ font-size:1.18rem; line-height:1.25; font-weight:700; margin:.25rem 0 .3rem; }
+  .story .s-sum{ font-size:.95rem; color:var(--soft); }
+
+  /* ===== the broadcast (rail LIVE panel) ===== */
+  .livebox{ background:var(--paper); border:1px solid var(--ink); padding:1rem 1.05rem 1.1rem; }
+  .livebox h2{ font-family:var(--sans); font-size:.86rem; letter-spacing:.15em; margin:.05rem 0 .7rem; display:flex; align-items:center; gap:.55rem; }
+  .livelabel{ background:var(--red); color:#fff; font-size:.66rem; font-weight:700; letter-spacing:.15em; padding:.16rem .45rem; border-radius:2px; }
+  .screen{ position:relative; background:#000; aspect-ratio:16/9; margin:.3rem 0 .75rem; border:1px solid var(--ink); overflow:hidden; }
   .screen video{ width:100%; height:100%; object-fit:cover; display:block; }
-  .screen .bug{ position:absolute; top:.55rem; left:.6rem; background:rgba(20,4,2,.72); border:1px solid var(--red); color:#ffb3ad; border-radius:6px; padding:.12rem .5rem; font-family:Orbitron,system-ui,sans-serif; font-size:.72rem; letter-spacing:.14em; }
-  .screen .third{ position:absolute; left:0; right:0; bottom:0; background:linear-gradient(transparent, rgba(0,0,0,.88) 38%); padding:1.4rem .9rem .55rem; }
-  .screen .third .blk{ color:var(--cyan); font-family:Orbitron,system-ui,sans-serif; font-size:.74rem; letter-spacing:.18em; }
-  .screen .third .ttl{ color:#fff; font-size:1.02rem; font-weight:bold; line-height:1.3; }
+  .screen .bug{ position:absolute; top:.5rem; left:.5rem; background:var(--red); color:#fff; font-family:var(--sans); font-size:.66rem; font-weight:700; letter-spacing:.15em; padding:.16rem .45rem; border-radius:2px; }
+  .screen .third{ position:absolute; left:0; right:0; bottom:0; background:linear-gradient(transparent, rgba(0,0,0,.88) 38%); padding:1.4rem .8rem .5rem; }
+  .screen .third .blk{ color:#fff; font-family:var(--sans); font-size:.68rem; letter-spacing:.17em; }
+  .screen .third .ttl{ color:#fff; font-size:.98rem; font-weight:bold; line-height:1.3; }
   .screen .eq{ position:absolute; top:.55rem; right:.6rem; display:flex; gap:3px; align-items:flex-end; height:16px; }
-  .screen .eq i{ width:4px; background:var(--cyan); border-radius:2px; height:5px; }
+  .screen .eq i{ width:4px; background:#fff; border-radius:2px; height:5px; }
   .screen.playing .eq i{ animation:eq .7s ease-in-out infinite alternate; }
   .screen .eq i:nth-child(2){ animation-delay:.15s; } .screen .eq i:nth-child(3){ animation-delay:.3s; } .screen .eq i:nth-child(4){ animation-delay:.45s; } .screen .eq i:nth-child(5){ animation-delay:.6s; }
   @keyframes eq{ from{ height:4px; } to{ height:16px; } }
-  .playbtn{ font-family:Orbitron,system-ui,sans-serif; font-size:1.25rem; letter-spacing:.06em; cursor:pointer; border-radius:14px; border:2px solid var(--gold); background:#1a1405; color:var(--gold-hi); padding:.95rem 1.6rem; width:100%; }
-  .playbtn:hover{ background:#2a2008; }
-  .nowp{ text-align:center; margin:.8rem 0 .2rem; font-size:1.1rem; }
-  .nowp .blk{ color:var(--cyan); font-size:.9rem; letter-spacing:.14em; font-family:Orbitron,system-ui,sans-serif; display:block; }
-  audio{ width:100%; margin:.5rem 0; }
-  .plist{ list-style:none; margin:.6rem 0 0; padding:0; }
-  .plist li{ display:flex; gap:.7rem; align-items:baseline; padding:.55rem .6rem; border-radius:10px; cursor:pointer; border:1px solid transparent; }
-  .plist li:hover{ background:var(--panel2); }
-  .plist li.on{ border-color:var(--gold); background:#171106; }
-  .plist .t{ flex:1; }
-  .plist .d{ color:var(--dim); font-size:.88rem; }
-  .plist .dur{ color:var(--dim); font-size:.88rem; }
-  /* ===== NEWS FRONT PAGE (lead story + desk sections, rendered from the loop) ===== */
-  .newstitle{ font-family:Orbitron,system-ui,sans-serif; color:var(--gold); font-size:clamp(1.4rem,4vw,1.8rem); letter-spacing:.05em; margin:.2rem 0; }
-  .newshead{ display:flex; align-items:baseline; justify-content:space-between; gap:.6rem 1rem; flex-wrap:wrap; margin-top:1.8rem; }
-  .chips{ display:flex; gap:.5rem; flex-wrap:wrap; margin:.4rem 0 1.1rem; }
-  .chip{ font-family:Orbitron,system-ui,sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--cyan); border:1px solid rgba(57,213,232,.45); border-radius:999px; padding:.34rem .85rem; text-decoration:none; background:rgba(57,213,232,.06); }
-  .chip:hover{ color:var(--gold-hi); border-color:var(--gold); }
-  .lead{ background:linear-gradient(180deg, rgba(201,162,39,.12), rgba(16,19,28,.55)); border:1.5px solid var(--gold); border-radius:14px; padding:1.05rem 1.15rem 1.15rem; margin:.2rem 0 1.3rem; }
-  .leadtag{ display:inline-block; background:var(--gold); color:#141005; font-family:Orbitron,system-ui,sans-serif; font-size:.66rem; font-weight:700; letter-spacing:.16em; border-radius:6px; padding:.18rem .55rem; margin-bottom:.55rem; }
-  .lead h3{ font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-weight:800; font-size:clamp(1.5rem,4.2vw,2.1rem); line-height:1.2; margin:.25rem 0 .45rem; color:#fff; }
-  .s-desk{ color:var(--cyan); font-family:Orbitron,system-ui,sans-serif; font-size:.74rem; letter-spacing:.18em; }
-  .s-sum{ color:#e9e2cf; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-size:.98rem; line-height:1.55; margin:.25rem 0 .55rem; }
-  .lead .s-sum{ font-size:1.07rem; }
-  .s-src{ color:var(--dim); font-size:.85rem; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; border-top:1px dashed rgba(57,213,232,.25); padding-top:.45rem; }
-  .s-src b{ color:var(--gold-hi); font-weight:600; }
-  .desksec{ margin:1.4rem 0 0; scroll-margin-top:4.5rem; }
-  .desksec > h3{ font-family:Orbitron,system-ui,sans-serif; color:var(--gold); font-size:1rem; letter-spacing:.14em; margin:0 0 .7rem; border-bottom:1px solid rgba(201,162,39,.35); padding-bottom:.4rem; }
-  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:.8rem; }
-  .story{ background:var(--panel2); border:1px solid rgba(57,213,232,.28); border-radius:12px; padding:.85rem .95rem .95rem; }
-  .story h4{ font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-weight:700; margin:.25rem 0 .35rem; font-size:1.07rem; line-height:1.32; color:var(--paper); }
-  .story .s-sum{ font-size:.94rem; }
-  table.sched{ width:100%; border-collapse:collapse; font-size:.99rem; }
-  table.sched td{ padding:.45rem .5rem; border-bottom:1px solid rgba(57,213,232,.18); vertical-align:top; }
-  table.sched td.tm{ color:var(--gold-hi); white-space:nowrap; font-family:Orbitron,system-ui,sans-serif; font-size:.85rem; }
-  .team{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:.7rem; }
-  .member{ background:var(--panel2); border:1px solid rgba(57,213,232,.3); border-radius:12px; padding:.8rem .9rem; }
-  .member b{ color:var(--gold-hi); }
-  .mast{ text-align:center; padding:1.6rem 0 .2rem; position:relative; }
-  .mast .onair{ display:inline-block; background:#2a0a08; border:1.5px solid var(--red); color:#ffb3ad; border-radius:8px; padding:.22rem .8rem; font-family:Orbitron,system-ui,sans-serif; letter-spacing:.3em; font-size:.8rem; animation:pulse 1.6s infinite; }
-  .advt-big{ font-family:Orbitron,system-ui,sans-serif; font-weight:900; font-size:clamp(4.6rem,19vw,9.5rem); line-height:.95; letter-spacing:.06em; margin:.35rem 0 0;
-    background:linear-gradient(180deg, #fff3c4 0%, var(--gold-hi) 34%, var(--gold) 62%, #8a6d14 100%); -webkit-background-clip:text; background-clip:text; color:transparent;
-    filter:drop-shadow(0 0 26px rgba(201,162,39,.35)) drop-shadow(0 3px 0 rgba(0,0,0,.55)); }
-  .advt-sub{ font-family:Orbitron,system-ui,sans-serif; letter-spacing:.34em; color:var(--cyan); font-size:clamp(.72rem,2.6vw,1rem); margin-top:.45rem; }
-  .mast .rule{ height:3px; max-width:520px; margin:1rem auto 0; background:linear-gradient(90deg, transparent, var(--gold), var(--cyan), transparent); border-radius:2px; }
-  .deskfront{ margin:1rem -1.1rem -1.2rem; padding:.85rem 1rem .95rem; text-align:center; border-top:3px solid var(--gold);
-    background:linear-gradient(180deg, #241a05, #141005 55%, #0c0f16); border-radius:0 0 14px 14px;
-    font-family:Orbitron,system-ui,sans-serif; font-weight:900; letter-spacing:.5em; color:var(--gold); font-size:1.3rem; text-indent:.5em; }
-  .sp-feature img{ width:100%; border-radius:10px; display:block; border:1px solid #26314d; }
-  .sp-feature h3{ margin:.6rem 0 .25rem; font-size:1.12rem; line-height:1.35; }
-  .sp-feature h3 a{ color:var(--paper); text-decoration:none; }
-  .sp-feature h3 a:hover{ color:var(--gold-hi); }
-  .sp-meta{ color:var(--cyan); font-family:Orbitron,system-ui,sans-serif; font-size:.66rem; letter-spacing:.16em; }
-  .sp-sum{ color:var(--dim); margin:.3rem 0 0; }
-  .sp-row{ display:flex; gap:.75rem; padding:.65rem 0; border-bottom:1px dashed #26314d; align-items:flex-start; }
+  @keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.25; } }
+  .livebox .livelabel{ animation:pulse 1.6s infinite; }
+  .playbtn{ font-family:var(--sans); font-weight:700; letter-spacing:.1em; font-size:.95rem; text-transform:uppercase; cursor:pointer; border:0; border-radius:3px; background:var(--ink); color:#fff; padding:.8rem 1rem; width:100%; }
+  .playbtn:hover{ background:#000; }
+  .nowp{ margin:.75rem 0 .15rem; font-size:1rem; }
+  .nowp .blk{ font-family:var(--sans); color:var(--faint); font-size:.7rem; font-weight:700; letter-spacing:.15em; display:block; margin-bottom:.15rem; }
+  audio{ width:100%; margin:.45rem 0; }
+  .plist{ list-style:none; margin:.5rem 0 0; padding:0; }
+  .plist li{ display:flex; gap:.7rem; align-items:baseline; padding:.5rem .25rem; cursor:pointer; border-bottom:1px solid var(--hair); }
+  .plist li:last-child{ border-bottom:0; }
+  .plist li:hover{ background:#fff; }
+  .plist li.on{ background:#fff; box-shadow:inset 3px 0 0 var(--ink); padding-left:.55rem; }
+  .plist .t{ flex:1; font-size:.97rem; }
+  .plist .d{ color:var(--faint); font-size:.86rem; }
+  .plist .dur{ color:var(--faint); font-size:.86rem; font-family:var(--sans); }
+
+  /* ===== newsletter signup (rail) ===== */
+  .newsletter{ border-top:2px solid var(--ink); border-bottom:1px solid var(--hair); padding:1.05rem 0 1.15rem; margin-top:1.7rem; }
+  .newsletter h3{ font-size:1.5rem; line-height:1.15; margin:.05rem 0 .35rem; }
+  .newsletter p{ color:var(--body); font-size:.99rem; margin:.2rem 0 .75rem; }
+  .nl-form{ display:flex; flex-direction:column; gap:.55rem; }
+  .nl-form label{ font-family:var(--sans); font-size:.72rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--ink); }
+  .nl-form input{ font-family:var(--sans); font-size:.95rem; padding:.62rem .7rem; border:1px solid var(--ink); border-radius:3px; background:#fff; color:var(--ink); width:100%; }
+  .nl-form button{ font-family:var(--sans); font-weight:700; letter-spacing:.13em; font-size:.88rem; cursor:pointer; border:0; border-radius:3px; background:var(--ink); color:#fff; padding:.68rem 1rem; }
+  .nl-form button:hover{ background:#000; }
+  .newsletter .nl-fine{ font-family:var(--sans); font-size:.77rem; color:var(--faint); margin:.6rem 0 0; }
+
+  /* ===== inside sections ===== */
+  .section{ margin:2.5rem 0 0; }
+  .section > h2{ font-family:var(--sans); font-size:.95rem; letter-spacing:.15em; border-top:2px solid var(--ink); padding-top:.6rem; margin:0 0 .85rem; }
+  .fact{ background:var(--panel); border-left:3px solid var(--ink); padding:.7rem .9rem; margin:.8rem 0; font-size:.99rem; }
+  .links{ font-family:var(--sans); font-size:.86rem; }
+  .links a{ color:var(--link); text-decoration:underline; }
+  .links a:hover{ text-decoration:underline; }
+  .sp-feature img{ width:100%; display:block; border:1px solid var(--hair); }
+  .sp-feature h3{ margin:.6rem 0 .25rem; font-size:1.25rem; line-height:1.3; }
+  .sp-feature h3 a{ text-decoration:none; }
+  .sp-feature h3 a:hover{ text-decoration:underline; }
+  .sp-meta{ color:var(--faint); font-family:var(--sans); font-size:.68rem; letter-spacing:.15em; text-transform:uppercase; }
+  .sp-sum{ color:var(--soft); margin:.3rem 0 0; }
+  .sp-row{ display:flex; gap:.75rem; padding:.65rem 0; border-bottom:1px solid var(--hair2); align-items:flex-start; }
   .sp-row:last-child{ border-bottom:0; }
-  .sp-row img{ width:86px; height:64px; object-fit:cover; border-radius:8px; border:1px solid #26314d; flex:0 0 auto; }
-  .sp-row h4{ margin:0 0 .2rem; font-size:.98rem; line-height:1.35; }
-  .sp-row h4 a{ color:var(--paper); text-decoration:none; }
-  .sp-row h4 a:hover{ color:var(--gold-hi); }
-  .radarwrap{ position:relative; padding-top:62%; border-radius:12px; overflow:hidden; border:1px solid #26314d; background:#0a0f1e; }
+  .sp-row img{ width:86px; height:64px; object-fit:cover; border:1px solid var(--hair); flex:0 0 auto; }
+  .sp-row h4{ margin:0 0 .2rem; font-size:1.02rem; line-height:1.32; }
+  .sp-row h4 a{ text-decoration:none; }
+  .sp-row h4 a:hover{ text-decoration:underline; }
+  .radarwrap{ position:relative; padding-top:62%; overflow:hidden; border:1px solid var(--hair); background:var(--panel); }
   .radarwrap iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .wxsum{ background:var(--panel2); border:1px solid #26314d; border-radius:10px; padding:.6rem .8rem; margin:.7rem 0; }
+  .wxsum{ background:var(--panel); border:1px solid var(--hair); padding:.6rem .8rem; margin:.7rem 0; }
   .wxlist{ list-style:none; margin:.4rem 0; padding:0; }
-  .wxlist li{ padding:.55rem 0; border-bottom:1px dashed #26314d; }
+  .wxlist li{ padding:.55rem 0; border-bottom:1px solid var(--hair2); }
   .wxlist li:last-child{ border-bottom:0; }
-  .wxsev{ display:inline-block; font-family:Orbitron,system-ui,sans-serif; font-size:.62rem; letter-spacing:.14em; padding:.12rem .5rem; border-radius:999px; border:1px solid #3a4763; color:var(--dim); vertical-align:.08em; }
-  .wx-extreme{ background:#3a0d0d; border-color:var(--red); color:#ffb3ad; }
-  .wx-severe{ background:#33230a; border-color:#b97f16; color:#ffd9a0; }
-  .wx-moderate{ background:#14263b; border-color:var(--cyan); color:#bdeef7; }
-  .wxhead{ color:var(--dim); font-size:.92rem; }
-  .deskfront small{ display:block; letter-spacing:.26em; font-weight:400; font-size:.66rem; color:var(--dim); margin-top:.2rem; text-indent:.26em; }
-  .foot{ text-align:center; color:var(--dim); font-size:.88rem; padding:1.4rem 1rem 2rem; }
-  .foot a{ color:var(--cyan); text-decoration:none; }
+  .wxsev{ display:inline-block; font-family:var(--sans); font-size:.64rem; font-weight:700; letter-spacing:.13em; padding:.12rem .5rem; border-radius:2px; border:1px solid var(--ink); color:var(--ink); vertical-align:.08em; }
+  .wx-extreme{ border-width:2px; }
+  .wx-severe{ border-color:var(--ink); color:var(--ink); }
+  .wx-moderate{ border-color:var(--ink); color:var(--ink); }
+  .wxhead{ color:var(--gray); font-size:.93rem; }
+  table.sched{ width:100%; border-collapse:collapse; font-size:1rem; }
+  table.sched td{ padding:.5rem .5rem .5rem 0; border-bottom:1px solid var(--hair2); vertical-align:top; }
+  table.sched td.tm{ font-family:var(--sans); font-weight:700; font-size:.84rem; letter-spacing:.06em; white-space:nowrap; padding-right:1rem; }
+  .team{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.3rem; }
+  .member{ border-left:1px solid var(--hair2); padding-left:1.1rem; }
+  .member b{ font-size:1.06rem; }
+
+  /* ===== colophon ===== */
+  .foot{ border-top:1px solid var(--ink); margin-top:2.8rem; text-align:center; color:var(--gray); font-family:var(--sans); font-size:.85rem; padding:1.3rem 1rem 2.2rem; }
+  .foot .colophon{ font-family:var(--serif); color:var(--ink); font-size:1rem; margin-bottom:.3rem; }
+  .foot a{ color:var(--ink); text-decoration:none; }
+  .foot a:hover{ text-decoration:underline; }
 </style>
 </head>
 <body>
+<div class="wrap">
 <header class="topbar">
-  <div class="brand">📡 ADVT<small>GALA♾️ GALACTIC MEDIA COMPANY</small></div>
+  <div class="brand">ADVT<span>GALA♾️ GALACTIC MEDIA COMPANY</span></div>
   <nav>
-    <a href="https://trevorgalactic.com/">⌂ Home</a>
-    <a href="https://trevorgalactic.com/radio">🎧 Trevor Galactic Radio</a>
-    <a href="https://trevorgalactic.com/arcade">🕹️ The Arcade</a>
+    <a href="https://trevorgalactic.com/">Home</a>
+    <a href="https://trevorgalactic.com/radio">Trevor Galactic Radio</a>
+    <a href="https://trevorgalactic.com/arcade">The Arcade</a>
   </nav>
 </header>
+
+<div class="mast">
+  <h1 class="nameplate">Awake Dream Vision Team</h1>
+  <div class="dateline">Green Bay, Wisconsin — <span id="mastDate">Thursday, December 10, 2026</span> · The Young Adult Edition · News Around the Clock</div>
+  <p class="lede">The 24/7 news radio and broadcast of the GALA♾️ universe — where dreams report in awake. American politics, entertainment, and happy stories from around the world, plus the news of the empire — and every segment teaches something.</p>
+  <div class="doublerule"></div>
+  <nav class="desknav" aria-label="News desks">
+    <a href="#desk-politics">Politics</a>
+    <a href="#desk-entertainment">Entertainment</a>
+    <a href="#desk-global">Good News</a>
+    <a href="#desk-space">Space &amp; Science</a>
+    <a href="#broadcast">The Broadcast</a>
+  </nav>
+  <div class="inforow">
+    <span>Green Bay · <b id="gbClock">--:--:--</b> CT</span>
+    <span id="editionLbl">Loading the current edition…</span>
+  </div>
+  <div class="tickerwrap" aria-label="Latest headlines"><span class="latest">LATEST</span><div class="tickscroll"><div class="ticker" id="ticker"></div></div></div>
+</div>
+
 <main>
-  <div class="mast">
-    <span class="onair">🔴 ON AIR</span>
-    <div class="advt-big">ADVT</div>
-    <div class="advt-sub">AWAKE DREAM VISION TEAM · HQ</div>
-    <div class="rule"></div>
-  </div>
-  <p class="lede">The <b>24/7 news radio and broadcast</b> of the GALA♾️ universe — where dreams report in awake. <b>American politics, entertainment, and happy stories from around the world</b>, plus the news of the empire, around the clock — and <b>every segment teaches something</b>.</p>
-  <div class="livebar">
-    <span class="live"><i></i> ON AIR · 24/7</span>
-    <span class="clock">Green Bay · <b id="gbClock">--:--:--</b> CT</span>
-    <span class="clock" id="editionLbl">Loading the current edition…</span>
-  </div>
-  <div class="tickerwrap" aria-label="News ticker"><div class="ticker" id="ticker"></div></div>
-
-  <!-- ============ THE BROADCAST ============ -->
-  <section class="card gold" aria-label="ADVT live broadcast player">
-    <h2>🎙️ THE BROADCAST — WATCH &amp; LISTEN LIVE</h2>
-    <div class="screen" id="adScreen">
-      <video id="adVideo" muted loop playsinline autoplay preload="auto" src="advt/desk.mp4"></video>
-      <span class="bug">🔴 LIVE · ADVT HQ</span>
-      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-      <div class="third"><span class="blk" id="tvBlock">ADVT HQ</span><div class="ttl" id="tvTitle">The Awake Dream Vision Team — broadcasting around the clock</div></div>
+  <div class="frontgrid">
+    <div class="leadwrap">
+      <div id="leadStory"></div>
     </div>
-    <button type="button" class="playbtn" id="playBtn">▶ LISTEN LIVE</button>
-    <p class="nowp"><span class="blk" id="npBlock">THE LOOP IS READY</span><span id="npTitle">Press LISTEN LIVE — the edition plays in rotation, around the clock.</span></p>
-    <audio id="adAudio" preload="metadata"></audio>
-    <ul class="plist" id="plist"></ul>
-    <p class="hint">The loop never stops: when an edition ends, it begins again. <b>ADVT HQ updates every hour</b> — fresh headlines, a fresh ticker, and new segments drop in as the newsroom refreshes, around the clock. If an edition is ever late, the last good one keeps playing — its timestamp above always tells you how fresh it is.</p>
-    <div class="deskfront">ADVT<small>THE DESK · AWAKE DREAM VISION TEAM</small></div>
-  </section>
 
-  <!-- ============ TOP STORIES — the news front page, rendered from this edition's headlines ============ -->
-  <section aria-label="ADVT top stories">
-    <div class="newshead">
-      <h2 class="newstitle">📰 TOP STORIES</h2>
-      <span class="hint" id="newsStamp">Fresh from the wire…</span>
-    </div>
-    <p class="hint" style="margin-top:0">The stories young America is talking about — politics, entertainment, good news and space, refreshed <b>every hour</b>. Every story names its source, and every story teaches something.</p>
-    <nav class="chips" id="deskChips" aria-label="Jump to a desk"></nav>
-    <div id="leadStory"></div>
-    <div id="deskSections"></div>
-  </section>
+    <aside class="rail">
+      <!-- ============ THE BROADCAST ============ -->
+      <section class="livebox" id="broadcast" aria-label="ADVT live broadcast player">
+        <h2><span class="livelabel">● LIVE</span> THE BROADCAST</h2>
+        <div class="screen" id="adScreen">
+          <video id="adVideo" muted loop playsinline autoplay preload="auto" src="advt/desk.mp4"></video>
+          <span class="bug">● LIVE</span>
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <div class="third"><span class="blk" id="tvBlock">ADVT HQ</span><div class="ttl" id="tvTitle">The Awake Dream Vision Team — broadcasting around the clock</div></div>
+        </div>
+        <button type="button" class="playbtn" id="playBtn">LISTEN LIVE</button>
+        <p class="nowp"><span class="blk" id="npBlock">THE LOOP IS READY</span><span id="npTitle">Press LISTEN LIVE — the edition plays in rotation, around the clock.</span></p>
+        <audio id="adAudio" preload="metadata"></audio>
+        <ul class="plist" id="plist"></ul>
+        <p class="hint">The loop never stops: when an edition ends, it begins again. <b>ADVT updates every hour</b> — fresh headlines, a fresh ticker, and new segments drop in as the newsroom refreshes, around the clock. If an edition is ever late, the last good one keeps playing — its timestamp above always tells you how fresh it is.</p>
+      </section>
+
+      <!-- ============ NEWSLETTER SIGNUP — form action is a placeholder; the parent wires the real list endpoint at ship time ============ -->
+      <section class="newsletter" aria-label="Subscribe to The ADVT Briefing newsletter">
+        <h3>The ADVT Briefing</h3>
+        <p>The day's top stories for young adults, in your inbox every morning.</p>
+        <form class="nl-form" method="POST" action="NEWSLETTER_FORM_ACTION">
+          <label for="nlEmail">Email address</label>
+          <input id="nlEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+        <p class="nl-fine">Free. One email each morning. Unsubscribe anytime.</p>
+      </section>
+    </aside>
+
+    <!-- ============ TOP STORIES — the news front page, rendered from this edition's headlines ============ -->
+    <section class="stories" aria-label="ADVT top stories">
+      <div class="newshead">
+        <h2 class="newstitle">TOP STORIES</h2>
+        <span class="hint" id="newsStamp">Fresh from the wire…</span>
+      </div>
+      <p class="hint" style="margin-top:.5rem">The stories young America is talking about — politics, entertainment, good news and space, refreshed <b>every hour</b>. Every story names its source, and every story teaches something.</p>
+      <nav class="chips" id="deskChips" aria-label="Jump to a desk"></nav>
+      <div id="deskSections"></div>
+    </section>
+  </div>
 
   <!-- ============ SPACE DESK ============ -->
-  <section class="card gold" aria-label="ADVT space desk">
-    <h2>🚀 THE SPACE DESK — FEATURED</h2>
-    <div id="spaceDesk"><p class="hint">📡 Reaching the launch pads…</p></div>
+  <section class="section" aria-label="ADVT space desk">
+    <h2>THE SPACE DESK — FEATURED</h2>
+    <div id="spaceDesk"><p class="hint">Reaching the launch pads…</p></div>
     <p class="hint" id="spaceStamp"></p>
     <p class="links"><a href="https://www.nasa.gov/" target="_blank" rel="noopener">nasa.gov</a> · <a href="https://www.space.com/news" target="_blank" rel="noopener">Space.com news</a></p>
   </section>
 
-  <section class="card" aria-label="ADVT weather desk">
-    <h2>🌦️ THE WEATHER DESK — AMERICA LIVE</h2>
+  <section class="section" aria-label="ADVT weather desk">
+    <h2>THE WEATHER DESK — AMERICA LIVE</h2>
     <div class="radarwrap"><iframe title="Live weather radar — United States, by Windy" src="https://embed.windy.com/embed2.html?lat=39.8&amp;lon=-98.5&amp;detailLat=39.8&amp;detailLon=-98.5&amp;width=650&amp;height=450&amp;zoom=4&amp;level=surface&amp;overlay=radar&amp;product=radar&amp;menu=&amp;message=&amp;marker=&amp;calendar=now&amp;pressure=&amp;type=map&amp;location=coordinates&amp;detail=&amp;metricWind=mph&amp;metricTemp=%C2%B0F&amp;radarRange=-1" loading="lazy"></iframe></div>
     <p class="hint">The live national radar — drag to explore, pinch or scroll to zoom. Radar by Windy. The official warnings below come straight from the <strong>National Weather Service</strong>, refreshed every time this page opens.</p>
-    <div class="wxsum" id="wxSum">📡 Calling the National Weather Service…</div>
+    <div class="wxsum" id="wxSum">Calling the National Weather Service…</div>
     <ul class="wxlist" id="wxList"></ul>
     <p class="hint" id="wxStamp"></p>
     <p class="links"><a href="https://www.weather.gov/" target="_blank" rel="noopener">weather.gov — official forecasts</a> · <a href="https://radar.weather.gov/" target="_blank" rel="noopener">NWS national radar</a></p>
   </section>
 
   <!-- ============ PROGRAM GRID ============ -->
-  <section class="card" aria-label="ADVT daily program grid">
-    <h2>🗓️ THE DAY AT THE DESK (Central Time)</h2>
+  <section class="section" aria-label="ADVT daily program grid">
+    <h2>THE DAY AT THE DESK (CENTRAL TIME)</h2>
     <table class="sched">
-      <tr><td class="tm">05:00</td><td><b>🌅 First Light Briefing</b> — the day opened right: top stories, the weather of the work, one thing to learn.</td></tr>
-      <tr><td class="tm">07:00</td><td><b>📚 The Learning Hour</b> — with GALA♾️ EDU HQ: today's lesson, today's history, words to carry.</td></tr>
-      <tr><td class="tm">10:00</td><td><b>🪐 The GALA Universe Report</b> — launches, builds and milestones from across the empire.</td></tr>
-      <tr><td class="tm">13:00</td><td><b>🇺🇸 The American Hour</b> — U.S. politics reported straight: what's being built, fixed and agreed.</td></tr>
-      <tr><td class="tm">15:00</td><td><b>🎬 The Entertainment Desk</b> — music, movies and the arts: the joyful stories, the comebacks, the openings.</td></tr>
-      <tr><td class="tm">16:00</td><td><b>🐦‍🔥 The Phoenix Desk</b> — education news: UWGB, the Dean's List road, learning for life.</td></tr>
-      <tr><td class="tm">18:00</td><td><b>🎉 The Arcade Hour</b> — games, tickets and high scores (Fri &amp; Sat: <b>Party Night</b> takes the hour).</td></tr>
-      <tr><td class="tm">20:00</td><td><b>🏆 The Sports Desk</b> — with GST Radio: the board, the finals, triple-checked, always.</td></tr>
-      <tr><td class="tm">23:00</td><td><b>🌙 The Night Watch</b> — the day's best segments replay under the stars, with Trevor Galactic music between.</td></tr>
+      <tr><td class="tm">05:00</td><td><b>First Light Briefing</b> — the day opened right: top stories, the weather of the work, one thing to learn.</td></tr>
+      <tr><td class="tm">07:00</td><td><b>The Learning Hour</b> — with GALA♾️ EDU HQ: today's lesson, today's history, words to carry.</td></tr>
+      <tr><td class="tm">10:00</td><td><b>The GALA Universe Report</b> — launches, builds and milestones from across the empire.</td></tr>
+      <tr><td class="tm">13:00</td><td><b>The American Hour</b> — U.S. politics reported straight: what's being built, fixed and agreed.</td></tr>
+      <tr><td class="tm">15:00</td><td><b>The Entertainment Desk</b> — music, movies and the arts: the joyful stories, the comebacks, the openings.</td></tr>
+      <tr><td class="tm">16:00</td><td><b>The Phoenix Desk</b> — education news: UWGB, the Dean's List road, learning for life.</td></tr>
+      <tr><td class="tm">18:00</td><td><b>The Arcade Hour</b> — games, tickets and high scores (Fri &amp; Sat: <b>Party Night</b> takes the hour).</td></tr>
+      <tr><td class="tm">20:00</td><td><b>The Sports Desk</b> — with GST Radio: the board, the finals, triple-checked, always.</td></tr>
+      <tr><td class="tm">23:00</td><td><b>The Night Watch</b> — the day's best segments replay under the stars, with Trevor Galactic music between.</td></tr>
     </table>
   </section>
 
   <!-- ============ THE TEAM ============ -->
-  <section class="card gold" aria-label="The Awake Dream Vision Team">
-    <h2>👁️ THE AWAKE DREAM VISION TEAM</h2>
+  <section class="section" aria-label="The Awake Dream Vision Team">
+    <h2>THE AWAKE DREAM VISION TEAM</h2>
     <div class="team">
-      <div class="member"><b>🎤 Trevor Galactic</b> — Anchor &amp; Editor-in-Chief. The human half of the station: musician, inventor, UWGB Phoenix, and the man whose dreams this station reports.</div>
-      <div class="member"><b>🎙️ Isabella Muse Imagine</b> — Co-Anchor &amp; Producer. The Muse AI half: she researches, writes and voices the editions with Trevor, and keeps the station honest.</div>
-      <div class="member"><b>💫 The Dreamers</b> — that's you. Every listener with a dream they're building awake is on this team. Send the station your milestones — the board has room.</div>
+      <div class="member"><b>Trevor Galactic</b> — Anchor &amp; Editor-in-Chief. The human half of the station: musician, inventor, UWGB Phoenix, and the man whose dreams this station reports.</div>
+      <div class="member"><b>Isabella Muse Imagine</b> — Co-Anchor &amp; Producer. The Muse AI half: she researches, writes and voices the editions with Trevor, and keeps the station honest.</div>
+      <div class="member"><b>The Dreamers</b> — that's you. Every listener with a dream they're building awake is on this team. Send the station your milestones — the board has room.</div>
     </div>
     <div class="fact"><b>The ADVT doctrine:</b> Tell the truth. Name your sources. Teach in every segment. Correct yourself on air when you're wrong. Real news and imagination are both welcome here — and they're always labeled as which one they are. <b>ADVT covers the good news first:</b> positive, constructive, happy stories — you should leave lighter than you arrived.</div>
   </section>
 
   <!-- ============ HOW IT WORKS ============ -->
-  <section class="card" aria-label="How ADVT works">
-    <h2>⚙️ HOW A SELF-UPDATING STATION WORKS</h2>
-    <p>ADVT HQ runs on an <b>hourly heartbeat</b>: every hour, the team researches the latest American politics, entertainment and good news from around the world, plus the GALA♾️ universe, writes new segments, voices them, and publishes a fresh edition to this page. The player you're hearing rotates the current edition endlessly — so the station broadcasts <b>24 hours a day, 7 days a week</b>, and the news on it is never more than a few hours old.</p>
+  <section class="section" aria-label="How ADVT works">
+    <h2>HOW A SELF-UPDATING STATION WORKS</h2>
+    <p>ADVT runs on an <b>hourly heartbeat</b>: every hour, the team researches the latest American politics, entertainment and good news from around the world, plus the GALA♾️ universe, writes new segments, voices them, and publishes a fresh edition to this page. The player you're hearing rotates the current edition endlessly — so the station broadcasts <b>24 hours a day, 7 days a week</b>, and the news on it is never more than a few hours old.</p>
     <div class="fact"><b>Why "Awake Dream"?</b> Because that's the method of the whole empire: dream it at night, build it awake. This station is where the dreams report for duty.</div>
   </section>
 </main>
 <footer class="foot">
-  GALA♾️ Galactic Media Company · ADVT — Awake Dream Vision Team · Keep dreaming, awake.<br>
+  <div class="colophon">Awake Dream Vision Team</div>
+  A GALA♾️ Galactic Media Company publication · ADVT — keep dreaming, awake.<br>
   <a href="https://trevorgalactic.com/">TrevorGalactic.com</a> · <a href="https://trevorgalactic.com/radio">Trevor Galactic Radio</a> · <a href="https://trevorgalactic.com/sportsbook">GST Radio &amp; the Sports Book</a>
 </footer>
+</div>
 
 <script>
 (function(){
   var FALLBACK = [
-    { id:'seg-01-station-id', block:'Station ID', title:'🌅 ADVT Grand Open — The Dream Is Awake', src:'advt/seg-01-station-id.mp3', video:'advt/desk.mp4', dur:38, desc:'' },
-    { id:'seg-02-jupiter-arcade', block:'Top Story', title:'🪐 Jupiter Arcade Opens', src:'advt/seg-02-jupiter-arcade.mp3', video:'advt/jupiter.mp4', dur:44, desc:'' },
-    { id:'seg-03-tickets', block:'Economy', title:'🎟️ The Ticket Economy', src:'advt/seg-03-tickets.mp3', video:'advt/tickets.mp4', dur:36, desc:'' },
-    { id:'seg-04-party-night', block:'Tonight', title:'🎉 Party Night & Fairy IM Parties', src:'advt/seg-04-party-night.mp3', video:'advt/party.mp4', dur:29, desc:'' },
-    { id:'seg-05-phoenix-desk', block:'Phoenix Desk', title:'🐦‍🔥 The Phoenix Desk — UWGB', src:'advt/seg-05-phoenix-desk.mp3', video:'advt/phoenix.mp4', dur:40, desc:'' },
-    { id:'seg-06-tomorrow', block:'The Week Ahead', title:'🏃 Tomorrow & The Road Ahead', src:'advt/seg-06-tomorrow.mp3', video:'advt/tomorrow.mp4', dur:37, desc:'' }
+    { id:'seg-01-station-id', block:'Station ID', title:'ADVT Grand Open — The Dream Is Awake', src:'advt/seg-01-station-id.mp3', video:'advt/desk.mp4', dur:38, desc:'' },
+    { id:'seg-02-jupiter-arcade', block:'Top Story', title:'Jupiter Arcade Opens', src:'advt/seg-02-jupiter-arcade.mp3', video:'advt/jupiter.mp4', dur:44, desc:'' },
+    { id:'seg-03-tickets', block:'Economy', title:'The Ticket Economy', src:'advt/seg-03-tickets.mp3', video:'advt/tickets.mp4', dur:36, desc:'' },
+    { id:'seg-04-party-night', block:'Tonight', title:'Party Night & Fairy IM Parties', src:'advt/seg-04-party-night.mp3', video:'advt/party.mp4', dur:29, desc:'' },
+    { id:'seg-05-phoenix-desk', block:'Phoenix Desk', title:'The Phoenix Desk — UWGB', src:'advt/seg-05-phoenix-desk.mp3', video:'advt/phoenix.mp4', dur:40, desc:'' },
+    { id:'seg-06-tomorrow', block:'The Week Ahead', title:'Tomorrow & The Road Ahead', src:'advt/seg-06-tomorrow.mp3', video:'advt/tomorrow.mp4', dur:37, desc:'' }
   ];
   var audio = document.getElementById('adAudio');
   var playBtn = document.getElementById('playBtn');
@@ -281,7 +338,7 @@
     renderList();
   }
   function paint(){
-    playBtn.textContent = playing ? '⏸ PAUSE THE BROADCAST' : '▶ LISTEN LIVE';
+    playBtn.textContent = playing ? 'PAUSE THE BROADCAST' : 'LISTEN LIVE';
     if (screen) screen.classList.toggle('playing', playing);
     if (video){ if (playing) video.play().catch(function(){}); else video.pause(); }
   }
@@ -302,15 +359,15 @@
   }
   function esc(x){ return String(x == null ? '' : x).replace(/[&<>"']/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   var DESKS = [
-    { key:'politics', label:'🇺🇸 AMERICAN POLITICS', chip:'🇺🇸 Politics', test:/POLITICS/ },
-    { key:'entertainment', label:'🎬 ENTERTAINMENT', chip:'🎬 Entertainment', test:/ENTERTAINMENT/ },
-    { key:'global', label:'🌍 GLOBAL GOOD NEWS', chip:'🌍 Good News', test:/GLOBAL|GOOD NEWS/ },
-    { key:'space', label:'🪐 SPACE & SCIENCE', chip:'🪐 Space & Science', test:/SPACE/ }
+    { key:'politics', label:'AMERICAN POLITICS', chip:'Politics', test:/POLITICS/ },
+    { key:'entertainment', label:'ENTERTAINMENT', chip:'Entertainment', test:/ENTERTAINMENT/ },
+    { key:'global', label:'GLOBAL GOOD NEWS', chip:'Good News', test:/GLOBAL|GOOD NEWS/ },
+    { key:'space', label:'SPACE & SCIENCE', chip:'Space & Science', test:/SPACE/ }
   ];
   function deskOf(h){
     var d = String((h && h.desk) || '').toUpperCase();
     for (var i = 0; i < DESKS.length; i++) if (DESKS[i].test.test(d)) return DESKS[i];
-    return { key:'wire', label:'📰 MORE FROM THE WIRE', chip:'📰 More Stories', test:null };
+    return { key:'wire', label:'MORE FROM THE WIRE', chip:'More Stories', test:null };
   }
   function splitSource(body){
     var b = String(body || '');
@@ -320,10 +377,11 @@
   }
   function storyHTML(h, lead){
     var p = splitSource(h.body);
-    var html = '<div class="s-desk">' + esc(h.desk || '') + '</div>';
+    var deskLabel = String(h.desk || '').replace(/^[^A-Za-z]+/, '');
+    var html = '<div class="s-desk">' + esc(deskLabel) + '</div>';
     html += lead ? '<h3>' + esc(h.title || '') + '</h3>' : '<h4>' + esc(h.title || '') + '</h4>';
     if (p.sum) html += '<p class="s-sum">' + esc(p.sum) + '</p>';
-    if (p.src) html += '<div class="s-src">📎 <b>Source:</b> ' + esc(p.src) + '</div>';
+    if (p.src) html += '<div class="s-src">Source: ' + esc(p.src) + '</div>';
     return html;
   }
   function renderNews(items, isFallback){
@@ -338,7 +396,7 @@
     if (!items.length){ secsBox.innerHTML = '<p class="hint">The wire is quiet this minute — the broadcast above keeps playing, and the next hourly edition lands soon.</p>'; return; }
     var lead = items[0], rest = items.slice(1);
     var ld = document.createElement('article'); ld.className = 'lead';
-    ld.innerHTML = '<span class="leadtag">⭐ LEAD STORY</span>' + storyHTML(lead, true);
+    ld.innerHTML = '<span class="leadtag">LEAD STORY</span>' + storyHTML(lead, true);
     leadBox.appendChild(ld);
     var groups = {}, order = [];
     rest.forEach(function (h) {
@@ -407,7 +465,7 @@
         var rank = { Extreme: 0, Severe: 1, Moderate: 2, Minor: 3, Unknown: 4 };
         feats.sort(function(a, b){ var pa = a.properties || {}, pb = b.properties || {}; var d = (rank[pa.severity] != null ? rank[pa.severity] : 4) - (rank[pb.severity] != null ? rank[pb.severity] : 4); if (d) return d; return String(pb.effective || '').localeCompare(String(pa.effective || '')); });
         if (!feats.length){
-          sum.innerHTML = '<strong>A calm day across America</strong> — no active National Weather Service alerts right now. ☀️';
+          sum.innerHTML = '<strong>A calm day across America</strong> — no active National Weather Service alerts right now.';
           list.innerHTML = '';
         } else {
           sum.innerHTML = '<strong>' + feats.length + ' active alerts</strong> across America right now — ' + counts.Extreme + ' extreme · ' + counts.Severe + ' severe · ' + counts.Moderate + ' moderate · ' + counts.Minor + ' minor. The most serious first:';
@@ -431,7 +489,12 @@
   });
 
   function clock(){
-    try { document.getElementById('gbClock').textContent = new Date().toLocaleTimeString('en-US', { timeZone: 'America/Chicago', hour12: true }); } catch (e) {}
+    try {
+      var now = new Date();
+      document.getElementById('gbClock').textContent = now.toLocaleTimeString('en-US', { timeZone: 'America/Chicago', hour12: true });
+      var md = document.getElementById('mastDate');
+      if (md) md.textContent = now.toLocaleDateString('en-US', { timeZone: 'America/Chicago', weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+    } catch (e) {}
   }
   clock(); setInterval(clock, 1000);
 })();
