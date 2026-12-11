@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "King and Murkowski Introduce Bipartisan Housing for Homeless Students Act",
-   "body": "Senators Angus King (I-ME) and Lisa Murkowski (R-AK) introduced the Housing for Homeless Students Act on Dec. 10. It would let full-time students who were homeless before age 26, and student veterans homeless in the prior five years, access affordable tax-credit housing while earning their degree, instead of having to drop to part-time study. Source: Senator Angus King, king.senate.gov, Dec. 10, 2026."
+   "title": "Senate Leaders Introduce Bipartisan Health Care Extenders and Improvement Act",
+   "body": "Senate Finance Chairman Mike Crapo (R-ID) and Ranking Member Ron Wyden (D-OR), with HELP Chairman Bill Cassidy (R-LA) and Ranking Member Bernie Sanders (I-VT), introduced the Health Care Extenders and Improvement Act on Dec. 10. It would require Medicare Advantage plans to issue prior authorization decisions within three days, prohibit abusive pharmacy benefit manager spread pricing under Medicaid, make Medicaid mobile crisis services permanent, increase funding for Community Health Centers serving 32 million Americans, and expand the National Health Service Corps. Source: U.S. Senate Committee on Finance via Wisevoter, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Glastonbury Founder Michael Eavis Receives Lifetime Achievement Award",
-   "body": "Sir Michael Eavis, 91, who founded Glastonbury Festival at Worthy Farm in 1970, received the Music Publishers Association's Outstanding Lifetime Achievement Award at its Christmas Lunch in London on Dec. 10, before 900 guests. Billy Bragg accepted on his behalf as Eavis watched from Worthy Farm, and Squeeze performed Cool for Cats and Tempted. Source: Music Publishers Association, Dec. 10, 2026."
+   "title": "Cardi B Surprise-Drops Tiny Desk Live Album a Day Early",
+   "body": "Cardi B released Live from NPR's Tiny Desk, an eight-song live album, on streaming on Dec. 10 via Atlantic Records, a day ahead of its expected Dec. 11 arrival. The 17-minute set includes Hello, ErrTime, Man Of Your Word, Be Careful, Up, AH HA, Bodak Yellow and I Like It, with Adam Blackstone as music director. Source: Showbiz, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "UN Water Conference in Abu Dhabi Mobilizes Billions for Clean Water",
-   "body": "The 2026 UN Water Conference concluded in Abu Dhabi on Dec. 10, co-hosted by the UAE and Senegal with close to 12,000 participants including 34 heads of state and government. The UAE announced $43.2 billion in financing for water and sanitation projects, and Water.org launched Blue Access, aiming to mobilize $10 billion to improve water access for 100 million people. Source: UN Water Conference UAE, Dec. 10, 2026."
+   "title": "Andean Forest Restoration Brings Back Bears, Birds and Water for Millions",
+   "body": "Acción Andina, led by Global Forest Generation and Asociación Ecosistemas Andinos, planted 1,528,969 native trees across 11 projects in Peru and Ecuador in 2024-2025, reviving Inca communal-work traditions. The Polylepis forests capture cloud mist and glacial meltwater and release it slowly to watersheds serving millions downstream. Camera traps at Q'ero, Peru, identified 21 spectacled bears, including three mothers with cubs, and two critically endangered birds were found breeding in restored corridors. Source: Happy Eco News / Global Forest Generation, Dec. 11, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Finds a 3.5-Billion-Year Clue in the Moon's Scattered Rocks",
-   "body": "NASA scientists compared rock abundance across the Moon's nearside lava plains with terrain ages, using temperature measurements from the Lunar Reconnaissance Orbiter, and found older surfaces have far fewer rocks, with a sharp drop on terrain about 3.5 billion years old — a possible clue to when early heavy bombardment eased. The study, by C. A. Nypaver and G. A. Morgan, was published Dec. 7 in Geophysical Research Letters. Source: NASA Science, Dec. 10, 2026."
+   "title": "ESA's Hera Spacecraft Flies Itself in a European Deep-Space First",
+   "body": "The European Space Agency's Hera asteroid spacecraft fired its thrusters and changed course with no supervision from ground control, using its own cameras to compute and perform a 90-degree turn, ESA reported Dec. 9. Hera is flying 25 to 30 kilometres from the asteroids Didymos and Dimorphos, studying the aftermath of humanity's first planetary defence test, and will use more autonomous navigation from February 2027. Source: ESA, Dec. 9, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Thousands of Young Atlantic Sturgeon Released Into Polish River",
-   "body": "Thousands of young Atlantic sturgeon were released into a Polish river in a wildlife comeback effort. Source: GoodWorld, Dec. 10, 2026."
+   "title": "UK Approves New Once-Daily Medicine to Help Adults Lower Harmful Cholesterol",
+   "body": "The UK's MHRA approved obicetrapib (Ubeslo) on Nov. 26, 2026, for certain adults with high LDL cholesterol, after studies found LDL reductions of 36 percent and 33 percent compared with placebo. Source: GoodWorld, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "AI Helps Researchers Detect Beluga Calves With Far Less Hand Labeling",
-   "body": "A US-Canadian research team tested an AI model on thousands of aerial images and found it could detect beluga calves with comparable performance while using much less human annotation — a tool that could help teams count and protect young whales faster. Source: GoodWorld, Dec. 10, 2026."
+   "title": "ISS Experiments Test Construction Tech for Moon and Mars Bases",
+   "body": "Six investigations delivered on the Northrop Grumman CRS-25 mission are using the International Space Station to validate construction and repair technologies for long-duration lunar and Martian missions, including self-assembly, carbon-fiber extrusion, lunar-soil foams, radiation-sensing concrete, brazing and robotic welding. Source: Phys.org via The Good News Brief, Dec. 11, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Senate Finance Chairman Mike Crapo and Ranking Member Ron Wyden, with HELP Chairman Bill Cassidy and Ranking Member Bernie Sanders, introduced the bipartisan Health Care Extenders and Improvement Act on Dec. 10, 2026, reported by the U.S. Senate Committee on Finance on Dec. 10. The Act would require Medicare Advantage plans to issue prior authorization decisions within three days, prohibit abusive pharmacy benefit manager spread pricing under Medicaid, make Medicaid mobile crisis services permanent, increase funding for Community Health Centers serving 32 million Americans, and expand the National Health Service Corps. Teaches care moves faster when deadlines are clear and the local clinic is strong. Source: U.S. Senate Committee on Finance via Wisevoter, Dec. 10, 2026.",
+   "id": "seg-297-health-extenders",
+   "src": "advt/seg-297-health-extenders.mp3",
+   "title": "🇺🇸 Senate Leaders Introduce Bipartisan Health Care Extenders and Improvement Act",
+   "video": "advt/desk.mp4",
+   "dur": 48
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Cardi B surprise-released Live from NPR's Tiny Desk, an eight-song live album, on streaming on Dec. 10, 2026, a day early, through Atlantic Records, reported Dec. 10. The 17-minute set preserves her full Tiny Desk performance — Hello, ErrTime, Man Of Your Word, Be Careful, Up, AH HA, Bodak Yellow and I Like It — with Adam Blackstone as music director. Teaches a small room, played honestly, can become an album the whole world can hear. Source: Showbiz, Dec. 10, 2026.",
+   "id": "seg-298-cardi-tiny-desk",
+   "src": "advt/seg-298-cardi-tiny-desk.mp3",
+   "title": "🎬 Cardi B Surprise-Drops Tiny Desk Live Album a Day Early",
+   "video": "advt/party.mp4",
+   "dur": 39
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Senate Unanimously Passes ROTOR Act to Put Traffic Alerts in More Cockpits",
    "video": "advt/desk.mp4",
    "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Post Malone told a sold-out Hollywood Palladium crowd on Dec. 9, 2026, that his next album is finished, during a one-night show marking 10 years since his debut album Stoney, reported Dec. 10, 2026. He announced no title or release date. Mercury Records releases an expanded Stoney edition on Dec. 11 with eight previously unreleased recordings on digital. Teaches honor where you started while you finish what is next. Source: KicksAndGrips, Dec. 10, 2026.",
-   "id": "seg-288-post-malone-stoney",
-   "src": "advt/seg-288-post-malone-stoney.mp3",
-   "title": "🎬 Post Malone Says New Album Is Done at Stoney 10th Anniversary Show",
-   "video": "advt/party.mp4",
-   "dur": 42
-  },
-  {
-   "block": "American Politics",
-   "desc": "The House passed a short-term funding bill 344-74 on Dec. 10, 2026, to fund most federal agencies through March 19, 2027, with full-year funding for military construction and veterans affairs and extensions for farm and public health programs, reported by ExchangeMonitor and 24 Flix on Dec. 10. Appropriations leaders Rep. Tom Cole and Rep. Rosa DeLauro both said a shutdown was never an option. The Senate must still act before the Friday deadline. Teaches a simple, shared deadline can turn a big argument into a finished job. Source: ExchangeMonitor, Dec. 10, 2026.",
-   "id": "seg-285-stopgap-funding",
-   "src": "advt/seg-285-stopgap-funding.mp3",
-   "title": "🇺🇸 House Passes Stopgap Funding Bill 344-74 to Keep Government Open Through March 19",
-   "video": "advt/desk.mp4",
-   "dur": 41
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "KING AND MURKOWSKI INTRODUCE BIPARTISAN HOUSING FOR HOMELESS STUDENTS ACT",
-  "GLASTONBURY FOUNDER MICHAEL EAVIS RECEIVES LIFETIME ACHIEVEMENT AWARD",
-  "UN WATER CONFERENCE MOBILIZES BILLIONS FOR CLEAN WATER",
-  "NASA FINDS A 3.5-BILLION-YEAR CLUE IN THE MOON'S SCATTERED ROCKS",
-  "THOUSANDS OF YOUNG ATLANTIC STURGEON RELEASED INTO POLISH RIVER",
-  "AI HELPS RESEARCHERS DETECT BELUGA CALVES WITH FAR LESS HAND LABELING"
+  "SENATE LEADERS INTRODUCE BIPARTISAN HEALTH CARE EXTENDERS AND IMPROVEMENT ACT",
+  "CARDI B SURPRISE-DROPS TINY DESK LIVE ALBUM A DAY EARLY",
+  "ANDEAN FOREST RESTORATION BRINGS BACK BEARS, BIRDS AND WATER FOR MILLIONS",
+  "ESA'S HERA SPACECRAFT FLIES ITSELF IN A EUROPEAN DEEP-SPACE FIRST",
+  "UK APPROVES NEW ONCE-DAILY MEDICINE TO HELP ADULTS LOWER HARMFUL CHOLESTEROL",
+  "ISS EXPERIMENTS TEST CONSTRUCTION TECH FOR MOON AND MARS BASES"
  ],
- "updatedCT": "Dec 11, 2026, 2:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 3:35 AM CT"
 }
