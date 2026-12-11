@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Bill to Make Quindaro Townsite a National Historic Landmark",
-   "body": "The House passed Rep. Derek Schmidt's bill with bipartisan support to designate the Quindaro Townsite in Kansas City, Kansas, a key Underground Railroad stop, as a National Historic Landmark. Supporters included Reps. Sharice Davids, Emanuel Cleaver and Ron Estes; the bill now goes to the Senate. Source: Quiver Quantitative, Dec. 10, 2026."
+   "title": "Congress Clears TBI Act, Renewing Brain Injury Programs Through 2031",
+   "body": "Both the House and Senate cleared passage of the TBI Act, the Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act. The Senate passed it last week, the House followed Dec. 9, and it now goes to the President, renewing federal programs through 2031 for 11.4 million Americans living with brain injury. Source: Brain Injury Association of America, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Olivia Dean Brings a Full Band to NPR's Tiny Desk",
-   "body": "British singer-songwriter Olivia Dean, 27, performed at NPR headquarters in Washington on Dec. 10 with a full band, horns and background vocalists, drawing on The Art of Loving and Growth. She won Best New Artist at the 2026 Grammys and is nominated for six more in 2027. Source: The Daily Consensus, Dec. 10, 2026."
+   "title": "Kid Cudi Debuts Dance Album as Rager at a Phone-Free Rave",
+   "body": "Kid Cudi released Visions in the Night, his first dance album as Rager, 14 tracks, mostly instrumental, made in two days in Paris and out through Mad Solar Recordings. He debuted it Dec. 9 at Ragerville, a sold-out, phone-free rave in Los Angeles with A-Trak and Alison Wonderland. Source: The Music Universe, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Finland's Saimaa Ringed Seal Climbs to About 545",
-   "body": "The Saimaa ringed seal, found in one Finnish lake and nowhere else, grew to an estimated 545 in 2026, up from 180 to 200 at its late-1980s low, after volunteers shovelled snowdrifts by hand so pups could be born safely. Source: Optimism Report, Dec. 10, 2026."
+   "title": "Lithuania Protects Rare Old-Growth Oak Forest After Rapid Fundraiser",
+   "body": "In one month, 1,398 people and businesses raised 150,000 euros to buy and protect the Balbieriskis forest, under 40 acres of old-growth woodland with oaks 130 to 140 years old, home to the Ural owl, capercaillie and grey-headed woodpecker. Source: Good News Network, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Partners With Italy on a Moon Base Habitat",
-   "body": "NASA has partnered with the Italian Space Agency to design and develop a habitat module for a moon base, an agreement signed during Italian Space Day and described as the first major partnership for the project. Source: NASA via PausKIT, Dec. 10, 2026."
+   "title": "Astronomers Track the First Known Disappearing Planet",
+   "body": "NASA's TESS telescope tracked TOI-2535 b for seven years as its transits across its star grew shorter and then stopped in 2026, the first known disappearing planet. Source: ScienceDaily, Dec. 10, 2026."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Ocmulgee Mounds National Park Redesignation Bill",
-   "body": "The House passed H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, by voice vote with bipartisan support, backed by Reps. Sanford Bishop and Austin Scott. The measure now goes to the Senate. Source: Quiver Quantitative, Dec. 10, 2026."
+   "title": "Massachusetts House and Senate Pass Healthcare Workplace Violence Prevention Bill",
+   "body": "The Massachusetts House and Senate passed healthcare workplace violence prevention legislation on Dec. 10, requiring facility-specific risk assessments and tailored prevention programs. Hospitals, nurses and 1199SEIU worked together on it; it now goes to Governor Maura Healey. Source: Massachusetts Health & Hospital Association / PRNewswire, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "UK-Med Teams Deliver Over 1.6 Million Consultations in Gaza",
-   "body": "The humanitarian organisation UK-Med delivered more than 1.6 million healthcare consultations in Gaza from January 2024 through October 2026, the UK government confirmed while announcing further support for emergency healthcare. Source: GoodWorld, Dec. 10, 2026."
+   "title": "Solar-Powered Water Gives Kenyan Pupils More Time in Class",
+   "body": "A restored borehole with solar-powered pumping in Turkana County, northern Kenya, now supplies water to more than 2,700 residents and a local school, with a 24,000-litre tank, so pupils like 14-year-old Asha spend mornings learning, not fetching water. Source: GoodWorld, reporting UNICEF Kenya, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Both the House and Senate have cleared passage of the TBI Act, reported Dec. 10, 2026 by the Brain Injury Association of America. The Senate passed the Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act last week, the House followed Dec. 9, and it now goes to the President, renewing federal brain injury programs through 2031 for 11.4 million Americans living with traumatic brain injury and their caregivers. Teaches one family's advocacy, carried for years, can become care for millions. Source: Brain Injury Association of America, Dec. 10, 2026.",
+   "id": "seg-293-tbi-act",
+   "src": "advt/seg-293-tbi-act.mp3",
+   "title": "🇺🇸 Congress Clears TBI Act, Renewing Brain Injury Programs Through 2031",
+   "video": "advt/desk.mp4",
+   "dur": 42
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Kid Cudi released his first dance album, Visions in the Night, as Rager on Dec. 10, 2026, reported by The Music Universe on Dec. 10. The 14-track, mostly instrumental record, made in two days in Paris and released through Mad Solar Recordings, debuted Dec. 9 at Ragerville, a sold-out, phone-free rave in Los Angeles with A-Trak and Alison Wonderland on the bill. Teaches let people feel the music in the room before it becomes a feed. Source: The Music Universe, Dec. 10, 2026.",
+   "id": "seg-294-kid-cudi-rager",
+   "src": "advt/seg-294-kid-cudi-rager.mp3",
+   "title": "🎬 Kid Cudi Debuts Dance Album as Rager at a Phone-Free Rave",
+   "video": "advt/party.mp4",
+   "dur": 37
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 House Passes Bipartisan Bill to Give Small Airport Towers a Clearer Sky Picture",
    "video": "advt/desk.mp4",
    "dur": 38
-  },
-  {
-   "block": "Entertainment",
-   "desc": "1,000 Dreams Fund and HARMAN celebrated 10 years of the New Face of Tech Scholarship Program on Dec. 10, 2026, announcing 50 recipients worldwide sharing $75,000. Each scholar receives a $1,500 grant, a one-on-one mentorship session with a HARMAN professional, and JBL audio products for U.S.-based recipients, for degrees and careers in software engineering, mathematics, product development, graphic design and other STEM and creative tech fields. Over a decade the program has awarded more than $250,000. Teaches a scholarship works best when it comes with a person who believes in you. Source: 1,000 Dreams Fund / HARMAN via PR Newswire, Dec. 10, 2026.",
-   "id": "seg-284-new-face-tech",
-   "src": "advt/seg-284-new-face-tech.mp3",
-   "title": "🎬 $75,000 in New Face of Tech Scholarships for 50 Young Scholars Worldwide",
-   "video": "advt/party.mp4",
-   "dur": 42
-  },
-  {
-   "block": "American Politics",
-   "desc": "The Promoting Resilient Supply Chains Act has passed the House of Representatives and heads to the President's desk, the Senate Commerce Committee reported Dec. 10, 2026. The bipartisan measure authorizes the Department of Commerce to work with industry and federal partners to anticipate and prevent supply chain shocks in critical sectors and emerging technologies, and creates a Supply Chain Resilience Working Group to map, monitor and model U.S. supply chains. Supporters say it aims to expand manufacturing capacity, support jobs and lower consumer costs. Teaches planning ahead protects jobs: U.S. manufacturing contributes $3.16 trillion and employs 12.7 million people. Source: Senate Committee on Commerce, Science, and Transportation via Traders Union, Dec. 10, 2026.",
-   "id": "seg-281-supply-chains",
-   "src": "advt/seg-281-supply-chains.mp3",
-   "title": "🇺🇸 Bipartisan Supply Chain Bill Heads to the President's Desk",
-   "video": "advt/desk.mp4",
-   "dur": 39
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOUSE PASSES BILL TO MAKE QUINDARO TOWNSITE A NATIONAL HISTORIC LANDMARK",
-  "OLIVIA DEAN BRINGS A FULL BAND TO NPR'S TINY DESK",
-  "FINLAND'S SAIMAA RINGED SEAL CLIMBS TO ABOUT 545",
-  "NASA PARTNERS WITH ITALY ON A MOON BASE HABITAT",
-  "HOUSE PASSES OCMULGEE MOUNDS NATIONAL PARK REDESIGNATION BILL",
-  "UK-MED TEAMS DELIVER OVER 1.6 MILLION CONSULTATIONS IN GAZA"
+  "CONGRESS CLEARS TBI ACT, RENEWING BRAIN INJURY PROGRAMS THROUGH 2031",
+  "KID CUDI DEBUTS DANCE ALBUM AS RAGER AT A PHONE-FREE RAVE",
+  "LITHUANIA PROTECTS RARE OLD-GROWTH OAK FOREST AFTER RAPID FUNDRAISER",
+  "ASTRONOMERS TRACK THE FIRST KNOWN DISAPPEARING PLANET",
+  "MASSACHUSETTS PASSES HEALTHCARE WORKPLACE VIOLENCE PREVENTION BILL",
+  "SOLAR-POWERED WATER GIVES KENYAN PUPILS MORE TIME IN CLASS"
  ],
- "updatedCT": "Dec 11, 2026, 12:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 1:35 AM CT"
 }
