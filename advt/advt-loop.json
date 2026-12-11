@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Congress Clears TBI Act, Renewing Brain Injury Programs Through 2031",
-   "body": "Both the House and Senate cleared passage of the TBI Act, the Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act. The Senate passed it last week, the House followed Dec. 9, and it now goes to the President, renewing federal programs through 2031 for 11.4 million Americans living with brain injury. Source: Brain Injury Association of America, Dec. 10, 2026."
+   "title": "King and Murkowski Introduce Bipartisan Housing for Homeless Students Act",
+   "body": "Senators Angus King (I-ME) and Lisa Murkowski (R-AK) introduced the Housing for Homeless Students Act on Dec. 10. It would let full-time students who were homeless before age 26, and student veterans homeless in the prior five years, access affordable tax-credit housing while earning their degree, instead of having to drop to part-time study. Source: Senator Angus King, king.senate.gov, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Kid Cudi Debuts Dance Album as Rager at a Phone-Free Rave",
-   "body": "Kid Cudi released Visions in the Night, his first dance album as Rager, 14 tracks, mostly instrumental, made in two days in Paris and out through Mad Solar Recordings. He debuted it Dec. 9 at Ragerville, a sold-out, phone-free rave in Los Angeles with A-Trak and Alison Wonderland. Source: The Music Universe, Dec. 10, 2026."
+   "title": "Glastonbury Founder Michael Eavis Receives Lifetime Achievement Award",
+   "body": "Sir Michael Eavis, 91, who founded Glastonbury Festival at Worthy Farm in 1970, received the Music Publishers Association's Outstanding Lifetime Achievement Award at its Christmas Lunch in London on Dec. 10, before 900 guests. Billy Bragg accepted on his behalf as Eavis watched from Worthy Farm, and Squeeze performed Cool for Cats and Tempted. Source: Music Publishers Association, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Lithuania Protects Rare Old-Growth Oak Forest After Rapid Fundraiser",
-   "body": "In one month, 1,398 people and businesses raised 150,000 euros to buy and protect the Balbieriskis forest, under 40 acres of old-growth woodland with oaks 130 to 140 years old, home to the Ural owl, capercaillie and grey-headed woodpecker. Source: Good News Network, Dec. 10, 2026."
+   "title": "UN Water Conference in Abu Dhabi Mobilizes Billions for Clean Water",
+   "body": "The 2026 UN Water Conference concluded in Abu Dhabi on Dec. 10, co-hosted by the UAE and Senegal with close to 12,000 participants including 34 heads of state and government. The UAE announced $43.2 billion in financing for water and sanitation projects, and Water.org launched Blue Access, aiming to mobilize $10 billion to improve water access for 100 million people. Source: UN Water Conference UAE, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Astronomers Track the First Known Disappearing Planet",
-   "body": "NASA's TESS telescope tracked TOI-2535 b for seven years as its transits across its star grew shorter and then stopped in 2026, the first known disappearing planet. Source: ScienceDaily, Dec. 10, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Massachusetts House and Senate Pass Healthcare Workplace Violence Prevention Bill",
-   "body": "The Massachusetts House and Senate passed healthcare workplace violence prevention legislation on Dec. 10, requiring facility-specific risk assessments and tailored prevention programs. Hospitals, nurses and 1199SEIU worked together on it; it now goes to Governor Maura Healey. Source: Massachusetts Health & Hospital Association / PRNewswire, Dec. 10, 2026."
+   "title": "NASA Finds a 3.5-Billion-Year Clue in the Moon's Scattered Rocks",
+   "body": "NASA scientists compared rock abundance across the Moon's nearside lava plains with terrain ages, using temperature measurements from the Lunar Reconnaissance Orbiter, and found older surfaces have far fewer rocks, with a sharp drop on terrain about 3.5 billion years old — a possible clue to when early heavy bombardment eased. The study, by C. A. Nypaver and G. A. Morgan, was published Dec. 7 in Geophysical Research Letters. Source: NASA Science, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Solar-Powered Water Gives Kenyan Pupils More Time in Class",
-   "body": "A restored borehole with solar-powered pumping in Turkana County, northern Kenya, now supplies water to more than 2,700 residents and a local school, with a 24,000-litre tank, so pupils like 14-year-old Asha spend mornings learning, not fetching water. Source: GoodWorld, reporting UNICEF Kenya, Dec. 10, 2026."
+   "title": "Thousands of Young Atlantic Sturgeon Released Into Polish River",
+   "body": "Thousands of young Atlantic sturgeon were released into a Polish river in a wildlife comeback effort. Source: GoodWorld, Dec. 10, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "AI Helps Researchers Detect Beluga Calves With Far Less Hand Labeling",
+   "body": "A US-Canadian research team tested an AI model on thousands of aerial images and found it could detect beluga calves with comparable performance while using much less human annotation — a tool that could help teams count and protect young whales faster. Source: GoodWorld, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Senators Angus King of Maine and Lisa Murkowski of Alaska introduced the bipartisan Housing for Homeless Students Act on Dec. 10, 2026, reported by Senator King's office on Dec. 10. The bill would let full-time students who were homeless before age 26, and student veterans who were homeless in the last five years, live in affordable tax-credit housing without dropping to part-time study. Teaches a rule meant to protect families should not close the door on a student working to stand on their own. Source: Senator Angus King / king.senate.gov, Dec. 10, 2026.",
+   "id": "seg-295-housing-students",
+   "src": "advt/seg-295-housing-students.mp3",
+   "title": "🇺🇸 King and Murkowski Introduce Bipartisan Housing for Homeless Students Act",
+   "video": "advt/desk.mp4",
+   "dur": 44
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Glastonbury founder Sir Michael Eavis, 91, received the Music Publishers Association's Outstanding Lifetime Achievement Award on Dec. 10, 2026, at the MPA Christmas Lunch in London before 900 guests, reported Dec. 10. He founded the festival at Worthy Farm in 1970, watched by live stream from the farm while Billy Bragg accepted for him, and Squeeze performed Cool for Cats and Tempted as a surprise tribute, with messages from Chris Martin and Fatboy Slim. Teaches build a place where people gather for music, and it can grow for more than fifty years. Source: Music Publishers Association via Record of the Day / Billboard reporting, Dec. 10, 2026.",
+   "id": "seg-296-eavis-glastonbury",
+   "src": "advt/seg-296-eavis-glastonbury.mp3",
+   "title": "🎬 Glastonbury Founder Michael Eavis Receives Lifetime Achievement Award",
+   "video": "advt/party.mp4",
+   "dur": 43
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 House Passes Stopgap Funding Bill 344-74 to Keep Government Open Through March 19",
    "video": "advt/desk.mp4",
    "dur": 41
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The independent Texas documentary What's the Story, Wishbone?, celebrating the beloved PBS series, earned two nominations for the 5th Annual Children's & Family Emmy Awards, announced Dec. 8 and reported Dec. 10, 2026 by EIN Presswire: Outstanding Children's Informational Program and Outstanding Sound Mixing and Sound Editing. Made without a major studio, it reached No. 1 on Apple TV's documentary chart, and the filmmakers donate 10 percent of proceeds to Reading Is Fundamental. Teaches a small team with a story kids love can stand beside the biggest names. Source: EIN Presswire, Dec. 10, 2026.",
-   "id": "seg-286-wishbone-emmy",
-   "src": "advt/seg-286-wishbone-emmy.mp3",
-   "title": "🎬 Wishbone Documentary Earns Two Children's & Family Emmy Nominations",
-   "video": "advt/party.mp4",
-   "dur": 43
-  },
-  {
-   "block": "American Politics",
-   "desc": "The House passed the bipartisan Air Traffic Situational Awareness Enhancement Act on Dec. 10, 2026, led by Alaska Representative Nick Begich with New York Democrat Laura Gillen and Northern Mariana Islands Delegate Kimberlyn King-Hinds. It gives the FAA two years to buy and install approved aircraft-tracking displays at federal contract towers that lack qualifying equipment — Begich's 15th bill to pass the House in under two years — with support from the Regional Airline Association, the Aircraft Owners and Pilots Association, Airlines for America and the U.S. Contract Tower Association. It now needs Senate approval. Teaches good technology only helps when every workplace gets it, not just the biggest hubs. Source: The Alaska Story, Dec. 10, 2026.",
-   "id": "seg-283-begich-towers",
-   "src": "advt/seg-283-begich-towers.mp3",
-   "title": "🇺🇸 House Passes Bipartisan Bill to Give Small Airport Towers a Clearer Sky Picture",
-   "video": "advt/desk.mp4",
-   "dur": 38
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "CONGRESS CLEARS TBI ACT, RENEWING BRAIN INJURY PROGRAMS THROUGH 2031",
-  "KID CUDI DEBUTS DANCE ALBUM AS RAGER AT A PHONE-FREE RAVE",
-  "LITHUANIA PROTECTS RARE OLD-GROWTH OAK FOREST AFTER RAPID FUNDRAISER",
-  "ASTRONOMERS TRACK THE FIRST KNOWN DISAPPEARING PLANET",
-  "MASSACHUSETTS PASSES HEALTHCARE WORKPLACE VIOLENCE PREVENTION BILL",
-  "SOLAR-POWERED WATER GIVES KENYAN PUPILS MORE TIME IN CLASS"
+  "KING AND MURKOWSKI INTRODUCE BIPARTISAN HOUSING FOR HOMELESS STUDENTS ACT",
+  "GLASTONBURY FOUNDER MICHAEL EAVIS RECEIVES LIFETIME ACHIEVEMENT AWARD",
+  "UN WATER CONFERENCE MOBILIZES BILLIONS FOR CLEAN WATER",
+  "NASA FINDS A 3.5-BILLION-YEAR CLUE IN THE MOON'S SCATTERED ROCKS",
+  "THOUSANDS OF YOUNG ATLANTIC STURGEON RELEASED INTO POLISH RIVER",
+  "AI HELPS RESEARCHERS DETECT BELUGA CALVES WITH FAR LESS HAND LABELING"
  ],
- "updatedCT": "Dec 11, 2026, 1:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 2:35 AM CT"
 }
