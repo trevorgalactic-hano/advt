@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Bipartisan Bill to Give Small Airport Towers a Clearer Sky Picture",
-   "body": "The Air Traffic Situational Awareness Enhancement Act, led by Rep. Nick Begich with Rep. Laura Gillen, passed the House Dec. 10. It gives the FAA two years to install approved aircraft-tracking displays at federal contract towers that lack them, backed by airline and pilot groups. Source: The Alaska Story, Dec. 10, 2026."
+   "title": "House Passes Stopgap Funding Bill 344-74 to Keep Government Open Through March 19",
+   "body": "The House passed a short-term funding bill 344-74 on Dec. 10 to fund most federal agencies through March 19, 2027, with full-year military construction and veterans funding. Senate action is pending before Friday's deadline. Source: ExchangeMonitor, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "$75,000 in New Face of Tech Scholarships for 50 Young Scholars Worldwide",
-   "body": "1,000 Dreams Fund and HARMAN marked 10 years of New Face of Tech with $75,000 for 50 scholars — $1,500 each, plus a HARMAN mentorship session and JBL gear for U.S. recipients, toward tech and creative careers. Source: PR Newswire, Dec. 10, 2026."
+   "title": "Wishbone Documentary Earns Two Children's & Family Emmy Nominations",
+   "body": "What's the Story, Wishbone?, the independent Texas documentary about the beloved PBS series, earned two Children's & Family Emmy nominations. It hit No. 1 on Apple TV's documentary chart, and 10% of proceeds go to Reading Is Fundamental. Source: EIN Presswire, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Chicago Awards $40,000 to Eight Youth-Led Climate Teams",
-   "body": "Chicago awarded $40,000 to eight youth-led climate teams of 15- to 24-year-olds — up to $5,000 each for tree planting, cycling, clean air and flood projects due by April 2027 — as Aurora named 11 youth winners and San José launched 13 youth projects in the same global programme. Source: Watan News International, Dec. 10, 2026."
+   "title": "Boston Delivers 2,000 School-Year Youth Jobs, Launches City Youth Corps Pilot",
+   "body": "Boston reached its goal of 2,000 paid school-year learn-and-earn jobs for young people and launched the Boston City Youth Corps pilot for 400 more, building on nearly 11,000 summer youth jobs. Source: North End Regional Review, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Intel Hero Award Honours Mentor Who Helped 90+ Young People with Disabilities Land Tech Jobs",
-   "body": "Intel named Tali Rochman its 2026 Gordon Moore Hero Award winner. Her Winning With You mentorship programme has supported more than 200 mentees, and more than 90 people with disabilities have secured jobs in the technology industry. Source: Intel, Dec. 10, 2026."
+   "title": "Griffiss Institute Wins Nearly $500,000 for North Country Tech Pathway for Rural Students",
+   "body": "Griffiss Institute was awarded $490,704 to launch a three-year North Country Science and Technology Pathway connecting rural community college students at Herkimer and MVCC with SUNY Poly, employers and national security tech careers, serving 75-90 students. Source: Griffiss Institute, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Europa Clipper Snaps a Crescent Earth on Its Flyby Toward Jupiter",
-   "body": "NASA's Europa Clipper completed a gravity-assist flyby of Earth on Dec. 3, 2026, capturing infrared and optical images of a crescent Earth with its E-THEMIS thermal imager and star-tracker cameras as it slingshots toward Jupiter. Source: Space Pulse, Dec. 10, 2026."
+   "title": "NASA's PUNCH Mission Releases First 3D Images of the Solar Wind",
+   "body": "Southwest Research Institute scientists released the first polarized-light movie of the solar wind from NASA's PUNCH mission — 3D views from four small satellites imaging the inner solar system every four minutes to improve space weather forecasting. Source: Phys.org / SwRI, Dec. 10, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Free AI Bootcamp Gives Chicago High Schoolers Hands-On Career Practice",
-   "body": "The Mark Cuban Foundation and West Monroe completed a no-cost AI Bootcamp in Chicago for high school students, with hands-on generative AI projects for healthcare, arts, business and small-business problems, plus mentors and career readiness. Source: GlobeNewswire, Dec. 10, 2026."
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "NASA's IMAP Reveals a New Filament Structure at the Edge of the Solar System",
+   "body": "NASA's IMAP probe, presenting first-year results at the AGU 2026 meeting, found new structures in the heliosphere including a filament consistent with predicted solar wind vortices, mapping our Sun's protective bubble in far sharper detail. Source: Phys.org, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House passed a short-term funding bill 344-74 on Dec. 10, 2026, to fund most federal agencies through March 19, 2027, with full-year funding for military construction and veterans affairs and extensions for farm and public health programs, reported by ExchangeMonitor and 24 Flix on Dec. 10. Appropriations leaders Rep. Tom Cole and Rep. Rosa DeLauro both said a shutdown was never an option. The Senate must still act before the Friday deadline. Teaches a simple, shared deadline can turn a big argument into a finished job. Source: ExchangeMonitor, Dec. 10, 2026.",
+   "id": "seg-285-stopgap-funding",
+   "src": "advt/seg-285-stopgap-funding.mp3",
+   "title": "🇺🇸 House Passes Stopgap Funding Bill 344-74 to Keep Government Open Through March 19",
+   "video": "advt/desk.mp4",
+   "dur": 41
+  },
+  {
+   "block": "Entertainment",
+   "desc": "The independent Texas documentary What's the Story, Wishbone?, celebrating the beloved PBS series, earned two nominations for the 5th Annual Children's & Family Emmy Awards, announced Dec. 8 and reported Dec. 10, 2026 by EIN Presswire: Outstanding Children's Informational Program and Outstanding Sound Mixing and Sound Editing. Made without a major studio, it reached No. 1 on Apple TV's documentary chart, and the filmmakers donate 10 percent of proceeds to Reading Is Fundamental. Teaches a small team with a story kids love can stand beside the biggest names. Source: EIN Presswire, Dec. 10, 2026.",
+   "id": "seg-286-wishbone-emmy",
+   "src": "advt/seg-286-wishbone-emmy.mp3",
+   "title": "🎬 Wishbone Documentary Earns Two Children's & Family Emmy Nominations",
+   "video": "advt/party.mp4",
+   "dur": 43
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 James Cameron Signs Exclusive Skydance Deal, Two New Tentpoles Ahead",
    "video": "advt/tickets.mp4",
    "dur": 41
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA scientists using data from the Lunar Reconnaissance Orbiter found that rocks across the Moon's nearside lava plains gradually decrease as surface age increases, shattered into dust called regolith by asteroids and meteoroids over billions of years, with a significant decline on surfaces about 3.5 billion years old or older, and rocky areas clustered around small craters and tectonic faults. Published in Geophysical Research Letters Dec. 7 and reported by NASA Science Dec. 10, 2026. Teaches landscapes remember, and reading where rocks survive reveals hidden history. Source: NASA Science, Dec. 10, 2026.",
-   "id": "seg-276-moon-rocks",
-   "src": "advt/seg-276-moon-rocks.mp3",
-   "title": "🪐 Moon Rock Patterns Reveal the Moon's Hidden History",
-   "video": "advt/jupiter.mp4",
-   "dur": 41
-  },
-  {
-   "block": "American Politics",
-   "desc": "The President signed into law H.R. 4624, the Muhammad Ali American Boxing Revival Act of 2026, on Dec. 10, 2026. It establishes Unified Boxing Organizations with an anti-doping testing program and anti-betting policies, a minimum payment per round and maximum contract durations, and industry-wide standards for medical insurance coverage. Teaches honoring a champion means protecting the next ones with fair rules written down before the first bell. Source: The White House, Dec. 10, 2026.",
-   "id": "seg-273-ali-boxing-act",
-   "src": "advt/seg-273-ali-boxing-act.mp3",
-   "title": "🇺🇸 Muhammad Ali Boxing Revival Act Signed Into Law",
-   "video": "advt/desk.mp4",
-   "dur": 38
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOUSE PASSES BIPARTISAN BILL TO GIVE SMALL AIRPORT TOWERS A CLEARER SKY PICTURE",
-  "$75,000 IN NEW FACE OF TECH SCHOLARSHIPS FOR 50 YOUNG SCHOLARS WORLDWIDE",
-  "CHICAGO AWARDS $40,000 TO EIGHT YOUTH-LED CLIMATE TEAMS",
-  "INTEL HERO AWARD HONOURS MENTOR WHO HELPED 90+ YOUNG PEOPLE LAND TECH JOBS",
-  "EUROPA CLIPPER SNAPS A CRESCENT EARTH ON ITS FLYBY TOWARD JUPITER",
-  "FREE AI BOOTCAMP GIVES CHICAGO HIGH SCHOOLERS HANDS-ON CAREER PRACTICE"
+  "HOUSE PASSES STOPGAP FUNDING BILL 344-74 TO KEEP GOVERNMENT OPEN THROUGH MARCH 19",
+  "WISHBONE DOCUMENTARY EARNS TWO CHILDREN'S & FAMILY EMMY NOMINATIONS",
+  "BOSTON DELIVERS 2,000 SCHOOL-YEAR YOUTH JOBS, LAUNCHES CITY YOUTH CORPS PILOT",
+  "GRIFFISS INSTITUTE WINS NEARLY $500,000 FOR NORTH COUNTRY TECH PATHWAY",
+  "NASA'S PUNCH MISSION RELEASES FIRST 3D IMAGES OF THE SOLAR WIND",
+  "NASA'S IMAP REVEALS A NEW FILAMENT AT THE EDGE OF THE SOLAR SYSTEM"
  ],
- "updatedCT": "Dec 10, 2026, 8:35 PM CT"
+ "updatedCT": "Dec 10, 2026, 9:35 PM CT"
 }
