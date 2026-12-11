@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Stopgap Funding Bill 344-74 to Keep Government Open Through March 19",
-   "body": "The House passed a short-term funding bill 344-74 on Dec. 10 to fund most federal agencies through March 19, 2027, with full-year military construction and veterans funding. Senate action is pending before Friday's deadline. Source: ExchangeMonitor, Dec. 10, 2026."
+   "title": "Senate Unanimously Passes ROTOR Act to Put Traffic Alerts in More Cockpits",
+   "body": "The Senate unanimously passed aviation safety legislation on Dec. 10 requiring larger aircraft to equip ADS-B In traffic technology by the end of 2031, addressing NTSB recommendations after the January 2025 collision that killed 67. The House could act as soon as next week. Source: Reuters via SRN News, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Wishbone Documentary Earns Two Children's & Family Emmy Nominations",
-   "body": "What's the Story, Wishbone?, the independent Texas documentary about the beloved PBS series, earned two Children's & Family Emmy nominations. It hit No. 1 on Apple TV's documentary chart, and 10% of proceeds go to Reading Is Fundamental. Source: EIN Presswire, Dec. 10, 2026."
+   "title": "Post Malone Says New Album Is Done at Stoney 10th Anniversary Show",
+   "body": "Post Malone told a sold-out Hollywood Palladium crowd on Dec. 9 that his next album is finished, at a one-night show marking 10 years since Stoney. Mercury Records releases an expanded Stoney edition Dec. 11 with eight previously unreleased digital recordings. Source: KicksAndGrips, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Boston Delivers 2,000 School-Year Youth Jobs, Launches City Youth Corps Pilot",
-   "body": "Boston reached its goal of 2,000 paid school-year learn-and-earn jobs for young people and launched the Boston City Youth Corps pilot for 400 more, building on nearly 11,000 summer youth jobs. Source: North End Regional Review, Dec. 10, 2026."
+   "title": "South Korea Honors 116 Youth Job Cases, Sets 3.5 Trillion Won Youth Jobs Budget for Next Year",
+   "body": "South Korea's Ministry of Employment and Labor honored 116 outstanding youth job cases on Dec. 10 and set a youth jobs budget of about 3.5 trillion won for next year, up 800 billion won, supporting about 111,000 young people this year through work experience, challenge and growth programs. Source: Aju Press, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Griffiss Institute Wins Nearly $500,000 for North Country Tech Pathway for Rural Students",
-   "body": "Griffiss Institute was awarded $490,704 to launch a three-year North Country Science and Technology Pathway connecting rural community college students at Herkimer and MVCC with SUNY Poly, employers and national security tech careers, serving 75-90 students. Source: Griffiss Institute, Dec. 10, 2026."
+   "title": "PwC Cyprus and University of Nicosia Team Up for Paid Student Internships",
+   "body": "PwC Cyprus and the University of Nicosia signed an agreement on Dec. 10 to offer paid internships, mentoring, joint seminars and entrepreneurship activities for accounting, economics, finance and business students, bridging university study and first careers. Source: University of Nicosia, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA's PUNCH Mission Releases First 3D Images of the Solar Wind",
-   "body": "Southwest Research Institute scientists released the first polarized-light movie of the solar wind from NASA's PUNCH mission — 3D views from four small satellites imaging the inner solar system every four minutes to improve space weather forecasting. Source: Phys.org / SwRI, Dec. 10, 2026."
+   "title": "NASA Moon Rock Patterns Reveal a Hidden History in the Lava Plains",
+   "body": "NASA scientists using Lunar Reconnaissance Orbiter temperature data found rock abundance on the Moon's nearside lava plains declines as surface age increases, with a sharp drop on surfaces about 3.5 billion years old or older, as rocks are shattered into regolith over time. Study in Geophysical Research Letters, Dec. 7. Source: NASA Science, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA's IMAP Reveals a New Filament Structure at the Edge of the Solar System",
-   "body": "NASA's IMAP probe, presenting first-year results at the AGU 2026 meeting, found new structures in the heliosphere including a filament consistent with predicted solar wind vortices, mapping our Sun's protective bubble in far sharper detail. Source: Phys.org, Dec. 10, 2026."
+   "title": "NASA Study Details Harpoon-Deployed Radio Telescope for the Moon's Far Side",
+   "body": "A NASA-funded Lunar Crater Radio Telescope concept would fire tethered anchors from a single lander to build a 350-meter wire-mesh dish inside a far-side crater, shielded from Earth's radio noise, to listen for signals from the cosmic dark ages. Source: Phys.org via Good News Brief, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The U.S. Senate unanimously passed the ROTOR Act on Dec. 10, 2026, aviation safety legislation requiring larger aircraft to equip ADS-B In traffic technology by the end of 2031, reported by Reuters via SRN News on Dec. 10. The bill addresses dozens of National Transportation Safety Board recommendations after the January 2025 collision between an American Airlines regional jet and a U.S. Army Black Hawk helicopter that killed 67 people. The House could approve the bill as soon as next week. Teaches good safety is a system, not luck, you build the warning in before you need it. Source: Reuters via SRN News, Dec. 10, 2026.",
+   "id": "seg-287-rotor-act",
+   "src": "advt/seg-287-rotor-act.mp3",
+   "title": "🇺🇸 Senate Unanimously Passes ROTOR Act to Put Traffic Alerts in More Cockpits",
+   "video": "advt/desk.mp4",
+   "dur": 46
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Post Malone told a sold-out Hollywood Palladium crowd on Dec. 9, 2026, that his next album is finished, during a one-night show marking 10 years since his debut album Stoney, reported Dec. 10, 2026. He announced no title or release date. Mercury Records releases an expanded Stoney edition on Dec. 11 with eight previously unreleased recordings on digital. Teaches honor where you started while you finish what is next. Source: KicksAndGrips, Dec. 10, 2026.",
+   "id": "seg-288-post-malone-stoney",
+   "src": "advt/seg-288-post-malone-stoney.mp3",
+   "title": "🎬 Post Malone Says New Album Is Done at Stoney 10th Anniversary Show",
+   "video": "advt/party.mp4",
+   "dur": 42
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 $2.9 Million Opens Morgan State's Rail Engineering Pathway for Students",
    "video": "advt/desk.mp4",
    "dur": 37
-  },
-  {
-   "block": "Entertainment",
-   "desc": "New York City is partnering with the Metropolitan Opera to raffle 10,000 free tickets every month through June 2027, about 70,000 in all, so residents can enjoy world-class opera regardless of income. Teaches great art grows when everyone gets a seat, and a free ticket is the friendliest first hello in music. Source: Finally Some Good News, Dec. 10, 2026.",
-   "id": "seg-278-opera-raffle",
-   "src": "advt/seg-278-opera-raffle.mp3",
-   "title": "🎬 New York City and the Met to Raffle 70,000 Free Opera Tickets",
-   "video": "advt/tickets.mp4",
-   "dur": 31
-  },
-  {
-   "block": "Entertainment",
-   "desc": "James Cameron and his company Lightstorm Entertainment signed an exclusive film and television deal with Skydance on Dec. 10, 2026. Cameron will develop, write and produce original stories, direct two event-scale theatrical tentpoles, and work with the Warner Bros. and Paramount libraries; his Avatar sequels stay at Disney's 20th Century Studios. Teaches a lifetime of craft can open a brand new chapter, and movies made for theatres still matter. Source: Variety via Animation World Network / Deadline via CBR, Dec. 10, 2026.",
-   "id": "seg-275-cameron-skydance",
-   "src": "advt/seg-275-cameron-skydance.mp3",
-   "title": "🎬 James Cameron Signs Exclusive Skydance Deal, Two New Tentpoles Ahead",
-   "video": "advt/tickets.mp4",
-   "dur": 41
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOUSE PASSES STOPGAP FUNDING BILL 344-74 TO KEEP GOVERNMENT OPEN THROUGH MARCH 19",
-  "WISHBONE DOCUMENTARY EARNS TWO CHILDREN'S & FAMILY EMMY NOMINATIONS",
-  "BOSTON DELIVERS 2,000 SCHOOL-YEAR YOUTH JOBS, LAUNCHES CITY YOUTH CORPS PILOT",
-  "GRIFFISS INSTITUTE WINS NEARLY $500,000 FOR NORTH COUNTRY TECH PATHWAY",
-  "NASA'S PUNCH MISSION RELEASES FIRST 3D IMAGES OF THE SOLAR WIND",
-  "NASA'S IMAP REVEALS A NEW FILAMENT AT THE EDGE OF THE SOLAR SYSTEM"
+  "SENATE UNANIMOUSLY PASSES ROTOR ACT TO PUT TRAFFIC ALERTS IN MORE COCKPITS",
+  "POST MALONE SAYS NEW ALBUM IS DONE AT STONEY 10TH ANNIVERSARY SHOW",
+  "SOUTH KOREA HONORS 116 YOUTH JOB CASES, SETS 3.5 TRILLION WON YOUTH JOBS BUDGET",
+  "PWC CYPRUS AND UNIVERSITY OF NICOSIA TEAM UP FOR PAID STUDENT INTERNSHIPS",
+  "NASA MOON ROCK PATTERNS REVEAL A HIDDEN HISTORY IN THE LAVA PLAINS",
+  "NASA STUDY DETAILS HARPOON-DEPLOYED RADIO TELESCOPE FOR THE MOON'S FAR SIDE"
  ],
- "updatedCT": "Dec 10, 2026, 9:35 PM CT"
+ "updatedCT": "Dec 10, 2026, 10:35 PM CT"
 }
