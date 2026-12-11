@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Senate Unanimously Passes ROTOR Act to Put Traffic Alerts in More Cockpits",
-   "body": "The Senate unanimously passed aviation safety legislation on Dec. 10 requiring larger aircraft to equip ADS-B In traffic technology by the end of 2031, addressing NTSB recommendations after the January 2025 collision that killed 67. The House could act as soon as next week. Source: Reuters via SRN News, Dec. 10, 2026."
+   "title": "Muhammad Ali Boxing Revival Act Signed Into Law, With Pay and Medical Protections for Fighters",
+   "body": "The President signed H.R. 4624 on Dec. 10, establishing Unified Boxing Organizations with anti-doping testing and anti-betting policies, a minimum payment per round, maximum contract durations, and industry-wide standards for medical insurance coverage. Source: The White House, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Post Malone Says New Album Is Done at Stoney 10th Anniversary Show",
-   "body": "Post Malone told a sold-out Hollywood Palladium crowd on Dec. 9 that his next album is finished, at a one-night show marking 10 years since Stoney. Mercury Records releases an expanded Stoney edition Dec. 11 with eight previously unreleased digital recordings. Source: KicksAndGrips, Dec. 10, 2026."
+   "title": "Nathan Fielder Named TIME's 2026 Entertainer of the Year",
+   "body": "Fielder was honored after releasing the documentary You Can See Everything, made in secret with co-director Lance Oppenheim and now an awards-season contender. TIME's cover story said his work restored a sense of wonder at how strange people can be. Source: BriefedUS / TIME, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "South Korea Honors 116 Youth Job Cases, Sets 3.5 Trillion Won Youth Jobs Budget for Next Year",
-   "body": "South Korea's Ministry of Employment and Labor honored 116 outstanding youth job cases on Dec. 10 and set a youth jobs budget of about 3.5 trillion won for next year, up 800 billion won, supporting about 111,000 young people this year through work experience, challenge and growth programs. Source: Aju Press, Dec. 10, 2026."
+   "title": "Record 2.3 Million People in 106 Countries Join CNN's Call to Earth Day",
+   "body": "More than 2.3 million participants in 106 countries joined CNN's sixth Call to Earth Day on Dec. 3, with an estimated 1.5 million trees planted, 1.2 million pounds of trash collected and over 10,000 works of art made, under this year's ocean theme Think Blue. Source: CNN, Dec. 10, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "House Passes Crystal Reservoir Conveyance Act for Ouray, Colorado",
+   "body": "The House passed the Crystal Reservoir Conveyance Act by voice vote, sponsored by Sens. Michael Bennet and John Hickenlooper and Rep. Jeff Hurd, transferring about 45 acres around Crystal Reservoir to the City of Ouray to repair and refill the dam while keeping public access open. Source: Colorado Public Radio, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "PwC Cyprus and University of Nicosia Team Up for Paid Student Internships",
-   "body": "PwC Cyprus and the University of Nicosia signed an agreement on Dec. 10 to offer paid internships, mentoring, joint seminars and entrepreneurship activities for accounting, economics, finance and business students, bridging university study and first careers. Source: University of Nicosia, Dec. 10, 2026."
+   "title": "Readers Across 92 Countries and Territories Set a World Record Together",
+   "body": "More than 153,000 people took part in a worldwide reading event organised by the National Literacy Trust and British Council, earning a Guinness World Records title. Source: GoodWorld, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Moon Rock Patterns Reveal a Hidden History in the Lava Plains",
-   "body": "NASA scientists using Lunar Reconnaissance Orbiter temperature data found rock abundance on the Moon's nearside lava plains declines as surface age increases, with a sharp drop on surfaces about 3.5 billion years old or older, as rocks are shattered into regolith over time. Study in Geophysical Research Letters, Dec. 7. Source: NASA Science, Dec. 10, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Study Details Harpoon-Deployed Radio Telescope for the Moon's Far Side",
-   "body": "A NASA-funded Lunar Crater Radio Telescope concept would fire tethered anchors from a single lander to build a 350-meter wire-mesh dish inside a far-side crater, shielded from Earth's radio noise, to listen for signals from the cosmic dark ages. Source: Phys.org via Good News Brief, Dec. 10, 2026."
+   "title": "NASA's PUNCH Mission Releases First 3D Images of the Solar Wind",
+   "body": "Southwest Research Institute scientists released the first polarized-light movie of the solar wind from NASA's PUNCH mission, four small satellites imaging the inner solar system every four minutes, a step toward better space weather forecasting. Source: Phys.org / SwRI, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The President signed into law H.R. 4624, the Muhammad Ali American Boxing Revival Act of 2026, on Dec. 10, 2026, reported by the White House on Dec. 10. The law establishes Unified Boxing Organizations with an anti-doping testing program and anti-betting policies, a minimum payment per round and maximum contract durations, and industry-wide standards for medical insurance coverage. Teaches a sport gets safer and fairer when you write the protections down, clearly, for everyone. Source: The White House, Dec. 10, 2026.",
+   "id": "seg-289-ali-act-signed",
+   "src": "advt/seg-289-ali-act-signed.mp3",
+   "title": "🇺🇸 Muhammad Ali Boxing Revival Act Signed Into Law, With Pay and Medical Protections for Fighters",
+   "video": "advt/desk.mp4",
+   "dur": 49
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Nathan Fielder was named TIME's 2026 Entertainer of the Year, reported Dec. 10, 2026, after releasing the documentary You Can See Everything, made in secret with co-director Lance Oppenheim. The film is now an awards-season contender. TIME's cover story wrote that Fielder's work restored a sense of wonder at how strange people can be, in an era when audiences no longer suspend disbelief at spectacular tricks on screen. Teaches curiosity is a craft: pay close attention to real people, and the ordinary becomes extraordinary. Source: BriefedUS / TIME, Dec. 10, 2026.",
+   "id": "seg-290-fielder-time",
+   "src": "advt/seg-290-fielder-time.mp3",
+   "title": "🎬 Nathan Fielder Named TIME's 2026 Entertainer of the Year",
+   "video": "advt/party.mp4",
+   "dur": 45
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Bipartisan Skilled Workforce Act Would Fund Hands-On Job Training",
    "video": "advt/desk.mp4",
    "dur": 37
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Michael, the film about the life of singer Michael Jackson, won Best Picture at the African American Film Critics Association's 18th annual awards, announced Dec. 10, 2026. Antoine Fuqua won the directing prize, the cast won the ensemble award, Colman Domingo and Nia Long received supporting honours, and Jaafar Jackson was named emerging actor. Ava DuVernay's 14th won best documentary. Winners will be honoured at the Skirball Cultural Center in Los Angeles on Jan. 31, 2027. Teaches great music lives on when a new generation tells its story with heart and craft. Source: African American Film Critics Association via Eigen Radar, Dec. 10, 2026.",
-   "id": "seg-280-michael-best-picture",
-   "src": "advt/seg-280-michael-best-picture.mp3",
-   "title": "🎬 Michael Wins Best Picture from African American Film Critics",
-   "video": "advt/tickets.mp4",
-   "dur": 36
-  },
-  {
-   "block": "American Politics",
-   "desc": "Morgan State University in Baltimore is receiving $2,972,530 in federal funding to expand its Rail Transportation Engineering program, announced Dec. 10, 2026 by Senators Chris Van Hollen and Angela Alsobrooks and Congressman Kweisi Mfume. A new High School and Community College Pathway opens entry points from high school through graduate study, with tuition support and hands-on training on railroad crossing safety systems, drone inspection of tracks and bridges, and a locomotive simulator. Teaches build the on-ramp, and talented young people will find the road. Source: U.S. Senate (Van Hollen), Dec. 10, 2026.",
-   "id": "seg-277-morgan-state-rail",
-   "src": "advt/seg-277-morgan-state-rail.mp3",
-   "title": "🇺🇸 $2.9 Million Opens Morgan State's Rail Engineering Pathway for Students",
-   "video": "advt/desk.mp4",
-   "dur": 37
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SENATE UNANIMOUSLY PASSES ROTOR ACT TO PUT TRAFFIC ALERTS IN MORE COCKPITS",
-  "POST MALONE SAYS NEW ALBUM IS DONE AT STONEY 10TH ANNIVERSARY SHOW",
-  "SOUTH KOREA HONORS 116 YOUTH JOB CASES, SETS 3.5 TRILLION WON YOUTH JOBS BUDGET",
-  "PWC CYPRUS AND UNIVERSITY OF NICOSIA TEAM UP FOR PAID STUDENT INTERNSHIPS",
-  "NASA MOON ROCK PATTERNS REVEAL A HIDDEN HISTORY IN THE LAVA PLAINS",
-  "NASA STUDY DETAILS HARPOON-DEPLOYED RADIO TELESCOPE FOR THE MOON'S FAR SIDE"
+  "MUHAMMAD ALI BOXING REVIVAL ACT SIGNED INTO LAW WITH PAY AND MEDICAL PROTECTIONS",
+  "NATHAN FIELDER NAMED TIME'S 2026 ENTERTAINER OF THE YEAR",
+  "RECORD 2.3 MILLION PEOPLE IN 106 COUNTRIES JOIN CNN'S CALL TO EARTH DAY",
+  "HOUSE PASSES CRYSTAL RESERVOIR CONVEYANCE ACT FOR OURAY, COLORADO",
+  "READERS ACROSS 92 COUNTRIES SET A WORLD RECORD TOGETHER",
+  "NASA'S PUNCH MISSION RELEASES FIRST 3D IMAGES OF THE SOLAR WIND"
  ],
- "updatedCT": "Dec 10, 2026, 10:35 PM CT"
+ "updatedCT": "Dec 10, 2026, 11:35 PM CT"
 }
