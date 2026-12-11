@@ -1,35 +1,35 @@
 {
- "edition": "Hourly Update — Thursday, December 10, 2026",
+ "edition": "Hourly Update — Friday, December 11, 2026",
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Muhammad Ali Boxing Revival Act Signed Into Law, With Pay and Medical Protections for Fighters",
-   "body": "The President signed H.R. 4624 on Dec. 10, establishing Unified Boxing Organizations with anti-doping testing and anti-betting policies, a minimum payment per round, maximum contract durations, and industry-wide standards for medical insurance coverage. Source: The White House, Dec. 10, 2026."
+   "title": "House Passes Bill to Make Quindaro Townsite a National Historic Landmark",
+   "body": "The House passed Rep. Derek Schmidt's bill with bipartisan support to designate the Quindaro Townsite in Kansas City, Kansas, a key Underground Railroad stop, as a National Historic Landmark. Supporters included Reps. Sharice Davids, Emanuel Cleaver and Ron Estes; the bill now goes to the Senate. Source: Quiver Quantitative, Dec. 10, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Nathan Fielder Named TIME's 2026 Entertainer of the Year",
-   "body": "Fielder was honored after releasing the documentary You Can See Everything, made in secret with co-director Lance Oppenheim and now an awards-season contender. TIME's cover story said his work restored a sense of wonder at how strange people can be. Source: BriefedUS / TIME, Dec. 10, 2026."
+   "title": "Olivia Dean Brings a Full Band to NPR's Tiny Desk",
+   "body": "British singer-songwriter Olivia Dean, 27, performed at NPR headquarters in Washington on Dec. 10 with a full band, horns and background vocalists, drawing on The Art of Loving and Growth. She won Best New Artist at the 2026 Grammys and is nominated for six more in 2027. Source: The Daily Consensus, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Record 2.3 Million People in 106 Countries Join CNN's Call to Earth Day",
-   "body": "More than 2.3 million participants in 106 countries joined CNN's sixth Call to Earth Day on Dec. 3, with an estimated 1.5 million trees planted, 1.2 million pounds of trash collected and over 10,000 works of art made, under this year's ocean theme Think Blue. Source: CNN, Dec. 10, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Crystal Reservoir Conveyance Act for Ouray, Colorado",
-   "body": "The House passed the Crystal Reservoir Conveyance Act by voice vote, sponsored by Sens. Michael Bennet and John Hickenlooper and Rep. Jeff Hurd, transferring about 45 acres around Crystal Reservoir to the City of Ouray to repair and refill the dam while keeping public access open. Source: Colorado Public Radio, Dec. 10, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Readers Across 92 Countries and Territories Set a World Record Together",
-   "body": "More than 153,000 people took part in a worldwide reading event organised by the National Literacy Trust and British Council, earning a Guinness World Records title. Source: GoodWorld, Dec. 10, 2026."
+   "title": "Finland's Saimaa Ringed Seal Climbs to About 545",
+   "body": "The Saimaa ringed seal, found in one Finnish lake and nowhere else, grew to an estimated 545 in 2026, up from 180 to 200 at its late-1980s low, after volunteers shovelled snowdrifts by hand so pups could be born safely. Source: Optimism Report, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA's PUNCH Mission Releases First 3D Images of the Solar Wind",
-   "body": "Southwest Research Institute scientists released the first polarized-light movie of the solar wind from NASA's PUNCH mission, four small satellites imaging the inner solar system every four minutes, a step toward better space weather forecasting. Source: Phys.org / SwRI, Dec. 10, 2026."
+   "title": "NASA Partners With Italy on a Moon Base Habitat",
+   "body": "NASA has partnered with the Italian Space Agency to design and develop a habitat module for a moon base, an agreement signed during Italian Space Day and described as the first major partnership for the project. Source: NASA via PausKIT, Dec. 10, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "House Passes Ocmulgee Mounds National Park Redesignation Bill",
+   "body": "The House passed H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, by voice vote with bipartisan support, backed by Reps. Sanford Bishop and Austin Scott. The measure now goes to the Senate. Source: Quiver Quantitative, Dec. 10, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "UK-Med Teams Deliver Over 1.6 Million Consultations in Gaza",
+   "body": "The humanitarian organisation UK-Med delivered more than 1.6 million healthcare consultations in Gaza from January 2024 through October 2026, the UK government confirmed while announcing further support for emergency healthcare. Source: GoodWorld, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House passed, with bipartisan support, a bill by Representative Derek Schmidt to designate the Quindaro Townsite in Kansas City, Kansas, as a National Historic Landmark, reported Dec. 10, 2026. Quindaro was a key stop for anti-slavery settlers and for people escaping bondage on the Underground Railroad. Supporters included Reps. Sharice Davids, Emanuel Cleaver and Ron Estes, and the bill now goes to the Senate. Teaches preserving a place preserves its story, so the next generation can stand there and learn it. Source: Quiver Quantitative / Schmidt House press release, Dec. 10, 2026.",
+   "id": "seg-291-quindaro-landmark",
+   "src": "advt/seg-291-quindaro-landmark.mp3",
+   "title": "🇺🇸 House Passes Bill to Make Quindaro Townsite a National Historic Landmark",
+   "video": "advt/desk.mp4",
+   "dur": 45
+  },
+  {
+   "block": "Entertainment",
+   "desc": "British singer-songwriter Olivia Dean, 27, performed a soulful Tiny Desk concert at NPR headquarters in Washington on Dec. 10, 2026, with a full band, horn players and background vocalists, reported Dec. 10. She drew on her album The Art of Loving and her Growth EP. Dean won Best New Artist at the 2026 Grammys and is nominated for six more at the 2027 ceremony. Teaches an intimate room rewards honest singing: strip a song down, and the feeling carries it. Source: The Daily Consensus, Dec. 10, 2026.",
+   "id": "seg-292-olivia-dean-tiny-desk",
+   "src": "advt/seg-292-olivia-dean-tiny-desk.mp3",
+   "title": "🎬 Olivia Dean Brings a Full Band to NPR's Tiny Desk",
+   "video": "advt/party.mp4",
+   "dur": 41
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Bipartisan Supply Chain Bill Heads to the President's Desk",
    "video": "advt/desk.mp4",
    "dur": 39
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The Santa Clarita International Film Festival, SCIFF, returns for its sixth year Dec. 10-13, 2026, transforming Old Town Newhall into four days of independent film screenings, live music, stand-up comedy, screenplay table reads, visual arts exhibitions and a newly introduced Podcast Lounge. Media veteran Larry Namer, co-founder of E! Entertainment Television, receives the 2026 SCIFF Activism Award, and beloved actor Johnny Whitaker receives the Generational Influencer Award for a career spanning more than six decades. Teaches a local festival can launch new voices: when a town shows up for its artists, young creators find their first audience. Source: SCIFF via CinemaMix360, Dec. 10, 2026.",
-   "id": "seg-282-sciff-festival",
-   "src": "advt/seg-282-sciff-festival.mp3",
-   "title": "🎬 Santa Clarita Film Festival Opens Four Days of Film, Music and Comedy",
-   "video": "advt/tickets.mp4",
-   "dur": 38
-  },
-  {
-   "block": "American Politics",
-   "desc": "Representatives Janelle Bynum of Oregon and Mike Flood of Nebraska introduced the bipartisan Skilled Workforce Act on Dec. 10, 2026. It offers a 30% investment tax credit to help schools and colleges upgrade hands-on training facilities and equipment through partnerships with private employers, and designates $100 million in tax credits for programs serving rural and low-income schools. In the Senate the bill is sponsored by Sen. Jon Ossoff of Georgia, with nine House cosponsors. Teaches a first good job often starts with a workshop that actually works, and skills you can practice are skills you can sell. Source: Wisevoter, Dec. 10, 2026.",
-   "id": "seg-279-skilled-workforce",
-   "src": "advt/seg-279-skilled-workforce.mp3",
-   "title": "🇺🇸 Bipartisan Skilled Workforce Act Would Fund Hands-On Job Training",
-   "video": "advt/desk.mp4",
-   "dur": 37
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "MUHAMMAD ALI BOXING REVIVAL ACT SIGNED INTO LAW WITH PAY AND MEDICAL PROTECTIONS",
-  "NATHAN FIELDER NAMED TIME'S 2026 ENTERTAINER OF THE YEAR",
-  "RECORD 2.3 MILLION PEOPLE IN 106 COUNTRIES JOIN CNN'S CALL TO EARTH DAY",
-  "HOUSE PASSES CRYSTAL RESERVOIR CONVEYANCE ACT FOR OURAY, COLORADO",
-  "READERS ACROSS 92 COUNTRIES SET A WORLD RECORD TOGETHER",
-  "NASA'S PUNCH MISSION RELEASES FIRST 3D IMAGES OF THE SOLAR WIND"
+  "HOUSE PASSES BILL TO MAKE QUINDARO TOWNSITE A NATIONAL HISTORIC LANDMARK",
+  "OLIVIA DEAN BRINGS A FULL BAND TO NPR'S TINY DESK",
+  "FINLAND'S SAIMAA RINGED SEAL CLIMBS TO ABOUT 545",
+  "NASA PARTNERS WITH ITALY ON A MOON BASE HABITAT",
+  "HOUSE PASSES OCMULGEE MOUNDS NATIONAL PARK REDESIGNATION BILL",
+  "UK-MED TEAMS DELIVER OVER 1.6 MILLION CONSULTATIONS IN GAZA"
  ],
- "updatedCT": "Dec 10, 2026, 11:35 PM CT"
+ "updatedCT": "Dec 11, 2026, 12:35 AM CT"
 }
