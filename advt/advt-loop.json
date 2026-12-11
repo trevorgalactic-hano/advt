@@ -3,23 +3,23 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "House Unanimously Passes Bipartisan Air Traffic Safety Bill for Small Airports",
+   "body": "The House unanimously passed the Air Traffic Situational Awareness Enhancement Act, introduced by Rep. Laura Gillen (D-NY) and Rep. Nick Begich (R-AK). It would have the FAA install modern aircraft-tracking technology at smaller contract tower airports, train controllers, and reimburse airports that already invested. The Senate companion is by Sens. Tim Sheehy (R-MT) and Jeff Merkley (D-OR). Sources: AviNews, Dec. 11, 2026; Rep. Gillen's House office, Dec. 11, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "George Michael: The Faith Tour Concert Film Opens Today",
+   "body": "George Michael: The Faith Tour opens in theaters Dec. 11, 2026, running 1 hour 53 minutes. Built from 14-camera 35mm footage of his 1988 Paris-Bercy shows, directed by Andy Morahan and David Austin, it opens with Mary McCartney's short Finding Faith and arrives with an 18-track live album. Sources: Who Knew Media, Dec. 11, 2026; Bleecker Street / IMAX listings."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
    "title": "House Passes Bipartisan Farm Bill 376–43, First Since 2018",
    "body": "The House passed a five-year farm bill on Dec. 11 by 376–43, the first new farm bill since 2018. It funds crop insurance and disaster relief, restores country-of-origin labeling for beef, increases conservation funding, and delays costly changes to SNAP food assistance for two years. The bill now goes to the Senate. Sources: USA TODAY, Dec. 11, 2026; Reuters, Dec. 11, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Cameron Diaz Stars in Netflix Comedy Bad Day, Opening Today",
-   "body": "Cameron Diaz plays Joy, a single mother who promised to be at her daughter's soccer game, in the Netflix action comedy Bad Day, premiering Dec. 11. Ben Schwartz, Ed O'Neill and Danielle Brooks co-star, directed by Jake Szymanski. Also opening today are Angel Studios' Zero A.D.: The Birth of Christ and the George Michael: The Faith Tour concert film. Sources: NRI Globe, Dec. 11, 2026; Movie Collection Hub, Dec. 11, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Tulsa's Black Wall Street Monument Clears Congress",
-   "body": "Congress has approved legislation establishing a national monument honoring Tulsa's historic Greenwood District and Black Wall Street. The Senate gave final approval Dec. 10 to S. 1051, after the House passed it by voice vote Dec. 8; the bill now heads to President Donald Trump for his signature and would be Oklahoma's first national monument. Source: The Oklahoman, Dec. 11, 2026."
-  },
-  {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Marian Expands Earn and Learn: 150 Paid Placements, $1.8 Million in Student Wages",
-   "body": "Marian University is expanding its Earn and Learn model through Knight WORKS, backed by nearly $5 million from the Indiana Department of Workforce Development, OneAmerica and Humana. Over five years it aims for 150 paid student placements with Indiana employers, at least $1.8 million in student wages at $16 an hour or more, and a 70 percent placement rate. Source: Indiana Chamber, Dec. 11, 2026."
+   "title": "ServiceNow Commits $3 Million to City Year Service-to-Career Pathways for Young Adults",
+   "body": "ServiceNow announced a new $3 million, three-year commitment to City Year on Dec. 8, expanding pathways from national service into technology careers. City Year AmeriCorps members serving as student success coaches in seven locations gain technology skills, mentorship, Discover ServiceNow exploration, and RiseUp micro-credentials that can lead to paid internships and full-time roles, supporting more than 25,000 students across 73 schools. Source: ACCESS Newswire via WCIA, Dec. 8, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
@@ -28,8 +28,8 @@
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "J. Cole Marks 10 Years of 4 Your Eyez Only With Anniversary Edition",
-   "body": "J. Cole is reissuing 4 Your Eyez Only for its tenth anniversary, a day after the original's Dec. 9, 2016 release date. The album debuted at No. 1, was Platinum-certified and carried no guest features; the anniversary edition restores cut songs and includes a letter from Cole revisiting it, per release coverage. Sources: Hits Culture, Dec. 11, 2026; Vireom, Dec. 11, 2026."
+   "title": "Timberlake Four-Part Docuseries Premieres on Apple TV Today",
+   "body": "Apple TV premieres Timberlake, a four-part documentary on Justin Timberlake directed by Fisher Stevens, on Dec. 11. Episodes 1 and 2 arrive today, Episode 3 follows Dec. 18, and the finale lands Dec. 23. Source: NRI Globe, Dec. 11, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House unanimously passed the bipartisan Air Traffic Situational Awareness Enhancement Act, introduced by Rep. Laura Gillen (D-NY) and Rep. Nick Begich (R-AK). It would require the FAA to purchase and install advanced situational awareness technology at Federal Contract Tower Program airports, develop controller training, authorize funding, and reimburse airports that already invested. Senate companion by Sens. Tim Sheehy (R-MT) and Jeff Merkley (D-OR). Teaches safety should never depend on the size of your airport. Sources: AviNews, Dec. 11, 2026; Rep. Laura Gillen House office, Dec. 11, 2026.",
+   "id": "seg-313-air-traffic-safety",
+   "src": "advt/seg-313-air-traffic-safety.mp3",
+   "title": "🇺🇸 House Unanimously Passes Bipartisan Air Traffic Safety Bill for Small Airports",
+   "video": "advt/desk.mp4",
+   "dur": 48
+  },
+  {
+   "block": "Entertainment",
+   "desc": "George Michael: The Faith Tour opens in theaters Dec. 11, 2026. The concert film (1 hr 53 min) is built from 14-camera 35mm footage of two nights at Paris-Bercy in 1988, directed by Andy Morahan and David Austin. Mary McCartney's short Finding Faith opens the program, and an 18-track live album accompanies the film. Teaches record your work well — careful filming in 1988 lets a new audience learn from a master performer today. Sources: Who Knew Media, Dec. 11, 2026; NRI Globe, Dec. 11, 2026; Bleecker Street / IMAX listings.",
+   "id": "seg-314-george-michael-faith",
+   "src": "advt/seg-314-george-michael-faith.mp3",
+   "title": "🎬 George Michael: The Faith Tour Concert Film Opens Today",
+   "video": "advt/party.mp4",
+   "dur": 45
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Bipartisan Medicare Safe Step Act Would Limit Fail-First Delays",
    "video": "advt/desk.mp4",
    "dur": 48
-  },
-  {
-   "block": "Entertainment",
-   "desc": "ElevenLabs released Impact Album, Volume 1 on Dec. 11, 2026 on ElevenMusic, featuring seven musicians who have lost or never had their own voices, with singing voices restored or created from their own recordings using ElevenLabs technology. Patrick Darling, who has motor neuron disease, became the first person to record at London's Abbey Road Studios using an AI-generated singing voice. Artists from the UK, Colombia, the US, Venezuela and Japan span folk to rap to bluegrass, and the Impact Program aims to restore or build 1 million voices. Teaches the best technology gives people back their own voice. Source: ElevenLabs Blog via iCreat AI News, Dec. 11, 2026.",
-   "id": "seg-304-elevenlabs-impact-album",
-   "src": "advt/seg-304-elevenlabs-impact-album.mp3",
-   "title": "🎬 ElevenLabs Impact Album Gives Seven Musicians Their Singing Voices Back",
-   "video": "advt/party.mp4",
-   "dur": 48
-  },
-  {
-   "block": "American Politics",
-   "desc": "Senators John Cornyn (R-TX) and Amy Klobuchar (D-MN) and Representatives Don Bacon (R-NE) and Bobby Scott (D-VA) introduced the Justice and Mental Health Collaboration Reauthorization Act of 2026 on Dec. 3, 2026, in both the Senate and the House. It would extend access to public safety programs that strengthen collaboration among criminal justice agencies and behavioral health organizations — diversion programs, crisis intervention teams, mental health courts and reentry services — and improve health outcomes for people with mental illnesses in the criminal justice system. The program has funded more than 800 grants across all 50 states since 2004. Teaches when people get treatment and support, communities are safer and healthier. Source: CSG Justice Center, Dec. 3, 2026.",
-   "id": "seg-301-justice-mental-health",
-   "src": "advt/seg-301-justice-mental-health.mp3",
-   "title": "🇺🇸 Bipartisan Justice and Mental Health Collaboration Reauthorization Act Introduced",
-   "video": "advt/desk.mp4",
-   "dur": 51
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "HOUSE UNANIMOUSLY PASSES BIPARTISAN AIR TRAFFIC SAFETY BILL FOR SMALL AIRPORTS",
+  "GEORGE MICHAEL: THE FAITH TOUR CONCERT FILM OPENS TODAY",
   "HOUSE PASSES BIPARTISAN FARM BILL 376-43, FIRST SINCE 2018",
-  "CAMERON DIAZ STARS IN NETFLIX COMEDY BAD DAY, OPENING TODAY",
-  "TULSA'S BLACK WALL STREET MONUMENT CLEARS CONGRESS",
-  "MARIAN EXPANDS EARN AND LEARN WITH 150 PAID STUDENT PLACEMENTS",
+  "SERVICENOW COMMITS $3 MILLION TO CITY YEAR CAREER PATHWAYS",
   "NASA'S BENNU SAMPLE YIELDS PHOSPHORUS CRITICAL FOR LIFE",
-  "J. COLE MARKS 10 YEARS OF 4 YOUR EYEZ ONLY WITH ANNIVERSARY EDITION"
+  "TIMBERLAKE FOUR-PART DOCUSERIES PREMIERES ON APPLE TV TODAY"
  ],
- "updatedCT": "Dec 11, 2026, 10:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 11:35 AM CT"
 }
