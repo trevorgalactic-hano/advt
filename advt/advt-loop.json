@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "New York City and the Met to Raffle 70,000 Free Opera Tickets",
-   "body": "New York City is partnering with the Metropolitan Opera to raffle 10,000 tickets monthly through June 2027, about 70,000 in all, to ensure residents can attend regardless of income. Source: Finally Some Good News, Dec. 10, 2026."
+   "title": "Michael Wins Best Picture from African American Film Critics",
+   "body": "Michael, the film about the life of singer Michael Jackson, took Best Picture at the African American Film Critics Association's 18th annual awards. Antoine Fuqua won directing, the cast won ensemble, and Jaafar Jackson was named emerging actor; winners will be honoured in Los Angeles on Jan. 31, 2027. Source: African American Film Critics Association via Eigen Radar, Dec. 10, 2026."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "$2.9 Million Opens Morgan State Rail Engineering Pathway",
-   "body": "Senators Chris Van Hollen and Angela Alsobrooks and Congressman Kweisi Mfume announced $2,972,530 in federal funding on Dec. 10, 2026 to expand Morgan State University's Rail Transportation Engineering program, creating a direct pathway for high school, community college, undergraduate and graduate students into railway engineering careers, with tuition support and hands-on training. Source: U.S. Senate (Van Hollen), Dec. 10, 2026."
+   "title": "Bipartisan Skilled Workforce Act Would Fund Hands-On Job Training",
+   "body": "Reps. Janelle Bynum (OR) and Mike Flood (NE) introduced the Skilled Workforce Act on Dec. 10, 2026, offering a 30% tax credit for private investment in vocational and career training, with $100 million in credits for rural and low-income schools. Sen. Jon Ossoff sponsors the Senate version. Source: Wisevoter, Dec. 10, 2026."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Google.org Gives $3 Million for Illinois Quantum Workforce Training",
-   "body": "Google.org gave $3 million on Dec. 10, 2026 to the Illinois Economic Development Corporation to prepare more than 18,000 Illinois residents for work at the Illinois Quantum and Microelectronics Park, supporting internships, paid practical training and career preparation, with paid apprenticeship and internship routes for high school graduates and college students. Source: Daymark Report / Google.org, Dec. 10, 2026."
+   "title": "House Passes Global Investment in American Jobs Act",
+   "body": "Senators Todd Young (R-Ind.) and Gary Peters (D-Mich.) applauded House passage of their Global Investment in American Jobs Act, which passed the Senate in March and now heads to the President's desk. It directs a government-wide review to attract foreign direct investment and create good-paying American jobs. Source: U.S. Senate (Young), Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Boston Delivers 2,000 School-Year Youth Jobs, Launches City Youth Corps",
-   "body": "Boston reached its goal of 2,000 school-year learn-and-earn jobs for young people and is launching the Boston City Youth Corps pilot, serving 400 young people with career-connected paid work during the school year, building on a summer season that connected nearly 11,000 young people with paid work. Source: City of Boston via North End Regional Review, Dec. 10, 2026."
+   "title": "2.3 Million People in 106 Countries Join CNN Call to Earth Day",
+   "body": "More than 2.3 million participants in 106 countries joined CNN's sixth annual Call to Earth Day on Dec. 3, 2026, under the theme Think Blue for the ocean, with an estimated 1.5 million trees planted, 1.2 million pounds of trash collected and over 10,000 works of art made. Source: CNN, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Juno Finds Io Volcano Hot Spot Bigger Than Lake Superior",
-   "body": "NASA's Juno spacecraft detected a volcanic hot spot on Jupiter's moon Io larger than Lake Superior, spanning about 40,000 square miles and radiating well above 80 trillion watts, six times the total energy of all the world's power plants combined, the most powerful volcanic event ever recorded on Io. Source: BBC Sky at Night Magazine / NASA Juno, Dec. 10, 2026."
+   "title": "NASA's PUNCH Releases First 3D Images of the Solar Wind",
+   "body": "Southwest Research Institute scientists released the first polarized-light movie of the solar wind from NASA's PUNCH mission, using four small satellites working as one wide-field instrument to image the inner solar system every four minutes and improve space weather forecasting. Source: Phys.org / SwRI, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "$490,704 Launches North Country Science and Technology Pathway",
-   "body": "The Griffiss Institute was awarded $490,704 on Dec. 10, 2026 to launch a three-year pathway connecting rural community college students in engineering science, computer science and cybersecurity with SUNY Polytechnic Institute, local employers, mentorship and national security technology careers, serving 75 to 90 students. Source: Griffiss Institute, Dec. 10, 2026."
+   "title": "153,000 Readers in 92 Countries Set a World Reading Record Together",
+   "body": "More than 153,000 people took part in a worldwide reading event organised by the National Literacy Trust and British Council, earning a Guinness World Records title across 92 countries and territories. Source: GoodWorld / National Literacy Trust, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Representatives Janelle Bynum of Oregon and Mike Flood of Nebraska introduced the bipartisan Skilled Workforce Act on Dec. 10, 2026. It offers a 30% investment tax credit to help schools and colleges upgrade hands-on training facilities and equipment through partnerships with private employers, and designates $100 million in tax credits for programs serving rural and low-income schools. In the Senate the bill is sponsored by Sen. Jon Ossoff of Georgia, with nine House cosponsors. Teaches a first good job often starts with a workshop that actually works, and skills you can practice are skills you can sell. Source: Wisevoter, Dec. 10, 2026.",
+   "id": "seg-279-skilled-workforce",
+   "src": "advt/seg-279-skilled-workforce.mp3",
+   "title": "🇺🇸 Bipartisan Skilled Workforce Act Would Fund Hands-On Job Training",
+   "video": "advt/desk.mp4",
+   "dur": 37
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Michael, the film about the life of singer Michael Jackson, won Best Picture at the African American Film Critics Association's 18th annual awards, announced Dec. 10, 2026. Antoine Fuqua won the directing prize, the cast won the ensemble award, Colman Domingo and Nia Long received supporting honours, and Jaafar Jackson was named emerging actor. Ava DuVernay's 14th won best documentary. Winners will be honoured at the Skirball Cultural Center in Los Angeles on Jan. 31, 2027. Teaches great music lives on when a new generation tells its story with heart and craft. Source: African American Film Critics Association via Eigen Radar, Dec. 10, 2026.",
+   "id": "seg-280-michael-best-picture",
+   "src": "advt/seg-280-michael-best-picture.mp3",
+   "title": "🎬 Michael Wins Best Picture from African American Film Critics",
+   "video": "advt/tickets.mp4",
+   "dur": 36
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Arkansas Signs FAST-41 Deal to Speed Big Projects",
    "video": "advt/desk.mp4",
    "dur": 36
-  },
-  {
-   "block": "Entertainment",
-   "desc": "A previously unknown novella by John le Carre, The End of the Line, written in 1968 and featuring spymaster George Smiley, has been discovered in the author's archive at Oxford University's Bodleian Libraries by researcher Joseph Oldham, who was studying a 1970 television play of the same name. Penguin Random House will publish it in the U.S. and Britain on Oct. 19, 2027, which would have been the writer's 96th birthday. Teaches archives keep treasures, and careful readers bring them back to light. Source: Associated Press, Dec. 10, 2026.",
-   "id": "seg-270-lecarre-novella",
-   "src": "advt/seg-270-lecarre-novella.mp3",
-   "title": "🎬 Lost John le Carré Smiley Novella Found in Oxford Archive",
-   "video": "advt/tickets.mp4",
-   "dur": 39
-  },
-  {
-   "block": "American Politics",
-   "desc": "The U.S. House passed the bipartisan Multiemployer Plan Relief Act (H.R. 6685) by voice vote on Dec. 8, 2026, reported Dec. 10, 2026. Led by Reps. Brendan Boyle (D-PA), Mike Carey (R-OH), Brad Finstad (R-MN) and John Larson (D-CT), it exempts multiemployer retirement plans from the SECURE 2.0 automatic enrollment rule, the same exception church plans already have, while allowing a voluntary 401(k) feature. A Senate companion (S. 3615) is led by Sens. Amy Klobuchar (D-MN) and Bernie Moreno (R-OH). Teaches good rules fit the workers they serve. Source: U.S. Rep. Brendan Boyle / PSCA, Dec. 10, 2026.",
-   "id": "seg-267-retirement-relief",
-   "src": "advt/seg-267-retirement-relief.mp3",
-   "title": "🇺🇸 House Passes Bipartisan Retirement Relief for Workers Who Move Jobs",
-   "video": "advt/desk.mp4",
-   "dur": 43
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "NEW YORK CITY AND THE MET TO RAFFLE 70,000 FREE OPERA TICKETS",
-  "$2.9 MILLION OPENS MORGAN STATE RAIL ENGINEERING PATHWAY",
-  "GOOGLE.ORG GIVES $3 MILLION FOR ILLINOIS QUANTUM WORKFORCE TRAINING",
-  "BOSTON DELIVERS 2,000 SCHOOL-YEAR YOUTH JOBS",
-  "JUNO FINDS IO VOLCANO BIGGER THAN LAKE SUPERIOR",
-  "$490,704 LAUNCHES NORTH COUNTRY TECH PATHWAY FOR STUDENTS"
+  "MICHAEL WINS BEST PICTURE FROM AFRICAN AMERICAN FILM CRITICS",
+  "BIPARTISAN SKILLED WORKFORCE ACT WOULD FUND HANDS-ON JOB TRAINING",
+  "HOUSE PASSES GLOBAL INVESTMENT IN AMERICAN JOBS ACT",
+  "2.3 MILLION PEOPLE IN 106 COUNTRIES JOIN CALL TO EARTH DAY",
+  "NASA'S PUNCH RELEASES FIRST 3D IMAGES OF THE SOLAR WIND",
+  "153,000 READERS IN 92 COUNTRIES SET WORLD READING RECORD"
  ],
- "updatedCT": "Dec 10, 2026, 5:35 PM CT"
+ "updatedCT": "Dec 10, 2026, 6:35 PM CT"
 }
