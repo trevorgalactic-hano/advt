@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "House Passes Bipartisan Farm Bill 376–43, First Since 2018",
+   "body": "The House passed a five-year farm bill on Dec. 11 by 376–43, the first new farm bill since 2018. It funds crop insurance and disaster relief, restores country-of-origin labeling for beef, increases conservation funding, and delays costly changes to SNAP food assistance for two years. The bill now goes to the Senate. Sources: USA TODAY, Dec. 11, 2026; Reuters, Dec. 11, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Cameron Diaz Stars in Netflix Comedy Bad Day, Opening Today",
+   "body": "Cameron Diaz plays Joy, a single mother who promised to be at her daughter's soccer game, in the Netflix action comedy Bad Day, premiering Dec. 11. Ben Schwartz, Ed O'Neill and Danielle Brooks co-star, directed by Jake Szymanski. Also opening today are Angel Studios' Zero A.D.: The Birth of Christ and the George Michael: The Faith Tour concert film. Sources: NRI Globe, Dec. 11, 2026; Movie Collection Hub, Dec. 11, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
    "title": "Tulsa's Black Wall Street Monument Clears Congress",
    "body": "Congress has approved legislation establishing a national monument honoring Tulsa's historic Greenwood District and Black Wall Street. The Senate gave final approval Dec. 10 to S. 1051, after the House passed it by voice vote Dec. 8; the bill now heads to President Donald Trump for his signature and would be Oklahoma's first national monument. Source: The Oklahoman, Dec. 11, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Marian Expands Earn and Learn: 150 Paid Placements, $1.8 Million in Student Wages",
+   "body": "Marian University is expanding its Earn and Learn model through Knight WORKS, backed by nearly $5 million from the Indiana Department of Workforce Development, OneAmerica and Humana. Over five years it aims for 150 paid student placements with Indiana employers, at least $1.8 million in student wages at $16 an hour or more, and a 70 percent placement rate. Source: Indiana Chamber, Dec. 11, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "NASA's Bennu Sample Yields Phosphorus, a Building Block Critical for Life",
+   "body": "Two teams led by researchers in Japan report detecting phosphorus and all components of ATP in samples of asteroid Bennu returned by NASA's OSIRIS-REx spacecraft, NASA reported Dec. 11. The findings show molecules linked to life's chemistry are present in an asteroid sample, informing how such building blocks may have reached early Earth. Source: NASA Science, Dec. 11, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
    "title": "J. Cole Marks 10 Years of 4 Your Eyez Only With Anniversary Edition",
    "body": "J. Cole is reissuing 4 Your Eyez Only for its tenth anniversary, a day after the original's Dec. 9, 2016 release date. The album debuted at No. 1, was Platinum-certified and carried no guest features; the anniversary edition restores cut songs and includes a letter from Cole revisiting it, per release coverage. Sources: Hits Culture, Dec. 11, 2026; Vireom, Dec. 11, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Stopgap Funding Bill 344–74 to Keep Government Open",
-   "body": "The House passed H.R. 1520, a stopgap funding bill, by 344–74 on Wednesday, funding most agencies at current levels through March 19, 2027, with full-year funding for veterans programs, military construction and the legislative branch. Senate leaders from both parties backed the smaller bill Thursday, with a Senate vote expected Friday. Sources: What The? News, Dec. 11, 2026; The Daily News, Dec. 11, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Clean Energy Firms Pledge Tens of Thousands of Youth Training and Job Places",
-   "body": "Clean energy companies have pledged tens of thousands of work experience, training and job places for young people not in education, employment or training, including up to 5,000 supported by National Grid, 500 youth opportunities at Sizewell C, and 1,000 paid training or early-career roles at Balfour Beatty. Entry-level green roles pay 23 percent more on average, according to PwC research cited by the government. Source: Electric Home, Dec. 11, 2026, reporting the UK government announcement."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Finds a 3.5-Billion-Year Clock in the Moon's Scattered Rocks",
-   "body": "NASA scientists found that rocks scattered across the Moon's dark lava plains grow scarcer as the ground gets older, with a sharp drop on terrain about 3.5 billion years old — a possible clue to when the early solar system's heavy bombardment eased. The study, led by C. A. Nypaver of the University of Maryland and NASA Goddard, was published Dec. 7 in Geophysical Research Letters using Lunar Reconnaissance Orbiter Diviner data. Sources: NASA Science, Dec. 10, 2026; Voyager Files, Dec. 11, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Montana's Fast College Courses Lead to In-Demand Jobs",
-   "body": "Montana's Year-to-Career Initiative cuts associate degree programs roughly in half so people can reach entry-level jobs faster in nursing, construction and education. In its first year 83 students took part; Shayna McCann completed a seven-week welding course at Great Falls College and was hired full time as a welder's helper a month later, with full benefits. Source: The Kind Bulletin / Reasons to be Cheerful, Dec. 11, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House passed a bipartisan five-year farm bill 376-43 on Dec. 11, 2026, the first new farm bill since 2018. It supports farmers and ranchers with crop insurance and expanded disaster relief, restores mandatory country-of-origin labeling for beef, authorizes year-round E15 sales, increases conservation funding, and delays costly SNAP changes for two years. The bill now goes to the Senate. Teaches the farm bill is also your food bill. Sources: USA TODAY, Dec. 11, 2026; Reuters via 98.5 The River, Dec. 11, 2026; TT News, Dec. 11, 2026.",
+   "id": "seg-311-farm-bill",
+   "src": "advt/seg-311-farm-bill.mp3",
+   "title": "🇺🇸 House Passes Bipartisan Farm Bill 376–43, First Since 2018",
+   "video": "advt/desk.mp4",
+   "dur": 44
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Cameron Diaz stars in Bad Day, a Netflix action comedy premiering Dec. 11, 2026. Diaz plays Joy, a single mother who promised to be at her daughter's soccer game, and everything goes wrong on the way. Co-stars Ben Schwartz, Ed O'Neill and Danielle Brooks; directed by Jake Szymanski. Also opening today: Angel Studios' Zero A.D.: The Birth of Christ and Bleecker Street's George Michael: The Faith Tour concert film. Teaches a joyful story can be one promise and a heart that keeps going. Sources: NRI Globe, Dec. 11, 2026; Movie Collection Hub, Dec. 11, 2026.",
+   "id": "seg-312-bad-day",
+   "src": "advt/seg-312-bad-day.mp3",
+   "title": "🎬 Cameron Diaz Stars in Netflix Comedy Bad Day, Opening Today",
+   "video": "advt/party.mp4",
+   "dur": 43
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Bipartisan Justice and Mental Health Collaboration Reauthorization Act Introduced",
    "video": "advt/desk.mp4",
    "dur": 51
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Twenty One Pilots released the double live album Supercycle (Live) on Dec. 11, 2026 through Atlantic Records. Disc one carries 11 songs from Clancy recorded live at Nationwide Arena in Columbus, Ohio in 2024; disc two carries 9 songs from Breach recorded at the All Points East festival in London in 2026, before about 50,000 fans. The companion film Twenty One Pilots: Live in London began streaming Dec. 10. Teaches record the nights that matter — a live album lets fans far away feel like they were right there. Source: Rock 98.5 (WMYK), Dec. 11, 2026; Dork, Dec. 11, 2026.",
-   "id": "seg-302-twenty-one-pilots-supercycle",
-   "src": "advt/seg-302-twenty-one-pilots-supercycle.mp3",
-   "title": "🎬 Twenty One Pilots Release Double Live Album Supercycle (Live)",
-   "video": "advt/party.mp4",
-   "dur": 47
-  },
-  {
-   "block": "American Politics",
-   "desc": "Senators Maggie Hassan (D-NH) and Jim Banks (R-IN) introduced the bipartisan Fair Price Inhaler Act, S. 17, on Dec. 8, 2026, announced Dec. 9 by Banks's Senate office. It would clarify what manufacturers must submit to the FDA for generic drug-device combination products such as inhalers and EpiPens, allow approval of generics whose device parts differ slightly when the medication itself is the same, and establish a dedicated, streamlined approval pathway. Teaches when the rules are clear, lifesaving tools get cheaper through competition. Source: banks.senate.gov, Dec. 9, 2026; GovInfo S. 17 text, Dec. 8, 2026.",
-   "id": "seg-299-fair-price-inhaler",
-   "src": "advt/seg-299-fair-price-inhaler.mp3",
-   "title": "🇺🇸 Hassan and Banks Introduce Bipartisan Fair Price Inhaler Act",
-   "video": "advt/desk.mp4",
-   "dur": 48
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "HOUSE PASSES BIPARTISAN FARM BILL 376-43, FIRST SINCE 2018",
+  "CAMERON DIAZ STARS IN NETFLIX COMEDY BAD DAY, OPENING TODAY",
   "TULSA'S BLACK WALL STREET MONUMENT CLEARS CONGRESS",
-  "J. COLE MARKS 10 YEARS OF 4 YOUR EYEZ ONLY WITH ANNIVERSARY EDITION",
-  "HOUSE PASSES STOPGAP FUNDING BILL 344-74 TO KEEP GOVERNMENT OPEN",
-  "CLEAN ENERGY FIRMS PLEDGE TENS OF THOUSANDS OF YOUTH TRAINING AND JOB PLACES",
-  "NASA FINDS A 3.5-BILLION-YEAR CLOCK IN THE MOON'S SCATTERED ROCKS",
-  "MONTANA'S FAST COLLEGE COURSES LEAD TO IN-DEMAND JOBS"
+  "MARIAN EXPANDS EARN AND LEARN WITH 150 PAID STUDENT PLACEMENTS",
+  "NASA'S BENNU SAMPLE YIELDS PHOSPHORUS CRITICAL FOR LIFE",
+  "J. COLE MARKS 10 YEARS OF 4 YOUR EYEZ ONLY WITH ANNIVERSARY EDITION"
  ],
- "updatedCT": "Dec 11, 2026, 9:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 10:35 AM CT"
 }
