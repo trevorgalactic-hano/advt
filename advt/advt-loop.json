@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Thursday, December 10, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Funding Bill 344-74, Fully Funding Veterans and Military Construction",
-   "body": "The House passed the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 by 344-74 on Dec. 9, 2026, the House Committee on Appropriations reported. It keeps the government open through March 19, fully funds veterans health care and benefits, and invests in military family housing. Source: House Committee on Appropriations, Dec. 9, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Solomon Islands Selected to Develop U.S. Millennium Challenge Compact",
-   "body": "The Solomon Islands has been selected as eligible to develop a Millennium Challenge Corporation compact with the United States, the Solomon Islands Government announced Dec. 10, 2026. The MCC Board decided Dec. 9 in Washington, also approving a Tonga threshold program and selecting Honduras for a compact. Source: Solomon Islands Government, Dec. 10, 2026."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "NewJeans Announce First Comeback Album in More Than Two Years",
-   "body": "K-pop group NewJeans will release its first new album in more than two years, label ADOR said Dec. 10, 2026. Haerin and Hyein return for the first-half comeback, Minji will also pursue acting with ADOR, and Hanni will launch a solo career. Source: ADOR via Qatar Tribune, Dec. 10, 2026."
+   "title": "New York City and the Met to Raffle 70,000 Free Opera Tickets",
+   "body": "New York City is partnering with the Metropolitan Opera to raffle 10,000 tickets monthly through June 2027, about 70,000 in all, to ensure residents can attend regardless of income. Source: Finally Some Good News, Dec. 10, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "$2.9 Million Opens Morgan State Rail Engineering Pathway",
+   "body": "Senators Chris Van Hollen and Angela Alsobrooks and Congressman Kweisi Mfume announced $2,972,530 in federal funding on Dec. 10, 2026 to expand Morgan State University's Rail Transportation Engineering program, creating a direct pathway for high school, community college, undergraduate and graduate students into railway engineering careers, with tuition support and hands-on training. Source: U.S. Senate (Van Hollen), Dec. 10, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Google.org Gives $3 Million for Illinois Quantum Workforce Training",
+   "body": "Google.org gave $3 million on Dec. 10, 2026 to the Illinois Economic Development Corporation to prepare more than 18,000 Illinois residents for work at the Illinois Quantum and Microelectronics Park, supporting internships, paid practical training and career preparation, with paid apprenticeship and internship routes for high school graduates and college students. Source: Daymark Report / Google.org, Dec. 10, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Pacific Walruses Gain 47,473-Acre Protected Refuge Near Point Lay, Alaska",
-   "body": "A 47,473-acre conservation easement near Point Lay, Alaska now permanently protects the largest Pacific walrus haul-out in North America, Popular Science reported Dec. 9, 2026. The Conservation Fund purchased the easement from the Cully Corporation, an Alaska Native corporation, and the Interior Alaska Land Trust will manage it. Source: Popular Science, Dec. 9, 2026."
+   "title": "Boston Delivers 2,000 School-Year Youth Jobs, Launches City Youth Corps",
+   "body": "Boston reached its goal of 2,000 school-year learn-and-earn jobs for young people and is launching the Boston City Youth Corps pilot, serving 400 young people with career-connected paid work during the school year, building on a summer season that connected nearly 11,000 young people with paid work. Source: City of Boston via North End Regional Review, Dec. 10, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Sawdust Becomes High-Purity Plastic Feedstock in Cleaner New Process",
-   "body": "Korean researchers developed a three-step, atmospheric-pressure method that converts hardwood sawdust into 2,5-furandicarboxylic acid at 45.5 percent mass yield and over 99 percent purity, Phys.org reported Dec. 10, 2026 via The Good News Brief. Life-cycle modeling shows 60 percent lower greenhouse gas emissions than sugar-based production. Source: Phys.org, Dec. 10, 2026."
+   "title": "Juno Finds Io Volcano Hot Spot Bigger Than Lake Superior",
+   "body": "NASA's Juno spacecraft detected a volcanic hot spot on Jupiter's moon Io larger than Lake Superior, spanning about 40,000 square miles and radiating well above 80 trillion watts, six times the total energy of all the world's power plants combined, the most powerful volcanic event ever recorded on Io. Source: BBC Sky at Night Magazine / NASA Juno, Dec. 10, 2026."
   },
   {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "NASA Targets Dec. 28 Rollout for Artemis III Short Stack Testing",
-   "body": "NASA is targeting no earlier than Dec. 28, 2026 to roll the Artemis III Space Launch System short stack — core stage and boosters — to Launch Pad 39B at Kennedy Space Center for a tanking test, NASA announced Dec. 9, 2026. It is the second SLS rollout this year, after Artemis II in April. Source: NASA, Dec. 9, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "$490,704 Launches North Country Science and Technology Pathway",
+   "body": "The Griffiss Institute was awarded $490,704 on Dec. 10, 2026 to launch a three-year pathway connecting rural community college students in engineering science, computer science and cybersecurity with SUNY Polytechnic Institute, local employers, mentorship and national security technology careers, serving 75 to 90 students. Source: Griffiss Institute, Dec. 10, 2026."
   }
  ],
  "segments": [
@@ -44,113 +44,113 @@
   },
   {
    "block": "American Politics",
-   "desc": "The Solomon Islands has been selected to develop a Millennium Challenge Corporation compact with the United States, the Solomon Islands Government announced Dec. 10, 2026. The MCC Board made the decision Dec. 9 in Washington, also approving a threshold program for Tonga and selecting Honduras to develop a compact. Compacts support private-sector led growth and benefit both partners. Teaches patient partnership, country by country, can open doors no single project can. Source: Solomon Islands Government, Dec. 10, 2026.",
-   "id": "seg-247-solomon-compact",
-   "src": "advt/seg-247-solomon-compact.mp3",
-   "title": "🇺🇸 Solomon Islands Selected to Develop U.S. Millennium Challenge Compact",
+   "desc": "Morgan State University in Baltimore is receiving $2,972,530 in federal funding to expand its Rail Transportation Engineering program, announced Dec. 10, 2026 by Senators Chris Van Hollen and Angela Alsobrooks and Congressman Kweisi Mfume. A new High School and Community College Pathway opens entry points from high school through graduate study, with tuition support and hands-on training on railroad crossing safety systems, drone inspection of tracks and bridges, and a locomotive simulator. Teaches build the on-ramp, and talented young people will find the road. Source: U.S. Senate (Van Hollen), Dec. 10, 2026.",
+   "id": "seg-277-morgan-state-rail",
+   "src": "advt/seg-277-morgan-state-rail.mp3",
+   "title": "🇺🇸 $2.9 Million Opens Morgan State's Rail Engineering Pathway for Students",
    "video": "advt/desk.mp4",
-   "dur": 40
+   "dur": 37
   },
   {
    "block": "Entertainment",
-   "desc": "K-pop group NewJeans will release its first new album in more than two years, its label ADOR said Dec. 10, 2026, via Qatar Tribune. Haerin and Hyein return for the comeback in the first half of next year, Minji will also pursue acting with ADOR, and Hanni will launch a solo career reflecting her own artistic identity. Teaches sometimes a group grows by letting each artist grow too, then coming back stronger together. Source: ADOR via Qatar Tribune / Westminster Times, Dec. 10, 2026.",
-   "id": "seg-248-newjeans-comeback",
-   "src": "advt/seg-248-newjeans-comeback.mp3",
-   "title": "🎬 NewJeans Announce First Comeback Album in More Than Two Years",
-   "video": "advt/party.mp4",
-   "dur": 40
+   "desc": "New York City is partnering with the Metropolitan Opera to raffle 10,000 free tickets every month through June 2027, about 70,000 in all, so residents can enjoy world-class opera regardless of income. Teaches great art grows when everyone gets a seat, and a free ticket is the friendliest first hello in music. Source: Finally Some Good News, Dec. 10, 2026.",
+   "id": "seg-278-opera-raffle",
+   "src": "advt/seg-278-opera-raffle.mp3",
+   "title": "🎬 New York City and the Met to Raffle 70,000 Free Opera Tickets",
+   "video": "advt/tickets.mp4",
+   "dur": 31
   },
   {
    "block": "Entertainment",
-   "desc": "Veteran actress Simran announced her 111th film, tentatively titled Simran 111, with a muhurat ceremony on Dec. 10, 2026, Bollywood Helpline reported. The film features music by legendary composer Ilaiyaraaja, is directed by Lokesh Kumar, and Simran steps into producing alongside Deepak Bagga under Four Dee Motion Pictures, after more than three decades in Indian cinema. Teaches a long career can still open a brand new chapter. Source: Bollywood Helpline, Dec. 10, 2026.",
-   "id": "seg-245-simran-111",
-   "src": "advt/seg-245-simran-111.mp3",
-   "title": "🎬 Simran Announces Her 111th Film With Ilaiyaraaja, Begins Producing",
-   "video": "advt/party.mp4",
-   "dur": 45
+   "desc": "James Cameron and his company Lightstorm Entertainment signed an exclusive film and television deal with Skydance on Dec. 10, 2026. Cameron will develop, write and produce original stories, direct two event-scale theatrical tentpoles, and work with the Warner Bros. and Paramount libraries; his Avatar sequels stay at Disney's 20th Century Studios. Teaches a lifetime of craft can open a brand new chapter, and movies made for theatres still matter. Source: Variety via Animation World Network / Deadline via CBR, Dec. 10, 2026.",
+   "id": "seg-275-cameron-skydance",
+   "src": "advt/seg-275-cameron-skydance.mp3",
+   "title": "🎬 James Cameron Signs Exclusive Skydance Deal, Two New Tentpoles Ahead",
+   "video": "advt/tickets.mp4",
+   "dur": 41
   },
   {
-   "block": "Global Good News",
-   "desc": "Global malaria efforts have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization said in its World Malaria Report 2026, released Dec. 9, 2026. In the 2025 data the report reviews, malaria vaccines had been introduced in 24 countries. The WHO also warns progress is slowing, so the work must continue. Teaches when the world works together, year after year, even an ancient disease can be pushed back. Source: World Health Organization, Dec. 9, 2026.",
-   "id": "seg-246-malaria-lives",
-   "src": "advt/seg-246-malaria-lives.mp3",
-   "title": "🌍 Malaria Efforts Have Saved 15 Million Lives Since 2000, WHO Reports",
-   "video": "advt/desk.mp4",
+   "block": "Space & Science",
+   "desc": "NASA scientists using data from the Lunar Reconnaissance Orbiter found that rocks across the Moon's nearside lava plains gradually decrease as surface age increases, shattered into dust called regolith by asteroids and meteoroids over billions of years, with a significant decline on surfaces about 3.5 billion years old or older, and rocky areas clustered around small craters and tectonic faults. Published in Geophysical Research Letters Dec. 7 and reported by NASA Science Dec. 10, 2026. Teaches landscapes remember, and reading where rocks survive reveals hidden history. Source: NASA Science, Dec. 10, 2026.",
+   "id": "seg-276-moon-rocks",
+   "src": "advt/seg-276-moon-rocks.mp3",
+   "title": "🪐 Moon Rock Patterns Reveal the Moon's Hidden History",
+   "video": "advt/jupiter.mp4",
    "dur": 41
   },
   {
    "block": "American Politics",
-   "desc": "The Senate took a first step on Dec. 9, 2026 to consider the House funding bill, the Associated Press reported via WVLT. The House bill passed 344-74, funds most agencies through March 19, 2027, and provides full-year money for the Department of Veterans Affairs, military construction and the legislative branch. The larger Senate package fell short 45-50, short of the 60 votes needed to advance, so Majority Leader John Thune set up votes on the House-passed bill. Teaches a simpler bill that can pass both chambers keeps the government open while bigger talks continue. Source: Associated Press via WVLT, Dec. 9, 2026.",
-   "id": "seg-243-senate-house-bill",
-   "src": "advt/seg-243-senate-house-bill.mp3",
-   "title": "🇺🇸 Senate Sets Up Votes on House Funding Bill After Larger Package Stalls",
+   "desc": "The President signed into law H.R. 4624, the Muhammad Ali American Boxing Revival Act of 2026, on Dec. 10, 2026. It establishes Unified Boxing Organizations with an anti-doping testing program and anti-betting policies, a minimum payment per round and maximum contract durations, and industry-wide standards for medical insurance coverage. Teaches honoring a champion means protecting the next ones with fair rules written down before the first bell. Source: The White House, Dec. 10, 2026.",
+   "id": "seg-273-ali-boxing-act",
+   "src": "advt/seg-273-ali-boxing-act.mp3",
+   "title": "🇺🇸 Muhammad Ali Boxing Revival Act Signed Into Law",
    "video": "advt/desk.mp4",
-   "dur": 41
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Kehlani recorded a new live album at Blue Note Los Angeles in two sold-out sets in a 200-seat room, The Improv Cafe reported Dec. 9, 2026, with a full band stripping her hits down to voice and groove. The set includes Nights Like This, plus a Bay Area tribute to Keyshia Cole that had the room buzzing. The album drops at midnight Friday on Atlantic. Teaches sometimes the most powerful performance is the most intimate one, where every note has nowhere to hide. Source: The Improv Cafe, Dec. 9, 2026.",
-   "id": "seg-244-kehlani-live",
-   "src": "advt/seg-244-kehlani-live.mp3",
-   "title": "🎬 Kehlani Records Intimate Live Album at Blue Note Los Angeles",
-   "video": "advt/party.mp4",
    "dur": 38
   },
   {
    "block": "Entertainment",
-   "desc": "Singer and composer Vishal Mishra marked his birthday on Dec. 9, 2026 by announcing three new film projects, Bollywood Hungama reported: Hitman: Ek Andekhi Love Story, Jaan Hai Tu Meri, and Chor Nikal Ke Bhaga 2, spanning action, romance, and a heist sequel. Jaan Hai Tu Meri is scheduled for Valentine's Day 2027. Mishra said he spends his birthday with family, in gratitude, prayer, and reflection. Teaches celebrate a milestone by building what comes next, and keep gratitude at the center. Source: Bollywood Hungama, Dec. 9, 2026.",
-   "id": "seg-241-vishal-projects",
-   "src": "advt/seg-241-vishal-projects.mp3",
-   "title": "🎬 Vishal Mishra Announces Three New Film Projects on His Birthday",
+   "desc": "Frank Capra's It's a Wonderful Life is returning to theatres in a restored 4K presentation for its 80th anniversary, beginning Dec. 10, 2026. Fathom Entertainment is bringing the 1946 classic back to participating cinemas across the United States, with additional screenings through Dec. 25. Teaches a kind story told with heart does not expire, and every life touches many others. Source: Planet of Films, Dec. 10, 2026.",
+   "id": "seg-274-wonderful-life-4k",
+   "src": "advt/seg-274-wonderful-life-4k.mp3",
+   "title": "🎬 It's a Wonderful Life Returns in 4K for Its 80th Anniversary",
+   "video": "advt/tickets.mp4",
+   "dur": 33
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Taylor Swift introduced Randy Newman as he received a Lifetime Achievement Award at the songwriters dinner, after Newman serenaded her with a new humorous song called Take Me Back at his comeback show at Largo in Los Angeles. Swift said Newman's music is timeless and every new generation creates new fans. Teaches great songwriters teach us through childhood and through life's hardest lessons. Source: Showbiz411, Dec. 10, 2026.",
+   "id": "seg-271-swift-newman",
+   "src": "advt/seg-271-swift-newman.mp3",
+   "title": "🎬 Taylor Swift Honors Randy Newman at Songwriters Award Night",
+   "video": "advt/tickets.mp4",
+   "dur": 37
+  },
+  {
+   "block": "Global Good News",
+   "desc": "In Uganda's Jinja district, older women aged 56 to 82 known as the cricket grannies play cricket every Saturday, wearing brightly colored floor-length dresses and running barefoot together in their villages. Teaches play does not retire, and a weekly game with friends keeps joy, strength and community alive at any age. Source: Global Good News, Dec. 10, 2026.",
+   "id": "seg-272-cricket-grannies",
+   "src": "advt/seg-272-cricket-grannies.mp3",
+   "title": "🌍 Uganda's Cricket Grannies, Ages 56 to 82, Play Every Saturday",
    "video": "advt/party.mp4",
+   "dur": 37
+  },
+  {
+   "block": "American Politics",
+   "desc": "Arkansas Governor Sarah Huckabee Sanders signed a Memorandum of Understanding with the Federal Permitting Improvement Steering Council, known as the Permitting Council, on Dec. 10, 2026, to coordinate and speed permitting of large infrastructure and economic development projects. Arkansas will coordinate state permitting for FAST-41 projects, providing technical assistance, transparency, accountability and predictability for projects deemed vital to the growth of the American economy. Teaches when levels of government plan together, builders spend less time waiting and more time building. Source: Arkansas Governor via Newsroom America, Dec. 10, 2026.",
+   "id": "seg-269-sanders-fast41",
+   "src": "advt/seg-269-sanders-fast41.mp3",
+   "title": "🇺🇸 Arkansas Signs FAST-41 Deal to Speed Big Projects",
+   "video": "advt/desk.mp4",
+   "dur": 36
+  },
+  {
+   "block": "Entertainment",
+   "desc": "A previously unknown novella by John le Carre, The End of the Line, written in 1968 and featuring spymaster George Smiley, has been discovered in the author's archive at Oxford University's Bodleian Libraries by researcher Joseph Oldham, who was studying a 1970 television play of the same name. Penguin Random House will publish it in the U.S. and Britain on Oct. 19, 2027, which would have been the writer's 96th birthday. Teaches archives keep treasures, and careful readers bring them back to light. Source: Associated Press, Dec. 10, 2026.",
+   "id": "seg-270-lecarre-novella",
+   "src": "advt/seg-270-lecarre-novella.mp3",
+   "title": "🎬 Lost John le Carré Smiley Novella Found in Oxford Archive",
+   "video": "advt/tickets.mp4",
    "dur": 39
   },
   {
-   "block": "Global Good News",
-   "desc": "At 91, Pingry School soccer coach Miller Bugliari finished his 66th season with a perfect 25-0 record and a New Jersey state championship, ABC News reported Dec. 9, 2026. Season after season, he taught young players to work together, stay ready, and finish what they start. Teaches greatness is rarely one big day; it is showing up with care, year after year, until the work becomes a legacy. Source: ABC News via The Good News Brief, Dec. 9, 2026.",
-   "id": "seg-242-coach-bugliari",
-   "src": "advt/seg-242-coach-bugliari.mp3",
-   "title": "🌍 91-Year-Old Coach Miller Bugliari Wins State Title in His 66th Season",
-   "video": "advt/desk.mp4",
-   "dur": 34
-  },
-  {
    "block": "American Politics",
-   "desc": "The U.S. House passed by voice vote on Dec. 9, 2026 a bill making changes to the sweeping energy-permitting law signed the previous week, Reuters reported. The measure amends the Bipartisan American Affordability and Jobs Act, limits the types of projects that would be excluded from historic preservation reviews, raises authorization for the Historic Preservation Fund to $300 million from $200 million, and adds protections for landowners affected by new transmission lines. Rep. Josh Harder of California, who introduced the bill, called it an important first step toward addressing tribal sovereignty concerns. Teaches good lawmaking does not stop at passing; it listens and repairs. Source: Reuters, Dec. 9, 2026.",
-   "id": "seg-239-permitting-fixes",
-   "src": "advt/seg-239-permitting-fixes.mp3",
-   "title": "🇺🇸 House Passes Permitting-Law Fixes for Tribes and Landowners by Voice Vote",
+   "desc": "The U.S. House passed the bipartisan Multiemployer Plan Relief Act (H.R. 6685) by voice vote on Dec. 8, 2026, reported Dec. 10, 2026. Led by Reps. Brendan Boyle (D-PA), Mike Carey (R-OH), Brad Finstad (R-MN) and John Larson (D-CT), it exempts multiemployer retirement plans from the SECURE 2.0 automatic enrollment rule, the same exception church plans already have, while allowing a voluntary 401(k) feature. A Senate companion (S. 3615) is led by Sens. Amy Klobuchar (D-MN) and Bernie Moreno (R-OH). Teaches good rules fit the workers they serve. Source: U.S. Rep. Brendan Boyle / PSCA, Dec. 10, 2026.",
+   "id": "seg-267-retirement-relief",
+   "src": "advt/seg-267-retirement-relief.mp3",
+   "title": "🇺🇸 House Passes Bipartisan Retirement Relief for Workers Who Move Jobs",
    "video": "advt/desk.mp4",
-   "dur": 42
-  },
-  {
-   "block": "Entertainment",
-   "desc": "BuzzFeed announced on Dec. 9, 2026 that A Mariah Carey Christmas: Live in Concert will premiere Friday, Dec. 11, coinciding with the launch of BuzzFeed TV, Parade reported. The special captures Carey's concert recorded live at London's O2 Arena on Nov. 30, 2026, and will be available to stream through Jan. 6, 2027. Carey will also sing the national anthem at Super Bowl LXI on Feb. 14, 2027 at SoFi Stadium in Inglewood, California. Teaches a joyful holiday song, shared generously, can bring a whole season together. Source: Parade, Dec. 9, 2026.",
-   "id": "seg-240-mariah-christmas",
-   "src": "advt/seg-240-mariah-christmas.mp3",
-   "title": "🎬 Mariah Carey Christmas Concert Special to Premiere on BuzzFeed TV Dec. 11",
-   "video": "advt/party.mp4",
-   "dur": 38
-  },
-  {
-   "block": "American Politics",
-   "desc": "The President signed six bills into law on Dec. 9, 2026, the White House reported, including H.R. 973, the Setting Consumer Standards for Lithium-Ion Batteries Act, requiring consumer standards for batteries in e-bikes and light electric vehicles; H.R. 9496, the End Tax Penalties on American Hostages Act, postponing tax deadlines for U.S. nationals held hostage or unlawfully detained abroad; H.R. 1155, the Recovery of Stolen Checks Act; H.R. 2478, the Financial Exploitation Prevention Act; and H.R. 5235, the Skills-Based Federal Contracting Act. Teaches some of Washington's most helpful work arrives quietly, in small laws that solve real problems. Source: The White House, Dec. 9, 2026.",
-   "id": "seg-237-six-bills-signed",
-   "src": "advt/seg-237-six-bills-signed.mp3",
-   "title": "🇺🇸 Six Bills Signed Into Law, From Battery Safety to Hostage Tax Relief",
-   "video": "advt/desk.mp4",
-   "dur": 42
+   "dur": 43
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SOLOMON ISLANDS SELECTED FOR U.S. MILLENNIUM CHALLENGE COMPACT",
-  "NEWJEANS ANNOUNCE FIRST COMEBACK ALBUM IN OVER TWO YEARS",
-  "HOUSE PASSES FUNDING BILL 344-74 FUNDING VETERANS",
-  "PACIFIC WALRUSES GAIN 47,473-ACRE ALASKA REFUGE",
-  "SAWDUST BECOMES HIGH-PURITY PLASTIC FEEDSTOCK",
-  "NASA TARGETS DEC. 28 ARTEMIS III SHORT STACK ROLLOUT"
+  "NEW YORK CITY AND THE MET TO RAFFLE 70,000 FREE OPERA TICKETS",
+  "$2.9 MILLION OPENS MORGAN STATE RAIL ENGINEERING PATHWAY",
+  "GOOGLE.ORG GIVES $3 MILLION FOR ILLINOIS QUANTUM WORKFORCE TRAINING",
+  "BOSTON DELIVERS 2,000 SCHOOL-YEAR YOUTH JOBS",
+  "JUNO FINDS IO VOLCANO BIGGER THAN LAKE SUPERIOR",
+  "$490,704 LAUNCHES NORTH COUNTRY TECH PATHWAY FOR STUDENTS"
  ],
- "updatedCT": "Dec 10, 2026, 2:35 AM CT"
+ "updatedCT": "Dec 10, 2026, 5:35 PM CT"
 }
