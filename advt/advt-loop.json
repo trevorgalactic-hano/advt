@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Senate Leaders Announce Bipartisan Veterans Deal Keeping Major Richard Star Act Whole",
+   "body": "Senate Veterans' Affairs Committee Chairman Jerry Moran and Ranking Member Richard Blumenthal announced a bipartisan deal on Dec. 11 on the Take Care of America's Veterans Act. The deal keeps a broad Major Richard Star Act, so veterans medically retired with combat-related disabilities could receive full retirement pay and VA compensation together, and it removes proposed cuts to disability ratings for sleep apnea and tinnitus. The bill still must pass the Senate and the House again. Source: Veteran Claims Lawyer news, Dec. 11, 2026, reporting the committee announcement."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Zero A.D.: The Birth of Christ Opens in Theaters Today",
+   "body": "Angel Studios' Zero A.D.: The Birth of Christ opens wide in U.S. theaters on Dec. 11, 2026. Directed by Alejandro Gómez Monteverde (Sound of Freedom, Cabrini), the biblical epic stars Deva Cassel as Mary and Jim Caviezel as King Herod, runs 1 hour 55 minutes, and premiered Dec. 1 at the Museum of the Bible in Washington, D.C. Sources: Angel Studios, Dec. 11, 2026; NRI Globe, Dec. 11, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
    "title": "House Unanimously Passes Bipartisan Air Traffic Safety Bill for Small Airports",
    "body": "The House unanimously passed the Air Traffic Situational Awareness Enhancement Act, introduced by Rep. Laura Gillen (D-NY) and Rep. Nick Begich (R-AK). It would have the FAA install modern aircraft-tracking technology at smaller contract tower airports, train controllers, and reimburse airports that already invested. The Senate companion is by Sens. Tim Sheehy (R-MT) and Jeff Merkley (D-OR). Sources: AviNews, Dec. 11, 2026; Rep. Gillen's House office, Dec. 11, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "George Michael: The Faith Tour Concert Film Opens Today",
-   "body": "George Michael: The Faith Tour opens in theaters Dec. 11, 2026, running 1 hour 53 minutes. Built from 14-camera 35mm footage of his 1988 Paris-Bercy shows, directed by Andy Morahan and David Austin, it opens with Mary McCartney's short Finding Faith and arrives with an 18-track live album. Sources: Who Knew Media, Dec. 11, 2026; Bleecker Street / IMAX listings."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Bipartisan Farm Bill 376–43, First Since 2018",
-   "body": "The House passed a five-year farm bill on Dec. 11 by 376–43, the first new farm bill since 2018. It funds crop insurance and disaster relief, restores country-of-origin labeling for beef, increases conservation funding, and delays costly changes to SNAP food assistance for two years. The bill now goes to the Senate. Sources: USA TODAY, Dec. 11, 2026; Reuters, Dec. 11, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Andean Forest Restoration Plants 1.5 Million Trees — Bears and Rare Birds Are Returning",
+   "body": "Acción Andina, led by Global Forest Generation and Peru's Asociación Ecosistemas Andinos, mobilized tens of thousands of community members to restore native Polylepis forests in the high Andes. Between 2024 and 2025 the program planted 1,528,969 native trees across 11 projects in Peru and Ecuador. Camera traps have since recorded 21 Andean spectacled bears, including three mothers with cubs, and two critically endangered birds breeding again in reconnected forest. Source: Happy Eco News via The Good News Brief, Dec. 11, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "ServiceNow Commits $3 Million to City Year Service-to-Career Pathways for Young Adults",
-   "body": "ServiceNow announced a new $3 million, three-year commitment to City Year on Dec. 8, expanding pathways from national service into technology careers. City Year AmeriCorps members serving as student success coaches in seven locations gain technology skills, mentorship, Discover ServiceNow exploration, and RiseUp micro-credentials that can lead to paid internships and full-time roles, supporting more than 25,000 students across 73 schools. Source: ACCESS Newswire via WCIA, Dec. 8, 2026."
+   "title": "Arabian Oryx Downlisted to Near Threatened as Wild Population Reaches 1,200",
+   "body": "The IUCN Red List has reclassified the Arabian oryx from Vulnerable to Near Threatened. Declared extinct in the wild by the early 1970s, the species was rebuilt from a captive World Herd begun by Operation Oryx, first reintroduced to Oman in 1982, and now numbers at least 1,200 in the wild across the Middle East. Source: Phys.org via The Good News Brief, Dec. 11, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
    "title": "NASA's Bennu Sample Yields Phosphorus, a Building Block Critical for Life",
    "body": "Two teams led by researchers in Japan report detecting phosphorus and all components of ATP in samples of asteroid Bennu returned by NASA's OSIRIS-REx spacecraft, NASA reported Dec. 11. The findings show molecules linked to life's chemistry are present in an asteroid sample, informing how such building blocks may have reached early Earth. Source: NASA Science, Dec. 11, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Timberlake Four-Part Docuseries Premieres on Apple TV Today",
-   "body": "Apple TV premieres Timberlake, a four-part documentary on Justin Timberlake directed by Fisher Stevens, on Dec. 11. Episodes 1 and 2 arrive today, Episode 3 follows Dec. 18, and the finale lands Dec. 23. Source: NRI Globe, Dec. 11, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Senate Veterans' Affairs Committee leaders Chairman Jerry Moran (R-KS) and Ranking Member Richard Blumenthal (D-CT) announced a bipartisan deal Dec. 11 on the Take Care of America's Veterans Act. The deal keeps a broad Major Richard Star Act — veterans medically retired with combat-related disabilities could receive full retirement pay and VA compensation together regardless of years of service — and removes proposed cuts to VA disability ratings for sleep apnea and tinnitus entirely. It still must pass the Senate and the House again. Teaches read the fine print: a good deal is built by listening to the people it affects. Source: Veteran Claims Lawyer news, Dec. 11, 2026, reporting the Senate Veterans' Affairs Committee announcement.",
+   "id": "seg-315-veterans-star-deal",
+   "src": "advt/seg-315-veterans-star-deal.mp3",
+   "title": "🇺🇸 Senate Leaders Announce Bipartisan Veterans Deal Keeping Major Richard Star Act Whole",
+   "video": "advt/desk.mp4",
+   "dur": 50
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Zero A.D.: The Birth of Christ opens in U.S. theaters Dec. 11, 2026, from Angel Studios, which calls it its most ambitious film ever. Directed by Alejandro Gómez Monteverde (Sound of Freedom, Cabrini), it tells the Nativity as an epic thriller with Deva Cassel as Mary and Jim Caviezel as King Herod; it premiered Dec. 1 at the Museum of the Bible in Washington, D.C. Teaches there is no year zero — the calendar goes from 1 BC straight to AD 1. Sources: Angel Studios, Dec. 11, 2026; NRI Globe, Dec. 11, 2026.",
+   "id": "seg-316-zero-ad",
+   "src": "advt/seg-316-zero-ad.mp3",
+   "title": "🎬 Zero A.D.: The Birth of Christ Opens in Theaters Today",
+   "video": "advt/tickets.mp4",
+   "dur": 47
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Congress Passes Bipartisan Permitting Follow-Up Protecting Tribal Historic Sites",
    "video": "advt/desk.mp4",
    "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Noah Kahan released the double live album Live From The Great Divide today, Dec. 11, 2026, on Mercury Records, leading JamBase's Release Day Picks. The same release day brings Page McConnell's fifth solo album Dirty Keys on ATO Records and Back To The Beginning, the live soundtrack from Ozzy Osbourne's final concert and farewell reunion with Black Sabbath at Villa Park, Birmingham. Teaches live records capture people sharing a moment no studio can repeat. Source: JamBase, Dec. 11, 2026.",
-   "id": "seg-306-noah-kahan-live",
-   "src": "advt/seg-306-noah-kahan-live.mp3",
-   "title": "🎬 Noah Kahan Releases Double Live Album Live From The Great Divide",
-   "video": "advt/party.mp4",
-   "dur": 44
-  },
-  {
-   "block": "American Politics",
-   "desc": "Representatives Suzan DelBene (D-WA), Mike Kelly (R-PA), Troy Carter (D-LA), John Joyce, MD (R-PA) and Ami Bera, MD (D-CA) introduced the bipartisan Medicare Safe Step Act of 2026 (H.R. 11207) on Dec. 3, 2026. It would reform step therapy for Medicare Part B drugs in Medicare Advantage: starting Jan. 1, 2028, plans could require only one alternative medication, would need a standardized, transparent exceptions process, and would have to respond within 72 hours, or 24 hours in urgent cases. Teaches clear rules and fast answers protect both patients and doctors. Source: ASGE, Dec. 10, 2026.",
-   "id": "seg-303-medicare-safe-step",
-   "src": "advt/seg-303-medicare-safe-step.mp3",
-   "title": "🇺🇸 Bipartisan Medicare Safe Step Act Would Limit Fail-First Delays",
-   "video": "advt/desk.mp4",
-   "dur": 48
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOUSE UNANIMOUSLY PASSES BIPARTISAN AIR TRAFFIC SAFETY BILL FOR SMALL AIRPORTS",
-  "GEORGE MICHAEL: THE FAITH TOUR CONCERT FILM OPENS TODAY",
-  "HOUSE PASSES BIPARTISAN FARM BILL 376-43, FIRST SINCE 2018",
-  "SERVICENOW COMMITS $3 MILLION TO CITY YEAR CAREER PATHWAYS",
-  "NASA'S BENNU SAMPLE YIELDS PHOSPHORUS CRITICAL FOR LIFE",
-  "TIMBERLAKE FOUR-PART DOCUSERIES PREMIERES ON APPLE TV TODAY"
+  "SENATE LEADERS ANNOUNCE BIPARTISAN VETERANS DEAL KEEPING STAR ACT WHOLE",
+  "ZERO A.D.: THE BIRTH OF CHRIST OPENS IN THEATERS TODAY",
+  "HOUSE UNANIMOUSLY PASSES BIPARTISAN AIR TRAFFIC SAFETY BILL",
+  "ANDEAN RESTORATION PLANTS 1.5 MILLION TREES — BEARS RETURN",
+  "ARABIAN ORYX DOWNLISTED TO NEAR THREATENED, 1,200 IN THE WILD",
+  "NASA'S BENNU SAMPLE YIELDS PHOSPHORUS CRITICAL FOR LIFE"
  ],
- "updatedCT": "Dec 11, 2026, 11:35 AM CT"
+ "updatedCT": "Dec 11, 2026, 12:35 PM CT"
 }
