@@ -71,6 +71,25 @@
   .story{ border-left:1px solid var(--hair2); padding-left:1.1rem; }
   .story h4{ font-size:1.18rem; line-height:1.25; font-weight:700; margin:.25rem 0 .3rem; }
   .story .s-sum{ font-size:.95rem; color:var(--soft); }
+  .story{ cursor:pointer; }
+  .lead{ cursor:pointer; }
+  .story:hover h4, .lead:hover h3{ text-decoration:underline; }
+  .readmore{ font-family:var(--sans); font-size:.74rem; font-weight:700; letter-spacing:.13em; margin-top:.5rem; text-transform:uppercase; }
+  /* ===== article reader ===== */
+  #articleView{ position:fixed; inset:0; background:rgba(12,12,12,.6); display:none; z-index:80; overflow-y:auto; }
+  #articleView.open{ display:block; }
+  .art-sheet{ background:var(--paper); color:var(--ink); max-width:42rem; margin:2.2rem auto; padding:2rem 2rem 2.4rem; border:1px solid var(--ink); box-shadow:0 12px 44px rgba(0,0,0,.35); }
+  .art-top{ display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid var(--ink); padding-bottom:.6rem; margin-bottom:1.1rem; }
+  .art-brand{ font-weight:700; }
+  .art-close{ font-family:var(--sans); font-size:.76rem; font-weight:700; letter-spacing:.12em; background:none; border:1px solid var(--ink); color:var(--ink); padding:.45rem .8rem; cursor:pointer; text-transform:uppercase; }
+  .art-close:hover{ background:var(--ink); color:var(--paper); }
+  .art-desk{ font-family:var(--sans); color:var(--faint); font-size:.74rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+  .art-sheet h1{ font-size:clamp(1.7rem,4.4vw,2.5rem); line-height:1.12; margin:.35rem 0 .55rem; }
+  .art-meta{ font-family:var(--sans); color:var(--gray); font-size:.85rem; border-bottom:1px solid var(--hair2); padding-bottom:.8rem; margin-bottom:1rem; }
+  .art-body p{ font-size:1.08rem; line-height:1.65; color:var(--body); margin:0 0 1rem; }
+  .art-src{ font-family:var(--sans); color:var(--faint); font-size:.85rem; border-top:1px solid var(--hair2); padding-top:.8rem; margin-top:1.2rem; }
+  .art-back{ font-family:var(--sans); font-size:.8rem; font-weight:700; letter-spacing:.12em; background:var(--ink); color:var(--paper); border:0; padding:.7rem 1.1rem; cursor:pointer; margin-top:1.4rem; text-transform:uppercase; }
+  @media (max-width:640px){ .art-sheet{ margin:0; border:0; min-height:100%; } }
 
   /* ===== the broadcast (rail LIVE panel) ===== */
   .livebox{ background:var(--paper); border:1px solid var(--ink); padding:1rem 1.05rem 1.1rem; }
@@ -230,7 +249,7 @@
         <h2 class="newstitle">TOP STORIES</h2>
         <span class="hint" id="newsStamp">Fresh from the wire…</span>
       </div>
-      <p class="hint" style="margin-top:.5rem">The stories young America is talking about — politics, entertainment, good news and space, refreshed <b>every hour</b>. Every story names its source, and every story teaches something.</p>
+      <p class="hint" style="margin-top:.5rem">The stories young America is talking about — politics, entertainment, good news and space, refreshed <b>every hour</b>. Every story names its source, and every story teaches something. <b>Tap any headline to read the full article.</b></p>
       <nav class="chips" id="deskChips" aria-label="Jump to a desk"></nav>
       <div id="deskSections"></div>
     </section>
@@ -293,6 +312,18 @@
   A GALA♾️ Galactic Media Company publication · ADVT — keep dreaming, awake.<br>
   <a href="https://trevorgalactic.com/">TrevorGalactic.com</a> · <a href="https://trevorgalactic.com/radio">Trevor Galactic Radio</a> · <a href="https://trevorgalactic.com/sportsbook">GST Radio &amp; the Sports Book</a>
 </footer>
+</div>
+
+<div id="articleView" role="dialog" aria-modal="true" aria-label="Full article">
+  <div class="art-sheet">
+    <div class="art-top"><span class="art-brand">Awake Dream Vision Team</span><button class="art-close" id="artClose" type="button">✕ Close</button></div>
+    <div class="art-desk" id="artDesk"></div>
+    <h1 id="artTitle"></h1>
+    <div class="art-meta" id="artMeta"></div>
+    <div class="art-body" id="artBody"></div>
+    <div class="art-src" id="artSrc"></div>
+    <button class="art-back" id="artBack" type="button">← Back to the front page</button>
+  </div>
 </div>
 
 <script>
@@ -380,10 +411,11 @@
     var deskLabel = String(h.desk || '').replace(/^[^A-Za-z]+/, '');
     var html = '<div class="s-desk">' + esc(deskLabel) + '</div>';
     html += lead ? '<h3>' + esc(h.title || '') + '</h3>' : '<h4>' + esc(h.title || '') + '</h4>';
-    if (p.sum) html += '<p class="s-sum">' + esc(p.sum) + '</p>';
-    if (p.src) html += '<div class="s-src">Source: ' + esc(p.src) + '</div>';
+    if (p.sum) { var t = p.sum; if (t.length > 150) { var cut = t.lastIndexOf(' ', 150); t = t.slice(0, cut > 40 ? cut : 150) + '…'; } html += '<p class="s-sum">' + esc(t) + '</p>'; }
+    html += '<div class="readmore">Read the full article →</div>';
     return html;
   }
+  var currentStories = [];
   function renderNews(items, isFallback){
     var leadBox = document.getElementById('leadStory');
     var secsBox = document.getElementById('deskSections');
@@ -392,10 +424,11 @@
     if (!leadBox || !secsBox || !chipsBox) return;
     leadBox.innerHTML = ''; secsBox.innerHTML = ''; chipsBox.innerHTML = '';
     items = (items || []).filter(function (h) { return h && (h.title || h.body); });
+    currentStories = items;
     if (stamp) stamp.textContent = isFallback ? 'Built-in launch edition — the live wire returns with the next hourly update.' : 'From this hour\u2019s edition — sources named on every story.';
     if (!items.length){ secsBox.innerHTML = '<p class="hint">The wire is quiet this minute — the broadcast above keeps playing, and the next hourly edition lands soon.</p>'; return; }
     var lead = items[0], rest = items.slice(1);
-    var ld = document.createElement('article'); ld.className = 'lead';
+    var ld = document.createElement('article'); ld.className = 'lead'; ld.setAttribute('data-idx', '0');
     ld.innerHTML = '<span class="leadtag">LEAD STORY</span>' + storyHTML(lead, true);
     leadBox.appendChild(ld);
     var groups = {}, order = [];
@@ -415,7 +448,7 @@
       chipsBox.appendChild(chip);
       var sec = document.createElement('section'); sec.className = 'desksec'; sec.id = 'desk-' + key;
       var html = '<h3>' + esc(g.desk.label) + '</h3><div class="grid">';
-      g.items.forEach(function (h) { html += '<article class="story">' + storyHTML(h, false) + '</article>'; });
+      g.items.forEach(function (h) { html += '<article class="story" data-idx="' + items.indexOf(h) + '">' + storyHTML(h, false) + '</article>'; });
       html += '</div>';
       sec.innerHTML = html;
       secsBox.appendChild(sec);
@@ -429,6 +462,37 @@
   renderTicker(['ADVT IS ON THE AIR — the Awake Dream Vision Team, broadcasting around the clock']);
   renderList();
   renderNews(fallbackStories(), true);
+
+  /* ===== article reader: tap a headline, read the full article ===== */
+  var artView = document.getElementById('articleView');
+  function openArticle(i){
+    var h = currentStories[i]; if (!h || !artView) return;
+    var p = splitSource(h.body);
+    var deskLabel = String(h.desk || '').replace(/^[^A-Za-z]+/, '');
+    document.getElementById('artDesk').textContent = deskLabel || 'ADVT NEWS';
+    document.getElementById('artTitle').textContent = h.title || '';
+    document.getElementById('artMeta').textContent = 'Awake Dream Vision Team · From this hour\u2019s edition';
+    document.getElementById('artBody').innerHTML = p.sum ? '<p>' + esc(p.sum) + '</p>' : '';
+    var srcEl = document.getElementById('artSrc');
+    if (p.src){ srcEl.textContent = 'Source: ' + p.src; srcEl.style.display = ''; } else { srcEl.style.display = 'none'; }
+    artView.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    artView.scrollTop = 0;
+  }
+  function closeArticle(){
+    if (!artView) return;
+    artView.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var a = t && t.closest ? t.closest('[data-idx]') : null;
+    if (a) { openArticle(+a.getAttribute('data-idx')); return; }
+    if (t === artView) closeArticle();
+  });
+  var acBtn = document.getElementById('artClose'); if (acBtn) acBtn.addEventListener('click', closeArticle);
+  var abBtn = document.getElementById('artBack'); if (abBtn) abBtn.addEventListener('click', closeArticle);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeArticle(); });
 
   (function(){
     var box = document.getElementById('spaceDesk'), sstamp = document.getElementById('spaceStamp');
