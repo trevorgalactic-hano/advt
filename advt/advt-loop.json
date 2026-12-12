@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "$1.6 Billion to Build Care: A Brand New VA Hospital for Indianapolis, Five Years Sooner",
-   "body": "The funding bill Congress passed late Friday, Dec. 11 to keep the government open includes $1.6 billion to build a new Veterans Affairs hospital in Indianapolis, replacing the nearly 75-year-old Roudebush VA Medical Center, the Indianapolis Star reported Dec. 12, 2026. Senator Todd Young said the money fully funds construction and accelerates the timeline by five years. The bill, part of the FY2027 Military Construction and Veterans Affairs Appropriations bill, also includes $27.5 million for an Indiana National Guard hangar in Shelbyville and now awaits President Trump's signature. Source: Indianapolis Star, Dec. 12, 2026."
+   "title": "Quantum Jobs, No Degree Required: Illinois Launches QBIT to Train 18,800 for 9,000 New Jobs",
+   "body": "Illinois and Google.org launched QBIT on Dec. 10, 2026, a $3 million, two-year program that ties six partners — including Fermilab and City Colleges of Chicago — into one training pipeline from free high school courses to paid internships, Tomorrow's Tech Future reported Dec. 12, 2026. The state projects close to 9,000 new quantum jobs by 2029 and says 93% will be open to workers with a bachelor's degree or less. Sources: State of Illinois and Google.org press materials, Dec. 10, 2026, via Tomorrow's Tech Future."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "70 Musicians, One Legacy: Subhash Ghai's Classic Songs Live Again in Mumbai",
-   "body": "The concert 'Kya Zamaana Tha' in Mumbai on Dec. 11, 2026 celebrated filmmaker Subhash Ghai's musical legacy, reimagined by Mithoon with a 70-member live orchestra, Bollywood Hungama reported. Songs from Karz, Hero, Ram Lakhan, Khalnayak, Pardes and Taal were performed by Kavita Krishnamurti, Sukhwinder Singh, Anuradha Paudwal and Ila Arun, whose 'Choli Ke Peeche' dance drew thunderous applause, with younger singers joining the legends. Source: Bollywood Hungama, Dec. 12, 2026."
+   "title": "Six Trophies for 'Michael': The Jackson Biopic Sweeps the AAFCA Awards",
+   "body": "'Michael', Antoine Fuqua's Michael Jackson biopic, won six prizes at the 18th annual African American Film Critics Association Awards, including Best Picture, Best Director and Best Ensemble, Awards Review reported Dec. 12, 2026, via The Hollywood Reporter. Jaafar Jackson won Emerging Actor for playing his uncle, with supporting honors for Colman Domingo and Nia Long; the trophies are presented Jan. 31, 2027 in Los Angeles. Source: Awards Review, Dec. 12, 2026, via The Hollywood Reporter."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A New National Park, One Signature Away: Ocmulgee Mounds Passes Both Chambers",
+   "body": "H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, has passed both chambers of Congress — the House by voice vote on Dec. 9, 2026 and the Senate by unanimous consent on Dec. 11, 2026 — and now awaits the president's signature, the Ocmulgee Mounds Guide reported Dec. 12, 2026. Until it becomes law, the Georgia site keeps its national historical park designation. Source: Ocmulgee Mounds Guide, Dec. 12, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Two Records in One Day: New York Coach Austin Head Lunges for Charity",
-   "body": "New York fitness coach Austin Head set two weighted-lunge records at Manhattan's waterfront and raised $3,224 for Broadway Cares, GoodWorld reported Dec. 12, 2026. Strength turned into support for a healthcare charity — a personal best that helps other people too. Source: GoodWorld, Dec. 12, 2026."
+   "title": "She's Home Again: Wisdom the Albatross Returns to Midway Atoll for Nesting Season",
+   "body": "Wisdom the albatross has returned to Midway Atoll for the nesting season, Good News of the Day reported in its Dec. 12, 2026 edition, via the U.S. Fish & Wildlife Service. Another season, another homecoming for one of the Pacific's most celebrated seabirds. Source: Good News of the Day, Dec. 12, 2026, via U.S. Fish & Wildlife Service."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "The Thank-You Meeting: A 26-Year-Old Meets the Firefighter Who Helped Save His Life",
-   "body": "A 26-year-old man in Hampshire recovered from a cardiac arrest and later reunited with the firefighter who helped keep him alive, GoodWorld reported Dec. 12, 2026. A rescue, a recovery, and a meeting worth waiting for. Source: GoodWorld, Dec. 12, 2026."
+   "title": "Room to Roam: Brazil Creates a New Jaguar Reserve Linking a Corridor to Bolivia",
+   "body": "Brazil has created a new jaguar reserve linking a wildlife corridor to Bolivia, Good News of the Day reported in its Dec. 12, 2026 edition, via Phys.org. Connected habitat lets jaguars roam, hunt and breed across a wider, safer range. Source: Good News of the Day, Dec. 12, 2026, via Phys.org."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Mini-mRNA, No Enzymes: McGill Scientists Build a Simpler Path to Cancer Vaccines",
-   "body": "McGill scientists have created an enzyme-free mini-mRNA for cancer vaccines, Good News of the Day reported in its Dec. 12, 2026 edition, via Phys.org. A simpler way to build a powerful medical tool could one day make vaccine-making easier to scale. Source: Good News of the Day, Dec. 12, 2026, via Phys.org."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Eggs Into Education: A Teen Turns Chickens Into School Funds for Zimbabwe",
-   "body": "A teenager has turned chicken eggs into school funds for Zimbabwe, Good News of the Day reported in its Dec. 12, 2026 edition, via Good News Network. Small eggs, sold steadily, becoming fees and books — enterprise in service of classmates. Source: Good News of the Day, Dec. 12, 2026, via Good News Network."
+   "title": "A Planet Flares Like a Star: Webb Spots Possible First Moons Beyond Our Solar System in Orion",
+   "body": "A James Webb Space Telescope survey of young planets in the Orion Nebula caught a planet-mass object flaring and found tentative evidence of three possible moons around a giant planet about 8.5 times Jupiter's mass, the Bay Area Brief reported Dec. 12, 2026, via Space.com. The exomoon candidates from program GO 8155 are still to be confirmed — if they hold, astronomers get their first look at how moons form beyond our solar system. Source: Bay Area Brief, Dec. 12, 2026, via Space.com."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Illinois and Google.org launched the Illinois QBIT program on Dec. 10, 2026, a $3 million, two-year workforce initiative to train residents for the quantum jobs coming to the state, Tomorrow's Tech Future reported Dec. 12, 2026, from State of Illinois and Google.org press materials. Coordinated by the Illinois Economic Development Corporation and the Chicago Quantum Exchange, six partners form one pipeline — free courses in high school, community college training, and paid internships with quantum employers. The state, citing U.S. Bureau of Economic Analysis data, projects close to 9,000 additional quantum jobs by 2029, an estimated 93% of them open to workers with a bachelor's degree or less, and QBIT aims to reach more than 18,800 students, educators and workers over two years. Teaches: when a brand new industry is being built, train local people first, and the future hires its neighbors. Sources: State of Illinois and Google.org, Dec. 10, 2026; Tomorrow's Tech Future, Dec. 12, 2026.",
+   "id": "seg-361-illinois-qbit",
+   "src": "advt/seg-361-illinois-qbit.mp3",
+   "title": "🇺🇸 Quantum Jobs, No Degree Required: Illinois Launches QBIT to Train 18,800 for 9,000 New Jobs",
+   "video": "advt/desk.mp4",
+   "dur": 56
+  },
+  {
+   "block": "Entertainment",
+   "desc": "The Michael Jackson biopic 'Michael', directed by Antoine Fuqua, swept the 18th annual African American Film Critics Association (AAFCA) Awards, announced Dec. 9, 2026, winning six prizes, Awards Review reported Dec. 12, 2026, via The Hollywood Reporter. The film took Best Picture, Best Director for Fuqua, Best Ensemble, Best Supporting Actor for Colman Domingo and Best Supporting Actress for Nia Long, while Jaafar Jackson won Emerging Actor for portraying his own uncle. Costume designer Marci Rodgers also receives a Salute to Excellence Award, and the trophies will be presented in person at a luncheon on Jan. 31, 2027 at the Skirball Cultural Center in Los Angeles. Teaches: a legacy lives on when the next generation studies the craft and tells the story with love. Source: Awards Review, Dec. 12, 2026, via The Hollywood Reporter.",
+   "id": "seg-362-michael-aafca",
+   "src": "advt/seg-362-michael-aafca.mp3",
+   "title": "🎬 Six Trophies for 'Michael': The Jackson Biopic Sweeps the AAFCA Awards",
+   "video": "advt/tickets.mp4",
+   "dur": 50
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 $51 Million for New Science Jobs: North Carolina Builds a Life Sciences Future in the West",
    "video": "advt/desk.mp4",
    "dur": 45
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA announced Dec. 11, 2026 that the Perseverance rover has returned to normal use of its primary UHF radio, Voyager Files reported Dec. 12, 2026, reporting NASA Science. A fault on Oct. 30 stopped the radio's heartbeat pings, fault protection switched to the backup and paused science; the backup was then found transmitting at about half power. Science resumed Dec. 1 on the backup, the primary passed a full relay test with Mars Reconnaissance Orbiter on Dec. 3, and normal use began Dec. 9. On Dec. 8 Perseverance sent a symbolic thank-you to Mars Odyssey, retired Dec. 7 after more than 25 years. Teaches: backups, patience and step-by-step testing can bring a mission back. Sources: NASA Science, Dec. 11, 2026; Voyager Files, Dec. 12, 2026.",
-   "id": "seg-352-perseverance-radio",
-   "src": "advt/seg-352-perseverance-radio.mp3",
-   "title": "🪐 Perseverance Has Its Voice Back — and It Thanked the Orbiter That Carried It",
-   "video": "advt/jupiter.mp4",
-   "dur": 44
-  },
-  {
-   "block": "American Politics",
-   "desc": "Connecticut Governor Ned Lamont on Friday approved the state's policy for the new federal Workforce Pell Grants, The New England Signal reported Dec. 11, 2026. Short programs of 8 to 15 weeks can qualify for Pell Grant money if they prepare students for high-skill, high-wage or in-demand jobs, award stackable credentials aligned with employer hiring and pathways toward a degree, and show strong completion, job placement and earnings results tracked through DataLinkCT. The Governor's Workforce Council adopted the policy Nov. 9; application guidance for colleges and students comes in the coming months. Teaches: a short, proven training program can be a real first step into a career. Source: The New England Signal, Dec. 11, 2026, reporting the governor's office.",
-   "id": "seg-349-workforce-pell",
-   "src": "advt/seg-349-workforce-pell.mp3",
-   "title": "🇺🇸 College Money in 15 Weeks: Connecticut Sets Its Rules for Workforce Pell Grants",
-   "video": "advt/desk.mp4",
-   "dur": 45
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "$1.6 BILLION FOR A NEW VA HOSPITAL IN INDIANAPOLIS — FIVE YEARS SOONER",
-  "70 MUSICIANS BRING SUBHASH GHAI'S CLASSIC SONGS BACK TO LIFE IN MUMBAI",
-  "NEW YORK COACH AUSTIN HEAD SETS TWO LUNGE RECORDS FOR CHARITY",
-  "A 26-YEAR-OLD MEETS THE FIREFIGHTER WHO HELPED SAVE HIS LIFE",
-  "MCGILL SCIENTISTS BUILD ENZYME-FREE MINI-MRNA FOR CANCER VACCINES",
-  "A TEEN TURNS CHICKEN EGGS INTO SCHOOL FUNDS FOR ZIMBABWE"
+  "ILLINOIS LAUNCHES QBIT — 18,800 TO BE TRAINED FOR 9,000 QUANTUM JOBS, MOST WITH NO DEGREE REQUIRED",
+  "'MICHAEL' SWEEPS SIX AAFCA AWARDS — JAFAAR JACKSON HONORED FOR PLAYING HIS UNCLE",
+  "OCMULGEE MOUNDS NATIONAL PARK BILL PASSES BOTH CHAMBERS — ONE SIGNATURE AWAY",
+  "WISDOM THE ALBATROSS RETURNS TO MIDWAY ATOLL FOR NESTING SEASON",
+  "BRAZIL CREATES A NEW JAGUAR RESERVE LINKING A CORRIDOR TO BOLIVIA",
+  "WEBB SPOTS A FLARING PLANET AND POSSIBLE FIRST EXOMOONS IN ORION"
  ],
- "updatedCT": "Dec 12, 2026, 10:35 AM CT"
+ "updatedCT": "Dec 12, 2026, 11:35 AM CT"
 }
