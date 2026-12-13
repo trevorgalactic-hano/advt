@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Shutdown Averted: Congress Funds the Government Through March 19 in a Bipartisan Vote",
-   "body": "Congress prevented a government shutdown after the Senate passed the House-approved funding bill 82-14 on Dec. 11, 2026, following a 344-74 House vote on Dec. 9. The package funds military construction, veterans' care and Congress for the full year and keeps other agencies running through March 19, 2027; President Trump is expected to sign it. Holiday travelers and federal workers are spared missed paychecks and shutdown disruptions. Sources: USA TODAY, Dec. 12, 2026 (opened in full); ProfiloPolitics, Dec. 12, 2026 (opened in full)."
+   "title": "Signed and Sealed: President Trump Signs the Funding Bill, Keeping the Government Open Through March 19",
+   "body": "President Donald Trump told reporters on Dec. 12, 2026 that he signed the continuing resolution to fund the government, USA TODAY reported Dec. 12, 2026. The Senate approved the bill 82-14 just hours before midnight on Dec. 11 and the House passed it Dec. 9; most federal agencies are funded through March 19, 2027, sparing federal workers missed paychecks and holiday travelers shutdown disruptions. Source: USA TODAY, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Farmers and Food Programs Win: House Passes a Bipartisan Farm Bill, Senate Vote Expected Next Week",
+   "body": "The House separately passed a bipartisan farm bill that funds food programs and delays dramatic reductions to the Supplemental Nutrition Assistance Program (SNAP) for two years, USA TODAY reported Dec. 12, 2026. The bill, on track to pass the Senate next week, includes hundreds of billions for core farmer aid programs like crop insurance and mandatory country-of-origin labeling for certain beef products; the last five-year farm bill passed in 2018. Source: USA TODAY, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Front Row at Home: Ariana Grande's 'Eternal Sunshine Tour' Film Debuts Today on Peacock",
-   "body": "Ariana Grande's The Eternal Sunshine Tour concert film debuts today, Dec. 12, 2026, on Peacock, captured during the 10-show London O2 Arena run that closed her first tour in seven years — five acts, 23 songs. The Dec. 11 companion documentary, The Eternal Sunshine Diaries, covers the 30 days before the tour. Source: Page Six, Dec. 12, 2026 (opened in full)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Song Becomes a Town: 'Snow Globe Town' Premieres Tonight on Hallmark",
-   "body": "Snow Globe Town premieres tonight, Saturday, Dec. 12, 2026, at 8 p.m. ET on Hallmark Channel as part of Countdown to Christmas, starring Kimberley Sustad and Scott Michael Foster, and inspired by Brad Paisley's 2025 Christmas song and album of the same name. It streams on Hallmark+ starting Sunday, Dec. 13. Source: Just Jared, Dec. 12, 2026 (opened in full)."
+   "title": "A Star on the Boulevard: Robert Downey Jr. Gets His Hollywood Walk of Fame Star on December 15",
+   "body": "Robert Downey Jr. will receive the 2,866th Hollywood Walk of Fame star on Tuesday, Dec. 15, 2026 at 11:30 a.m. PT at 6908 Hollywood Boulevard, in the Motion Pictures category, with Jodie Foster and Jon Favreau as guest speakers and Ellen K as emcee, streaming live at walkoffame.com. Sources: Famous Times, Dec. 12, 2026 (opened in full); Hollywood Chamber of Commerce announcement, Dec. 2, 2026, via Famous Times."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Filament at the Sun's Edge: NASA's IMAP Maps the Bubble That Shields Us",
-   "body": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has revealed a wispy filament near the edge of the heliosphere — the bubble of particles and magnetic fields shaped by the Sun — from its first six months of observations, reported Dec. 12, 2026. NASA says the feature may trace a large solar-wind vortex and suggests the boundary is uneven and changing; first results were presented at the American Geophysical Union meeting Dec. 7-8. Source: Newstro, Dec. 12, 2026, reporting NASA (opened in full)."
+   "title": "Hello Again, Voyager: NASA's Farthest Spacecraft Is Sending Data Again After Weeks of Silence",
+   "body": "NASA's Voyager 1 resumed transmitting engineering data on Dec. 8, 2026 after stopping science and engineering data on Nov. 14, Parade reported Dec. 12, 2026, citing NASA's Dec. 10 announcement. Engineers reset its flight data subsystem and corrected misconfigured settings; science data is not yet flowing and the cause is still under investigation. Voyager 1 is about 16.1 billion miles from Earth — a radio signal takes about 24 hours one way. Source: Parade, Dec. 12, 2026, 9:40 PM EST, reporting NASA (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Preventable Blindness, Beaten: Namibia Eliminates Trachoma as a Public Health Problem",
-   "body": "The World Health Organization has confirmed that Namibia has eliminated trachoma as a public health problem, GoodWorld reported Dec. 12, 2026 — a milestone against preventable blindness, built on years of care and prevention. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "Small Patients, Precise Hands: Royal London Hospital Completes Its First Six Robotic Operations for Children",
+   "body": "The Royal London Hospital has extended robot-assisted surgery to children aged eight to sixteen, completing its first six procedures, GoodWorld reported Dec. 12, 2026. A careful, hopeful step for gentler surgery for young patients. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "AI That Catches What Matters: Cambridge System Finds All 13 Kidney Cancers in Trial Scans",
-   "body": "Cambridge researchers tested an AI system on scans from nearly 4,000 participants in a UK screening trial and it detected every one of the 13 confirmed kidney cancers, GoodWorld reported Dec. 12, 2026, although further validation is still needed. A hopeful, careful step for earlier detection. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "Back Home After 15 Years: Rare Tennessee Fish Returns to Restored Waters",
+   "body": "Conservation teams released endangered Barrens topminnows at three Tennessee sites, including a habitat where the fish had disappeared more than 15 years earlier, GoodWorld reported Dec. 12, 2026. Restoration, patience, and a homecoming for a rare native fish. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "President Donald Trump told reporters on Dec. 12, 2026 that he signed the continuing resolution funding the government, USA TODAY reported Dec. 12, 2026 (opened in full). The Senate passed the bill 82-14 just hours before midnight on Dec. 11, after the House passed it on Dec. 9; most federal agencies are now funded through March 19, 2027. Last hour the signature was expected — now it is complete. Teaches: a bill becomes law in steps — House, Senate, then the president's signature — and that final step is what turns a vote into paychecks, open services and smooth holiday travel. Source: USA TODAY, Dec. 12, 2026 (opened in full).",
+   "id": "seg-381-trump-signs-funding",
+   "src": "advt/seg-381-trump-signs-funding.mp3",
+   "title": "🇺🇸 Signed and Sealed: President Trump Signs the Funding Bill, Keeping the Government Open Through March 19",
+   "video": "advt/desk.mp4",
+   "dur": 47
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Robert Downey Jr. will receive the 2,866th star on the Hollywood Walk of Fame on Tuesday, Dec. 15, 2026 at 11:30 a.m. PT, at 6908 Hollywood Boulevard in the Motion Pictures category, Famous Times reported Dec. 12, 2026, citing the Hollywood Chamber of Commerce announcement of Dec. 2. Jodie Foster and Jon Favreau will speak and Ellen K will emcee; the ceremony streams live on walkoffame.com. Three days later Downey returns to Marvel as Victor von Doom in Avengers: Doomsday. Teaches: comebacks are built one good role at a time — from Iron Man to an Oscar for Oppenheimer. Sources: Famous Times, Dec. 12, 2026 (opened in full); Hollywood Chamber of Commerce announcement, Dec. 2, 2026, via Famous Times.",
+   "id": "seg-382-downey-walk-of-fame",
+   "src": "advt/seg-382-downey-walk-of-fame.mp3",
+   "title": "🎬 A Star on the Boulevard: Robert Downey Jr. Gets His Hollywood Walk of Fame Star on December 15",
+   "video": "advt/tickets.mp4",
+   "dur": 52
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 A Champion's Assist: Michael Jordan Gives $20 Million to Help Retired Players",
    "video": "advt/tickets.mp4",
    "dur": 46
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA announced Dec. 12, 2026 that it is working with Northrop Grumman to develop a kick stage for its Artemis lunar missions, NASA reported Dec. 12, 2026. The CASTOR 30B variant stage would attach to Orion's European Service Module to place the crew spacecraft in low lunar orbit, simplifying rendezvous with the human landing system, improving propellant margins and reducing mission complexity and risk ahead of the crewed Moon landing planned for 2028. NASA and Northrop Grumman are working through a phased proposal, restarting the CASTOR production line in Promontory, Utah, with up to 10 motors delivered by 2028 after static-fire tests in ambient and vacuum conditions. Teaches: big missions succeed when each part does one job well. Source: NASA, Dec. 12, 2026 (opened in full).",
-   "id": "seg-372-artemis-kick-stage",
-   "src": "advt/seg-372-artemis-kick-stage.mp3",
-   "title": "🪐 An Extra Kick for Artemis: NASA and Northrop Grumman Build a New Push Toward the Moon",
-   "video": "advt/jupiter.mp4",
-   "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "KBS's 2026 Music Bank Global Festival in Japan is being held Dec. 12-13, 2026 at Tokyo's MUFG Stadium, the Japan National Stadium, with 25 acts across two nights, KpopStarz reported Dec. 12, 2026. Saturday's 12 acts include MISAMO, Nayeon, ATEEZ, aespa, NiziU, INI, RIIZE, TWS, NCT WISH, KickFlip, Hearts2Hearts and ALPHA DRIVE ONE; doors 3 p.m., show 5 p.m. local time. Last year's edition sold out about 120,000 tickets over two days. Teaches: music travels — learn the songs, respect the culture, and a stage far from home can feel like home. Source: KpopStarz, Dec. 12, 2026 (opened in full).",
-   "id": "seg-369-music-bank-tokyo",
-   "src": "advt/seg-369-music-bank-tokyo.mp3",
-   "title": "🎬 Tokyo Is Singing: 25 Acts Light Up Music Bank Global Festival at the National Stadium",
-   "video": "advt/party.mp4",
-   "dur": 43
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SHUTDOWN AVERTED — CONGRESS FUNDS THE GOVERNMENT THROUGH MARCH 19",
-  "FRONT ROW AT HOME — ARIANA GRANDE'S ETERNAL SUNSHINE TOUR FILM ON PEACOCK TODAY",
-  "A SONG BECOMES A TOWN — SNOW GLOBE TOWN PREMIERES TONIGHT ON HALLMARK",
-  "A FILAMENT AT THE SUN'S EDGE — NASA'S IMAP MAPS OUR PROTECTIVE BUBBLE",
-  "PREVENTABLE BLINDNESS, BEATEN — NAMIBIA ELIMINATES TRACHOMA",
-  "AI FINDS ALL 13 KIDNEY CANCERS IN UK TRIAL SCANS — CAMBRIDGE"
+  "SIGNED AND SEALED — PRESIDENT TRUMP SIGNS FUNDING BILL THROUGH MARCH 19",
+  "FARM BILL PASSES THE HOUSE — SENATE VOTE EXPECTED NEXT WEEK",
+  "ROBERT DOWNEY JR. GETS HIS WALK OF FAME STAR DECEMBER 15",
+  "HELLO AGAIN, VOYAGER — NASA'S FARTHEST SPACECRAFT SENDING DATA AGAIN",
+  "ROYAL LONDON COMPLETES FIRST SIX ROBOTIC OPERATIONS FOR CHILDREN",
+  "RARE TENNESSEE FISH RETURNS TO RESTORED WATERS AFTER 15 YEARS"
  ],
- "updatedCT": "Dec 12, 2026, 8:35 PM CT"
+ "updatedCT": "Dec 12, 2026, 9:35 PM CT"
 }
