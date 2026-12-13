@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "The Midterms End in Louisiana: Two Runoff Winners Head to the House",
-   "body": "Two Republican wins in Louisiana runoff races on Dec. 12, 2026 marked the final contests of the 2026 midterms. Blake Miguez (6th District) led Chauna Banks 56% to 44%, and Gabe Firment (5th District) led Pat Moore 57% to 43%, both with insurmountable leads. Source: USA TODAY, Dec. 12, 2026 (opened in full), via the Shreveport Times."
+   "title": "396 to 13 for More Homes: The House Passes a Bipartisan Housing Bill",
+   "body": "The House passed the amended 21st Century ROAD to Housing Act by 396-13, aimed at boosting supply, streamlining permits, promoting modular and manufactured homes, and limiting large investors buying single-family homes, Today News reported Dec. 13, 2026. The Senate passed an earlier version 89-10; the bill now returns to the Senate. Source: Today News, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Two Million Stars in One Picture: NASA's Roman Telescope Reaches Its Orbit",
-   "body": "NASA's Nancy Grace Roman Space Telescope completed its insertion into orbit around Lagrange point L2, about 1.5 million kilometres from Earth, on Dec. 11, 2026. Its billion-pixel Carina Nebula panorama shows more than 2 million stars, captured in 9 hours; science operations begin by Jan. 1, 2027. Source: Terra World News, Dec. 13, 2026 (opened in full), citing NASA and ScienceDaily."
+   "title": "Talking Again, One Light-Day Away: Voyager 1 Finds Its Voice With Help From 1981",
+   "body": "Voyager 1 resumed engineering data on Dec. 8, 2026 after three weeks of carrier-only silence, NASA announced Dec. 10. Engineers reset its flight data subsystem, helped by 1981 records; the probe is 16.1 billion miles away, a full light-day, so each command round-trip takes about 48 hours. Source: Voyager Files, Dec. 11, 2026 (opened in full), citing NASA."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Unanimous in the Senate: Tribal Buffalo Herd Bill Heads to the White House",
+   "body": "The Senate approved H.R. 7954, the Don Young Doug LaMalfa Indian Buffalo Management Act, by unanimous consent in December 2026, sending it to the White House. It creates a permanent Interior program to help Tribes develop, manage and restore buffalo herds and strengthen food sovereignty. Source: Strictly Factual, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Handshake Worth Billions: India and Canada Conclude Landmark Trade Deal",
-   "body": "India and Canada have formally concluded negotiations for a Comprehensive Economic Partnership Agreement, aiming to double two-way trade to 70 billion Canadian dollars by 2030 and reduce tariffs on 95% of goods, with ties strengthening from 2027. The deal was finalized at Parliament Hill in Ottawa. Source: Finally Some Good News, Dec. 13, 2026 (opened in full)."
+   "title": "Dengue Down by Half: Cases Fall 52% Across the Americas in 2026",
+   "body": "More than 2.1 million suspected dengue cases were reported in the Americas in 2026, a 52% decrease from 2025 and 60% below the five-year average, PAHO reported Dec. 9, 2026. The fatality rate stayed below 0.05%, and PAHO estimates more than 8,300 deaths have been averted since 2011 through better care. Source: PAHO, Dec. 9, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "No Bad Blood: James Cameron Says He'll Continue the Avatar Saga",
-   "body": "James Cameron has denied any bad blood with Disney after signing a deal with Skydance, saying he is committed to continuing the Avatar saga when the time is right. At the Hainan Island Festival, the Cannes-winning film The Dreamed Adventure took top honors and Trine Dyrholm won the acting prize. Source: FilmNews, Dec. 13, 2026 (opened in full), citing Variety."
+   "title": "'Tis the Season in San Jose: 50 Musicians, One Joyful Holiday Concert Today",
+   "body": "The San Jose Metropolitan Band presents 'Tis the Season today, Sunday Dec. 13, 2026 at 3 p.m. at the historic Hammer Theatre, led by Chris Nalls with more than 50 musicians. The program mixes Minor Alterations, a Hanukkah Fanfare for the Festival of Lights, Carol of the Bells, Sleigh Ride and a Sousa mashup finale. Source: San Francisco Classical Voice, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Rivers Coming Back: England's Fish Populations Rose Over Two Decades",
-   "body": "An analysis of more than 25,000 surveys found England's river fish populations rose from 2000 to 2023, with native fish increasing overall and invasive non-native species declining. Source: The Good News Brief, Dec. 12–13, 2026 (opened in full), citing Good News Network, Dec. 12, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Clean Power Milestone: Ireland Reaches 9 Gigawatts of Renewables",
-   "body": "Ireland's installed renewable electricity capacity has reached 9 gigawatts, including 2 gigawatts of grid-scale solar, according to figures released Dec. 7, 2026. Renewables met about 48% of electricity demand in October, with wind supplying around 40%. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing Ireland's Department of Climate, Energy and the Environment via IN Power."
+   "title": "A Lifetime for Justice Honored: Navanethem Pillay Awarded the 2026 Nobel Peace Prize",
+   "body": "Justice Navanethem Pillay has been awarded the 2026 Nobel Peace Prize for her significant contributions to international law and human rights, having served on several international courts and tribunals focused on global justice. Source: Finally Some Good News, Dec. 13, 2026 (opened in full), citing The Hindu."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House passed the amended 21st Century ROAD to Housing Act by 396-13, Today News reported Dec. 13, 2026 (opened in full). The bill aims to boost housing supply, streamline federal permitting, promote modular and manufactured homes, support rural and veteran housing, and limit large institutional investors buying single-family homes. The Senate passed an earlier version 89-10; the amended bill now returns to the Senate, and if it concurs it heads to President Trump. Teaches: when a problem touches everyone, common ground can still build something. Source: Today News, Dec. 13, 2026 (opened in full).",
+   "id": "seg-397-housing-bill",
+   "src": "advt/seg-397-housing-bill.mp3",
+   "title": "🇺🇸 396 to 13 for More Homes: The House Passes a Bipartisan Housing Bill",
+   "video": "advt/desk.mp4",
+   "dur": 44
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA's Voyager 1 resumed sending engineering data on Dec. 8, 2026 after more than three weeks sending only a bare radio tone, NASA announced Dec. 10, 2026, Voyager Files reported Dec. 11, 2026 (opened in full). The fault was misconfigured state vectors in its flight data subsystem; engineers reset it, helped by mission records from 1981. Voyager 1 is one light-day from Earth — 16.1 billion miles (25.9 billion km) — so a command takes a full day each way. Science data stays paused while health is confirmed. Teaches: keep good notes and stay patient. Source: Voyager Files, Dec. 11, 2026 (opened in full), citing NASA Dec. 10, 2026.",
+   "id": "seg-398-voyager-voice",
+   "src": "advt/seg-398-voyager-voice.mp3",
+   "title": "🪐 Talking Again, One Light-Day Away: Voyager 1 Finds Its Voice With Help From 1981",
+   "video": "advt/jupiter.mp4",
+   "dur": 41
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 Hope With a Full Orchestra: RAYE's 'This Symphony May Contain Hope' Opens in Cinemas Today",
    "video": "advt/party.mp4",
    "dur": 42
-  },
-  {
-   "block": "American Politics",
-   "desc": "The House passed a five-year farm bill on Friday, Dec. 11, 2026, by 376-43 — the first full farm bill since 2018 — the Associated Press reported Dec. 11, 2026 via WVLT (opened in full). The 1,370-page bill now goes to the Senate. It delays new state SNAP cost-sharing for two years, locks in more conservation funding, expands disaster relief for crop farmers and livestock ranchers, permanently allows year-round E15 gasoline sales, and brings back country-of-origin labeling for beef. Teaches: compromise is not weakness — it is how a big, needed bill earns 376 votes. Source: Associated Press, Dec. 11, 2026 via WVLT (opened in full).",
-   "id": "seg-388-farm-bill-house",
-   "src": "advt/seg-388-farm-bill-house.mp3",
-   "title": "🇺🇸 A Rare 376–43 Yes: The House Passes a Five-Year Farm Bill and Sends It to the Senate",
-   "video": "advt/desk.mp4",
-   "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Mariah Carey's All I Want for Christmas Is You is back at No. 1 on the Billboard Hot 100 dated Dec. 12, 2026 — its 23rd week on top, MediaMarvels reported Dec. 12, 2026 (opened in full). It ends Ella Langley's record 30-week run with Choosin' Texas, while Christmas songs fill nine of the top 10. Teaches: a song families return to every year can become a lasting library — write something people want to hear again, season after season, and time does the rest. Source: MediaMarvels, Dec. 12, 2026 (opened in full).",
-   "id": "seg-385-mariah-no1",
-   "src": "advt/seg-385-mariah-no1.mp3",
-   "title": "🎬 Back at No. 1 for Christmas: Mariah Carey's 'All I Want for Christmas Is You' Tops the Hot 100 Again",
-   "video": "advt/party.mp4",
-   "dur": 38
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "THE MIDTERMS END IN LOUISIANA — TWO RUNOFF WINNERS HEAD TO THE HOUSE",
-  "TWO MILLION STARS IN ONE PICTURE — NASA'S ROMAN TELESCOPE REACHES ITS ORBIT",
-  "INDIA AND CANADA CONCLUDE LANDMARK TRADE DEAL — TRADE TO DOUBLE BY 2030",
-  "NO BAD BLOOD — JAMES CAMERON SAYS HE'LL CONTINUE THE AVATAR SAGA",
-  "ENGLAND'S RIVER FISH POPULATIONS ROSE FROM 2000 TO 2023",
-  "IRELAND REACHES 9 GIGAWATTS OF RENEWABLE CAPACITY"
+  "396 TO 13 FOR MORE HOMES — HOUSE PASSES BIPARTISAN ROAD TO HOUSING ACT, NOW BACK TO THE SENATE",
+  "VOYAGER 1 IS TALKING AGAIN — ONE LIGHT-DAY AWAY, FIXED WITH HELP FROM 1981 RECORDS",
+  "SENATE UNANIMOUS — TRIBAL BUFFALO HERD BILL HEADS TO THE WHITE HOUSE",
+  "DENGUE CASES DOWN 52% ACROSS THE AMERICAS IN 2026",
+  "'TIS THE SEASON TODAY IN SAN JOSE — 50+ MUSICIANS AT THE HAMMER THEATRE AT 3 PM",
+  "JUSTICE NAVANETHEM PILLAY AWARDED THE 2026 NOBEL PEACE PRIZE"
  ],
- "updatedCT": "Dec 13, 2026, 4:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 5:35 AM CT"
 }
