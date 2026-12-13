@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Spectacular, Spectacular at 25: 'Moulin Rouge!' Returns to Cinemas This Weekend",
-   "body": "Moulin Rouge! is back in cinemas for its 25th anniversary, with the last scheduled day Sunday, Dec. 13, 2026. Fathom Entertainment and 20th Century Studios arranged screenings Dec. 12 and 13 with a prerecorded introduction from director Baz Luhrmann. The 2001 musical stars Nicole Kidman and Ewan McGregor. Source: The Hollywood Newsman, Dec. 13, 2026 (opened in full)."
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "World Leaders Come to Florida: G20 Summit Opens in Miami Dec. 14-15",
+   "body": "World leaders gather Monday and Tuesday, Dec. 14-15, 2026 at Trump National Doral near Miami for the G20 summit, the first U.S.-hosted G20 leaders' summit since 2009. The U.S. agenda has three priorities: reducing regulation, expanding energy supplies and promoting technological innovation. Source: Finance Times, Dec. 13, 2026 (opened in full), citing Al Jazeera and AFP."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Two Ships at Mercury: BepiColombo Splits Into Two Orbiters After an Eight-Year Journey",
-   "body": "On Dec. 9 at 23:47 CET, eight years after launch, the ESA/JAXA BepiColombo mission separated into two independent spacecraft — ESA's Mercury Planetary Orbiter and JAXA's Mio — the first mission ever to orbit Mercury with two spacecraft at the same time. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing DLR."
+   "title": "An Extra Push to the Moon: NASA Adds a Kick Stage for Artemis",
+   "body": "NASA announced Dec. 12, 2026 it is working with Northrop Grumman on a CASTOR 30B-based kick stage to place Orion in low lunar orbit and simplify its meeting with its Moon lander, ahead of a crewed return to the surface in 2028. Source: Voyager Files, Dec. 13, 2026 (opened in full), citing NASA."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Perseverance Is Talking at Full Volume Again on Mars",
+   "body": "NASA announced Dec. 11, 2026 that Perseverance has returned to normal use of its primary UHF radio after a six-week fault that began Oct. 30. Normal use resumed Dec. 9, and on Dec. 8 the rover sent a symbolic thank-you to the retired Mars Odyssey orbiter. Source: Voyager Files, Dec. 12, 2026 (opened in full), citing NASA."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Treasures Home Again: Iraq's National Museum Reopens in Baghdad After Two Years",
-   "body": "After nearly two years closed for renovation, the Iraqi National Museum reopened Thursday, Dec. 10, with 24 halls and about 10,000 artefacts, including the Gilgamesh Dream Tablet returned to Iraq in 2021. Iraqi authorities say about 30,000 artefacts have been recovered. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing The National."
+   "title": "UK Renews Colombia Pact With £5 Million for Amazon Protection",
+   "body": "The UK has renewed its Partnership for Sustainable Growth with Colombia for a second time, pledging £5 million to the REM Visión Amazonía Amazon protection programme, with priorities including halting deforestation and protecting biodiversity. Source: SciBeat, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Record Year for Green Power: Germany's Renewables Already Beat All of 2025",
-   "body": "By the morning of Dec. 10, German renewable generators had fed 257.3 billion kWh into the grid — more than the entire 2025 total of 257.0 billion kWh — putting renewables at 61.3% of electricity fed into the grid. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IWR via Windfair."
+   "title": "A New Colony Found: Vancouver Island Marmots Keep Coming Back",
+   "body": "Conservationists announced in early December 2026 a previously undocumented colony of nine endangered Vancouver Island marmots — four adults and five pups — in British Columbia's Strathcona region. Wild marmots, once down to about 30 in 2003, now number roughly 427 across 37 colonies. Source: Shankarias Parliament summary, Dec. 13, 2026 (opened in full), citing the Marmot Recovery Foundation."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Debut Double Win: Big Ghun's First Film 'Vibes The Movie' Takes Two Prizes at REFFA",
-   "body": "Ghanaian rapper and filmmaker Nicholas Tetteh Nartey, known as Big Ghun, won Best Comedy Film and Achievement in Sound at REFFA 2026 on Saturday, Dec. 12, 2026, for Vibes The Movie, his first full-length feature. Source: GhanaNews.net / MyJoyOnline, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Coming Back Strong: Mountain Nyala Numbers Nearly Triple in Ethiopia's Bale Mountains",
-   "body": "A new survey in Bale Mountains National Park found 2,033 to 2,123 mountain nyala in the Gaysay area in 2025, up from 714 to 776 in 2008 and just 145 in 1994, following the park's 2023 UNESCO World Heritage listing and stronger protections. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IUCN."
+   "title": "Netflix Wins U.S. Rights for 2030 and 2034 FIFA World Cups, Reports Say",
+   "body": "Netflix has won the U.S. broadcast rights for the 2030 and 2034 FIFA World Cup tournaments, according to media reports on Friday, Dec. 11-12, 2026. Source: Reuters Entertainment News Summary via DevDiscourse, Dec. 13, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The G20 summit opens Monday, Dec. 14, 2026 at Trump National Doral near Miami, the first U.S.-hosted G20 leaders' summit since 2009, Finance Times reported Dec. 13, 2026 (opened in full), citing Al Jazeera and AFP. The U.S. agenda has three priorities: reducing regulation, expanding energy supplies and promoting technological innovation. Teaches: big decisions start as conversations, so learn to listen, prepare and speak clearly. Sources: Finance Times, Dec. 13, 2026 (opened in full); Al Jazeera, Dec. 8, 2026; AFP, Dec. 12, 2026.",
+   "id": "seg-393-g20-miami",
+   "src": "advt/seg-393-g20-miami.mp3",
+   "title": "🇺🇸 World Leaders Come to Florida: G20 Summit Opens in Miami Dec. 14-15",
+   "video": "advt/desk.mp4",
+   "dur": 46
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA announced Dec. 12, 2026 it is working with Northrop Grumman on a CASTOR-based kick stage for Orion, Voyager Files reported Dec. 13, 2026 (opened in full), citing NASA. A variant of the CASTOR 30B solid motor would attach to Orion's European Service Module and place the crew spacecraft in low lunar orbit, simplifying its meeting with the Moon lander ahead of a crewed return to the surface in 2028. Teaches: proven tools, careful tests and teamwork can bring us closer to the Moon. Source: Voyager Files, Dec. 13, 2026 (opened in full), citing NASA.",
+   "id": "seg-394-artemis-kick",
+   "src": "advt/seg-394-artemis-kick.mp3",
+   "title": "🪐 An Extra Push to the Moon: NASA Adds a Kick Stage for Artemis",
+   "video": "advt/jupiter.mp4",
+   "dur": 44
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Georgia's First National Park: Congress Votes to Make Ocmulgee Mounds the 65th National Park",
    "video": "advt/desk.mp4",
    "dur": 49
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Snow Globe Town premieres tonight, Saturday, Dec. 12, 2026 at 8 p.m. ET on Hallmark Channel as part of Countdown to Christmas, Just Jared reported Dec. 12, 2026 (opened in full). Scott Michael Foster and Kimberley Sustad star; the film is inspired by Brad Paisley's 2025 Christmas song and album of the same name, and Paisley co-produced it. Emily Church travels to Pine Grove, the Christmas Proposal Capital of America, and finds love arriving in unexpected ways. It streams on Hallmark+ starting Sunday, Dec. 13. Teaches: one good song can grow into a story the whole family watches together. Source: Just Jared, Dec. 12, 2026 (opened in full).",
-   "id": "seg-384-snow-globe-town",
-   "src": "advt/seg-384-snow-globe-town.mp3",
-   "title": "🎬 From a Song to a Movie: Brad Paisley's 'Snow Globe Town' Premieres Tonight on Hallmark",
-   "video": "advt/party.mp4",
-   "dur": 45
-  },
-  {
-   "block": "American Politics",
-   "desc": "President Donald Trump told reporters on Dec. 12, 2026 that he signed the continuing resolution funding the government, USA TODAY reported Dec. 12, 2026 (opened in full). The Senate passed the bill 82-14 just hours before midnight on Dec. 11, after the House passed it on Dec. 9; most federal agencies are now funded through March 19, 2027. Last hour the signature was expected — now it is complete. Teaches: a bill becomes law in steps — House, Senate, then the president's signature — and that final step is what turns a vote into paychecks, open services and smooth holiday travel. Source: USA TODAY, Dec. 12, 2026 (opened in full).",
-   "id": "seg-381-trump-signs-funding",
-   "src": "advt/seg-381-trump-signs-funding.mp3",
-   "title": "🇺🇸 Signed and Sealed: President Trump Signs the Funding Bill, Keeping the Government Open Through March 19",
-   "video": "advt/desk.mp4",
-   "dur": 47
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "MOULIN ROUGE AT 25 — ANNIVERSARY SCREENINGS DEC 12 AND 13 WITH A WELCOME FROM BAZ LUHRMANN",
-  "TWO SHIPS AT MERCURY — BEPICOLOMBO SPLITS INTO TWO ORBITERS AFTER AN EIGHT-YEAR JOURNEY",
-  "IRAQ'S NATIONAL MUSEUM REOPENS IN BAGHDAD WITH 10,000 ARTEFACTS ON DISPLAY",
-  "GERMANY'S RENEWABLES ALREADY BEAT ALL OF 2025 — A RECORD YEAR FOR GREEN POWER",
-  "BIG GHUN'S FIRST FILM WINS TWO PRIZES AT REFFA",
-  "MOUNTAIN NYALA NUMBERS NEARLY TRIPLE IN ETHIOPIA'S BALE MOUNTAINS"
+  "G20 IN MIAMI — WORLD LEADERS GATHER DEC 14-15, FIRST U.S.-HOSTED SUMMIT SINCE 2009",
+  "AN EXTRA PUSH TO THE MOON — NASA ADDS A KICK STAGE FOR ARTEMIS",
+  "PERSEVERANCE IS TALKING AT FULL VOLUME AGAIN ON MARS",
+  "UK RENEWS COLOMBIA PACT WITH 5 MILLION POUNDS FOR AMAZON PROTECTION",
+  "VANCOUVER ISLAND MARMOTS KEEP COMING BACK — A NEW COLONY OF NINE FOUND",
+  "NETFLIX WINS U.S. RIGHTS FOR 2030 AND 2034 FIFA WORLD CUPS, REPORTS SAY"
  ],
- "updatedCT": "Dec 13, 2026, 2:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 3:35 AM CT"
 }
