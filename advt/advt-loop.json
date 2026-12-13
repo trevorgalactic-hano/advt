@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Protect What Was Earned: VFW Applauds Senate Passage of the Veterans Act",
-   "body": "The VFW applauded the U.S. Senate on Dec. 12, 2026 for passing the Senate-amended Major Richard Star Taking Care of America's Veterans Act. National Commander Cory Geisler thanked Sens. Jerry Moran and Richard Blumenthal for bipartisan leadership, highlighted the removal of Section 108 — which ensured veterans' earned disability compensation would not be reduced to pay for other benefits — and urged the House to act swiftly and send the bill to the president's desk. Source: VFW, Dec. 12, 2026 (opened in full)."
+   "title": "Shutdown Averted: Congress Funds the Government Through March 19 in a Bipartisan Vote",
+   "body": "Congress prevented a government shutdown after the Senate passed the House-approved funding bill 82-14 on Dec. 11, 2026, following a 344-74 House vote on Dec. 9. The package funds military construction, veterans' care and Congress for the full year and keeps other agencies running through March 19, 2027; President Trump is expected to sign it. Holiday travelers and federal workers are spared missed paychecks and shutdown disruptions. Sources: USA TODAY, Dec. 12, 2026 (opened in full); ProfiloPolitics, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Film With a Live Orchestra: 'The Muppet Christmas Carol in Concert' Tonight in West Palm Beach",
-   "body": "Disney's The Muppet Christmas Carol in Concert plays tonight, Saturday, Dec. 12, 2026, at 7:30 p.m. Eastern at the Kravis Center's Dreyfoos Concert Hall in West Palm Beach, with a Sunday matinee Dec. 13 at 2 p.m. The full 1992 film is screened while an orchestra performs its music live. Source: Kravis Center listing via Downtown West Palm Beach, Dec. 12, 2026 (opened in full)."
+   "title": "Front Row at Home: Ariana Grande's 'Eternal Sunshine Tour' Film Debuts Today on Peacock",
+   "body": "Ariana Grande's The Eternal Sunshine Tour concert film debuts today, Dec. 12, 2026, on Peacock, captured during the 10-show London O2 Arena run that closed her first tour in seven years — five acts, 23 songs. The Dec. 11 companion documentary, The Eternal Sunshine Diaries, covers the 30 days before the tour. Source: Page Six, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "A Song Becomes a Town: 'Snow Globe Town' Premieres Tonight on Hallmark",
+   "body": "Snow Globe Town premieres tonight, Saturday, Dec. 12, 2026, at 8 p.m. ET on Hallmark Channel as part of Countdown to Christmas, starring Kimberley Sustad and Scott Michael Foster, and inspired by Brad Paisley's 2025 Christmas song and album of the same name. It streams on Hallmark+ starting Sunday, Dec. 13. Source: Just Jared, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Tomorrow Night's Sky Show: The Geminids Peak Dec. 13–14 Under a Thin Crescent Moon",
-   "body": "The annual Geminid meteor shower peaks Sunday night, Dec. 13, into Monday, Dec. 14, 2026, NASA's Astronomy Picture of the Day noted Dec. 12, 2026. The meteors come from asteroid 3200 Phaethon, not a comet; NASA expects about 50 meteors an hour under clear, dark skies, with the best viewing around 2–3 a.m. local time, and the thin crescent Moon sets around 9 p.m. Sunday, leaving dark skies. No equipment needed — just your eyes. Sources: NASA APOD, Dec. 12, 2026; KHSU, Dec. 12, 2026, reporting NASA."
+   "title": "A Filament at the Sun's Edge: NASA's IMAP Maps the Bubble That Shields Us",
+   "body": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has revealed a wispy filament near the edge of the heliosphere — the bubble of particles and magnetic fields shaped by the Sun — from its first six months of observations, reported Dec. 12, 2026. NASA says the feature may trace a large solar-wind vortex and suggests the boundary is uneven and changing; first results were presented at the American Geophysical Union meeting Dec. 7-8. Source: Newstro, Dec. 12, 2026, reporting NASA (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back After 15 Years: Rare Tennessee Fish Returns to Restored Waters",
-   "body": "Conservation teams have released endangered Barrens topminnows at three Tennessee sites, including a habitat where the fish had disappeared more than 15 years earlier, GoodWorld reported Dec. 12, 2026. The releases mark a patient comeback for a rare native fish, built on restored waters. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "Preventable Blindness, Beaten: Namibia Eliminates Trachoma as a Public Health Problem",
+   "body": "The World Health Organization has confirmed that Namibia has eliminated trachoma as a public health problem, GoodWorld reported Dec. 12, 2026 — a milestone against preventable blindness, built on years of care and prevention. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Two Records, One Good Cause: New York Coach Lunges His Way to $3,224 for Broadway Cares",
-   "body": "New York fitness coach Austin Head set two weighted-lunge records at Manhattan's waterfront and raised $3,224 for Broadway Cares, a healthcare charity, GoodWorld reported Dec. 12, 2026. Strength, turned outward, becomes help for neighbors. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Citizens Map Their River's Trees: Pune Volunteers Build a Green Record",
-   "body": "Volunteers in Pune, India, have mapped hundreds of riverside trees to give their community better evidence about the city's green spaces and support conservation discussions, GoodWorld reported Dec. 12, 2026 — a citizen-led record anyone can help grow. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "AI That Catches What Matters: Cambridge System Finds All 13 Kidney Cancers in Trial Scans",
+   "body": "Cambridge researchers tested an AI system on scans from nearly 4,000 participants in a UK screening trial and it detected every one of the 13 confirmed kidney cancers, GoodWorld reported Dec. 12, 2026, although further validation is still needed. A hopeful, careful step for earlier detection. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congress has averted a government shutdown just before the holidays, USA TODAY reported Dec. 12, 2026. The Senate passed the House-approved funding bill, H.R. 1520, 82-14 on Dec. 11, after the House passed it 344-74 on Dec. 9, ProfiloPolitics reported Dec. 12, 2026. The package funds military construction, veterans' care and Congress itself for the full year, and keeps every other federal agency running at current levels through March 19, 2027. President Trump is expected to sign it. For young adults and holiday travelers, TSA officers, air traffic controllers and federal workers are spared missed paychecks. Teaches: keeping basic services running is bipartisan work everyone can feel. Sources: USA TODAY, Dec. 12, 2026 (opened in full); ProfiloPolitics, Dec. 12, 2026 (opened in full).",
+   "id": "seg-379-shutdown-averted",
+   "src": "advt/seg-379-shutdown-averted.mp3",
+   "title": "🇺🇸 Shutdown Averted: Congress Funds the Government Through March 19 in a Bipartisan Vote",
+   "video": "advt/desk.mp4",
+   "dur": 49
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Ariana Grande's The Eternal Sunshine Tour concert film debuts today, Saturday, Dec. 12, 2026, on Peacock, Page Six reported Dec. 12, 2026. The film was captured during the 10-show run at London's O2 Arena that closed out the tour in late August, and presents the show in five acts with 23 tracks, from 'Yes, And?' to 'Into You.' It was Grande's first tour in seven years, following her 2024 album Eternal Sunshine. On Dec. 11, Peacock released The Eternal Sunshine Diaries, a behind-the-scenes look at the 30 days before the tour. Teaches: a live performance can live again when artists film it with care — record your best work well and it becomes your library. Source: Page Six, Dec. 12, 2026 (opened in full).",
+   "id": "seg-380-ariana-eternal-sunshine",
+   "src": "advt/seg-380-ariana-eternal-sunshine.mp3",
+   "title": "🎬 Front Row at Home: Ariana Grande's 'Eternal Sunshine Tour' Film Debuts Today on Peacock",
+   "video": "advt/party.mp4",
+   "dur": 44
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 Tokyo Is Singing: 25 Acts Light Up Music Bank Global Festival at the National Stadium",
    "video": "advt/party.mp4",
    "dur": 43
-  },
-  {
-   "block": "Space & Science",
-   "desc": "Scientists have read the first whole genome from ancient Egypt, the Optimism Report reported Dec. 12, 2026. DNA from the teeth of a man who died between 2855 and 2570 BCE — more than 4,500 years ago, buried in a pot — has been read in full, a first for ancient Egypt, 40 years after the first try. About 80 percent of his ancestry traces to early North African farmers and about 20 percent to people from Mesopotamia and its neighbours. Teaches: patience and better tools can open questions that once seemed closed, and our roots are a shared human story. Source: Optimism Report, Dec. 12, 2026.",
-   "id": "seg-370-egypt-genome",
-   "src": "advt/seg-370-egypt-genome.mp3",
-   "title": "🪐 One Tooth, a Whole Story: First Whole Genome Read From Ancient Egypt",
-   "video": "advt/phoenix.mp4",
-   "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Saturday Night Live is new tonight, Saturday, Dec. 12, 2026, at 11:30 p.m. Eastern / 10:30 p.m. Central on NBC and Peacock, NBC reported Dec. 12, 2026. Robert De Niro hosts for the fourth time, his first time since 2010, and pop singer Slayyyter makes her musical guest debut. Teaches: live television stays young when experience and new energy share the spotlight, and one debut night can become a career memory. Sources: NBC Insider, Dec. 12, 2026; The Bay Area Brief, Dec. 12, 2026.",
-   "id": "seg-367-snl-deniro",
-   "src": "advt/seg-367-snl-deniro.mp3",
-   "title": "🎬 Live From New York Tonight: De Niro Hosts SNL for the First Time Since 2010, Slayyyter Debuts",
-   "video": "advt/party.mp4",
-   "dur": 35
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "PROTECT WHAT WAS EARNED — VFW APPLAUDS SENATE PASSAGE OF THE VETERANS ACT",
-  "A FILM WITH A LIVE ORCHESTRA — THE MUPPET CHRISTMAS CAROL IN CONCERT TONIGHT",
-  "TOMORROW NIGHT'S SKY SHOW — THE GEMINIDS PEAK DEC. 13–14",
-  "BACK AFTER 15 YEARS — RARE TENNESSEE FISH RETURNS TO RESTORED WATERS",
-  "TWO RECORDS, ONE GOOD CAUSE — COACH RAISES $3,224 FOR BROADWAY CARES",
-  "CITIZENS MAP THEIR RIVER'S TREES — PUNE VOLUNTEERS BUILD A GREEN RECORD"
+  "SHUTDOWN AVERTED — CONGRESS FUNDS THE GOVERNMENT THROUGH MARCH 19",
+  "FRONT ROW AT HOME — ARIANA GRANDE'S ETERNAL SUNSHINE TOUR FILM ON PEACOCK TODAY",
+  "A SONG BECOMES A TOWN — SNOW GLOBE TOWN PREMIERES TONIGHT ON HALLMARK",
+  "A FILAMENT AT THE SUN'S EDGE — NASA'S IMAP MAPS OUR PROTECTIVE BUBBLE",
+  "PREVENTABLE BLINDNESS, BEATEN — NAMIBIA ELIMINATES TRACHOMA",
+  "AI FINDS ALL 13 KIDNEY CANCERS IN UK TRIAL SCANS — CAMBRIDGE"
  ],
- "updatedCT": "Dec 12, 2026, 7:35 PM CT"
+ "updatedCT": "Dec 12, 2026, 8:35 PM CT"
 }
