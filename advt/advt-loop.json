@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "396 to 13 for More Homes: The House Passes a Bipartisan Housing Bill",
-   "body": "The House passed the amended 21st Century ROAD to Housing Act by 396-13, aimed at boosting supply, streamlining permits, promoting modular and manufactured homes, and limiting large investors buying single-family homes, Today News reported Dec. 13, 2026. The Senate passed an earlier version 89-10; the bill now returns to the Senate. Source: Today News, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Talking Again, One Light-Day Away: Voyager 1 Finds Its Voice With Help From 1981",
-   "body": "Voyager 1 resumed engineering data on Dec. 8, 2026 after three weeks of carrier-only silence, NASA announced Dec. 10. Engineers reset its flight data subsystem, helped by 1981 records; the probe is 16.1 billion miles away, a full light-day, so each command round-trip takes about 48 hours. Source: Voyager Files, Dec. 11, 2026 (opened in full), citing NASA."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Unanimous in the Senate: Tribal Buffalo Herd Bill Heads to the White House",
-   "body": "The Senate approved H.R. 7954, the Don Young Doug LaMalfa Indian Buffalo Management Act, by unanimous consent in December 2026, sending it to the White House. It creates a permanent Interior program to help Tribes develop, manage and restore buffalo herds and strengthen food sovereignty. Source: Strictly Factual, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Dengue Down by Half: Cases Fall 52% Across the Americas in 2026",
-   "body": "More than 2.1 million suspected dengue cases were reported in the Americas in 2026, a 52% decrease from 2025 and 60% below the five-year average, PAHO reported Dec. 9, 2026. The fatality rate stayed below 0.05%, and PAHO estimates more than 8,300 deaths have been averted since 2011 through better care. Source: PAHO, Dec. 9, 2026 (opened in full)."
+   "title": "376 to 43 for Farm Families: The House Passes the First Farm Bill Since 2018",
+   "body": "The House passed a five-year farm bill by 376-43, the first since 2018, funding farm and nutrition programs, locking in conservation funding, expanding disaster relief, and restoring country-of-origin beef labels, Fifth Bell reported Dec. 12, 2026. Senate Leader Thune intends to move it through the Senate before adjournment. Source: Fifth Bell, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "'Tis the Season in San Jose: 50 Musicians, One Joyful Holiday Concert Today",
-   "body": "The San Jose Metropolitan Band presents 'Tis the Season today, Sunday Dec. 13, 2026 at 3 p.m. at the historic Hammer Theatre, led by Chris Nalls with more than 50 musicians. The program mixes Minor Alterations, a Hanukkah Fanfare for the Festival of Lights, Carol of the Bells, Sleigh Ride and a Sousa mashup finale. Source: San Francisco Classical Voice, Dec. 13, 2026 (opened in full)."
+   "title": "From Online Sketches to Festival Gold: Big Ghun's 'Vibes The Movie' Wins Two REFFA Awards",
+   "body": "Big Ghun (Nicholas Tetteh Nartey) won Best Comedy Film and Achievement in Sound at REFFA 2026 for his debut feature Vibes The Movie, presented Dec. 12 in Accra after five nominations. The film began as online rap sketches. Source: RIM, Dec. 13, 2026 (opened in full), citing MyJoyOnline and Ghana Guardian, Dec. 13, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Lifetime for Justice Honored: Navanethem Pillay Awarded the 2026 Nobel Peace Prize",
-   "body": "Justice Navanethem Pillay has been awarded the 2026 Nobel Peace Prize for her significant contributions to international law and human rights, having served on several international courts and tribunals focused on global justice. Source: Finally Some Good News, Dec. 13, 2026 (opened in full), citing The Hindu."
+   "title": "History Reopens Its Doors: Iraq's National Museum Returns With 10,000 Artefacts",
+   "body": "After nearly two years closed for renovation, Iraq's National Museum reopened Dec. 10, 2026 with 24 halls and about 10,000 artefacts, including the Gilgamesh Dream Tablet returned in 2021. Authorities say about 30,000 artefacts have been recovered. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing The National News."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Look Up This Week: The Geminids Are Raining Light Over the Telescopes",
+   "body": "NASA's Astronomy Picture of the Day for Dec. 13, 2026 features Geminid meteors over the MAGIC telescopes on La Palma. The dust comes from asteroid 3200 Phaethon, and this year's Geminids should be quite active this week, with streaks tracing back to Gemini. Source: NASA Science / APOD, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Record Year for Green Power: Germany's Renewables Beat All of 2025 by December 10",
+   "body": "German renewable generators had fed 257.3 billion kWh into the grid by the morning of Dec. 10, 2026 — more than the entire 2025 total of 257.0 billion kWh — putting renewables at 61.3% of electricity fed in. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IWR / ENTSO-E data."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "The Mountain Nyala Come Back: Ethiopia's Rare Antelope Nearly Triples Since 2008",
+   "body": "A survey in Bale Mountains National Park found 2,033 to 2,123 mountain nyala in the Gaysay area in 2025, up from 714 to 776 in 2008 and just 145 in 1994, after stronger protections followed the park's 2023 UNESCO listing. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IUCN."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House passed a five-year farm bill by 376-43 on Friday, Fifth Bell reported Dec. 12, 2026 (opened in full) — the first new farm bill since 2018. The 1,370-page bill funds farm and nutrition programs, locks in more conservation funding, expands disaster relief for crop farmers and livestock ranchers, permanently authorizes year-round E15 sales, and reinstates country-of-origin labeling for beef. Senate Majority Leader John Thune said he intends to move it through the Senate before the chamber adjourns for the year. Teaches: food connects everyone, so its policy can unite everyone too. Source: Fifth Bell, Dec. 12, 2026 (opened in full).",
+   "id": "seg-399-farm-bill",
+   "src": "advt/seg-399-farm-bill.mp3",
+   "title": "🇺🇸 376 to 43 for Farm Families: The House Passes the First Farm Bill Since 2018",
+   "video": "advt/desk.mp4",
+   "dur": 45
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Ghanaian filmmaker and rapper Nicholas Tetteh Nartey, known as Big Ghun, won Best Comedy Film and Achievement in Sound at the 2026 Regal Film Festival and Awards (REFFA) for his debut feature Vibes The Movie, RIM reported Dec. 13, 2026 (opened in full), citing MyJoyOnline (Doreen Avio, Dec. 13, 2026) and Ghana Guardian (Dec. 13, 2026). The awards were presented Dec. 12, 2026 at The Palms Convention Center in Accra, following five nominations. The film grew from online rap sketches, Vibes: The Boys Boys Chronicles. Teaches: start where you are and master your craft, and a small-screen idea can earn a cinema stage. Source: RIM, Dec. 13, 2026 (opened in full).",
+   "id": "seg-400-vibes-movie",
+   "src": "advt/seg-400-vibes-movie.mp3",
+   "title": "🎬 From Online Sketches to Festival Gold: Big Ghun's 'Vibes The Movie' Wins Two REFFA Awards",
+   "video": "advt/party.mp4",
+   "dur": 48
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Nine Days of Peace on the Table: Holiday Ceasefires and the War's Largest Prisoner Exchange",
    "video": "advt/desk.mp4",
    "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Andre Rieu's 2026 Christmas Concert: Let It Snow is in theatres today, Dec. 13, 2026, Rotten Tomatoes reported (opened in full), with Fathom screenings also on Dec. 15, The Movie Watch reported Dec. 13, 2026 (opened in full). Rieu is joined by his Johann Strauss Orchestra, exceptional sopranos and a powerful 120-voice male choir for Christmas classics and waltzes in a 2-hour-50-minute celebration for the whole family, distributed by Fathom Entertainment. Teaches: master your craft and share it joyfully, and a concert can become a tradition families return to every year. Sources: Rotten Tomatoes (opened in full); The Movie Watch, Dec. 13, 2026 (opened in full).",
-   "id": "seg-390-andre-rieu-snow",
-   "src": "advt/seg-390-andre-rieu-snow.mp3",
-   "title": "🎬 Let It Snow on the Big Screen: André Rieu's 2026 Christmas Concert Opens in Theatres Today",
-   "video": "advt/party.mp4",
-   "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "RAYE's concert film This Symphony May Contain Hope is out in cinemas today, Dec. 13, 2026, MovieReleases reported Dec. 13, 2026 (opened in full). Filmed at London's Royal Albert Hall with 117 musicians, it reimagines her Mercury Prize-winning album This Music May Contain Hope in four acts through the seasons of life, and she arrives leading with 11 nominations at the 2027 Grammy Awards, matching the record for a female artist in a single year, The Neon reported Dec. 13, 2026 (opened in full). Teaches: build the work so well it can grow — from album, to orchestra, to the big screen. Sources: MovieReleases, Dec. 13, 2026 (opened in full); The Neon, Dec. 13, 2026 (opened in full).",
-   "id": "seg-387-raye-symphony",
-   "src": "advt/seg-387-raye-symphony.mp3",
-   "title": "🎬 Hope With a Full Orchestra: RAYE's 'This Symphony May Contain Hope' Opens in Cinemas Today",
-   "video": "advt/party.mp4",
-   "dur": 42
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "396 TO 13 FOR MORE HOMES — HOUSE PASSES BIPARTISAN ROAD TO HOUSING ACT, NOW BACK TO THE SENATE",
-  "VOYAGER 1 IS TALKING AGAIN — ONE LIGHT-DAY AWAY, FIXED WITH HELP FROM 1981 RECORDS",
-  "SENATE UNANIMOUS — TRIBAL BUFFALO HERD BILL HEADS TO THE WHITE HOUSE",
-  "DENGUE CASES DOWN 52% ACROSS THE AMERICAS IN 2026",
-  "'TIS THE SEASON TODAY IN SAN JOSE — 50+ MUSICIANS AT THE HAMMER THEATRE AT 3 PM",
-  "JUSTICE NAVANETHEM PILLAY AWARDED THE 2026 NOBEL PEACE PRIZE"
+  "376 TO 43 FOR FARM FAMILIES — HOUSE PASSES FIRST FARM BILL SINCE 2018, SENATE NEXT",
+  "BIG GHUN WINS TWO REFFA AWARDS — BEST COMEDY AND ACHIEVEMENT IN SOUND FOR VIBES THE MOVIE",
+  "IRAQ'S NATIONAL MUSEUM REOPENS — 24 HALLS, 10,000 ARTEFACTS, GILGAMESH TABLET ON VIEW",
+  "LOOK UP THIS WEEK — THE GEMINIDS ARE ACTIVE, NASA APOD DEC 13",
+  "GERMANY'S RENEWABLES BEAT ALL OF 2025 BY DEC 10 — 257.3 BILLION KWH",
+  "MOUNTAIN NYALA RECOVER IN ETHIOPIA — FROM 145 IN 1994 TO OVER 2,000 TODAY"
  ],
- "updatedCT": "Dec 13, 2026, 5:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 6:35 AM CT"
 }
