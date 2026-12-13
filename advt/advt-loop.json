@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Fair Trade for Musicians: LANDR Opens Its Opt-In AI Licensing Program to Every Distributor",
-   "body": "LANDR opened its Fair Trade AI Access program to independent artists on any distributor — DistroKid, TuneCore and CD Baby included — offering a $10 advance per eligible track plus 25% of net AI licensing revenue, with artists keeping ownership; 30,000+ artists are already in. Source: Art City Group, Dec. 13, 2026 (opened in full), citing LANDR and Music Business Worldwide."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Nine Out of Nine: Every Released Guam Kingfisher Survives Its First Year in the Wild",
-   "body": "All nine sihek released on Palmyra Atoll — four females and five males — were accounted for more than a year after their introduction, after living under human care because Guam was unsafe. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing the U.S. Fish and Wildlife Service."
-  },
-  {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Veterans Funded for the Full Year; Troops' 2027 Raise Takes Its Next Step Monday",
-   "body": "H.R. 1520 gives the VA full fiscal 2027 funding, so veterans' programs face no March 19 deadline, while the defense bill H.R. 11244 — carrying a possible raise of up to 6% for enlisted members and junior officers — returns to the House Rules Committee Monday, Dec. 14 at 4 PM. Without it, the automatic formula raise of 3.6% takes effect Jan. 1. Source: Federal Affairs Dispatch, Dec. 13, 2026 (opened in full)."
+   "title": "Signed Into Law: Bipartisan Funding Keeps the Government Open Through March",
+   "body": "President Trump signed H.R. 1520, funding most agencies through March 19, 2027 and averting a holiday shutdown — Senate 82-14, House 344-74 — with full-year funding for veterans affairs, military construction and the legislative branch, plus the Charlotte Woodward Act protecting people with disabilities in organ transplants. Source: India Life, Dec. 13, 2026 (opened in full), reporting the White House."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Back After a Century: Native Oysters Are Born Again in Scotland's Dornoch Firth",
+   "body": "Native oysters have reproduced in the Dornoch Firth for the first time in over 100 years, after a 12-year restoration project released more than 140,000 young oysters since 2017; the team aims for about four million by 2031. Source: Brightside Report, Dec. 13, 2026 (opened in full), citing Heriot-Watt University."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Third Reunion: Chalamet and Guadagnino Team Up Again for 'Five Decembers'",
-   "body": "Timothée Chalamet and director Luca Guadagnino will collaborate for a third time, after Call Me by Your Name and Bones and All, on Five Decembers, adapted from James Kestrel's Edgar Award-winning WWII novel; Netflix also cast AnnaSophia Robb and Jonah Hauer-King to lead its rom-com Accidentally in Love. Source: Art City Group, Dec. 13, 2026 (opened in full), citing PEOPLE and Deadline."
+   "title": "A Christmas Story at No. 1: 'Zero A.D.' Opens on Top at the Box Office",
+   "body": "Angel Studios' Zero A.D.: The Birth of Christ is No. 1 at the box office with $6.3 million on Friday from 3,400 theaters and a B+ CinemaScore; Grand Theft Auto VI: The Album also holds No. 1 on the Billboard 200 for a second week. Source: Entertainment News Roundup, Dec. 13, 2026 (opened in full), citing TheWrap and The Source."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Healthier First Days: Guyana Earns WHO Recognition for Protecting Newborns",
-   "body": "The World Health Organization has validated Guyana's elimination of mother-to-child transmission of HIV and syphilis as a public health problem, recognized on World AIDS Day, Dec. 1 — built on routine prenatal testing and free public health services. Guyana joins 14 other countries and territories in the Americas with this recognition. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
+   "title": "Tigers Are Breeding Again in Thailand's Salak Phra Sanctuary",
+   "body": "Camera traps photographed five tigers, including two cubs, in Thailand's Salak Phra Wildlife Sanctuary in 2025, as prey reintroductions since 2011 pay off; the wider Western Forest Complex grew from about 40 tigers in 2007 to over 140 in 2024. Source: Your Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full), citing Mongabay and Wiley."
   },
   {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Bridges in the Treetops: Costa Rica's Sloths Get a Safer Way Across",
-   "body": "The Sloth Conservation Foundation has built a network of about 410 rope canopy crossings on Costa Rica's Caribbean coast; monitoring of 61 bridges recorded 3,250 crossing events by 12 mammal species, including both local sloth species — a simple, safer alternative to roads and dogs below. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "117 Musicians, One Voice of Hope: RAYE's Symphony Film Arrives in Cinemas Today",
+   "body": "RAYE's This Symphony May Contain Hope opens in cinemas Dec. 13 — her Mercury Prize-winning album performed in full with 117 musicians at London's Royal Albert Hall, as she leads with 11 nominations at the 2027 Grammy Awards. Source: Georgia Theatre Company, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Next Step to the Moon: Artemis III Rollout to Pad 39B Targeted for December 28",
+   "body": "The Artemis III core stage and boosters are newly listed to roll to Launch Pad 39B no earlier than Dec. 28 for a fueling test of new connections designed to reduce hydrogen leaks; ESA ministers also meet in Rome Dec. 15 on Europe's Artemis role. Source: SpaceNexus, The Lunar Week, Dec. 13, 2026 (opened in full), citing NASA and New Space Economy."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "President Trump has signed H.R. 1520 into law, India Life reported Dec. 13, 2026 (opened in full), reporting the White House. The bipartisan bill keeps most federal agencies funded through March 19, 2027 and averts a holiday shutdown; the Senate passed it 82-14 and the House 344-74. Veterans affairs, military construction and the legislative branch are funded for the full year ending Sept. 30, 2027. It also carries the Charlotte Woodward Organ Transplant Discrimination Prevention Act, protecting people with disabilities in transplant access, and expands rural veterans health care. Teaches: keeping basic services running is work both sides can still do together. Source: India Life, Dec. 13, 2026 (opened in full).",
+   "id": "seg-403-funding-signed",
+   "src": "advt/seg-403-funding-signed.mp3",
+   "title": "🇺🇸 Signed Into Law: Bipartisan Funding Keeps the Government Open Through March",
+   "video": "advt/desk.mp4",
+   "dur": 51
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Native oysters have reproduced in Scotland's Dornoch Firth for the first time in more than 100 years, Brightside Report reported Dec. 13, 2026 (opened in full), citing Heriot-Watt University. The Dornoch Environmental Enhancement Project (DEEP) — a 12-year partnership of Heriot-Watt, The Glenmorangie Company and the Marine Conservation Society — placed its first 300 oysters in 2017 and had released more than 140,000 juvenile oysters by October 2026. Baby oysters (spat) were found and verified, with some growing to about the size of a 50p piece; the team aims for around four million oysters by 2031. Teaches: restoration works when people keep showing up for nature, year after year. Source: Brightside Report, Dec. 13, 2026 (opened in full).",
+   "id": "seg-404-scottish-oysters",
+   "src": "advt/seg-404-scottish-oysters.mp3",
+   "title": "🌍 Back After a Century: Native Oysters Are Born Again in Scotland's Dornoch Firth",
+   "video": "advt/phoenix.mp4",
+   "dur": 50
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 World Leaders Come to Florida: G20 Summit Opens in Miami Dec. 14-15",
    "video": "advt/desk.mp4",
    "dur": 46
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA announced Dec. 12, 2026 it is working with Northrop Grumman on a CASTOR-based kick stage for Orion, Voyager Files reported Dec. 13, 2026 (opened in full), citing NASA. A variant of the CASTOR 30B solid motor would attach to Orion's European Service Module and place the crew spacecraft in low lunar orbit, simplifying its meeting with the Moon lander ahead of a crewed return to the surface in 2028. Teaches: proven tools, careful tests and teamwork can bring us closer to the Moon. Source: Voyager Files, Dec. 13, 2026 (opened in full), citing NASA.",
-   "id": "seg-394-artemis-kick",
-   "src": "advt/seg-394-artemis-kick.mp3",
-   "title": "🪐 An Extra Push to the Moon: NASA Adds a Kick Stage for Artemis",
-   "video": "advt/jupiter.mp4",
-   "dur": 44
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Moulin Rouge! is back in cinemas for its 25th anniversary, with screenings Dec. 12 and 13, 2026, and a prerecorded introduction from director Baz Luhrmann, The Hollywood Newsman reported Dec. 13, 2026 (opened in full). The 2001 film stars Nicole Kidman and Ewan McGregor and turned modern pop songs into the language of turn-of-the-century Paris; Luhrmann told People, in an interview published Dec. 12, that artists themselves helped persuade rights holders to join. Teaches: bold mixing of old and new can last 25 years. Sources: The Hollywood Newsman, Dec. 13, 2026 (opened in full); People interview via The Hollywood Newsman.",
-   "id": "seg-391-moulin-rouge-25",
-   "src": "advt/seg-391-moulin-rouge-25.mp3",
-   "title": "🎬 Spectacular, Spectacular at 25: 'Moulin Rouge!' Returns to Cinemas This Weekend",
-   "video": "advt/party.mp4",
-   "dur": 40
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "FAIR TRADE FOR MUSICIANS — LANDR OPENS OPT-IN AI LICENSING TO EVERY DISTRIBUTOR, ARTISTS KEEP OWNERSHIP",
-  "NINE OUT OF NINE — EVERY RELEASED GUAM KINGFISHER SURVIVES ITS FIRST YEAR IN THE WILD",
-  "VETERANS FUNDED FOR THE FULL YEAR — TROOPS' 2027 RAISE TAKES ITS NEXT STEP MONDAY",
-  "CHALAMET AND GUADAGNINO REUNITE — FIVE DECEMBERS IS THEIR THIRD FILM TOGETHER",
-  "GUYANA EARNS WHO RECOGNITION — NEWBORNS PROTECTED FROM HIV AND SYPHILIS TRANSMISSION",
-  "BRIDGES IN THE TREETOPS — 410 ROPE CROSSINGS HELP COSTA RICA'S SLOTHS TRAVEL SAFELY"
+  "SIGNED INTO LAW — BIPARTISAN FUNDING KEEPS THE GOVERNMENT OPEN THROUGH MARCH 19",
+  "BACK AFTER A CENTURY — NATIVE OYSTERS ARE BORN AGAIN IN SCOTLAND'S DORNOCH FIRTH",
+  "ZERO A.D. AT NO. 1 — ANGEL STUDIOS' CHRISTMAS FILM TOPS FRIDAY'S BOX OFFICE",
+  "TIGERS BREEDING AGAIN — FIVE, INCLUDING TWO CUBS, PHOTOGRAPHED IN THAILAND'S SALAK PHRA",
+  "RAYE'S SYMPHONY FILM IN CINEMAS TODAY — 117 MUSICIANS AT ROYAL ALBERT HALL",
+  "ARTEMIS III ROLLOUT TARGETED DECEMBER 28 — PAD 39B FUELING TEST AHEAD"
  ],
- "updatedCT": "Dec 13, 2026, 7:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 8:35 AM CT"
 }
