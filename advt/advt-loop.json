@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Signed and Sealed: President Trump Signs the Funding Bill, Keeping the Government Open Through March 19",
-   "body": "President Donald Trump told reporters on Dec. 12, 2026 that he signed the continuing resolution to fund the government, USA TODAY reported Dec. 12, 2026. The Senate approved the bill 82-14 just hours before midnight on Dec. 11 and the House passed it Dec. 9; most federal agencies are funded through March 19, 2027, sparing federal workers missed paychecks and holiday travelers shutdown disruptions. Source: USA TODAY, Dec. 12, 2026 (opened in full)."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Farmers and Food Programs Win: House Passes a Bipartisan Farm Bill, Senate Vote Expected Next Week",
-   "body": "The House separately passed a bipartisan farm bill that funds food programs and delays dramatic reductions to the Supplemental Nutrition Assistance Program (SNAP) for two years, USA TODAY reported Dec. 12, 2026. The bill, on track to pass the Senate next week, includes hundreds of billions for core farmer aid programs like crop insurance and mandatory country-of-origin labeling for certain beef products; the last five-year farm bill passed in 2018. Source: USA TODAY, Dec. 12, 2026 (opened in full)."
+   "title": "Georgia's First National Park: Congress Votes to Make Ocmulgee Mounds the 65th National Park",
+   "body": "Late Friday, the U.S. Senate passed H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, by unanimous consent, after the House passed it Wednesday; the bill now goes to President Donald Trump, The Current reported Dec. 12, 2026, via Capitol Beat. Sponsored by Rep. Austin Scott (R) working with Rep. Sanford Bishop (D), with Sens. Jon Ossoff and Raphael Warnock supporting, it would make the Macon-area site — inhabited for at least 12,000 years — Georgia's first national park and the 65th overall. Source: The Current / Capitol Beat, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Star on the Boulevard: Robert Downey Jr. Gets His Hollywood Walk of Fame Star on December 15",
-   "body": "Robert Downey Jr. will receive the 2,866th Hollywood Walk of Fame star on Tuesday, Dec. 15, 2026 at 11:30 a.m. PT at 6908 Hollywood Boulevard, in the Motion Pictures category, with Jodie Foster and Jon Favreau as guest speakers and Ellen K as emcee, streaming live at walkoffame.com. Sources: Famous Times, Dec. 12, 2026 (opened in full); Hollywood Chamber of Commerce announcement, Dec. 2, 2026, via Famous Times."
+   "title": "From a Song to a Movie: Brad Paisley's 'Snow Globe Town' Premieres Tonight on Hallmark",
+   "body": "Snow Globe Town premieres tonight, Saturday, Dec. 12, 2026 at 8 p.m. ET on Hallmark Channel as part of Countdown to Christmas, starring Scott Michael Foster and Kimberley Sustad, Just Jared reported Dec. 12, 2026. Inspired by Brad Paisley's 2025 Christmas song and album of the same name — Paisley co-produced the film — it streams on Hallmark+ starting Sunday, Dec. 13. Source: Just Jared, Dec. 12, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Hello Again, Voyager: NASA's Farthest Spacecraft Is Sending Data Again After Weeks of Silence",
-   "body": "NASA's Voyager 1 resumed transmitting engineering data on Dec. 8, 2026 after stopping science and engineering data on Nov. 14, Parade reported Dec. 12, 2026, citing NASA's Dec. 10 announcement. Engineers reset its flight data subsystem and corrected misconfigured settings; science data is not yet flowing and the cause is still under investigation. Voyager 1 is about 16.1 billion miles from Earth — a radio signal takes about 24 hours one way. Source: Parade, Dec. 12, 2026, 9:40 PM EST, reporting NASA (opened in full)."
+   "title": "An Extra Kick for Artemis: NASA and Northrop Grumman Work on a New Lunar Kick Stage",
+   "body": "NASA announced Dec. 12, 2026 that it is working with Northrop Grumman to develop a kick stage to provide additional propulsion and maneuvering capability for its Artemis lunar missions, advancing the crewed return to the Moon's surface in 2028. Source: NASA Blogs, Dec. 12, 2026, 10:02 AM (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Small Patients, Precise Hands: Royal London Hospital Completes Its First Six Robotic Operations for Children",
-   "body": "The Royal London Hospital has extended robot-assisted surgery to children aged eight to sixteen, completing its first six procedures, GoodWorld reported Dec. 12, 2026. A careful, hopeful step for gentler surgery for young patients. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "Sight Saved: Namibia Eliminates Trachoma, a Leading Cause of Preventable Blindness",
+   "body": "The World Health Organization has confirmed that Namibia has eliminated trachoma as a public health problem, GoodWorld reported Dec. 12, 2026. A milestone against preventable blindness, built on years of steady public-health work. Source: GoodWorld, Dec. 12, 2026, reporting WHO (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back Home After 15 Years: Rare Tennessee Fish Returns to Restored Waters",
-   "body": "Conservation teams released endangered Barrens topminnows at three Tennessee sites, including a habitat where the fish had disappeared more than 15 years earlier, GoodWorld reported Dec. 12, 2026. Restoration, patience, and a homecoming for a rare native fish. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+   "title": "Every Cancer Caught: AI Finds All 13 Confirmed Kidney Cancers in a UK Screening Trial",
+   "body": "Cambridge researchers tested an AI system on scans from nearly 4,000 participants and it detected every confirmed kidney cancer — all 13 — although further validation is needed, GoodWorld reported Dec. 12, 2026. A hopeful sign for earlier, more reliable screening. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Two Records, One Big Heart: New York Coach Austin Head Lunges for Charity",
+   "body": "New York fitness coach Austin Head set two weighted-lunge records at Manhattan's waterfront and raised $3,224 for Broadway Cares, GoodWorld reported Dec. 12, 2026. Strength put to work for people who need care. Source: GoodWorld, Dec. 12, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Late Friday, the U.S. Senate passed H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, by unanimous consent, after the House passed it Wednesday, The Current reported Dec. 12, 2026, via Capitol Beat (opened in full). The bill now goes to President Donald Trump and would make the Macon-area site Georgia's first national park and the 65th national park overall. It was a bipartisan effort: Rep. Austin Scott (R) worked with Rep. Sanford Bishop (D), with Sens. Jon Ossoff and Raphael Warnock supporting. The site has been inhabited for at least 12,000 years and the Muscogee (Creek) Nation supported the redesignation. Teaches: good ideas can take time — this one was first pitched in 1933 — and bipartisan patience can finish them. Source: The Current / Capitol Beat, Dec. 12, 2026 (opened in full).",
+   "id": "seg-383-ocmulgee-park",
+   "src": "advt/seg-383-ocmulgee-park.mp3",
+   "title": "🇺🇸 Georgia's First National Park: Congress Votes to Make Ocmulgee Mounds the 65th National Park",
+   "video": "advt/desk.mp4",
+   "dur": 49
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Snow Globe Town premieres tonight, Saturday, Dec. 12, 2026 at 8 p.m. ET on Hallmark Channel as part of Countdown to Christmas, Just Jared reported Dec. 12, 2026 (opened in full). Scott Michael Foster and Kimberley Sustad star; the film is inspired by Brad Paisley's 2025 Christmas song and album of the same name, and Paisley co-produced it. Emily Church travels to Pine Grove, the Christmas Proposal Capital of America, and finds love arriving in unexpected ways. It streams on Hallmark+ starting Sunday, Dec. 13. Teaches: one good song can grow into a story the whole family watches together. Source: Just Jared, Dec. 12, 2026 (opened in full).",
+   "id": "seg-384-snow-globe-town",
+   "src": "advt/seg-384-snow-globe-town.mp3",
+   "title": "🎬 From a Song to a Movie: Brad Paisley's 'Snow Globe Town' Premieres Tonight on Hallmark",
+   "video": "advt/party.mp4",
+   "dur": 45
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🪐 Looking Back at Home: Europa Clipper Tests Its Eyes on Earth After the Flyby",
    "video": "advt/jupiter.mp4",
    "dur": 51
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Making Christmas Bright premieres tonight, Saturday, Dec. 12, 2026, on Great American Family, TVLine's What to Watch reported Dec. 12, 2026, via Pagegoo. Jillian Murray stars as a teacher preparing to leave her small town who volunteers for her church's Christmas Angel Tree and is paired with a newcomer seeking a fresh start, played by Liam McIntyre; their shared faith and service lead both to reconsider where they are called next. Teaches: you do not need a big stage to change a season for someone — volunteer locally and give thoughtfully. Source: TVLine What to Watch, Dec. 12, 2026, via Pagegoo (search result in full).",
-   "id": "seg-374-christmas-bright",
-   "src": "advt/seg-374-christmas-bright.mp3",
-   "title": "🎬 An Angel Tree Premiere Tonight: 'Making Christmas Bright' on Great American Family",
-   "video": "advt/party.mp4",
-   "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Michael Jordan has donated $20 million to launch The Jordan Assist, expanding help for retired professional basketball players, Good News Network reported, via Good News of the Day, Dec. 12, 2026. The fund, supported by the league and the players association for over 40 years, has already helped about 500 former players; the new effort adds preventive health screenings, dedicated mental health support and better technology to find help. Grants usually run $5,000 to $15,000 for medical or financial aid and career support. Teaches: a legacy is not just trophies — it is taking care of your people after the cheering stops. Source: Good News Network, Dec. 12, 2026, via Good News of the Day (opened in full).",
-   "id": "seg-371-jordan-assist",
-   "src": "advt/seg-371-jordan-assist.mp3",
-   "title": "🎬 A Champion's Assist: Michael Jordan Gives $20 Million to Help Retired Players",
-   "video": "advt/tickets.mp4",
-   "dur": 46
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SIGNED AND SEALED — PRESIDENT TRUMP SIGNS FUNDING BILL THROUGH MARCH 19",
-  "FARM BILL PASSES THE HOUSE — SENATE VOTE EXPECTED NEXT WEEK",
-  "ROBERT DOWNEY JR. GETS HIS WALK OF FAME STAR DECEMBER 15",
-  "HELLO AGAIN, VOYAGER — NASA'S FARTHEST SPACECRAFT SENDING DATA AGAIN",
-  "ROYAL LONDON COMPLETES FIRST SIX ROBOTIC OPERATIONS FOR CHILDREN",
-  "RARE TENNESSEE FISH RETURNS TO RESTORED WATERS AFTER 15 YEARS"
+  "GEORGIA'S FIRST NATIONAL PARK — CONGRESS VOTES OCMULGEE MOUNDS THE 65TH NATIONAL PARK",
+  "BRAD PAISLEY'S 'SNOW GLOBE TOWN' PREMIERES TONIGHT ON HALLMARK",
+  "NASA AND NORTHROP GRUMMAN WORK ON AN EXTRA KICK FOR ARTEMIS",
+  "NAMIBIA ELIMINATES TRACHOMA — SIGHT SAVED",
+  "AI FINDS ALL 13 CONFIRMED KIDNEY CANCERS IN UK TRIAL",
+  "NEW YORK COACH BREAKS TWO RECORDS AND RAISES $3,224 FOR CHARITY"
  ],
- "updatedCT": "Dec 12, 2026, 9:35 PM CT"
+ "updatedCT": "Dec 12, 2026, 10:35 PM CT"
 }
