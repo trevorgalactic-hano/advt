@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "World Leaders Come to Florida: G20 Summit Opens in Miami Dec. 14-15",
-   "body": "World leaders gather Monday and Tuesday, Dec. 14-15, 2026 at Trump National Doral near Miami for the G20 summit, the first U.S.-hosted G20 leaders' summit since 2009. The U.S. agenda has three priorities: reducing regulation, expanding energy supplies and promoting technological innovation. Source: Finance Times, Dec. 13, 2026 (opened in full), citing Al Jazeera and AFP."
+   "title": "The Midterms End in Louisiana: Two Runoff Winners Head to the House",
+   "body": "Two Republican wins in Louisiana runoff races on Dec. 12, 2026 marked the final contests of the 2026 midterms. Blake Miguez (6th District) led Chauna Banks 56% to 44%, and Gabe Firment (5th District) led Pat Moore 57% to 43%, both with insurmountable leads. Source: USA TODAY, Dec. 12, 2026 (opened in full), via the Shreveport Times."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "An Extra Push to the Moon: NASA Adds a Kick Stage for Artemis",
-   "body": "NASA announced Dec. 12, 2026 it is working with Northrop Grumman on a CASTOR 30B-based kick stage to place Orion in low lunar orbit and simplify its meeting with its Moon lander, ahead of a crewed return to the surface in 2028. Source: Voyager Files, Dec. 13, 2026 (opened in full), citing NASA."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Perseverance Is Talking at Full Volume Again on Mars",
-   "body": "NASA announced Dec. 11, 2026 that Perseverance has returned to normal use of its primary UHF radio after a six-week fault that began Oct. 30. Normal use resumed Dec. 9, and on Dec. 8 the rover sent a symbolic thank-you to the retired Mars Odyssey orbiter. Source: Voyager Files, Dec. 12, 2026 (opened in full), citing NASA."
+   "title": "Two Million Stars in One Picture: NASA's Roman Telescope Reaches Its Orbit",
+   "body": "NASA's Nancy Grace Roman Space Telescope completed its insertion into orbit around Lagrange point L2, about 1.5 million kilometres from Earth, on Dec. 11, 2026. Its billion-pixel Carina Nebula panorama shows more than 2 million stars, captured in 9 hours; science operations begin by Jan. 1, 2027. Source: Terra World News, Dec. 13, 2026 (opened in full), citing NASA and ScienceDaily."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "UK Renews Colombia Pact With £5 Million for Amazon Protection",
-   "body": "The UK has renewed its Partnership for Sustainable Growth with Colombia for a second time, pledging £5 million to the REM Visión Amazonía Amazon protection programme, with priorities including halting deforestation and protecting biodiversity. Source: SciBeat, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A New Colony Found: Vancouver Island Marmots Keep Coming Back",
-   "body": "Conservationists announced in early December 2026 a previously undocumented colony of nine endangered Vancouver Island marmots — four adults and five pups — in British Columbia's Strathcona region. Wild marmots, once down to about 30 in 2003, now number roughly 427 across 37 colonies. Source: Shankarias Parliament summary, Dec. 13, 2026 (opened in full), citing the Marmot Recovery Foundation."
+   "title": "A Handshake Worth Billions: India and Canada Conclude Landmark Trade Deal",
+   "body": "India and Canada have formally concluded negotiations for a Comprehensive Economic Partnership Agreement, aiming to double two-way trade to 70 billion Canadian dollars by 2030 and reduce tariffs on 95% of goods, with ties strengthening from 2027. The deal was finalized at Parliament Hill in Ottawa. Source: Finally Some Good News, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Netflix Wins U.S. Rights for 2030 and 2034 FIFA World Cups, Reports Say",
-   "body": "Netflix has won the U.S. broadcast rights for the 2030 and 2034 FIFA World Cup tournaments, according to media reports on Friday, Dec. 11-12, 2026. Source: Reuters Entertainment News Summary via DevDiscourse, Dec. 13, 2026."
+   "title": "No Bad Blood: James Cameron Says He'll Continue the Avatar Saga",
+   "body": "James Cameron has denied any bad blood with Disney after signing a deal with Skydance, saying he is committed to continuing the Avatar saga when the time is right. At the Hainan Island Festival, the Cannes-winning film The Dreamed Adventure took top honors and Trine Dyrholm won the acting prize. Source: FilmNews, Dec. 13, 2026 (opened in full), citing Variety."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Rivers Coming Back: England's Fish Populations Rose Over Two Decades",
+   "body": "An analysis of more than 25,000 surveys found England's river fish populations rose from 2000 to 2023, with native fish increasing overall and invasive non-native species declining. Source: The Good News Brief, Dec. 12–13, 2026 (opened in full), citing Good News Network, Dec. 12, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Clean Power Milestone: Ireland Reaches 9 Gigawatts of Renewables",
+   "body": "Ireland's installed renewable electricity capacity has reached 9 gigawatts, including 2 gigawatts of grid-scale solar, according to figures released Dec. 7, 2026. Renewables met about 48% of electricity demand in October, with wind supplying around 40%. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing Ireland's Department of Climate, Energy and the Environment via IN Power."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Two Republican wins in Louisiana runoff races on Dec. 12, 2026 marked the final contests of the 2026 midterms, USA TODAY reported Dec. 12, 2026 (opened in full), via the Shreveport Times. State Sen. Blake Miguez will represent the 6th District after leading Democrat Chauna Banks 56% to 44%, and State Rep. Gabe Firment will represent the 5th District after leading Democrat Pat Moore 57% to 43%; both held insurmountable leads and were backed by President Trump. Firment succeeds Julia Letlow, whom voters promoted to the U.S. Senate on Nov. 3. Teaches: runoffs reward voters who show up twice. Source: USA TODAY, Dec. 12, 2026 (opened in full).",
+   "id": "seg-395-louisiana-finale",
+   "src": "advt/seg-395-louisiana-finale.mp3",
+   "title": "🇺🇸 The Midterms End in Louisiana: Two Runoff Winners Head to the House",
+   "video": "advt/desk.mp4",
+   "dur": 45
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA's Nancy Grace Roman Space Telescope has reached its operating orbit around Lagrange point L2, about 1.5 million kilometres from Earth, Terra World News reported Dec. 13, 2026 (opened in full), citing NASA (Dec. 11, 2026) and ScienceDaily (Dec. 12, 2026). Roman launched Aug. 30 on a SpaceX Falcon Heavy and completed its insertion burn on Dec. 11; science operations begin by Jan. 1, 2027. Its billion-pixel panorama of the Carina Nebula shows more than 2 million stars and was captured in 9 hours, work earlier telescopes needed more than a month to do. Teaches: a wider view, patiently gathered, reveals what we missed. Source: Terra World News, Dec. 13, 2026 (opened in full).",
+   "id": "seg-396-roman-telescope",
+   "src": "advt/seg-396-roman-telescope.mp3",
+   "title": "🪐 Two Million Stars in One Picture: NASA's Roman Telescope Reaches Its Orbit",
+   "video": "advt/jupiter.mp4",
+   "dur": 46
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 Back at No. 1 for Christmas: Mariah Carey's 'All I Want for Christmas Is You' Tops the Hot 100 Again",
    "video": "advt/party.mp4",
    "dur": 38
-  },
-  {
-   "block": "Space & Science",
-   "desc": "The Geminids, the strongest annual meteor shower, peak tomorrow night, Sunday, Dec. 13 into Monday, Dec. 14, 2026, NASA reported Dec. 8, 2026 (opened in full). A waxing crescent Moon sets around 9 p.m. Sunday, leaving dark skies, about 50 meteors per hour under clear, dark skies, best around 3 a.m. local time; no equipment needed, just your eyes. Unlike most showers, which come from comets, the Geminids trace back to asteroid 3200 Phaethon, a rocky body more than three miles wide. NASA's tips: get away from lights, give your eyes at least 30 minutes to adapt, skip the phone, and take in as much sky as you can. The shower has been active since Dec. 4 and continues through Dec. 17. Teaches: patience in the dark reveals wonders. Source: NASA, Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids, Dec. 8, 2026 (opened in full).",
-   "id": "seg-386-geminids-peak",
-   "src": "advt/seg-386-geminids-peak.mp3",
-   "title": "🪐 Look Up Tomorrow Night: The Geminid Meteor Shower Peaks December 13–14",
-   "video": "advt/jupiter.mp4",
-   "dur": 49
-  },
-  {
-   "block": "American Politics",
-   "desc": "Late Friday, the U.S. Senate passed H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, by unanimous consent, after the House passed it Wednesday, The Current reported Dec. 12, 2026, via Capitol Beat (opened in full). The bill now goes to President Donald Trump and would make the Macon-area site Georgia's first national park and the 65th national park overall. It was a bipartisan effort: Rep. Austin Scott (R) worked with Rep. Sanford Bishop (D), with Sens. Jon Ossoff and Raphael Warnock supporting. The site has been inhabited for at least 12,000 years and the Muscogee (Creek) Nation supported the redesignation. Teaches: good ideas can take time — this one was first pitched in 1933 — and bipartisan patience can finish them. Source: The Current / Capitol Beat, Dec. 12, 2026 (opened in full).",
-   "id": "seg-383-ocmulgee-park",
-   "src": "advt/seg-383-ocmulgee-park.mp3",
-   "title": "🇺🇸 Georgia's First National Park: Congress Votes to Make Ocmulgee Mounds the 65th National Park",
-   "video": "advt/desk.mp4",
-   "dur": 49
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "G20 IN MIAMI — WORLD LEADERS GATHER DEC 14-15, FIRST U.S.-HOSTED SUMMIT SINCE 2009",
-  "AN EXTRA PUSH TO THE MOON — NASA ADDS A KICK STAGE FOR ARTEMIS",
-  "PERSEVERANCE IS TALKING AT FULL VOLUME AGAIN ON MARS",
-  "UK RENEWS COLOMBIA PACT WITH 5 MILLION POUNDS FOR AMAZON PROTECTION",
-  "VANCOUVER ISLAND MARMOTS KEEP COMING BACK — A NEW COLONY OF NINE FOUND",
-  "NETFLIX WINS U.S. RIGHTS FOR 2030 AND 2034 FIFA WORLD CUPS, REPORTS SAY"
+  "THE MIDTERMS END IN LOUISIANA — TWO RUNOFF WINNERS HEAD TO THE HOUSE",
+  "TWO MILLION STARS IN ONE PICTURE — NASA'S ROMAN TELESCOPE REACHES ITS ORBIT",
+  "INDIA AND CANADA CONCLUDE LANDMARK TRADE DEAL — TRADE TO DOUBLE BY 2030",
+  "NO BAD BLOOD — JAMES CAMERON SAYS HE'LL CONTINUE THE AVATAR SAGA",
+  "ENGLAND'S RIVER FISH POPULATIONS ROSE FROM 2000 TO 2023",
+  "IRELAND REACHES 9 GIGAWATTS OF RENEWABLE CAPACITY"
  ],
- "updatedCT": "Dec 13, 2026, 3:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 4:35 AM CT"
 }
