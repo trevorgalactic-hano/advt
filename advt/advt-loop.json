@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Nine Days of Peace on the Table: Holiday Ceasefires and the War's Largest Prisoner Exchange",
-   "body": "President Trump said Friday that President Putin agreed to two holiday ceasefires in Ukraine — Dec. 31 through Jan. 2 and Jan. 6 through Jan. 8 for Orthodox Christmas — CNN reported Dec. 11, 2026. President Zelensky said Ukraine supports the plan; a Dec. 24-26 pause is also under discussion, nine days in all. The sides also finalized a prisoner exchange of 3,404 people, 1,702 from each country. Sources: CNN, Dec. 11, 2026 (opened in full); USA TODAY, Dec. 11, 2026 (opened in full)."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Let It Snow on the Big Screen: André Rieu's 2026 Christmas Concert Opens in Theatres Today",
-   "body": "Andre Rieu's 2026 Christmas Concert: Let It Snow is in theatres today, Dec. 13, 2026, with Fathom screenings also on Dec. 15, The Movie Watch reported Dec. 13, 2026. Joined by his Johann Strauss Orchestra, sopranos and a 120-voice male choir, Rieu brings Christmas classics and waltzes to the big screen in a 2h 50m family celebration distributed by Fathom Entertainment. Sources: Rotten Tomatoes (opened in full); The Movie Watch, Dec. 13, 2026 (opened in full)."
+   "title": "Spectacular, Spectacular at 25: 'Moulin Rouge!' Returns to Cinemas This Weekend",
+   "body": "Moulin Rouge! is back in cinemas for its 25th anniversary, with the last scheduled day Sunday, Dec. 13, 2026. Fathom Entertainment and 20th Century Studios arranged screenings Dec. 12 and 13 with a prerecorded introduction from director Baz Luhrmann. The 2001 musical stars Nicole Kidman and Ewan McGregor. Source: The Hollywood Newsman, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Geminids Over the MAGIC Telescopes: NASA's Picture of the Day for December 13",
-   "body": "NASA's Astronomy Picture of the Day for Dec. 13, 2026 features Geminid meteors over the MAGIC and LST-1 gamma-ray telescopes on La Palma, Spain — a composite from thousands of exposures over five mid-December nights last year. The dust comes from asteroid 3200 Phaethon, and NASA says this year's Geminids should also be quite active this week. Source: NASA Science, APOD, Dec. 13, 2026 (opened in full)."
+   "title": "Two Ships at Mercury: BepiColombo Splits Into Two Orbiters After an Eight-Year Journey",
+   "body": "On Dec. 9 at 23:47 CET, eight years after launch, the ESA/JAXA BepiColombo mission separated into two independent spacecraft — ESA's Mercury Planetary Orbiter and JAXA's Mio — the first mission ever to orbit Mercury with two spacecraft at the same time. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing DLR."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "An Immune Switch Found: Blocking One Signal Can Shut Down Chronic Gut Inflammation",
-   "body": "Researchers reported an unexpected immune mechanism that suppresses chronic gut inflammation by blocking, rather than activating, a key cellular signal, Apprised.news reported Dec. 13, 2026, citing ScienceDaily. The discovery could open new treatment strategies for people living with these conditions. Source: Apprised.news, Dec. 13, 2026 (opened in full), citing ScienceDaily."
+   "title": "Treasures Home Again: Iraq's National Museum Reopens in Baghdad After Two Years",
+   "body": "After nearly two years closed for renovation, the Iraqi National Museum reopened Thursday, Dec. 10, with 24 halls and about 10,000 artefacts, including the Gilgamesh Dream Tablet returned to Iraq in 2021. Iraqi authorities say about 30,000 artefacts have been recovered. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing The National."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Lights Coming Back: Turkey–Syria Power Link to Deliver 500 MW to Aleppo",
-   "body": "Cooperation between Turkey and Syria is restoring war-damaged electricity infrastructure, with 500 MW set to reach Aleppo, Apprised.news reported Dec. 13, 2026, citing TRT World. Turkey has also begun supplying 600 MW to Iraq. Source: Apprised.news, Dec. 13, 2026 (opened in full), citing TRT World."
+   "title": "A Record Year for Green Power: Germany's Renewables Already Beat All of 2025",
+   "body": "By the morning of Dec. 10, German renewable generators had fed 257.3 billion kWh into the grid — more than the entire 2025 total of 257.0 billion kWh — putting renewables at 61.3% of electricity fed into the grid. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IWR via Windfair."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "A Debut Double Win: Big Ghun's First Film 'Vibes The Movie' Takes Two Prizes at REFFA",
+   "body": "Ghanaian rapper and filmmaker Nicholas Tetteh Nartey, known as Big Ghun, won Best Comedy Film and Achievement in Sound at REFFA 2026 on Saturday, Dec. 12, 2026, for Vibes The Movie, his first full-length feature. Source: GhanaNews.net / MyJoyOnline, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back on Track: Revived $18 Billion Rail Line Begins Operations in Malaysia",
-   "body": "An $18 billion railway project in Malaysia that was cancelled and then revived has begun operations, adding new transport infrastructure for the country, Apprised.news reported Dec. 13, 2026, citing the Bangkok Post. A project once stopped is now carrying people again. Source: Apprised.news, Dec. 13, 2026 (opened in full), citing Bangkok Post."
+   "title": "Coming Back Strong: Mountain Nyala Numbers Nearly Triple in Ethiopia's Bale Mountains",
+   "body": "A new survey in Bale Mountains National Park found 2,033 to 2,123 mountain nyala in the Gaysay area in 2025, up from 714 to 776 in 2008 and just 145 in 1994, following the park's 2023 UNESCO World Heritage listing and stronger protections. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing IUCN."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Moulin Rouge! is back in cinemas for its 25th anniversary, with screenings Dec. 12 and 13, 2026, and a prerecorded introduction from director Baz Luhrmann, The Hollywood Newsman reported Dec. 13, 2026 (opened in full). The 2001 film stars Nicole Kidman and Ewan McGregor and turned modern pop songs into the language of turn-of-the-century Paris; Luhrmann told People, in an interview published Dec. 12, that artists themselves helped persuade rights holders to join. Teaches: bold mixing of old and new can last 25 years. Sources: The Hollywood Newsman, Dec. 13, 2026 (opened in full); People interview via The Hollywood Newsman.",
+   "id": "seg-391-moulin-rouge-25",
+   "src": "advt/seg-391-moulin-rouge-25.mp3",
+   "title": "🎬 Spectacular, Spectacular at 25: 'Moulin Rouge!' Returns to Cinemas This Weekend",
+   "video": "advt/party.mp4",
+   "dur": 40
+  },
+  {
+   "block": "Space & Science",
+   "desc": "BepiColombo is now two spacecraft in orbit around Mercury. On Dec. 9, 2026 at 23:47 CET, eight years after launch, the ESA/JAXA mission separated into ESA's Mercury Planetary Orbiter and JAXA's Mio, Rising Flow reported Dec. 13, 2026 (opened in full), citing DLR. It is the first mission ever to orbit Mercury with two spacecraft at once; they will study the planet's interior, surface, exosphere and magnetic field from different orbits, with the science phase beginning in April 2027. Teaches: teamwork across nations can reach the hardest planets. Source: Rising Flow, Dec. 13, 2026 (opened in full), citing DLR.",
+   "id": "seg-392-bepicolombo-mercury",
+   "src": "advt/seg-392-bepicolombo-mercury.mp3",
+   "title": "🪐 Two Ships at Mercury: BepiColombo Splits Into Two Orbiters After an Eight-Year Journey",
+   "video": "advt/jupiter.mp4",
+   "dur": 41
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Signed and Sealed: President Trump Signs the Funding Bill, Keeping the Government Open Through March 19",
    "video": "advt/desk.mp4",
    "dur": 47
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Robert Downey Jr. will receive the 2,866th star on the Hollywood Walk of Fame on Tuesday, Dec. 15, 2026 at 11:30 a.m. PT, at 6908 Hollywood Boulevard in the Motion Pictures category, Famous Times reported Dec. 12, 2026, citing the Hollywood Chamber of Commerce announcement of Dec. 2. Jodie Foster and Jon Favreau will speak and Ellen K will emcee; the ceremony streams live on walkoffame.com. Three days later Downey returns to Marvel as Victor von Doom in Avengers: Doomsday. Teaches: comebacks are built one good role at a time — from Iron Man to an Oscar for Oppenheimer. Sources: Famous Times, Dec. 12, 2026 (opened in full); Hollywood Chamber of Commerce announcement, Dec. 2, 2026, via Famous Times.",
-   "id": "seg-382-downey-walk-of-fame",
-   "src": "advt/seg-382-downey-walk-of-fame.mp3",
-   "title": "🎬 A Star on the Boulevard: Robert Downey Jr. Gets His Hollywood Walk of Fame Star on December 15",
-   "video": "advt/tickets.mp4",
-   "dur": 52
-  },
-  {
-   "block": "American Politics",
-   "desc": "Congress has averted a government shutdown just before the holidays, USA TODAY reported Dec. 12, 2026. The Senate passed the House-approved funding bill, H.R. 1520, 82-14 on Dec. 11, after the House passed it 344-74 on Dec. 9, ProfiloPolitics reported Dec. 12, 2026. The package funds military construction, veterans' care and Congress itself for the full year, and keeps every other federal agency running at current levels through March 19, 2027. President Trump is expected to sign it. For young adults and holiday travelers, TSA officers, air traffic controllers and federal workers are spared missed paychecks. Teaches: keeping basic services running is bipartisan work everyone can feel. Sources: USA TODAY, Dec. 12, 2026 (opened in full); ProfiloPolitics, Dec. 12, 2026 (opened in full).",
-   "id": "seg-379-shutdown-averted",
-   "src": "advt/seg-379-shutdown-averted.mp3",
-   "title": "🇺🇸 Shutdown Averted: Congress Funds the Government Through March 19 in a Bipartisan Vote",
-   "video": "advt/desk.mp4",
-   "dur": 49
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOLIDAY CEASEFIRES ON THE TABLE — DEC 31–JAN 2 AND JAN 6–8, PLUS THE WAR'S LARGEST PRISONER EXCHANGE: 3,404 PEOPLE HOME",
-  "ANDRÉ RIEU'S 'LET IT SNOW' CHRISTMAS CONCERT OPENS IN THEATRES TODAY — SCREENINGS DEC 13 AND 15",
-  "NASA'S PICTURE OF THE DAY: GEMINID METEORS OVER THE MAGIC TELESCOPES",
-  "RESEARCHERS FIND AN IMMUNE SWITCH THAT CAN SHUT DOWN CHRONIC GUT INFLAMMATION",
-  "TURKEY–SYRIA POWER LINK TO DELIVER 500 MW TO ALEPPO",
-  "REVIVED $18 BILLION RAIL LINE BEGINS OPERATIONS IN MALAYSIA"
+  "MOULIN ROUGE AT 25 — ANNIVERSARY SCREENINGS DEC 12 AND 13 WITH A WELCOME FROM BAZ LUHRMANN",
+  "TWO SHIPS AT MERCURY — BEPICOLOMBO SPLITS INTO TWO ORBITERS AFTER AN EIGHT-YEAR JOURNEY",
+  "IRAQ'S NATIONAL MUSEUM REOPENS IN BAGHDAD WITH 10,000 ARTEFACTS ON DISPLAY",
+  "GERMANY'S RENEWABLES ALREADY BEAT ALL OF 2025 — A RECORD YEAR FOR GREEN POWER",
+  "BIG GHUN'S FIRST FILM WINS TWO PRIZES AT REFFA",
+  "MOUNTAIN NYALA NUMBERS NEARLY TRIPLE IN ETHIOPIA'S BALE MOUNTAINS"
  ],
- "updatedCT": "Dec 13, 2026, 1:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 2:35 AM CT"
 }
