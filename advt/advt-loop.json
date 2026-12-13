@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Hope in 750 Cinemas: RAYE's Symphony With 117 Musicians",
-   "body": "RAYE's concert film This Symphony May Contain Hope screens Dec. 13 in more than 750 cinemas worldwide: filmed at Royal Albert Hall with 117 musicians, in four season-inspired acts, with her family on stage. She leads the 2027 Grammy nominations with 11, matching the record for a female artist. Source: Rex Wilmslow, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "410 Treetop Bridges: Costa Rica's Sloths Cross Safely Again",
-   "body": "About 410 rope canopy bridges along Costa Rica's Caribbean coast are reconnecting forest for sloths and other mammals: cameras on 61 bridges counted 3,250 crossing events by 12 species, including both local sloth species. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing the Sloth Conservation Foundation."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "17 Hours Around an Island: Croatian Swimmer Dina Levacic Sets a Saint Helena Record",
-   "body": "Croatian open-water swimmer and doctoral student Dina Levacic circled remote Saint Helena, about 60 kilometres, in 17 hours, 13 minutes and 28 seconds — a recognised women's record, reported by Guinness World Records. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing Guinness World Records."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Fair Chance at a Transplant: New Law Bars Disability-Only Denials",
-   "body": "The funding law signed this weekend incorporates the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which prohibits covered providers from denying qualified people access to organ transplants solely because of their disabilities. Source: BizzBuzz / IANS reporting, Dec. 13, 2026 (via search results)."
+   "title": "A Soundtrack on Top, Twice: GTA VI: The Album Holds No. 1",
+   "body": "Grand Theft Auto VI: The Album holds No. 1 on the Billboard 200 for a second week with 109,000 equivalent album units — the first soundtrack since A Star Is Born in 2018 to top the chart in its first two weeks. Source: Entertainment News Roundup, Dec. 13, 2026 (opened in full), citing TheSource."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "New Structures in Our Sun's Bubble: NASA's IMAP Maps the Heliosphere",
-   "body": "NASA's IMAP mission, presented at the AGU 2026 meeting, has found solar-wind vortex structures astronomers predicted in the heliosphere — the protective bubble around our solar system — with sharper resolution and a wider energy range than before. Source: Phys.org, Dec. 2026 (via search results)."
+   "title": "A Piece of Life's Energy Molecule, Found in Asteroid Dust",
+   "body": "Bennu samples returned by NASA's OSIRIS-REx contain triphosphate, the energy-carrying tail of ATP; adenine and ribose were already found. ATP itself was not detected and there is no sign of life — the ingredients can form in space. Source: Newsgathering, Dec. 13, 2026 (opened in full), citing Nature Astronomy and NASA, Dec. 11."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
-   "body": "Angel Studios earned its first No. 1 opening: Zero A.D.: The Birth of Christ took $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million. Source: TheWrap, Dec. 13, 2026 (opened in full, previous hour)."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Healthier First Days: Guyana Protects Newborns From HIV and Syphilis",
+   "body": "WHO validated Guyana's elimination of mother-to-child transmission of HIV and syphilis as a public health problem, announced on World AIDS Day, Dec. 1: routine prenatal testing, free public health services, remote consultations and maternity waiting homes. Guyana joins 14 other countries and territories in the Americas with this recognition. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Seven First Views: NASA's Roman Telescope Opens Its Eyes",
+   "body": "NASA unveiled Roman's first seven views at the AGU meeting in San Francisco on Dec. 7: a Carina Nebula mosaic captured in nine hours — an area earlier telescopes would need more than a month to image at similar resolution — plus about 300 million stars near the Milky Way centre, and a starlight-suppression step toward imaging distant planets. Full science operations expected by Jan. 1, 2027. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing NASA."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Skye Is Home: Puppy and Carer Rescued From a Scottish Cliff",
+   "body": "Wick lifeboat volunteers and coastguard teams rescued springer spaniel Skye and her stranded carer from below a cliff at Wick Bay as the tide came in; both reached the station safely and Skye, with only minor injuries, was recovering at home. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing RNLI."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Full-Year Care for Veterans: VA Funding Locked In Through September",
+   "body": "The signed funding law gives the Department of Veterans Affairs full-year funding: $144.2 billion in discretionary money, 8.3 percent above the 2026 enacted level, plus $28.6 billion for military construction across more than 290 projects, while most agencies run through March 19, 2027. Source: TWStar / committee summary reporting, Dec. 13, 2026 (via search results)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Grand Theft Auto VI: The Album holds No. 1 on the Billboard 200 for a second week with 109,000 equivalent album units, the Entertainment News Roundup reported Dec. 13, 2026 (opened in full), citing TheSource. It is the first soundtrack since A Star Is Born in 2018 to top the chart in its first two weeks. Teaches: music travels with the stories people live inside — a great song placed in a world people love can reach listeners everywhere. Source: Entertainment News Roundup / Fred Richani TSC News, Dec. 13, 2026 (opened in full), citing TheSource.",
+   "id": "seg-411-gta-vi-album",
+   "src": "advt/seg-411-gta-vi-album.mp3",
+   "title": "🎬 A Soundtrack on Top, Twice: GTA VI: The Album Holds No. 1",
+   "video": "advt/party.mp4",
+   "dur": 41
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Researchers led by Hiroshi Naraoka of JAXA reported in Nature Astronomy on Dec. 11, 2026 that samples from asteroid Bennu — returned by NASA's OSIRIS-REx on Sept. 24, 2023 — contain triphosphate, the energy-carrying tail of ATP, the molecule cells use to store and spend energy. Adenine and ribose, ATP's other two parts, had already been found in Bennu samples. ATP itself was NOT detected and there is no sign of life. Teaches: life's chemistry ingredients can form in space, and ingredients are not the meal. Source: Newsgathering, Dec. 13, 2026 (opened in full), citing Nature Astronomy (Dec. 11) and NASA (Dec. 11).",
+   "id": "seg-412-bennu-atp",
+   "src": "advt/seg-412-bennu-atp.mp3",
+   "title": "🪐 A Piece of Life's Energy Molecule, Found in Asteroid Dust",
+   "video": "advt/jupiter.mp4",
+   "dur": 45
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🎬 Fair Trade for Musicians: LANDR Opens Its Opt-In AI Licensing Program to Every Distributor",
    "video": "advt/party.mp4",
    "dur": 50
-  },
-  {
-   "block": "Global Good News",
-   "desc": "All nine Guam kingfishers (sihek) released on Palmyra Atoll survived their first full year in the wild, GoodWorld reported Dec. 13, 2026 (opened in full), citing a U.S. Fish and Wildlife Service update of Jan. 8, 2026. The four females and five males had lived under human care because their native Guam habitat was unsafe; Palmyra offers a protected setting where researchers study how the birds establish themselves outside captivity. The milestone does not mean the species has recovered in Guam, but it proves the conservation introduction can sustain these birds in the wild. Teaches: patient preparation and protected places give a species a second chance. Source: GoodWorld, Dec. 13, 2026 (opened in full).",
-   "id": "seg-402-guam-kingfishers",
-   "src": "advt/seg-402-guam-kingfishers.mp3",
-   "title": "🌍 Nine Out of Nine: Every Released Guam Kingfisher Survives Its First Year in the Wild",
-   "video": "advt/phoenix.mp4",
-   "dur": 46
-  },
-  {
-   "block": "American Politics",
-   "desc": "The House passed a five-year farm bill by 376-43 on Friday, Fifth Bell reported Dec. 12, 2026 (opened in full) — the first new farm bill since 2018. The 1,370-page bill funds farm and nutrition programs, locks in more conservation funding, expands disaster relief for crop farmers and livestock ranchers, permanently authorizes year-round E15 sales, and reinstates country-of-origin labeling for beef. Senate Majority Leader John Thune said he intends to move it through the Senate before the chamber adjourns for the year. Teaches: food connects everyone, so its policy can unite everyone too. Source: Fifth Bell, Dec. 12, 2026 (opened in full).",
-   "id": "seg-399-farm-bill",
-   "src": "advt/seg-399-farm-bill.mp3",
-   "title": "🇺🇸 376 to 43 for Farm Families: The House Passes the First Farm Bill Since 2018",
-   "video": "advt/desk.mp4",
-   "dur": 45
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOPE IN 750 CINEMAS — RAYE'S SYMPHONY WITH 117 MUSICIANS AT ROYAL ALBERT HALL",
-  "410 TREETOP BRIDGES — COSTA RICA'S SLOTHS CROSS SAFELY AGAIN",
-  "17 HOURS AROUND AN ISLAND — DINA LEVACIC SETS A SAINT HELENA SWIM RECORD",
-  "A FAIR CHANCE AT A TRANSPLANT — NEW LAW BARS DISABILITY-ONLY DENIALS",
-  "NASA'S IMAP — NEW STRUCTURES FOUND IN OUR SUN'S PROTECTIVE BUBBLE",
-  "ANGEL'S FIRST NO. 1 — ZERO A.D. OPENS ON TOP WITH $14 MILLION"
+  "A SOUNDTRACK ON TOP, TWICE — GTA VI: THE ALBUM HOLDS NO. 1 ON THE BILLBOARD 200",
+  "A PIECE OF LIFE'S ENERGY MOLECULE — FOUND IN ASTEROID BENNU DUST",
+  "HEALTHIER FIRST DAYS — GUYANA PROTECTS NEWBORNS FROM HIV AND SYPHILIS",
+  "SEVEN FIRST VIEWS — NASA'S ROMAN TELESCOPE OPENS ITS EYES",
+  "SKYE IS HOME — PUPPY AND CARER RESCUED FROM A SCOTTISH CLIFF",
+  "FULL-YEAR CARE FOR VETERANS — VA FUNDING LOCKED IN THROUGH SEPTEMBER"
  ],
- "updatedCT": "Dec 13, 2026, 11:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 12:35 PM CT"
 }
