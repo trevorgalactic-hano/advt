@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
+   "body": "Angel Studios earned its first No. 1 opening: Alejandro Monteverde's Zero A.D.: The Birth of Christ took $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million. Source: TheWrap, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A Service Year That Leads to a Tech Career: ServiceNow Puts $3 Million Behind City Year",
+   "body": "ServiceNow committed $3 million over three years, announced Dec. 8, 2026, to expand City Year's service-to-career pathways: AmeriCorps members serving as student success coaches gain technology skills, mentorship, RiseUp micro-credentials and a path to internships and full-time roles. Source: City Year, Dec. 8, 2026 (via search results; site robot check blocked full fetch)."
+  },
+  {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Families Coming Home: Holiday Ceasefire and 3,404-Person Prisoner Exchange Agreed",
-   "body": "Russia and Ukraine have agreed a holiday ceasefire and a prisoner exchange of 3,404 people — 1,702 from each side — reuniting families for the holidays, with one report placing the exchange Dec. 24-26. Source: Finally Some Good News, Dec. 13, 2026 (opened in full), citing Al Jazeera."
+   "title": "Home Again in Moldova: Three Young Siblings Return to Their Parents",
+   "body": "Three young siblings in Moldova are living with their parents again after two months in residential care, in Sărătenii Vechi, with local professionals and relatives helping with kindergarten, medical care and social assistance, under a UNICEF-backed programme supported by Sweden. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing UNICEF Moldova (reported Nov. 3, 2026)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "An Extra Kick for the Moon: NASA Adds a New Stage to Orion",
-   "body": "NASA announced Dec. 12 it is working with Northrop Grumman on a CASTOR 30B kick stage to place Orion in low lunar orbit, simplifying the lander rendezvous ahead of a crewed Moon return in 2028; up to 10 motors by 2028. Source: NASA, Dec. 12, 2026 (opened in full)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Front-Row Seat at Home: Ariana Grande's Eternal Sunshine Film Is Streaming",
-   "body": "Ariana Grande's eternal sunshine tour concert film premiered on Peacock Dec. 12 with a 23-song live album the same day and a making-of documentary Dec. 11; the tour closed with 10 nights at London's O2 Arena. Source: Peacock, Dec. 12, 2026 (opened in full)."
+   "title": "A Longer-Lasting Battery Without Cobalt? Full-Cell Tests Point a New Way",
+   "body": "Oak Ridge and Argonne researchers tested manganese-rich batteries in complete cells through hundreds of cycles and did not see the damage simpler tests predicted — a promising route toward affordable cobalt-free storage. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing Argonne National Laboratory."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Healthier First Days: Guyana Protects Newborns From HIV and Syphilis",
-   "body": "WHO has validated Guyana's elimination of transmission of HIV and syphilis from mothers to babies as a public health problem. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
+   "title": "Skye Is Home: Lifeboat Volunteers Rescue a Puppy and Her Carer at Wick Bay",
+   "body": "Wick lifeboat volunteers and coastguard teams rescued springer spaniel Skye and her stranded carer from below a cliff at Wick Bay, Scotland, as the tide came in; the RNLI reported only minor injuries, and Skye is recovering at home. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing RNLI."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Safe Crossings in the Treetops: 410 Rope Bridges Help Costa Rica's Sloths",
-   "body": "A conservation team has installed about 410 rope bridges along Costa Rica's Caribbean coast, and cameras confirm tree-dwelling mammals, including both local sloth species, use the crossings. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Around an Island in 17 Hours: Croatian Swimmer Sets a Saint Helena Record",
-   "body": "Dina Levacic circled the remote South Atlantic island of Saint Helena in 17 hours, 13 minutes and 28 seconds, earning a recognised women's swimming record. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
+   "title": "Trade That Doubles: India and Canada Conclude a Landmark Partnership Deal",
+   "body": "India and Canada have formally concluded negotiations for a comprehensive economic partnership agreement aiming to double two-way trade to 70 billion Canadian dollars by 2030, finalized at Parliament Hill in Ottawa. Source: Finally Some Good News, Dec. 13, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Angel Studios earned its first No. 1 opening with Zero A.D.: The Birth of Christ, TheWrap reported Dec. 13, 2026 (opened in full). The Alejandro Monteverde film opened with $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million in its fourth weekend ($289 million domestic, $554 million global). Zero A.D. now ranks among Angel's top five openings ever, alongside David and Young Washington. Teaches: a clear audience, served with care, can open doors that size alone cannot. Source: TheWrap, Dec. 13, 2026 (opened in full).",
+   "id": "seg-407-zero-ad-first-no1",
+   "src": "advt/seg-407-zero-ad-first-no1.mp3",
+   "title": "🎬 Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
+   "video": "advt/party.mp4",
+   "dur": 44
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Researchers at Oak Ridge and Argonne national laboratories, with university partners, tested manganese-rich lithium-ion batteries in complete cells through hundreds of charging cycles, GoodWorld reported Dec. 13, 2026 (opened in full), citing Argonne National Laboratory (announced Dec. 8, 2026). Unlike earlier simplified experiments, the full cells did not show the expected deterioration of the oxygen reaction; preserving active lithium by limiting unwanted reactions may be the better research priority. The study does not demonstrate a commercial battery, but points toward affordable cobalt-free storage. Teaches: test ideas in real-world conditions, because the full picture can change the answer. Source: GoodWorld, Dec. 13, 2026 (opened in full).",
+   "id": "seg-408-cobalt-free-battery",
+   "src": "advt/seg-408-cobalt-free-battery.mp3",
+   "title": "🪐 A Longer-Lasting Battery Without Cobalt? Full-Cell Tests Point a New Way",
+   "video": "advt/jupiter.mp4",
+   "dur": 43
   },
   {
    "block": "Space & Science",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 396 to 13 for More Homes: The House Passes a Bipartisan Housing Bill",
    "video": "advt/desk.mp4",
    "dur": 44
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Voyager 1 resumed sending engineering data on Dec. 8, 2026 after more than three weeks sending only a bare radio tone, NASA announced Dec. 10, 2026, Voyager Files reported Dec. 11, 2026 (opened in full). The fault was misconfigured state vectors in its flight data subsystem; engineers reset it, helped by mission records from 1981. Voyager 1 is one light-day from Earth — 16.1 billion miles (25.9 billion km) — so a command takes a full day each way. Science data stays paused while health is confirmed. Teaches: keep good notes and stay patient. Source: Voyager Files, Dec. 11, 2026 (opened in full), citing NASA Dec. 10, 2026.",
-   "id": "seg-398-voyager-voice",
-   "src": "advt/seg-398-voyager-voice.mp3",
-   "title": "🪐 Talking Again, One Light-Day Away: Voyager 1 Finds Its Voice With Help From 1981",
-   "video": "advt/jupiter.mp4",
-   "dur": 41
-  },
-  {
-   "block": "American Politics",
-   "desc": "Two Republican wins in Louisiana runoff races on Dec. 12, 2026 marked the final contests of the 2026 midterms, USA TODAY reported Dec. 12, 2026 (opened in full), via the Shreveport Times. State Sen. Blake Miguez will represent the 6th District after leading Democrat Chauna Banks 56% to 44%, and State Rep. Gabe Firment will represent the 5th District after leading Democrat Pat Moore 57% to 43%; both held insurmountable leads and were backed by President Trump. Firment succeeds Julia Letlow, whom voters promoted to the U.S. Senate on Nov. 3. Teaches: runoffs reward voters who show up twice. Source: USA TODAY, Dec. 12, 2026 (opened in full).",
-   "id": "seg-395-louisiana-finale",
-   "src": "advt/seg-395-louisiana-finale.mp3",
-   "title": "🇺🇸 The Midterms End in Louisiana: Two Runoff Winners Head to the House",
-   "video": "advt/desk.mp4",
-   "dur": 45
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "FAMILIES COMING HOME — HOLIDAY CEASEFIRE AND 3,404-PERSON PRISONER EXCHANGE AGREED",
-  "AN EXTRA KICK FOR THE MOON — NASA ADDS A CASTOR KICK STAGE TO ORION FOR 2028",
-  "ETERNAL SUNSHINE AT HOME — ARIANA GRANDE'S CONCERT FILM NOW STREAMING ON PEACOCK",
-  "GUYANA MILESTONE — WHO VALIDATES END OF MOTHER-TO-BABY HIV AND SYPHILIS TRANSMISSION",
-  "410 ROPE BRIDGES FOR SLOTHS — COSTA RICA'S TREETOP CROSSINGS ARE WORKING",
-  "17 HOURS AROUND SAINT HELENA — CROATIAN SWIMMER DINA LEVACIC SETS THE RECORD"
+  "ANGEL'S FIRST NO. 1 — ZERO A.D. OPENS ON TOP WITH $14 MILLION",
+  "SERVICE TO CAREER — SERVICENOW PUTS $3 MILLION BEHIND CITY YEAR PATHWAYS FOR YOUNG ADULTS",
+  "HOME AGAIN IN MOLDOVA — THREE YOUNG SIBLINGS RETURN TO THEIR PARENTS",
+  "COBALT-FREE BATTERY HOPE — FULL-CELL TESTS POINT TO LONGER-LASTING STORAGE",
+  "SKYE IS HOME — LIFEBOAT VOLUNTEERS RESCUE A PUPPY AT WICK BAY",
+  "INDIA AND CANADA — LANDMARK DEAL AIMS TO DOUBLE TRADE BY 2030"
  ],
- "updatedCT": "Dec 13, 2026, 9:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 10:35 AM CT"
 }
