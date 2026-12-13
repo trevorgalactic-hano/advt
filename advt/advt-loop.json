@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Unanimous for Veterans: The Senate Passes a Sweeping Benefits Package",
-   "body": "The Senate passed the Take Care of America's Veterans Act by unanimous consent on Dec. 11: the Major Richard Star Act restores full disability plus retirement pay for combat-injured retirees, Love Lives On protects surviving spouses who remarry, and suicide-prevention and VA reforms are included. The American Legion says advocates sent 150,000+ messages; the House is next. Sources: The Legacy Newspaper, Dec. 13, 2026 (opened in full); The American Legion, Dec. 13, 2026 (opened in full)."
+   "title": "A Year of Certainty for Care: Bipartisan Health Package Heads to a House Vote",
+   "body": "The Health Care Extenders and Improvement Act, introduced Dec. 10 in both chambers by leaders of both parties, would carry most health extenders through Dec. 31, 2027 — community health centers $4.6 billion for FY2027 plus $1.16 billion for Oct.–Dec. 2027 — speed Medicare coverage of breakthrough devices, and boost biosimilar competition. The House plans a vote as early as next week. Source: AZBio, Dec. 13, 2026 (opened in full)."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "First to Two Billion: Universal Tops the 2026 Box Office",
-   "body": "Universal is the first studio to pass $2 billion at the 2026 North American box office — its second time at that mark — helped by The Odyssey and The Super Mario Galaxy Movie, with Avengers: Doomsday still to come. Source: Encoriva, Dec. 13, 2026 (opened in full), citing Deadline, The Hollywood Reporter and Variety."
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Closest Pair Yet: Two Supermassive Black Holes, 570 Light-Years Apart",
+   "body": "NASA's Chandra Observatory confirmed two supermassive black holes just 570 light-years apart in MG B2016+112, 11.8 billion light-years away — the closest confirmed pair from the universe's first two billion years, resolved with the Very Large Telescope's MUSE and gravitational lensing. Source: SpaceWire Daily, Dec. 13, 2026 (opened in full), summarizing ScienceDaily."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A First Flight in Ten Years: Chester Zoo's Bali Myna Chick Fledges",
-   "body": "A Bali myna chick has fledged at Chester Zoo for the first time in 10 years, hatched to a conservation breeding-program pair. The critically endangered species is thought to have fewer than 600 birds left in the wild; Chester has cared for it since 1973 and now looks after seven. Source: The Good News Brief, Dec. 13, 2026 (opened in full), citing Popular Science."
+   "title": "A Leukaemia Drug Gives Hope Against Childhood Bone Cancer — In Mice, So Far",
+   "body": "Spanish researchers led from Asturias found dasatinib, a leukaemia drug, plus doxorubicin significantly reduced chemo-resistant osteosarcoma growth in mice, while either drug alone barely did; published in MedComm and announced by CSIC. It has not been tested in patients yet. Sources: The Sun Report / Euronews reporting, Dec. 13, 2026 (via search results), citing MedComm and CSIC."
   },
   {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Leave It, Report It, Save History: A Visitor Finds a 12,000-Year-Old Tool in Utah",
-   "body": "A visitor to Arches National Park left a stone point undisturbed and reported it — archaeologists identified the first documented Clovis point in the park, from a tradition about 12,000 to 13,000 years old, made of local quartzite. Announced by the National Park Service on Dec. 10. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing the National Park Service."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "16,300 Toys Over the Goal Line: A Bridge, a Radio Crew and Two Counties Out-Give Themselves",
+   "body": "The 12th annual Santa D toy drive on the Columbia-Wrightsville Bridge collected more than 16,300 toys against a 15,000 goal, plus nearly $41,000, for Toys for Tots in York and Lancaster counties — over 118,000 toys since 2015. Source: Today in Lancaster, Dec. 13, 2026 (via search results), citing ABC27."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Small Screens, Huge Welcome: 'The Debut' Sets the Year's Best Limited Opening",
-   "body": "Jesse Eisenberg's A24 film The Debut opened to $539,000 on just five screens in New York and Los Angeles — a $108,000 per-screen average, the biggest limited opening of 2026 and A24's second best ever. Source: Encoriva, Dec. 13, 2026 (opened in full), citing Deadline."
+   "title": "Back to Paris, 1988: George Michael's Faith Tour Film Opens Fourth",
+   "body": "The restored George Michael: The Faith Tour film, shot on 35mm over two Paris nights in 1988, opened fourth in North America with an estimated $1.08 million on Friday from 1,347 theaters, heading toward about $2.2 million for the weekend. Source: TML, Dec. 13, 2026 (opened in full), citing Variety estimates reported Dec. 12."
   },
   {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Notes Into Knowledge: AI Helps Doctors Study 16,000 Patients' Real Care",
-   "body": "A Drexel University and RespondHealth system turned narrative clinical notes into structured data with 99.4% accuracy and completeness in physician-checked tests, then helped study more than 16,000 adults starting GLP-1 medicines — notes supplied 70% of the blood-sugar readings used. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing Drexel University."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "First Call, Safe Ashore: A New Lifeboat's First Rescue in Northern Ireland",
+   "body": "Larne RNLI volunteers rescued a boater unharmed from a flooding inflatable craft off Carnfunnock on Dec. 3 — the first emergency response for the station's new Hellenic Horizon inshore lifeboat; both lifeboats recovered the craft to the slipway. Source: GoodWorld, Dec. 12, 2026 (opened in full), citing RNLI."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Health Care Extenders and Improvement Act was introduced Dec. 10, 2026 in both chambers by bipartisan, bicameral leaders, AZBio reported Dec. 13, 2026 (opened in full). The House plans a vote under suspension as early as next week. It would carry most health extenders through Dec. 31, 2027 — community health centers $4.6 billion for FY2027 plus $1.16 billion for Oct-Dec 2027 — speed Medicare coverage for breakthrough devices, and increase biosimilar competition. Teaches: extenders are bridges — short extensions keep care running while a longer deal is built. Source: AZBio, Dec. 13, 2026 (opened in full).",
+   "id": "seg-415-health-extenders",
+   "src": "advt/seg-415-health-extenders.mp3",
+   "title": "🇺🇸 A Year of Certainty for Care: Bipartisan Health Package Heads to a House Vote",
+   "video": "advt/desk.mp4",
+   "dur": 42
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Astronomers using NASA's Chandra X-ray Observatory confirmed a record-breaking pair of supermassive black holes in MG B2016+112, 11.8 billion light-years away, SpaceWire Daily reported Dec. 13, 2026 (opened in full), summarizing ScienceDaily. The two sit just 570 light-years apart — the closest confirmed pair from when the universe was about two billion years old. Chandra data plus the Very Large Telescope's MUSE, helped by gravitational lensing, resolved them; they likely met when their galaxies merged and may merge themselves in about two billion years, generating gravitational waves. Teaches: galaxies collide, and their central black holes drift together. Sources: SpaceWire Daily, Dec. 13, 2026 (opened in full), citing The Astrophysical Journal / ApJ Letters studies led by Daniel Schwartz (CfA) and Sisk-Reynes / Huyan.",
+   "id": "seg-416-black-hole-pair",
+   "src": "advt/seg-416-black-hole-pair.mp3",
+   "title": "🪐 Closest Pair Yet: Two Supermassive Black Holes, 570 Light-Years Apart",
+   "video": "advt/jupiter.mp4",
+   "dur": 44
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🪐 An Extra Kick for the Moon: NASA Adds a New Stage to Orion",
    "video": "advt/jupiter.mp4",
    "dur": 49
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Ariana Grande's eternal sunshine tour concert film premiered on Peacock on Dec. 12, 2026, Peacock reported (opened in full). The film and live album feature a 23-song setlist across five acts, including 7 rings, thank u, next and we can't be friends (wait for your love). The behind-the-scenes documentary eternal sunshine diaries: the making of the tour arrived Dec. 11. The tour ran June to September 2026, closing with 10 nights at London's O2 Arena. Teaches: record your work well, and one live run can keep reaching people everywhere. Source: Peacock, Dec. 12, 2026 (opened in full).",
-   "id": "seg-406-ariana-eternal-sunshine",
-   "src": "advt/seg-406-ariana-eternal-sunshine.mp3",
-   "title": "🎬 A Front-Row Seat at Home: Ariana Grande's Eternal Sunshine Film Is Streaming",
-   "video": "advt/party.mp4",
-   "dur": 44
-  },
-  {
-   "block": "American Politics",
-   "desc": "President Trump has signed H.R. 1520 into law, India Life reported Dec. 13, 2026 (opened in full), reporting the White House. The bipartisan bill keeps most federal agencies funded through March 19, 2027 and averts a holiday shutdown; the Senate passed it 82-14 and the House 344-74. Veterans affairs, military construction and the legislative branch are funded for the full year ending Sept. 30, 2027. It also carries the Charlotte Woodward Organ Transplant Discrimination Prevention Act, protecting people with disabilities in transplant access, and expands rural veterans health care. Teaches: keeping basic services running is work both sides can still do together. Source: India Life, Dec. 13, 2026 (opened in full).",
-   "id": "seg-403-funding-signed",
-   "src": "advt/seg-403-funding-signed.mp3",
-   "title": "🇺🇸 Signed Into Law: Bipartisan Funding Keeps the Government Open Through March",
-   "video": "advt/desk.mp4",
-   "dur": 51
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "UNANIMOUS FOR VETERANS — THE SENATE PASSES A SWEEPING BENEFITS PACKAGE",
-  "FIRST TO TWO BILLION — UNIVERSAL TOPS THE 2026 BOX OFFICE",
-  "A FIRST FLIGHT IN TEN YEARS — CHESTER ZOO'S BALI MYNA CHICK FLEDGES",
-  "LEAVE IT, REPORT IT, SAVE HISTORY — A 12,000-YEAR-OLD TOOL FOUND IN UTAH",
-  "SMALL SCREENS, HUGE WELCOME — 'THE DEBUT' SETS THE YEAR'S BEST LIMITED OPENING",
-  "NOTES INTO KNOWLEDGE — AI HELPS DOCTORS STUDY 16,000 PATIENTS' REAL CARE"
+  "A YEAR OF CERTAINTY FOR CARE — BIPARTISAN HEALTH PACKAGE HEADS TO A HOUSE VOTE",
+  "CLOSEST PAIR YET — TWO SUPERMASSIVE BLACK HOLES, 570 LIGHT-YEARS APART",
+  "A LEUKAEMIA DRUG GIVES HOPE AGAINST CHILDHOOD BONE CANCER — IN MICE, SO FAR",
+  "16,300 TOYS OVER THE GOAL LINE — SANTA D'S BRIDGE DRIVE SETS A RECORD",
+  "BACK TO PARIS, 1988 — GEORGE MICHAEL'S FAITH TOUR FILM OPENS FOURTH",
+  "FIRST CALL, SAFE ASHORE — A NEW LIFEBOAT'S FIRST RESCUE IN NORTHERN IRELAND"
  ],
- "updatedCT": "Dec 13, 2026, 1:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 2:35 PM CT"
 }
