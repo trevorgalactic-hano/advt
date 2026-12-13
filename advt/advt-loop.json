@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "One Hundred and One Years of Joy: Dick Van Dyke Turns 101",
+   "body": "Disney Legend Dick Van Dyke turns 101 on Dec. 13, 2026 — Bert in Mary Poppins, a Daytime Emmy at 98, and birthday tributes from his 10-year-old great-granddaughter Kyla and his wife Arlene Silver. Source: Disney Dining, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Welcome Home, Tigers: Thailand's Forest Sees Cubs Again",
+   "body": "Tigers are back and apparently breeding in Thailand's Salak Phra Wildlife Sanctuary — camera traps photographed five tigers, including two cubs, in 2025, and the Western Forest Complex population grew from about 40 in 2007 to over 140 in 2024. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
+  },
+  {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Bridge, Not a Finish Line: Bipartisan Funding Bill Signed Through March 19",
-   "body": "President Trump signed H.R. 1520 on Saturday, funding most federal agencies through March 19, 2027 and averting a holiday shutdown — Senate 82–14, House 344–74. Veterans, military construction and the legislative branch are funded for the full year, and the package carries protection against disability discrimination in organ transplants. Source: BizzBuzz News, Dec. 13, 2026 (opened in full)."
+   "title": "A Second Chance at a First Degree: SUNY Reconnect Opens Its Doors Wider",
+   "body": "New York's SUNY Reconnect offers free tuition, fees, books and supplies for adults ages 25–55 earning an associate degree in a high-demand field — Chancellor King and Workers' Compensation Board Chair Foster held a virtual information session for injured workers on Dec. 13, 2026. Source: Jobs & Careers Watch, Dec. 13, 2026 (via search results), reporting New York State."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "One Thousand Iguanas Home: Jamaica's Rock Iguana Passes a Milestone",
+   "body": "The critically endangered Jamaican rock iguana — once thought extinct, rediscovered in 1990 — passed 1,000 headstarted young released into the Hellshire Hills in November 2026, after 33 more were reintroduced. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Mapping the Bubble We Live In: IMAP Finds a Filament at the Solar System's Edge",
-   "body": "NASA's IMAP probe, after six months, made the sharpest map ever of the heliosphere and found a filament — first evidence of enormous vortices curling along its outer boundary — with evidence favouring a windsock shape. Source: SciBeat, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Universal Becomes First Studio to Cross $2 Billion at the 2026 Domestic Box Office",
-   "body": "Universal is the first studio to pass $2 billion at the 2026 North American box office, Deadline, The Hollywood Reporter and Variety reported Dec. 13, 2026 — a milestone for cinemas and the young crews who make the films. Source: Deadline via Encoriva Industry Pulse, Dec. 13, 2026 (via search results)."
+   "title": "The Tiniest Fish, Bouncing Back: Devils Hole Pupfish Count Hits 137",
+   "body": "A National Park Service survey on Oct. 10, 2026 counted 137 Devils Hole pupfish in their single Nevada cavern shelf — up from just 38 in spring 2025 after earthquakes rattled their home. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "All Nine Released Guam Kingfishers Survive Their First Year in the Wild",
-   "body": "Every sihek — Guam kingfisher — released on Palmyra Atoll survived beyond the first anniversary of the conservation introduction, a hopeful return for a bird once lost from the wild. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Guyana Reaches Milestone Protecting Newborns From HIV and Syphilis",
-   "body": "WHO has validated Guyana's elimination of transmission of HIV and syphilis from mothers to babies as a public health problem — care reaching families at the very start of life. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "At 83, Robert De Niro Becomes Saturday Night Live's Oldest Host",
-   "body": "De Niro hosted Saturday Night Live on Dec. 13 at 83, the oldest host in the show's history, in his first hosting turn in 16 years — with Mick Jagger, also 83, appearing in a sketch. Source: VIREOM, Dec. 13, 2026 (via search results)."
+   "title": "Light for More Homes: Togo's Electricity Access Climbs to 77 Percent",
+   "body": "Access to basic electricity in Togo rose from about 50 percent in 2020 to 77.2 percent by July 2026, helped by grid expansion and more than 367,000 solar kits from Project CIZO. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Disney Legend Dick Van Dyke turns 101 on Dec. 13, 2026, Disney Dining reported Dec. 13, 2026 (opened in full). Born Dec. 13, 1925 in West Plains, Missouri and raised in Danville, Illinois, he played Bert in Mary Poppins, headlined The Dick Van Dyke Show, was named a Disney Legend in 1998, and won a Daytime Emmy in 2024 at age 98. His 10-year-old great-granddaughter Kyla shared a birthday tribute and his wife Arlene Silver shared dancing and holiday clips. Teaches: joy is a craft you can practice for a lifetime. Source: Disney Dining, Dec. 13, 2026 (opened in full).",
+   "id": "seg-421-van-dyke-101",
+   "src": "advt/seg-421-van-dyke-101.mp3",
+   "title": "🎬 One Hundred and One Years of Joy: Dick Van Dyke Turns 101",
+   "video": "advt/party.mp4",
+   "dur": 44
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Tigers have returned to Thailand's Salak Phra Wildlife Sanctuary and now appear to be breeding there, the Weekly Dose of Climate Hope reported Dec. 13, 2026 (opened in full), citing Mongabay and camera-trap research. Camera traps photographed five tigers, including two cubs, in 2025, after deer and wild cattle prey were reintroduced from 2011. The wider Western Forest Complex tiger population grew from about 40 in 2007 to over 140 in 2024. Teaches: recovery is slow, patient work — rebuild the prey, protect the forest, and patience works. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full).",
+   "id": "seg-422-tigers-thailand",
+   "src": "advt/seg-422-tigers-thailand.mp3",
+   "title": "🌍 Welcome Home, Tigers: Thailand's Forest Sees Cubs Again",
+   "video": "advt/tomorrow.mp4",
+   "dur": 46
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🎬 A Soundtrack on Top, Twice: GTA VI: The Album Holds No. 1",
    "video": "advt/party.mp4",
    "dur": 41
-  },
-  {
-   "block": "Space & Science",
-   "desc": "Researchers led by Hiroshi Naraoka of JAXA reported in Nature Astronomy on Dec. 11, 2026 that samples from asteroid Bennu — returned by NASA's OSIRIS-REx on Sept. 24, 2023 — contain triphosphate, the energy-carrying tail of ATP, the molecule cells use to store and spend energy. Adenine and ribose, ATP's other two parts, had already been found in Bennu samples. ATP itself was NOT detected and there is no sign of life. Teaches: life's chemistry ingredients can form in space, and ingredients are not the meal. Source: Newsgathering, Dec. 13, 2026 (opened in full), citing Nature Astronomy (Dec. 11) and NASA (Dec. 11).",
-   "id": "seg-412-bennu-atp",
-   "src": "advt/seg-412-bennu-atp.mp3",
-   "title": "🪐 A Piece of Life's Energy Molecule, Found in Asteroid Dust",
-   "video": "advt/jupiter.mp4",
-   "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "RAYE's orchestral concert film This Symphony May Contain Hope screens in more than 750 cinemas worldwide on Dec. 13, 2026, Rex Wilmslow reported (opened in full). Filmed at London's Royal Albert Hall in October 2026 with 117 musicians, directed by Rohan Blair-Mangat, it performs This Music May Contain Hope in four season-inspired acts, with RAYE's grandad Michael, grandma Agatha and sisters on stage. RAYE leads the 2027 Grammy nominations with 11, matching the record for a female artist in a single year. Teaches: turn your own story into something bigger, and bring your family with you. Source: Rex Wilmslow, Dec. 13, 2026 (opened in full).",
-   "id": "seg-409-raye-symphony-hope",
-   "src": "advt/seg-409-raye-symphony-hope.mp3",
-   "title": "🎬 Hope in 750 Cinemas: RAYE's Symphony With 117 Musicians",
-   "video": "advt/party.mp4",
-   "dur": 45
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "BIPARTISAN FUNDING BILL SIGNED THROUGH MARCH 19 — SHUTDOWN AVERTED",
-  "IMAP MAPS THE BUBBLE WE LIVE IN — FILAMENT FOUND AT THE SOLAR SYSTEM'S EDGE",
-  "UNIVERSAL FIRST STUDIO TO CROSS $2 BILLION AT THE 2026 DOMESTIC BOX OFFICE",
-  "ALL NINE GUAM KINGFISHERS SURVIVE THEIR FIRST YEAR IN THE WILD",
-  "GUYANA MILESTONE PROTECTING NEWBORNS FROM HIV AND SYPHILIS",
-  "AT 83, ROBERT DE NIRO BECOMES SNL'S OLDEST HOST"
+  "DICK VAN DYKE TURNS 101 — A CENTURY OF JOY, AND STILL DANCING",
+  "TIGERS RETURN AND BREED IN THAILAND'S SALAK PHRA SANCTUARY",
+  "SUNY RECONNECT: FREE DEGREES FOR ADULT LEARNERS IN HIGH-DEMAND FIELDS",
+  "JAMAICA'S ROCK IGUANA PASSES 1,000 RELEASED BACK INTO THE WILD",
+  "DEVILS HOLE PUPFISH REBOUND TO 137 IN THEIR ONE TINY CAVERN",
+  "TOGO ELECTRICITY ACCESS CLIMBS TO 77 PERCENT WITH SOLAR KITS"
  ],
- "updatedCT": "Dec 13, 2026, 4:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 5:35 PM CT"
 }
