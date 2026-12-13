@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
-   "body": "Angel Studios earned its first No. 1 opening: Alejandro Monteverde's Zero A.D.: The Birth of Christ took $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million. Source: TheWrap, Dec. 13, 2026 (opened in full)."
+   "title": "Hope in 750 Cinemas: RAYE's Symphony With 117 Musicians",
+   "body": "RAYE's concert film This Symphony May Contain Hope screens Dec. 13 in more than 750 cinemas worldwide: filmed at Royal Albert Hall with 117 musicians, in four season-inspired acts, with her family on stage. She leads the 2027 Grammy nominations with 11, matching the record for a female artist. Source: Rex Wilmslow, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "410 Treetop Bridges: Costa Rica's Sloths Cross Safely Again",
+   "body": "About 410 rope canopy bridges along Costa Rica's Caribbean coast are reconnecting forest for sloths and other mammals: cameras on 61 bridges counted 3,250 crossing events by 12 species, including both local sloth species. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing the Sloth Conservation Foundation."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "17 Hours Around an Island: Croatian Swimmer Dina Levacic Sets a Saint Helena Record",
+   "body": "Croatian open-water swimmer and doctoral student Dina Levacic circled remote Saint Helena, about 60 kilometres, in 17 hours, 13 minutes and 28 seconds — a recognised women's record, reported by Guinness World Records. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing Guinness World Records."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Service Year That Leads to a Tech Career: ServiceNow Puts $3 Million Behind City Year",
-   "body": "ServiceNow committed $3 million over three years, announced Dec. 8, 2026, to expand City Year's service-to-career pathways: AmeriCorps members serving as student success coaches gain technology skills, mentorship, RiseUp micro-credentials and a path to internships and full-time roles. Source: City Year, Dec. 8, 2026 (via search results; site robot check blocked full fetch)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Home Again in Moldova: Three Young Siblings Return to Their Parents",
-   "body": "Three young siblings in Moldova are living with their parents again after two months in residential care, in Sărătenii Vechi, with local professionals and relatives helping with kindergarten, medical care and social assistance, under a UNICEF-backed programme supported by Sweden. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing UNICEF Moldova (reported Nov. 3, 2026)."
+   "title": "A Fair Chance at a Transplant: New Law Bars Disability-Only Denials",
+   "body": "The funding law signed this weekend incorporates the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which prohibits covered providers from denying qualified people access to organ transplants solely because of their disabilities. Source: BizzBuzz / IANS reporting, Dec. 13, 2026 (via search results)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Longer-Lasting Battery Without Cobalt? Full-Cell Tests Point a New Way",
-   "body": "Oak Ridge and Argonne researchers tested manganese-rich batteries in complete cells through hundreds of cycles and did not see the damage simpler tests predicted — a promising route toward affordable cobalt-free storage. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing Argonne National Laboratory."
+   "title": "New Structures in Our Sun's Bubble: NASA's IMAP Maps the Heliosphere",
+   "body": "NASA's IMAP mission, presented at the AGU 2026 meeting, has found solar-wind vortex structures astronomers predicted in the heliosphere — the protective bubble around our solar system — with sharper resolution and a wider energy range than before. Source: Phys.org, Dec. 2026 (via search results)."
   },
   {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Skye Is Home: Lifeboat Volunteers Rescue a Puppy and Her Carer at Wick Bay",
-   "body": "Wick lifeboat volunteers and coastguard teams rescued springer spaniel Skye and her stranded carer from below a cliff at Wick Bay, Scotland, as the tide came in; the RNLI reported only minor injuries, and Skye is recovering at home. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing RNLI."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Trade That Doubles: India and Canada Conclude a Landmark Partnership Deal",
-   "body": "India and Canada have formally concluded negotiations for a comprehensive economic partnership agreement aiming to double two-way trade to 70 billion Canadian dollars by 2030, finalized at Parliament Hill in Ottawa. Source: Finally Some Good News, Dec. 13, 2026 (opened in full)."
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
+   "body": "Angel Studios earned its first No. 1 opening: Zero A.D.: The Birth of Christ took $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million. Source: TheWrap, Dec. 13, 2026 (opened in full, previous hour)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "RAYE's orchestral concert film This Symphony May Contain Hope screens in more than 750 cinemas worldwide on Dec. 13, 2026, Rex Wilmslow reported (opened in full). Filmed at London's Royal Albert Hall in October 2026 with 117 musicians, directed by Rohan Blair-Mangat, it performs This Music May Contain Hope in four season-inspired acts, with RAYE's grandad Michael, grandma Agatha and sisters on stage. RAYE leads the 2027 Grammy nominations with 11, matching the record for a female artist in a single year. Teaches: turn your own story into something bigger, and bring your family with you. Source: Rex Wilmslow, Dec. 13, 2026 (opened in full).",
+   "id": "seg-409-raye-symphony-hope",
+   "src": "advt/seg-409-raye-symphony-hope.mp3",
+   "title": "🎬 Hope in 750 Cinemas: RAYE's Symphony With 117 Musicians",
+   "video": "advt/party.mp4",
+   "dur": 45
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Volunteers and the Sloth Conservation Foundation have installed about 410 rope canopy bridges along Costa Rica's Caribbean coast, GoodWorld reported Dec. 13, 2026 (opened in full), citing the foundation's Nov. 25 report. Cameras monitoring 61 bridges documented 3,250 crossing events by 12 mammal species, including both local sloth species, giving animals a safer route above roads, traffic and dogs, with habitat restoration alongside. Teaches: simple, kind design can reconnect a broken habitat. Source: GoodWorld, Dec. 13, 2026 (opened in full).",
+   "id": "seg-410-sloth-bridges",
+   "src": "advt/seg-410-sloth-bridges.mp3",
+   "title": "🌍 410 Treetop Bridges: Costa Rica's Sloths Cross Safely Again",
+   "video": "advt/tomorrow.mp4",
+   "dur": 42
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 376 to 43 for Farm Families: The House Passes the First Farm Bill Since 2018",
    "video": "advt/desk.mp4",
    "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Ghanaian filmmaker and rapper Nicholas Tetteh Nartey, known as Big Ghun, won Best Comedy Film and Achievement in Sound at the 2026 Regal Film Festival and Awards (REFFA) for his debut feature Vibes The Movie, RIM reported Dec. 13, 2026 (opened in full), citing MyJoyOnline (Doreen Avio, Dec. 13, 2026) and Ghana Guardian (Dec. 13, 2026). The awards were presented Dec. 12, 2026 at The Palms Convention Center in Accra, following five nominations. The film grew from online rap sketches, Vibes: The Boys Boys Chronicles. Teaches: start where you are and master your craft, and a small-screen idea can earn a cinema stage. Source: RIM, Dec. 13, 2026 (opened in full).",
-   "id": "seg-400-vibes-movie",
-   "src": "advt/seg-400-vibes-movie.mp3",
-   "title": "🎬 From Online Sketches to Festival Gold: Big Ghun's 'Vibes The Movie' Wins Two REFFA Awards",
-   "video": "advt/party.mp4",
-   "dur": 48
-  },
-  {
-   "block": "American Politics",
-   "desc": "The House passed the amended 21st Century ROAD to Housing Act by 396-13, Today News reported Dec. 13, 2026 (opened in full). The bill aims to boost housing supply, streamline federal permitting, promote modular and manufactured homes, support rural and veteran housing, and limit large institutional investors buying single-family homes. The Senate passed an earlier version 89-10; the amended bill now returns to the Senate, and if it concurs it heads to President Trump. Teaches: when a problem touches everyone, common ground can still build something. Source: Today News, Dec. 13, 2026 (opened in full).",
-   "id": "seg-397-housing-bill",
-   "src": "advt/seg-397-housing-bill.mp3",
-   "title": "🇺🇸 396 to 13 for More Homes: The House Passes a Bipartisan Housing Bill",
-   "video": "advt/desk.mp4",
-   "dur": 44
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "ANGEL'S FIRST NO. 1 — ZERO A.D. OPENS ON TOP WITH $14 MILLION",
-  "SERVICE TO CAREER — SERVICENOW PUTS $3 MILLION BEHIND CITY YEAR PATHWAYS FOR YOUNG ADULTS",
-  "HOME AGAIN IN MOLDOVA — THREE YOUNG SIBLINGS RETURN TO THEIR PARENTS",
-  "COBALT-FREE BATTERY HOPE — FULL-CELL TESTS POINT TO LONGER-LASTING STORAGE",
-  "SKYE IS HOME — LIFEBOAT VOLUNTEERS RESCUE A PUPPY AT WICK BAY",
-  "INDIA AND CANADA — LANDMARK DEAL AIMS TO DOUBLE TRADE BY 2030"
+  "HOPE IN 750 CINEMAS — RAYE'S SYMPHONY WITH 117 MUSICIANS AT ROYAL ALBERT HALL",
+  "410 TREETOP BRIDGES — COSTA RICA'S SLOTHS CROSS SAFELY AGAIN",
+  "17 HOURS AROUND AN ISLAND — DINA LEVACIC SETS A SAINT HELENA SWIM RECORD",
+  "A FAIR CHANCE AT A TRANSPLANT — NEW LAW BARS DISABILITY-ONLY DENIALS",
+  "NASA'S IMAP — NEW STRUCTURES FOUND IN OUR SUN'S PROTECTIVE BUBBLE",
+  "ANGEL'S FIRST NO. 1 — ZERO A.D. OPENS ON TOP WITH $14 MILLION"
  ],
- "updatedCT": "Dec 13, 2026, 10:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 11:35 AM CT"
 }
