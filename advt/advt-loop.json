@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "The World's Game Moves to Streaming: Netflix Wins 2030 and 2034 World Cup Rights, Reports Say",
-   "body": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups in English and Spanish, according to three people familiar with the talks — a reported $3.75–$4 billion bid. FIFA and Netflix have not announced the agreements yet, and Netflix declined to comment. Source: Associated Press via TSN, Dec. 11, 2026 (opened in full)."
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A Bridge, Not a Finish Line: Bipartisan Funding Bill Signed Through March 19",
+   "body": "President Trump signed H.R. 1520 on Saturday, funding most federal agencies through March 19, 2027 and averting a holiday shutdown — Senate 82–14, House 344–74. Veterans, military construction and the legislative branch are funded for the full year, and the package carries protection against disability discrimination in organ transplants. Source: BizzBuzz News, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Ten Million Fireflies: Roman Captures a Neighbor Galaxy in One View",
-   "body": "NASA's Roman telescope captured more than 10 million orange stars in one connected view of the Large Magellanic Cloud, a dwarf galaxy orbiting the Milky Way. Repeated views turn truly blinking stars — eclipsing binaries, Cepheids and RR Lyrae — into measuring sticks for cosmic distances. Source: ScienceDaily, Dec. 13, 2026 (opened in full)."
+   "title": "Mapping the Bubble We Live In: IMAP Finds a Filament at the Solar System's Edge",
+   "body": "NASA's IMAP probe, after six months, made the sharpest map ever of the heliosphere and found a filament — first evidence of enormous vortices curling along its outer boundary — with evidence favouring a windsock shape. Source: SciBeat, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Universal Becomes First Studio to Cross $2 Billion at the 2026 Domestic Box Office",
+   "body": "Universal is the first studio to pass $2 billion at the 2026 North American box office, Deadline, The Hollywood Reporter and Variety reported Dec. 13, 2026 — a milestone for cinemas and the young crews who make the films. Source: Deadline via Encoriva Industry Pulse, Dec. 13, 2026 (via search results)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "First-Year Students, Four Medals: A Young Team Wins the First AI Olympiad",
-   "body": "At Singapore's inaugural ICAIC, held Dec. 6–12 at the National University of Singapore, Central University's first-year team won team gold plus one individual gold and two silvers — four medals among 95 students from 23 countries and 34 universities, competing in machine learning, data analysis and computer vision. Source: The Good News Brief, Dec. 13, 2026 (opened in full), citing iXBT."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "One Week Left: The Senate Takes Up the Five-Year Farm Bill After a 376–43 House Vote",
-   "body": "The House passed the Farm, Food, and National Security Act of 2026 by 376–43, sending the first full five-year farm bill since 2018 to the Senate, where leaders Boozman and Klobuchar urged quick passage. The bill raises beginning-farmer loan caps and makes year-round E15 permanent; Congress is scheduled to adjourn Dec. 18. Sources: Senate Agriculture Committee, Dec. 11, 2026, and Agri-Pulse, Dec. 11, 2026 (via search results)."
+   "title": "All Nine Released Guam Kingfishers Survive Their First Year in the Wild",
+   "body": "Every sihek — Guam kingfisher — released on Palmyra Atoll survived beyond the first anniversary of the conservation introduction, a hopeful return for a bird once lost from the wild. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back in the Air After 35 Years: Somali Airlines Resumes International Flights",
-   "body": "Somali Airlines has officially resumed operations after a three-decade suspension, with three aircraft landing at Aden Adde International Airport in Mogadishu — a milestone in the country's aviation recovery and regional connectivity. Source: Finally Some Good News, Dec. 13, 2026 (opened in full)."
+   "title": "Guyana Reaches Milestone Protecting Newborns From HIV and Syphilis",
+   "body": "WHO has validated Guyana's elimination of transmission of HIV and syphilis from mothers to babies as a public health problem — care reaching families at the very start of life. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
   },
   {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "$250 Million to End a Blinding Disease: Trachoma Campaign Secures Its Funding",
-   "body": "A new $250 million pledge will support 180 million antibiotic treatments against trachoma and sight-saving surgery for 245,000 people, helping eliminate the blinding infection globally. Source: Finally Some Good News, Dec. 13, 2026 (opened in full), citing The Telegraph."
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "At 83, Robert De Niro Becomes Saturday Night Live's Oldest Host",
+   "body": "De Niro hosted Saturday Night Live on Dec. 13 at 83, the oldest host in the show's history, in his first hosting turn in 16 years — with Mick Jagger, also 83, appearing in a sketch. Source: VIREOM, Dec. 13, 2026 (via search results)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "President Trump signed H.R. 1520 into law on Saturday, BizzBuzz News reported Dec. 13, 2026 (opened in full). The bipartisan Further Continuing Appropriations Act funds most federal agencies through March 19, 2027, averting a holiday shutdown; Senate 82-14, House 344-74. Veterans Affairs, military construction and the legislative branch get full-year FY2027 funding. The package incorporates the Charlotte Woodward Organ Transplant Discrimination Prevention Act. Teaches: a continuing resolution is a bridge that keeps workers paid while bigger bills finish. Source: BizzBuzz News, Dec. 13, 2026 (opened in full).",
+   "id": "seg-419-funding-signed",
+   "src": "advt/seg-419-funding-signed.mp3",
+   "title": "🇺🇸 A Bridge, Not a Finish Line: Bipartisan Funding Bill Signed Through March 19",
+   "video": "advt/desk.mp4",
+   "dur": 45
+  },
+  {
+   "block": "Space & Science",
+   "desc": "After six months of science operations, NASA's IMAP probe produced the sharpest map ever of the heliosphere, SciBeat reported Dec. 13, 2026 (opened in full), presenting at the American Geophysical Union meeting. IMAP found a wispy filament — first evidence enormous vortices may curl along the bubble's outer boundary — plus a mystery structure in the tail, and evidence favouring a windsock shape. Principal investigator David McComas of Princeton said six months of IMAP answers questions nearly two decades of IBEX could not. Teaches: our shield against cosmic radiation is alive and shifting. Source: SciBeat, Dec. 13, 2026 (opened in full).",
+   "id": "seg-420-imap-filament",
+   "src": "advt/seg-420-imap-filament.mp3",
+   "title": "🪐 Mapping the Bubble We Live In: IMAP Finds a Filament at the Solar System's Edge",
+   "video": "advt/jupiter.mp4",
+   "dur": 43
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🎬 Hope in 750 Cinemas: RAYE's Symphony With 117 Musicians",
    "video": "advt/party.mp4",
    "dur": 45
-  },
-  {
-   "block": "Global Good News",
-   "desc": "Volunteers and the Sloth Conservation Foundation have installed about 410 rope canopy bridges along Costa Rica's Caribbean coast, GoodWorld reported Dec. 13, 2026 (opened in full), citing the foundation's Nov. 25 report. Cameras monitoring 61 bridges documented 3,250 crossing events by 12 mammal species, including both local sloth species, giving animals a safer route above roads, traffic and dogs, with habitat restoration alongside. Teaches: simple, kind design can reconnect a broken habitat. Source: GoodWorld, Dec. 13, 2026 (opened in full).",
-   "id": "seg-410-sloth-bridges",
-   "src": "advt/seg-410-sloth-bridges.mp3",
-   "title": "🌍 410 Treetop Bridges: Costa Rica's Sloths Cross Safely Again",
-   "video": "advt/tomorrow.mp4",
-   "dur": 42
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Angel Studios earned its first No. 1 opening with Zero A.D.: The Birth of Christ, TheWrap reported Dec. 13, 2026 (opened in full). The Alejandro Monteverde film opened with $14 million from 3,355 locations, just ahead of The Hunger Games: Sunrise on the Reaping at $13.1 million in its fourth weekend ($289 million domestic, $554 million global). Zero A.D. now ranks among Angel's top five openings ever, alongside David and Young Washington. Teaches: a clear audience, served with care, can open doors that size alone cannot. Source: TheWrap, Dec. 13, 2026 (opened in full).",
-   "id": "seg-407-zero-ad-first-no1",
-   "src": "advt/seg-407-zero-ad-first-no1.mp3",
-   "title": "🎬 Angel's First No. 1: 'Zero A.D.' Opens on Top With $14 Million",
-   "video": "advt/party.mp4",
-   "dur": 44
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "THE WORLD'S GAME MOVES TO STREAMING — NETFLIX WINS 2030 AND 2034 WORLD CUP RIGHTS, REPORTS SAY",
-  "TEN MILLION FIREFLIES — ROMAN CAPTURES A NEIGHBOR GALAXY IN ONE VIEW",
-  "FIRST-YEAR STUDENTS, FOUR MEDALS — A YOUNG TEAM WINS THE FIRST AI OLYMPIAD",
-  "ONE WEEK LEFT — SENATE TAKES UP THE FIVE-YEAR FARM BILL AFTER A 376–43 HOUSE VOTE",
-  "BACK IN THE AIR AFTER 35 YEARS — SOMALI AIRLINES RESUMES INTERNATIONAL FLIGHTS",
-  "$250 MILLION TO END A BLINDING DISEASE — TRACHOMA CAMPAIGN SECURES FUNDING"
+  "BIPARTISAN FUNDING BILL SIGNED THROUGH MARCH 19 — SHUTDOWN AVERTED",
+  "IMAP MAPS THE BUBBLE WE LIVE IN — FILAMENT FOUND AT THE SOLAR SYSTEM'S EDGE",
+  "UNIVERSAL FIRST STUDIO TO CROSS $2 BILLION AT THE 2026 DOMESTIC BOX OFFICE",
+  "ALL NINE GUAM KINGFISHERS SURVIVE THEIR FIRST YEAR IN THE WILD",
+  "GUYANA MILESTONE PROTECTING NEWBORNS FROM HIV AND SYPHILIS",
+  "AT 83, ROBERT DE NIRO BECOMES SNL'S OLDEST HOST"
  ],
- "updatedCT": "Dec 13, 2026, 3:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 4:35 PM CT"
 }
