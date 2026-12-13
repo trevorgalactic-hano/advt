@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Signed Into Law: Bipartisan Funding Keeps the Government Open Through March",
-   "body": "President Trump signed H.R. 1520, funding most agencies through March 19, 2027 and averting a holiday shutdown — Senate 82-14, House 344-74 — with full-year funding for veterans affairs, military construction and the legislative branch, plus the Charlotte Woodward Act protecting people with disabilities in organ transplants. Source: India Life, Dec. 13, 2026 (opened in full), reporting the White House."
-  },
-  {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back After a Century: Native Oysters Are Born Again in Scotland's Dornoch Firth",
-   "body": "Native oysters have reproduced in the Dornoch Firth for the first time in over 100 years, after a 12-year restoration project released more than 140,000 young oysters since 2017; the team aims for about four million by 2031. Source: Brightside Report, Dec. 13, 2026 (opened in full), citing Heriot-Watt University."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Christmas Story at No. 1: 'Zero A.D.' Opens on Top at the Box Office",
-   "body": "Angel Studios' Zero A.D.: The Birth of Christ is No. 1 at the box office with $6.3 million on Friday from 3,400 theaters and a B+ CinemaScore; Grand Theft Auto VI: The Album also holds No. 1 on the Billboard 200 for a second week. Source: Entertainment News Roundup, Dec. 13, 2026 (opened in full), citing TheWrap and The Source."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Tigers Are Breeding Again in Thailand's Salak Phra Sanctuary",
-   "body": "Camera traps photographed five tigers, including two cubs, in Thailand's Salak Phra Wildlife Sanctuary in 2025, as prey reintroductions since 2011 pay off; the wider Western Forest Complex grew from about 40 tigers in 2007 to over 140 in 2024. Source: Your Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full), citing Mongabay and Wiley."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "117 Musicians, One Voice of Hope: RAYE's Symphony Film Arrives in Cinemas Today",
-   "body": "RAYE's This Symphony May Contain Hope opens in cinemas Dec. 13 — her Mercury Prize-winning album performed in full with 117 musicians at London's Royal Albert Hall, as she leads with 11 nominations at the 2027 Grammy Awards. Source: Georgia Theatre Company, Dec. 13, 2026 (opened in full)."
+   "title": "Families Coming Home: Holiday Ceasefire and 3,404-Person Prisoner Exchange Agreed",
+   "body": "Russia and Ukraine have agreed a holiday ceasefire and a prisoner exchange of 3,404 people — 1,702 from each side — reuniting families for the holidays, with one report placing the exchange Dec. 24-26. Source: Finally Some Good News, Dec. 13, 2026 (opened in full), citing Al Jazeera."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Next Step to the Moon: Artemis III Rollout to Pad 39B Targeted for December 28",
-   "body": "The Artemis III core stage and boosters are newly listed to roll to Launch Pad 39B no earlier than Dec. 28 for a fueling test of new connections designed to reduce hydrogen leaks; ESA ministers also meet in Rome Dec. 15 on Europe's Artemis role. Source: SpaceNexus, The Lunar Week, Dec. 13, 2026 (opened in full), citing NASA and New Space Economy."
+   "title": "An Extra Kick for the Moon: NASA Adds a New Stage to Orion",
+   "body": "NASA announced Dec. 12 it is working with Northrop Grumman on a CASTOR 30B kick stage to place Orion in low lunar orbit, simplifying the lander rendezvous ahead of a crewed Moon return in 2028; up to 10 motors by 2028. Source: NASA, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "A Front-Row Seat at Home: Ariana Grande's Eternal Sunshine Film Is Streaming",
+   "body": "Ariana Grande's eternal sunshine tour concert film premiered on Peacock Dec. 12 with a 23-song live album the same day and a making-of documentary Dec. 11; the tour closed with 10 nights at London's O2 Arena. Source: Peacock, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Healthier First Days: Guyana Protects Newborns From HIV and Syphilis",
+   "body": "WHO has validated Guyana's elimination of transmission of HIV and syphilis from mothers to babies as a public health problem. Source: GoodWorld, Dec. 13, 2026 (opened in full), citing WHO."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Safe Crossings in the Treetops: 410 Rope Bridges Help Costa Rica's Sloths",
+   "body": "A conservation team has installed about 410 rope bridges along Costa Rica's Caribbean coast, and cameras confirm tree-dwelling mammals, including both local sloth species, use the crossings. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Around an Island in 17 Hours: Croatian Swimmer Sets a Saint Helena Record",
+   "body": "Dina Levacic circled the remote South Atlantic island of Saint Helena in 17 hours, 13 minutes and 28 seconds, earning a recognised women's swimming record. Source: GoodWorld, Dec. 13, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA announced Dec. 12, 2026 it is working with Northrop Grumman on a kick stage for Artemis, NASA reported Dec. 12, 2026 (opened in full). A CASTOR 30B variant would attach to Orion's European Service Module to place Orion in low lunar orbit, simplifying rendezvous with the human landing system and advancing a crewed return to the Moon's surface in 2028. NASA and Northrop Grumman are working through a phased proposal: restart CASTOR production in Promontory, Utah, and deliver up to 10 motors by 2028 for testing, certification and flight. Teaches: choosing a better meeting place in orbit can make a hard mission simpler and safer. Source: NASA, Dec. 12, 2026 (opened in full).",
+   "id": "seg-405-artemis-kick-stage",
+   "src": "advt/seg-405-artemis-kick-stage.mp3",
+   "title": "🪐 An Extra Kick for the Moon: NASA Adds a New Stage to Orion",
+   "video": "advt/jupiter.mp4",
+   "dur": 49
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Ariana Grande's eternal sunshine tour concert film premiered on Peacock on Dec. 12, 2026, Peacock reported (opened in full). The film and live album feature a 23-song setlist across five acts, including 7 rings, thank u, next and we can't be friends (wait for your love). The behind-the-scenes documentary eternal sunshine diaries: the making of the tour arrived Dec. 11. The tour ran June to September 2026, closing with 10 nights at London's O2 Arena. Teaches: record your work well, and one live run can keep reaching people everywhere. Source: Peacock, Dec. 12, 2026 (opened in full).",
+   "id": "seg-406-ariana-eternal-sunshine",
+   "src": "advt/seg-406-ariana-eternal-sunshine.mp3",
+   "title": "🎬 A Front-Row Seat at Home: Ariana Grande's Eternal Sunshine Film Is Streaming",
+   "video": "advt/party.mp4",
+   "dur": 44
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 The Midterms End in Louisiana: Two Runoff Winners Head to the House",
    "video": "advt/desk.mp4",
    "dur": 45
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Nancy Grace Roman Space Telescope has reached its operating orbit around Lagrange point L2, about 1.5 million kilometres from Earth, Terra World News reported Dec. 13, 2026 (opened in full), citing NASA (Dec. 11, 2026) and ScienceDaily (Dec. 12, 2026). Roman launched Aug. 30 on a SpaceX Falcon Heavy and completed its insertion burn on Dec. 11; science operations begin by Jan. 1, 2027. Its billion-pixel panorama of the Carina Nebula shows more than 2 million stars and was captured in 9 hours, work earlier telescopes needed more than a month to do. Teaches: a wider view, patiently gathered, reveals what we missed. Source: Terra World News, Dec. 13, 2026 (opened in full).",
-   "id": "seg-396-roman-telescope",
-   "src": "advt/seg-396-roman-telescope.mp3",
-   "title": "🪐 Two Million Stars in One Picture: NASA's Roman Telescope Reaches Its Orbit",
-   "video": "advt/jupiter.mp4",
-   "dur": 46
-  },
-  {
-   "block": "American Politics",
-   "desc": "The G20 summit opens Monday, Dec. 14, 2026 at Trump National Doral near Miami, the first U.S.-hosted G20 leaders' summit since 2009, Finance Times reported Dec. 13, 2026 (opened in full), citing Al Jazeera and AFP. The U.S. agenda has three priorities: reducing regulation, expanding energy supplies and promoting technological innovation. Teaches: big decisions start as conversations, so learn to listen, prepare and speak clearly. Sources: Finance Times, Dec. 13, 2026 (opened in full); Al Jazeera, Dec. 8, 2026; AFP, Dec. 12, 2026.",
-   "id": "seg-393-g20-miami",
-   "src": "advt/seg-393-g20-miami.mp3",
-   "title": "🇺🇸 World Leaders Come to Florida: G20 Summit Opens in Miami Dec. 14-15",
-   "video": "advt/desk.mp4",
-   "dur": 46
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SIGNED INTO LAW — BIPARTISAN FUNDING KEEPS THE GOVERNMENT OPEN THROUGH MARCH 19",
-  "BACK AFTER A CENTURY — NATIVE OYSTERS ARE BORN AGAIN IN SCOTLAND'S DORNOCH FIRTH",
-  "ZERO A.D. AT NO. 1 — ANGEL STUDIOS' CHRISTMAS FILM TOPS FRIDAY'S BOX OFFICE",
-  "TIGERS BREEDING AGAIN — FIVE, INCLUDING TWO CUBS, PHOTOGRAPHED IN THAILAND'S SALAK PHRA",
-  "RAYE'S SYMPHONY FILM IN CINEMAS TODAY — 117 MUSICIANS AT ROYAL ALBERT HALL",
-  "ARTEMIS III ROLLOUT TARGETED DECEMBER 28 — PAD 39B FUELING TEST AHEAD"
+  "FAMILIES COMING HOME — HOLIDAY CEASEFIRE AND 3,404-PERSON PRISONER EXCHANGE AGREED",
+  "AN EXTRA KICK FOR THE MOON — NASA ADDS A CASTOR KICK STAGE TO ORION FOR 2028",
+  "ETERNAL SUNSHINE AT HOME — ARIANA GRANDE'S CONCERT FILM NOW STREAMING ON PEACOCK",
+  "GUYANA MILESTONE — WHO VALIDATES END OF MOTHER-TO-BABY HIV AND SYPHILIS TRANSMISSION",
+  "410 ROPE BRIDGES FOR SLOTHS — COSTA RICA'S TREETOP CROSSINGS ARE WORKING",
+  "17 HOURS AROUND SAINT HELENA — CROATIAN SWIMMER DINA LEVACIC SETS THE RECORD"
  ],
- "updatedCT": "Dec 13, 2026, 8:35 AM CT"
+ "updatedCT": "Dec 13, 2026, 9:35 AM CT"
 }
