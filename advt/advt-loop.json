@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Unanimous Yes for Jobs: House Passes the AbilityOne Modernization",
-   "body": "The House unanimously passed H.R. 10443, modernizing AbilityOne — the federal contracting program, created in 1938, that provided employment for over 41,000 Americans who are blind or have significant disabilities; the Senate is next. Source: Office of Rep. Steny Hoyer, Dec. 8, 2026 (opened in full)."
+   "title": "Training That Leads to Work: Bipartisan Skilled Workforce Act Introduced",
+   "body": "Reps. Janelle Bynum and Mike Flood introduced the Skilled Workforce Act — a 30% tax credit for company investment in high school, community college and technical training, with $100 million reserved for rural and low-income schools. Source: Office of Rep. Janelle Bynum (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Ten Years of Artist: A Boogie Takes His Anniversary Tour to the UK",
-   "body": "A Boogie Wit da Hoodie plays New York's Hammerstein Ballroom tonight, Dec. 13, then Hartford Dec. 19, before four UK arena shows in London and Manchester in early 2027 — ten years after his debut mixtape Artist. Source: Men's Journal, Dec. 13, 2026 (opened in full)."
+   "title": "Five Theaters, One Record: 'The Debut' Posts 2026's Best Theater Average",
+   "body": "Jesse Eisenberg's The Debut earned $538,867 from five theaters — $107,773 per theater, 2026's highest average — with 90% on Rotten Tomatoes and six Golden Globe nominations; it expands Christmas Day. Source: TheWrap, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "From Zero to Four Hundred: Arabian Oryx Return to AlUla",
-   "body": "Arabian oryx in Saudi Arabia's AlUla reserves have climbed from zero in 2019 to more than 400, with natural breeding confirmed — alongside roughly 640,000 native trees and shrubs planted. Source: MapMyTimes, Dec. 13, 2026 (opened in full)."
+   "title": "A Whistle on a Mountainside: Hidden Marmot Colony Grows to Nine",
+   "body": "A Vancouver Island marmot colony nobody knew existed — found when technicians heard a whistle outside Strathcona Provincial Park — now counts nine animals, four adults and five pups, in habitat the models had missed. Source: Moose Mail, Dec. 13, 2026, citing Wilder Institute / Global News (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Nature Can Recover: Gorillas, Turtles and Tigers Are Coming Back",
-   "body": "Mountain gorillas now number more than 1,100, wild tigers are up more than 70 percent since 2010, and green sea turtles were downlisted from endangered to least concern in 2025, WWF's Living Planet Report finds. Source: Al Jazeera, via WWF Living Planet Report (opened in full)."
+   "title": "Safe Passage Over Ten Lanes: World's Largest Wildlife Crossing Opens in California",
+   "body": "A massive wildlife bridge has opened over a ten-lane highway in Los Angeles County, giving mountain lions and other animals a safe way across their habitat without risking vehicle collisions. Source: Finally Some Good News, animals & wildlife desk, updated Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Turning Off a Star: Roman Blocks 99.9999 Percent of Beta Carinae's Light",
-   "body": "NASA's Nancy Grace Roman Space Telescope blocked more than 99.9999% of the bright star Beta Carinae's light with its Coronagraph Instrument — the trick that will let it photograph faint planets directly. Source: SciTechDaily, Dec. 13, 2026 (opened in full)."
+   "title": "A Warning Years Early: Marine Heat Waves Can Now Be Forecast Ahead",
+   "body": "Researchers at Pusan National University and the IBS Center for Climate Physics showed marine heat waves that bleach coral reefs can be forecast months to years in advance — time to cut local stressors before heat arrives. Source: SciTech, Dec. 13, 2026, citing Nature Communications (opened in full)."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Skills Count: New Law Drops Degree Demands for Federal Contract Work",
-   "body": "The Skills-Based Federal Contracting Act became law Dec. 9, 2026 — contract solicitations can no longer set minimum education requirements unless a specific written justification is provided, removing a costly barrier to good jobs. Source: Congress for Voters, week of Nov. 30–Dec. 6, 2026 (via search results)."
+   "title": "A Note That Could Feed a Student: Bill Would Tell College Students About SNAP",
+   "body": "Sen. Alex Padilla's Opportunity To Address College Hunger Act, S. 5888, introduced Dec. 9, would require colleges to tell work-study and Pell-eligible students they may qualify for SNAP food aid; eight senators cosponsor it. Source: The San Diego Digest, Dec. 13, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congresswoman Janelle Bynum (OR-05) and Representative Mike Flood (NE-01) introduced the bipartisan Skilled Workforce Act, Bynum's office announced (opened in full). The bill creates a 30% investment tax credit for companies investing in infrastructure and equipment at high schools, community colleges, career academies and technical colleges, reserves $100 million in credits for rural and low-income schools, and pairs training with regional workforce shortages; Senator Jon Ossoff leads it in the Senate, as part of Bynum's K-30 agenda for young Americans. Teaches: skills learned on today's tools open tomorrow's doors. Source: Office of Rep. Janelle Bynum (opened in full).",
+   "id": "seg-429-skilled-workforce",
+   "src": "advt/seg-429-skilled-workforce.mp3",
+   "title": "🇺🇸 Training That Leads to Work: Bipartisan Skilled Workforce Act Introduced",
+   "video": "advt/desk.mp4",
+   "dur": 46
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Jesse Eisenberg's The Debut earned $538,867 from just five locations this weekend, TheWrap reported Dec. 13, 2026 (opened in full) — a $107,773 per-theater average, the highest of 2026, topping A24's own The Moment. Julianne Moore stars as Mona, a shy New Jersey housewife who auditions for a community theater musical, with Paul Giamatti as its demanding director. The film holds 90% on Rotten Tomatoes, scored six Golden Globe nominations including for Moore, Giamatti and three for Eisenberg, and expands on Christmas Day. Teaches: start small, earn every seat, then grow. Source: TheWrap, Dec. 13, 2026 (opened in full).",
+   "id": "seg-430-the-debut",
+   "src": "advt/seg-430-the-debut.mp3",
+   "title": "🎬 Five Theaters, One Record: 'The Debut' Posts 2026's Best Theater Average",
+   "video": "advt/tickets.mp4",
+   "dur": 44
   },
   {
    "block": "American Politics",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 A Bridge, Not a Finish Line: Bipartisan Funding Bill Signed Through March 19",
    "video": "advt/desk.mp4",
    "dur": 45
-  },
-  {
-   "block": "Space & Science",
-   "desc": "After six months of science operations, NASA's IMAP probe produced the sharpest map ever of the heliosphere, SciBeat reported Dec. 13, 2026 (opened in full), presenting at the American Geophysical Union meeting. IMAP found a wispy filament — first evidence enormous vortices may curl along the bubble's outer boundary — plus a mystery structure in the tail, and evidence favouring a windsock shape. Principal investigator David McComas of Princeton said six months of IMAP answers questions nearly two decades of IBEX could not. Teaches: our shield against cosmic radiation is alive and shifting. Source: SciBeat, Dec. 13, 2026 (opened in full).",
-   "id": "seg-420-imap-filament",
-   "src": "advt/seg-420-imap-filament.mp3",
-   "title": "🪐 Mapping the Bubble We Live In: IMAP Finds a Filament at the Solar System's Edge",
-   "video": "advt/jupiter.mp4",
-   "dur": 43
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups in English and Spanish, the Associated Press reported via TSN on Dec. 11, 2026 (opened in full), citing three people familiar with the talks. The reported bid was $3.75-$4 billion; FIFA and Netflix have not announced the agreements and Netflix declined to comment. The 2030 World Cup is co-hosted by Morocco, Portugal and Spain with centenary matches in Argentina, Paraguay and Uruguay; 2034 is in Saudi Arabia. Teaches: streaming is becoming the stadium gate, so young fans should watch what access costs. Source: Associated Press via TSN, Dec. 11, 2026 (opened in full).",
-   "id": "seg-417-netflix-world-cup",
-   "src": "advt/seg-417-netflix-world-cup.mp3",
-   "title": "🎬 The World's Game Moves to Streaming: Netflix Wins 2030 and 2034 World Cup Rights, Reports Say",
-   "video": "advt/tickets.mp4",
-   "dur": 51
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOUSE PASSES ABILITYONE MODERNIZATION UNANIMOUSLY — 41,000 JOBS STRONG, SENATE NEXT",
-  "A BOOGIE WIT DA HOODIE TAKES HIS 10 YEARS OF ARTIST TOUR TO THE UK IN EARLY 2027",
-  "ARABIAN ORYX CLIMB FROM ZERO TO MORE THAN 400 IN SAUDI ARABIA'S ALULA RESERVES",
-  "MOUNTAIN GORILLAS PASS 1,100 AND WILD TIGERS ARE UP MORE THAN 70 PERCENT SINCE 2010",
-  "ROMAN TELESCOPE BLOCKS 99.9999 PERCENT OF A STAR'S LIGHT TO REVEAL HIDDEN WORLDS",
-  "SKILLS-BASED FEDERAL CONTRACTING ACT IS LAW — SKILLS COUNT, NOT JUST DEGREES"
+  "BIPARTISAN SKILLED WORKFORCE ACT INTRODUCED — TRAINING THAT LEADS STRAIGHT TO GOOD JOBS",
+  "THE DEBUT POSTS 2026'S BEST THEATER AVERAGE — $107,773 PER THEATER FROM JUST FIVE SCREENS",
+  "HIDDEN VANCOUVER ISLAND MARMOT COLONY GROWS TO NINE — FOUND BY A WHISTLE ON A MOUNTAINSIDE",
+  "WORLD'S LARGEST WILDLIFE CROSSING OPENS OVER A TEN-LANE CALIFORNIA HIGHWAY",
+  "MARINE HEAT WAVES CAN NOW BE FORECAST YEARS AHEAD — TIME TO PROTECT CORAL REEFS",
+  "PADILLA BILL WOULD TELL WORK-STUDY AND PELL STUDENTS THEY MAY QUALIFY FOR SNAP"
  ],
- "updatedCT": "Dec 13, 2026, 8:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 9:35 PM CT"
 }
