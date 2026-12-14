@@ -1,36 +1,46 @@
 {
  "edition": "Hourly Update — Monday, December 14, 2026",
+ "updatedCT": "Dec 14, 2026, 2:35 AM CT",
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Housing First, Then a Future: $20 Million for Youth Leaving Foster Care",
-   "body": "HUD announced nearly $20 million for the Foster Youth to Independence initiative — housing for 1,200 young Americans under 25 across 27 states as they leave foster care, with support toward education and career goals. Source: Social Current, Dec. 14, 2026 (via search results), reporting HUD."
+   "title": "Government Stays Open: Senate Passes Stopgap Funding Bill 82 to 14",
+   "body": "The Senate voted 82-14 to pass H.R. 1520 and send it to President Trump, averting a shutdown hours before the deadline; the House passed it 344-74. Most agencies stay funded through March 19, 2027, with full-year money for veterans affairs, military construction, and the legislative branch. Source: QNC News, Dec. 12, 2026 (via search results)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Fresh on Top, Classics Beside It: Don Toliver's 'Nitrous' Debuts at No. 1",
+   "body": "Nitrous debuts atop the Billboard 200 with 207,000 equivalent album units for the week ending Dec. 10 — Toliver's second No. 1 debut of 2026 — while five holiday classics from Bing Crosby, Michael Buble, Nat King Cole, Vince Guaraldi, and Phil Spector fill half the top 10. Source: Kicks and Grips, Dec. 14, 2026 (via search results), reporting Billboard and Luminate."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Learning Across Borders: Fujitsu and UNHCR Back 17,000 Refugee Youth",
+   "body": "Fujitsu launched a three-year partnership with UNHCR on Dec. 14, contributing $2.5 million to support education and well-being for about 17,000 refugee and host-community children and youth in Kenya and Rwanda. Source: Fujitsu Global press release, Dec. 14, 2026 (via search results)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Going Home: 286,000 Syrian Families Return, 549 Camps Close",
+   "body": "Syria's government reports 286,000 displaced families have returned to their communities since March, allowing 549 displacement camps to close — the biggest good-news story in this week's worldwide roundup. Source: Finally Some Good News, week of Dec. 14-20, 2026 (via search results)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Watching the Sun's Storms: NASA Awards First Space Weather Constellation Contracts",
-   "body": "NASA picked Rocket Lab (up to $36.8M) and Impulse Space ($14M) as first contractors for the Geospace Dynamics Constellation, which will study how solar storms disrupt satellites and navigation. Source: Grom Press, Dec. 14, 2026 (via search results)."
+   "title": "Look Up Tonight: The Geminid Meteor Shower Peaks December 13-14",
+   "body": "The Geminids — often the strongest meteor shower of the year — peak on the night of Dec. 13-14, a free sky show for anyone who steps outside after dark. Source: The Space Wiki 2026 space calendar, checked Dec. 14, 2026 (via search results)."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A First Job That Pays: Connecting Youth to Jobs Act Filed in the House",
-   "body": "Rep. Chuy Garcia's H.R. 11098 would fund summer and year-round jobs for ages 14-24 facing barriers to work — at least $17 an hour, help with housing, transportation and child care, and at least 60% of the money going straight to wages. Source: Quorum Civic bill tracker, updated Dec. 14, 2026 (via search results), reporting Congress.gov."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Six Years, Then Stadiums: IU Announces Her First Album Since 2021",
-   "body": "IU's sixth studio album arrives Jan. 4, 2027 — her first full-length release since Lilac (2021) — followed by a 19-concert, 10-city world tour opening in Bangkok, and a first-ever Tokyo Dome headline by a Korean female solo artist. Source: Aju Press, Dec. 14, 2026 (via search results)."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Pay Raise in the Plan: House Takes Up the FY27 Defense Bill",
-   "body": "The House takes up Chairman Mike Rogers' FY27 National Defense Authorization Act, H.R. 11244 — expanding defense production, modernizing the military, and delivering on a requested 5 to 7 percent pay raise for every service member. Source: House Majority Leader Floor Lookout, Dec. 13, 2026 (via search results)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "BTS Tops a Record $10.4 Billion Touring Year",
-   "body": "BTS finished No. 1 in Pollstar's 2026 touring rankings — about $771.5 million across 62 shows and 3.82 million tickets — as the worldwide concert business passed a record $10.4 billion. Source: Pollstar via nrb.bg, Dec. 13, 2026 (via search results)."
+   "title": "A Farm Bill With Room for Everyone: House Passes It 376 to 43",
+   "body": "The House passed the Farm, Food, and National Security Act of 2026 by 376-43 on Dec. 11 — 207 Democrats and 168 Republicans together — the first full five-year farm bill rewrite since 2018, now headed to the Senate. Source: 567 Politics and Dateline Wire, Dec. 2026 (via search results)."
   }
+ ],
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "GOVERNMENT STAYS OPEN — SENATE PASSES STOPGAP FUNDING BILL 82 TO 14, HOUSE 344 TO 74",
+  "DON TOLIVER'S NITROUS DEBUTS AT NUMBER ONE — 207,000 UNITS, HIS SECOND NUMBER ONE OF 2026",
+  "FUJITSU AND UNHCR LAUNCH $2.5 MILLION PARTNERSHIP FOR 17,000 REFUGEE YOUTH IN KENYA AND RWANDA",
+  "286,000 SYRIAN FAMILIES RETURN HOME — 549 DISPLACEMENT CAMPS CLOSE",
+  "GEMINID METEOR SHOWER PEAKS TONIGHT, DECEMBER 13-14 — LOOK UP",
+  "HOUSE PASSES FIVE-YEAR FARM BILL 376 TO 43 — FIRST FULL REWRITE SINCE 2018"
  ],
  "segments": [
   {
@@ -41,6 +51,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Senate voted 82 to 14 on Friday evening to pass a stopgap funding bill, H.R. 1520, and send it to President Trump, averting a government shutdown hours before federal money was due to run out, per QNC News, Dec. 12, 2026 (via search results). The House had passed it 344 to 74. The Further Continuing Appropriations Act, 2027 keeps most federal agencies funded at current levels through March 19, 2027, and carries full-year money through September 30, 2027 for military construction, veterans affairs, and the legislative branch. Minority Leader Schumer called the bipartisan bill the only way to prevent a shutdown; Appropriations Chair Collins said shutdowns represent a failure to govern. Teaches: keeping shared services running is basic governing, and it takes agreement. Source: QNC News, Dec. 12, 2026 (via search results); NewsInno / IANS, Dec. 12, 2026 (via search results).",
+   "id": "seg-439-stopgap-funding",
+   "src": "advt/seg-439-stopgap-funding.mp3",
+   "title": "🇺🇸 Government Stays Open: Senate Passes Stopgap Funding Bill 82 to 14",
+   "video": "advt/desk.mp4",
+   "dur": 43
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Don Toliver's Nitrous debuts at No. 1 on the Billboard 200 for the week ending Dec. 10, 2026, with 207,000 equivalent album units, per Kicks and Grips, Dec. 14, 2026 (via search results), reporting Billboard and Luminate. It is Toliver's second No. 1 debut of 2026, after Octane, and the only album to enter the top 10 for the first time this week. Five of the other nine places belong to holiday collections — Bing Crosby at No. 4, Michael Buble at No. 5, Nat King Cole at No. 6, the Vince Guaraldi Trio at No. 8, and A Christmas Gift for You From Phil Spector at No. 10. Teaches: a fresh voice can lead the chart while timeless songs keep returning every season. Source: Kicks and Grips, Dec. 14, 2026 (via search results).",
+   "id": "seg-440-nitrous-no1",
+   "src": "advt/seg-440-nitrous-no1.mp3",
+   "title": "🎬 Fresh on Top, Classics Beside It: Don Toliver's 'Nitrous' Debuts at No. 1",
+   "video": "advt/party.mp4",
+   "dur": 45
   },
   {
    "block": "Space & Science",
@@ -122,35 +150,6 @@
    "title": "🇺🇸 Training That Leads to Work: Bipartisan Skilled Workforce Act Introduced",
    "video": "advt/desk.mp4",
    "dur": 46
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Jesse Eisenberg's The Debut earned $538,867 from just five locations this weekend, TheWrap reported Dec. 13, 2026 (opened in full) — a $107,773 per-theater average, the highest of 2026, topping A24's own The Moment. Julianne Moore stars as Mona, a shy New Jersey housewife who auditions for a community theater musical, with Paul Giamatti as its demanding director. The film holds 90% on Rotten Tomatoes, scored six Golden Globe nominations including for Moore, Giamatti and three for Eisenberg, and expands on Christmas Day. Teaches: start small, earn every seat, then grow. Source: TheWrap, Dec. 13, 2026 (opened in full).",
-   "id": "seg-430-the-debut",
-   "src": "advt/seg-430-the-debut.mp3",
-   "title": "🎬 Five Theaters, One Record: 'The Debut' Posts 2026's Best Theater Average",
-   "video": "advt/tickets.mp4",
-   "dur": 44
-  },
-  {
-   "block": "American Politics",
-   "desc": "The U.S. House unanimously passed H.R. 10443, the American Procurement Improvement Act, on Dec. 8, 2026, Rep. Steny Hoyer's office announced (opened in full). Led by Hoyer and Pete Sessions and endorsed by over 60 organizations, the bipartisan bill modernizes AbilityOne, the federal contracting program created in 1938 that provided employment for over 41,000 Americans who are blind or have significant disabilities. Hoyer hopes the Senate takes it up before the 119th Congress ends. Teaches: a good job is a door — and good policy can widen the doorway so more neighbors walk through. Source: Office of Rep. Steny Hoyer, Dec. 8, 2026 (opened in full).",
-   "id": "seg-427-abilityone-jobs",
-   "src": "advt/seg-427-abilityone-jobs.mp3",
-   "title": "🇺🇸 A Unanimous Yes for Jobs: House Passes the AbilityOne Modernization",
-   "video": "advt/desk.mp4",
-   "dur": 50
   }
- ],
- "station": "ADVT — Awake Dream Vision Team",
- "ticker": [
-  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "20 MILLION DOLLARS FOR YOUTH LEAVING FOSTER CARE — HOUSING FOR 1,200 YOUNG AMERICANS IN 27 STATES",
-  "NASA AWARDS FIRST SPACE WEATHER CONSTELLATION CONTRACTS TO ROCKET LAB AND IMPULSE SPACE",
-  "CONNECTING YOUTH TO JOBS ACT FILED — FIRST JOBS FOR AGES 14 TO 24 AT $17 AN HOUR OR MORE",
-  "IU ANNOUNCES FIRST ALBUM IN SIX YEARS — OUT JANUARY 4, THEN A 19-SHOW WORLD TOUR",
-  "HOUSE TAKES UP FY27 DEFENSE BILL — 5 TO 7 PERCENT PAY RAISE REQUESTED FOR EVERY SERVICE MEMBER",
-  "BTS TOPS A RECORD $10.4 BILLION TOURING YEAR — $771.5 MILLION ACROSS 62 SHOWS"
- ],
- "updatedCT": "Dec 14, 2026, 1:35 AM CT"
+ ]
 }
