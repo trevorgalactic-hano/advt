@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A First for Angel: Zero A.D. Gives the Indie Studio Its First No. 1",
-   "body": "Angel Studios' Zero A.D.: The Birth of Christ opened No. 1 with an estimated $14 million from 3,355 theaters — the Provo indie studio's first No. 1 ever, just ahead of The Hunger Games: Sunrise on the Reaping. Source: TheWrap, Dec. 13, 2026 (opened in full)."
+   "title": "One Month to the Invasion: 3 Body Problem Returns January 14",
+   "body": "Netflix set Thursday, January 14, 2027 for the six-episode second season of 3 Body Problem — Jess Hong, Benedict Wong, Eiza Gonzalez and Jovan Adepo return as the alien invasion nears. Source: Collider, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Monday at 5:30: The Senate Takes Up the First Farm Bill in Eight Years",
-   "body": "The Senate holds a procedural vote Monday, Dec. 14 at 5:30 p.m. on the five-year farm bill the House passed 376–43; Majority Leader Thune calls finishing it a top priority, and a final vote could come midweek. Source: Agri-Pulse, Dec. 11, 2026 (opened in full)."
+   "title": "Service Into a Career: $3 Million Opens a Tech Pathway for Young Adults",
+   "body": "ServiceNow committed $3 million over three years to City Year, whose AmeriCorps members coach students in schools — adding tech micro-credentials, mentors and a path to paid internships and full-time roles. Source: City Year, Dec. 8, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Thousand Miles From Home: Leatherbacks Set a Nesting Record in Ecuador",
-   "body": "Eastern Pacific leatherback turtles nested in record numbers on Ecuador's beaches in the 2025–26 season, over 1,000 miles from their usual grounds — one turtle, Bella, hatched 134 of her 146 eggs. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full), citing Simon Fraser University research in Chelonian Conservation and Biology."
+   "title": "First in a Decade: A Rare Bali Myna Fledges at Chester Zoo",
+   "body": "A critically endangered Bali myna fledged at Chester Zoo for the first time in a decade — she weighed just 35 grams as a chick; wild numbers have climbed from about 50 to around 600 with conservation support. Source: Chester Zoo, Dec. 4, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Cage-Free by Design: Europe Proposes Phasing Out Poultry Cages",
-   "body": "The European Commission proposed Dec. 9, 2026 to phase out cages for laying hens over 12 years on existing farms — one year for new facilities — and to end the routine killing of male day-old chicks after five years; Parliament and Council must still approve. Source: Agence Europe, Dec. 9, 2026 (via search results)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Rs. 100 Crores in Ten Days: Shraddha Kapoor's Eetha Joins the Club",
-   "body": "Shraddha Kapoor's Eetha crossed Rs. 100.33 crores worldwide in just 10 days — Rs. 75.68 crores in India plus Rs. 10.23 crores overseas — becoming the 12th film of 2026 to pass the mark. Source: Bollywood Hungama, Dec. 13, 2026 (via search results)."
+   "title": "A Corridor for Jaguars: Brazil Completes a 35,000-Square-Kilometre Refuge Link",
+   "body": "Brazil created the Jaguar Wildlife Refuge in the Pantanal, connecting two existing reserves with Bolivia's protected areas into a continuous 35,000 km² wildlife corridor. Source: Fix The News, Dec. 10, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back From the Brink: The Arabian Oryx Tops 1,200 in the Wild",
-   "body": "The Arabian oryx — once extinct in the wild — has rebounded to over 1,200 mature animals through decades of captive breeding and reintroduction across the Arabian Peninsula. Source: Finally Some Good News, animals & wildlife desk, updated Dec. 13, 2026 (via search results)."
+   "title": "Back After 40 Years: Partula Snails Breed Wild Again in French Polynesia",
+   "body": "Partula tohiveana snails have reproduced without human help in French Polynesia for the first time in roughly 40 years, after being extinct in the wild. Source: Fix The News, Dec. 12, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Five Hundred and Six Giant Tortoises Go Home to the Galápagos",
+   "body": "Galápagos National Park returned 506 giant tortoises to their island habitats in November after care at a breeding centre. Source: Fix The News, Dec. 8, 2026 (opened in full)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Netflix has set Thursday, January 14, 2027 as the premiere date for the six-episode second season of 3 Body Problem, Collider reported Dec. 13, 2026 (opened in full). The sci-fi drama from David Benioff, D.B. Weiss and Alexander Woo premiered in March 2024 and holds a 78% critics score on Rotten Tomatoes. Jess Hong, Benedict Wong, Eiza Gonzalez and Jovan Adepo return, with guest stars Alfie Allen, David Yip, Jordan Sunshine and Josh Brener; as the alien invasion nears, a secret locked inside one man's mind might be humanity's only hope. Teaches: great science fiction starts with a real question — how people prepare together for a threat centuries away. Source: Collider, Dec. 13, 2026 (opened in full).",
+   "id": "seg-425-three-body-s2",
+   "src": "advt/seg-425-three-body-s2.mp3",
+   "title": "🎬 One Month to the Invasion: 3 Body Problem Returns January 14",
+   "video": "advt/tickets.mp4",
+   "dur": 46
+  },
+  {
+   "block": "American Politics",
+   "desc": "ServiceNow is committing $3 million over three years to City Year, City Year announced Dec. 8, 2026 (opened in full). City Year AmeriCorps members serve a year in under-resourced schools as student success coaches across 29 U.S. cities, supporting 130,000 students. The partnership adds a Discover ServiceNow cohort that can lead to paid internships and full-time roles, RiseUp micro-credentials in AI-adjacent skills, and mentoring, mock interviews and resume reviews; 84% of City Year alumni say service prepared them for their careers. Teaches: service builds the leadership, communication and resilience employers prize as AI reshapes entry-level work. Source: City Year, Dec. 8, 2026 (opened in full).",
+   "id": "seg-426-servicenow-cityyear",
+   "src": "advt/seg-426-servicenow-cityyear.mp3",
+   "title": "🇺🇸 Service Into a Career: $3 Million Opens a Tech Pathway for Young Adults",
+   "video": "advt/desk.mp4",
+   "dur": 48
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 A Year of Certainty for Care: Bipartisan Health Package Heads to a House Vote",
    "video": "advt/desk.mp4",
    "dur": 42
-  },
-  {
-   "block": "Space & Science",
-   "desc": "Astronomers using NASA's Chandra X-ray Observatory confirmed a record-breaking pair of supermassive black holes in MG B2016+112, 11.8 billion light-years away, SpaceWire Daily reported Dec. 13, 2026 (opened in full), summarizing ScienceDaily. The two sit just 570 light-years apart — the closest confirmed pair from when the universe was about two billion years old. Chandra data plus the Very Large Telescope's MUSE, helped by gravitational lensing, resolved them; they likely met when their galaxies merged and may merge themselves in about two billion years, generating gravitational waves. Teaches: galaxies collide, and their central black holes drift together. Sources: SpaceWire Daily, Dec. 13, 2026 (opened in full), citing The Astrophysical Journal / ApJ Letters studies led by Daniel Schwartz (CfA) and Sisk-Reynes / Huyan.",
-   "id": "seg-416-black-hole-pair",
-   "src": "advt/seg-416-black-hole-pair.mp3",
-   "title": "🪐 Closest Pair Yet: Two Supermassive Black Holes, 570 Light-Years Apart",
-   "video": "advt/jupiter.mp4",
-   "dur": 44
-  },
-  {
-   "block": "American Politics",
-   "desc": "The U.S. Senate passed the Take Care of America's Veterans Act by unanimous consent on Dec. 11, 2026, The Legacy Newspaper reported Dec. 13, 2026 (opened in full). The package carries the Major Richard Star Act — full VA disability and Defense retirement pay for combat-injured retirees — the Love Lives On Act for surviving spouses, suicide-prevention grants and VA reforms. The American Legion (Dec. 13, opened in full) said advocates sent over 150,000 messages and urged the House to pass it and send it to the President. Teaches: organized voices kept up for years can still move both parties together. Sources: The Legacy Newspaper, Dec. 13, 2026; The American Legion, Dec. 13, 2026.",
-   "id": "seg-413-veterans-act",
-   "src": "advt/seg-413-veterans-act.mp3",
-   "title": "🇺🇸 Unanimous for Veterans: The Senate Passes a Sweeping Benefits Package",
-   "video": "advt/desk.mp4",
-   "dur": 44
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "ZERO A.D. GIVES ANGEL STUDIOS ITS FIRST NUMBER ONE OPENING EVER",
-  "SENATE FARM BILL VOTE SET FOR MONDAY AT 5:30 PM — FIRST FULL BILL IN EIGHT YEARS",
-  "LEATHERBACK TURTLES SET A NESTING RECORD ON ECUADOR'S BEACHES",
-  "EUROPE PROPOSES PHASING OUT POULTRY CAGES OVER TWELVE YEARS",
-  "EETHA CROSSES 100 CRORES WORLDWIDE IN JUST TEN DAYS",
-  "ARABIAN ORYX REBOUNDS PAST 1,200 ANIMALS IN THE WILD"
+  "3 BODY PROBLEM SEASON TWO PREMIERES JANUARY 14 ON NETFLIX — SIX NEW EPISODES",
+  "SERVICENOW COMMITS 3 MILLION DOLLARS TO TURN CITY YEAR SERVICE INTO TECH CAREERS",
+  "BALI MYNA FLEDGES AT CHESTER ZOO FOR THE FIRST TIME IN A DECADE",
+  "BRAZIL'S NEW JAGUAR REFUGE COMPLETES A 35,000 SQUARE KILOMETRE CORRIDOR",
+  "PARTULA SNAILS BREED IN THE WILD AGAIN AFTER 40 YEARS",
+  "506 GIANT TORTOISES RETURN HOME TO THE GALAPAGOS"
  ],
- "updatedCT": "Dec 13, 2026, 6:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 7:35 PM CT"
 }
