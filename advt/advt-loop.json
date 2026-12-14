@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 13, 2026",
  "headlines": [
   {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A Unanimous Yes for Jobs: House Passes the AbilityOne Modernization",
+   "body": "The House unanimously passed H.R. 10443, modernizing AbilityOne — the federal contracting program, created in 1938, that provided employment for over 41,000 Americans who are blind or have significant disabilities; the Senate is next. Source: Office of Rep. Steny Hoyer, Dec. 8, 2026 (opened in full)."
+  },
+  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "One Month to the Invasion: 3 Body Problem Returns January 14",
-   "body": "Netflix set Thursday, January 14, 2027 for the six-episode second season of 3 Body Problem — Jess Hong, Benedict Wong, Eiza Gonzalez and Jovan Adepo return as the alien invasion nears. Source: Collider, Dec. 13, 2026 (opened in full)."
+   "title": "Ten Years of Artist: A Boogie Takes His Anniversary Tour to the UK",
+   "body": "A Boogie Wit da Hoodie plays New York's Hammerstein Ballroom tonight, Dec. 13, then Hartford Dec. 19, before four UK arena shows in London and Manchester in early 2027 — ten years after his debut mixtape Artist. Source: Men's Journal, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "From Zero to Four Hundred: Arabian Oryx Return to AlUla",
+   "body": "Arabian oryx in Saudi Arabia's AlUla reserves have climbed from zero in 2019 to more than 400, with natural breeding confirmed — alongside roughly 640,000 native trees and shrubs planted. Source: MapMyTimes, Dec. 13, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Nature Can Recover: Gorillas, Turtles and Tigers Are Coming Back",
+   "body": "Mountain gorillas now number more than 1,100, wild tigers are up more than 70 percent since 2010, and green sea turtles were downlisted from endangered to least concern in 2025, WWF's Living Planet Report finds. Source: Al Jazeera, via WWF Living Planet Report (opened in full)."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Turning Off a Star: Roman Blocks 99.9999 Percent of Beta Carinae's Light",
+   "body": "NASA's Nancy Grace Roman Space Telescope blocked more than 99.9999% of the bright star Beta Carinae's light with its Coronagraph Instrument — the trick that will let it photograph faint planets directly. Source: SciTechDaily, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Service Into a Career: $3 Million Opens a Tech Pathway for Young Adults",
-   "body": "ServiceNow committed $3 million over three years to City Year, whose AmeriCorps members coach students in schools — adding tech micro-credentials, mentors and a path to paid internships and full-time roles. Source: City Year, Dec. 8, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "First in a Decade: A Rare Bali Myna Fledges at Chester Zoo",
-   "body": "A critically endangered Bali myna fledged at Chester Zoo for the first time in a decade — she weighed just 35 grams as a chick; wild numbers have climbed from about 50 to around 600 with conservation support. Source: Chester Zoo, Dec. 4, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Corridor for Jaguars: Brazil Completes a 35,000-Square-Kilometre Refuge Link",
-   "body": "Brazil created the Jaguar Wildlife Refuge in the Pantanal, connecting two existing reserves with Bolivia's protected areas into a continuous 35,000 km² wildlife corridor. Source: Fix The News, Dec. 10, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Back After 40 Years: Partula Snails Breed Wild Again in French Polynesia",
-   "body": "Partula tohiveana snails have reproduced without human help in French Polynesia for the first time in roughly 40 years, after being extinct in the wild. Source: Fix The News, Dec. 12, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Five Hundred and Six Giant Tortoises Go Home to the Galápagos",
-   "body": "Galápagos National Park returned 506 giant tortoises to their island habitats in November after care at a breeding centre. Source: Fix The News, Dec. 8, 2026 (opened in full)."
+   "title": "Skills Count: New Law Drops Degree Demands for Federal Contract Work",
+   "body": "The Skills-Based Federal Contracting Act became law Dec. 9, 2026 — contract solicitations can no longer set minimum education requirements unless a specific written justification is provided, removing a costly barrier to good jobs. Source: Congress for Voters, week of Nov. 30–Dec. 6, 2026 (via search results)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The U.S. House unanimously passed H.R. 10443, the American Procurement Improvement Act, on Dec. 8, 2026, Rep. Steny Hoyer's office announced (opened in full). Led by Hoyer and Pete Sessions and endorsed by over 60 organizations, the bipartisan bill modernizes AbilityOne, the federal contracting program created in 1938 that provided employment for over 41,000 Americans who are blind or have significant disabilities. Hoyer hopes the Senate takes it up before the 119th Congress ends. Teaches: a good job is a door — and good policy can widen the doorway so more neighbors walk through. Source: Office of Rep. Steny Hoyer, Dec. 8, 2026 (opened in full).",
+   "id": "seg-427-abilityone-jobs",
+   "src": "advt/seg-427-abilityone-jobs.mp3",
+   "title": "🇺🇸 A Unanimous Yes for Jobs: House Passes the AbilityOne Modernization",
+   "video": "advt/desk.mp4",
+   "dur": 50
+  },
+  {
+   "block": "Entertainment",
+   "desc": "A Boogie Wit da Hoodie performs Sunday, Dec. 13, 2026 at New York's Hammerstein Ballroom and Dec. 19 in Hartford before his 10 Years of Artist tour reaches the United Kingdom for four arena shows in London and Manchester in early 2027, Men's Journal reported Dec. 13, 2026 (opened in full). A decade after his debut mixtape Artist (2016), he has a No. 1 Billboard 200 album, Hoodie SZN, a diamond-certified collaboration, Drowning, and a sold-out February hometown show at Radio City Music Hall. Teaches: a decade of showing up can turn a first recording into arenas on two continents. Source: Men's Journal, Dec. 13, 2026 (opened in full).",
+   "id": "seg-428-boogie-ten-years",
+   "src": "advt/seg-428-boogie-ten-years.mp3",
+   "title": "🎬 Ten Years of Artist: A Boogie Takes His Anniversary Tour to the UK",
+   "video": "advt/tickets.mp4",
+   "dur": 52
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🎬 The World's Game Moves to Streaming: Netflix Wins 2030 and 2034 World Cup Rights, Reports Say",
    "video": "advt/tickets.mp4",
    "dur": 51
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Nancy Grace Roman Space Telescope captured more than 10 million orange stars in one connected view of the Large Magellanic Cloud, ScienceDaily reported Dec. 13, 2026 (opened in full). The LMC is a dwarf galaxy orbiting the Milky Way, about 10% its size, pulled by the Milky Way and its own smaller companion. Roman observed repeatedly, like a short movie; stars that truly brighten and dim — eclipsing binaries, Cepheids and RR Lyrae — become measuring sticks for cosmic distances. Roman is in commissioning, with full science expected by Jan. 1, 2027. Teaches: blinking stars help us measure the universe. Source: ScienceDaily, Dec. 13, 2026 (opened in full).",
-   "id": "seg-418-roman-10m-stars",
-   "src": "advt/seg-418-roman-10m-stars.mp3",
-   "title": "🪐 Ten Million Fireflies: Roman Captures a Neighbor Galaxy in One View",
-   "video": "advt/jupiter.mp4",
-   "dur": 50
-  },
-  {
-   "block": "American Politics",
-   "desc": "The Health Care Extenders and Improvement Act was introduced Dec. 10, 2026 in both chambers by bipartisan, bicameral leaders, AZBio reported Dec. 13, 2026 (opened in full). The House plans a vote under suspension as early as next week. It would carry most health extenders through Dec. 31, 2027 — community health centers $4.6 billion for FY2027 plus $1.16 billion for Oct-Dec 2027 — speed Medicare coverage for breakthrough devices, and increase biosimilar competition. Teaches: extenders are bridges — short extensions keep care running while a longer deal is built. Source: AZBio, Dec. 13, 2026 (opened in full).",
-   "id": "seg-415-health-extenders",
-   "src": "advt/seg-415-health-extenders.mp3",
-   "title": "🇺🇸 A Year of Certainty for Care: Bipartisan Health Package Heads to a House Vote",
-   "video": "advt/desk.mp4",
-   "dur": 42
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "3 BODY PROBLEM SEASON TWO PREMIERES JANUARY 14 ON NETFLIX — SIX NEW EPISODES",
-  "SERVICENOW COMMITS 3 MILLION DOLLARS TO TURN CITY YEAR SERVICE INTO TECH CAREERS",
-  "BALI MYNA FLEDGES AT CHESTER ZOO FOR THE FIRST TIME IN A DECADE",
-  "BRAZIL'S NEW JAGUAR REFUGE COMPLETES A 35,000 SQUARE KILOMETRE CORRIDOR",
-  "PARTULA SNAILS BREED IN THE WILD AGAIN AFTER 40 YEARS",
-  "506 GIANT TORTOISES RETURN HOME TO THE GALAPAGOS"
+  "HOUSE PASSES ABILITYONE MODERNIZATION UNANIMOUSLY — 41,000 JOBS STRONG, SENATE NEXT",
+  "A BOOGIE WIT DA HOODIE TAKES HIS 10 YEARS OF ARTIST TOUR TO THE UK IN EARLY 2027",
+  "ARABIAN ORYX CLIMB FROM ZERO TO MORE THAN 400 IN SAUDI ARABIA'S ALULA RESERVES",
+  "MOUNTAIN GORILLAS PASS 1,100 AND WILD TIGERS ARE UP MORE THAN 70 PERCENT SINCE 2010",
+  "ROMAN TELESCOPE BLOCKS 99.9999 PERCENT OF A STAR'S LIGHT TO REVEAL HIDDEN WORLDS",
+  "SKILLS-BASED FEDERAL CONTRACTING ACT IS LAW — SKILLS COUNT, NOT JUST DEGREES"
  ],
- "updatedCT": "Dec 13, 2026, 7:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 8:35 PM CT"
 }
