@@ -1,46 +1,46 @@
 {
  "edition": "Hourly Update — Monday, December 14, 2026",
- "updatedCT": "Dec 14, 2026, 1:35 PM CT",
+ "updatedCT": "Dec 14, 2026, 2:35 PM CT",
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Unanimous for the Lakes: Senate Passes Bipartisan Great Lakes Partnership Act",
-   "body": "The U.S. Senate unanimously passed Sen. Gary Peters' bipartisan Regional Great Lakes Partnership Act of 2026, which would designate the Great Lakes Commission as a NOAA regional partner, opening access to federal funding to strengthen Great Lakes research, conservation, and environmental protection. Source: Great Lakes Commission, Dec. 14, 2026 (opened in full)."
+   "title": "Teamwork for the Coasts: Senate Passes Regional Ocean Partnerships Act",
+   "body": "The U.S. Senate passed the Regional Ocean Partnerships Reauthorization Act (S.3791), led by Senators Roger Wicker and Lisa Blunt Rochester, which would extend the regional ocean partnerships through FY31. The bill now heads to the House. Source: ESP Advisors Ocean Policy briefing, Dec. 14, 2026 (opened in full)."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Medal From Paris: City Honors Lily Collins With the Grand Vermeil",
-   "body": "Paris honored Lily Collins with its Grand Vermeil Medal at a December 13 City Hall ceremony for the Emily in Paris star, per Netflix via The Entertainment Journal, Dec. 14, 2026. Source: The Entertainment Journal, Dec. 14, 2026 (opened in full)."
+   "title": "Back to Middle-earth: First Teaser for The Hunt for Gollum",
+   "body": "Warner Bros. released the first teaser for The Lord of the Rings: The Hunt for Gollum. Andy Serkis directs and returns as Gollum, with Jamie Dornan as Aragorn, ahead of a Dec. 17, 2027 theatrical release. Source: NewsPlain, Dec. 14, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Families Reunited: Ukraine and Russia Agree Landmark Exchange of 3,404 People",
-   "body": "Ukraine and Russia have agreed to a major prisoner exchange, with each side set to release 1,702 individuals — 3,404 people in all — reuniting thousands with their families in one of the largest such efforts to date. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full)."
+   "title": "World's Youngest Double Lung Transplant: Madrid Surgeons Make History",
+   "body": "Surgeons at a Madrid hospital successfully completed a double lung transplant on a six-month-old infant — the youngest recorded donor and recipient in such a case. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full), citing Euronews."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Cheaper Groceries Ahead: Japan Cuts Food Tax From 8% to 1%",
-   "body": "Japan's parliament passed a law to reduce the consumption tax on food from 8 percent to 1 percent for two years starting in April 2027, with income-based cash benefits to help households manage rising living costs. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full)."
+   "title": "500 Wells for Senegal: Philanthropist Funds Clean Water and Care",
+   "body": "Businessman Ablaye Wollé Ndiaye has invested in 500 boreholes, ambulances, and mosques to support local communities in Senegal and Mauritania, improving access to clean water and essential medical services for thousands of rural residents. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "25,000 Livelihoods Protected: South Africa Investment Deal Backs Tongaat Hulett Jobs",
-   "body": "South Africa's Industrial Development Corporation approved a 4.5 billion rand investment in Vision Investments to acquire Tongaat Hulett, a deal expected to safeguard over 25,000 livelihoods tied to the company. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full), citing Mail & Guardian."
+   "title": "After 16 Years, Reindeer Herders Win Landmark Wind Power Case in Norway",
+   "body": "Norway's Supreme Court declined to hear a wind power company's appeal, upholding a decision in favor of the Jillen-Njaarke reindeer herding district and concluding a 16-year legal battle over traditional grazing lands. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "First Proton Therapy in Indonesia: New Center Brings Targeted Cancer Care Home",
-   "body": "Indonesia is preparing to launch its first proton therapy center at the Eka Tjipta Widjaja Cancer Center, bringing advanced, targeted radiation treatment to cancer patients locally. Source: Finally Some Good News, Good News Today, Dec. 14, 2026 (opened in full)."
+   "title": "Bennu's Missing Piece: Asteroid Sample Holds Life's Energy Chemistry",
+   "body": "Scientists found triphosphate — the phosphate chain at the heart of ATP, the molecule cells use to store energy — in samples of asteroid Bennu delivered by NASA's OSIRIS-REx mission, completing the prebiotic inventory in papers in Nature and Nature Astronomy. Source: Phys.org, Dec. 14, 2026 (opened in full)."
   }
  ],
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "UNANIMOUS FOR THE LAKES — SENATE PASSES BIPARTISAN GREAT LAKES PARTNERSHIP ACT",
-  "A MEDAL FROM PARIS — CITY HONORS LILY COLLINS WITH THE GRAND VERMEIL",
-  "FAMILIES REUNITED — UKRAINE AND RUSSIA AGREE EXCHANGE OF 3,404 PEOPLE",
-  "CHEAPER GROCERIES AHEAD — JAPAN CUTS FOOD TAX FROM 8 PERCENT TO 1 PERCENT",
-  "25,000 LIVELIHOODS PROTECTED — SOUTH AFRICA DEAL BACKS TONGAAT HULETT JOBS",
-  "FIRST PROTON THERAPY IN INDONESIA — TARGETED CANCER CARE COMES HOME"
+  "TEAMWORK FOR THE COASTS — SENATE PASSES REGIONAL OCEAN PARTNERSHIPS ACT",
+  "BACK TO MIDDLE-EARTH — FIRST TEASER FOR THE HUNT FOR GOLLUM",
+  "WORLD'S YOUNGEST DOUBLE LUNG TRANSPLANT — MADRID SURGEONS MAKE HISTORY",
+  "500 WELLS FOR SENEGAL — CLEAN WATER AND CARE FOR THOUSANDS",
+  "REINDEER HERDERS WIN — NORWAY COURT ENDS 16-YEAR LAND CASE",
+  "BENNU'S MISSING PIECE — ASTEROID SAMPLE HOLDS LIFE'S ENERGY CHEMISTRY"
  ],
  "segments": [
   {
@@ -51,6 +51,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The U.S. Senate passed the Regional Ocean Partnerships Reauthorization Act (S.3791), per ESP Advisors' Ocean Policy briefing, Dec. 14, 2026 (opened in full). The bipartisan bill, led by Senators Roger Wicker and Lisa Blunt Rochester, would extend authorization for the regional ocean partnerships through FY31 and now heads to the House. Teaches: oceans do not stop at state lines, so smart teamwork does not either. Source: ESP Advisors Ocean Policy, Dec. 14, 2026.",
+   "id": "seg-463-ocean-partnerships",
+   "src": "advt/seg-463-ocean-partnerships.mp3",
+   "title": "🇺🇸 Teamwork for the Coasts: Senate Passes Regional Ocean Partnerships Act",
+   "video": "advt/desk.mp4",
+   "dur": 39
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Warner Bros. released the first teaser for The Lord of the Rings: The Hunt for Gollum, per NewsPlain, Dec. 14, 2026 (opened in full). Andy Serkis directs and returns as Gollum, with Jamie Dornan stepping into the role of Aragorn, ahead of the film's Dec. 17, 2027 theatrical release. Teaches: a great story can welcome you back years later, and the artists who helped create a world can help open its next chapter. Source: NewsPlain, Dec. 14, 2026.",
+   "id": "seg-464-gollum-teaser",
+   "src": "advt/seg-464-gollum-teaser.mp3",
+   "title": "🎬 Back to Middle-earth: First Teaser for The Hunt for Gollum",
+   "video": "advt/tickets.mp4",
+   "dur": 35
   },
   {
    "block": "American Politics",
@@ -132,24 +150,6 @@
    "title": "🇺🇸 Clearer Prices, More Care: Bipartisan Health Package Heads to the House",
    "video": "advt/desk.mp4",
    "dur": 40
-  },
-  {
-   "block": "Entertainment",
-   "desc": "BTS added nine concerts in Japan and will end their Arirang world tour in Tokyo in April, per NewsPlain, Dec. 14, 2026, 6:44 a.m. ET (opened in full). The new Sapporo and Tokyo dates bring the tour to 95 shows in 35 cities, including a seven-night run at Tokyo's National Stadium. Teaches: big dreams are built one show, one city, and one practice at a time. Source: NewsPlain, Dec. 14, 2026.",
-   "id": "seg-454-bts-japan",
-   "src": "advt/seg-454-bts-japan.mp3",
-   "title": "🎬 95 Shows, 35 Cities: BTS Adds Nine Japan Dates to End Arirang Tour in Tokyo",
-   "video": "advt/party.mp4",
-   "dur": 36
-  },
-  {
-   "block": "American Politics",
-   "desc": "Wisconsin dairy is cheering the House passage of the Farm, Food, and National Security Act of 2026, per the Wisconsin Cheese Makers Association via WNCY, Dec. 14, 2026 (opened in full). The House passed the bill 376-43. It raises Dairy Business Innovation Initiatives funding from $20 million to $36 million a year and establishes the Dairy Nutrition Incentive Program at $50 million a year, helping families in nutrition programs reach cheese and yogurt, and more than doubles export promotion funding. Teaches: good policy connects the farm, the factory, and the family table. Source: WCMA via WNCY, Dec. 14, 2026.",
-   "id": "seg-451-dairy-farm-bill",
-   "src": "advt/seg-451-dairy-farm-bill.mp3",
-   "title": "🇺🇸 Wisconsin Dairy Wins Big: Farm Bill Boosts Innovation and Nutrition",
-   "video": "advt/desk.mp4",
-   "dur": 39
   }
  ]
 }
