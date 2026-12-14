@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "One Hundred and One Years of Joy: Dick Van Dyke Turns 101",
-   "body": "Disney Legend Dick Van Dyke turns 101 on Dec. 13, 2026 — Bert in Mary Poppins, a Daytime Emmy at 98, and birthday tributes from his 10-year-old great-granddaughter Kyla and his wife Arlene Silver. Source: Disney Dining, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Welcome Home, Tigers: Thailand's Forest Sees Cubs Again",
-   "body": "Tigers are back and apparently breeding in Thailand's Salak Phra Wildlife Sanctuary — camera traps photographed five tigers, including two cubs, in 2025, and the Western Forest Complex population grew from about 40 in 2007 to over 140 in 2024. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
+   "title": "A First for Angel: Zero A.D. Gives the Indie Studio Its First No. 1",
+   "body": "Angel Studios' Zero A.D.: The Birth of Christ opened No. 1 with an estimated $14 million from 3,355 theaters — the Provo indie studio's first No. 1 ever, just ahead of The Hunger Games: Sunrise on the Reaping. Source: TheWrap, Dec. 13, 2026 (opened in full)."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Second Chance at a First Degree: SUNY Reconnect Opens Its Doors Wider",
-   "body": "New York's SUNY Reconnect offers free tuition, fees, books and supplies for adults ages 25–55 earning an associate degree in a high-demand field — Chancellor King and Workers' Compensation Board Chair Foster held a virtual information session for injured workers on Dec. 13, 2026. Source: Jobs & Careers Watch, Dec. 13, 2026 (via search results), reporting New York State."
+   "title": "Monday at 5:30: The Senate Takes Up the First Farm Bill in Eight Years",
+   "body": "The Senate holds a procedural vote Monday, Dec. 14 at 5:30 p.m. on the five-year farm bill the House passed 376–43; Majority Leader Thune calls finishing it a top priority, and a final vote could come midweek. Source: Agri-Pulse, Dec. 11, 2026 (opened in full)."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "One Thousand Iguanas Home: Jamaica's Rock Iguana Passes a Milestone",
-   "body": "The critically endangered Jamaican rock iguana — once thought extinct, rediscovered in 1990 — passed 1,000 headstarted young released into the Hellshire Hills in November 2026, after 33 more were reintroduced. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "The Tiniest Fish, Bouncing Back: Devils Hole Pupfish Count Hits 137",
-   "body": "A National Park Service survey on Oct. 10, 2026 counted 137 Devils Hole pupfish in their single Nevada cavern shelf — up from just 38 in spring 2025 after earthquakes rattled their home. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
+   "title": "A Thousand Miles From Home: Leatherbacks Set a Nesting Record in Ecuador",
+   "body": "Eastern Pacific leatherback turtles nested in record numbers on Ecuador's beaches in the 2025–26 season, over 1,000 miles from their usual grounds — one turtle, Bella, hatched 134 of her 146 eggs. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full), citing Simon Fraser University research in Chelonian Conservation and Biology."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Light for More Homes: Togo's Electricity Access Climbs to 77 Percent",
-   "body": "Access to basic electricity in Togo rose from about 50 percent in 2020 to 77.2 percent by July 2026, helped by grid expansion and more than 367,000 solar kits from Project CIZO. Source: Weekly Dose of Climate Hope, Dec. 13, 2026 (opened in full)."
+   "title": "Cage-Free by Design: Europe Proposes Phasing Out Poultry Cages",
+   "body": "The European Commission proposed Dec. 9, 2026 to phase out cages for laying hens over 12 years on existing farms — one year for new facilities — and to end the routine killing of male day-old chicks after five years; Parliament and Council must still approve. Source: Agence Europe, Dec. 9, 2026 (via search results)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Rs. 100 Crores in Ten Days: Shraddha Kapoor's Eetha Joins the Club",
+   "body": "Shraddha Kapoor's Eetha crossed Rs. 100.33 crores worldwide in just 10 days — Rs. 75.68 crores in India plus Rs. 10.23 crores overseas — becoming the 12th film of 2026 to pass the mark. Source: Bollywood Hungama, Dec. 13, 2026 (via search results)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Back From the Brink: The Arabian Oryx Tops 1,200 in the Wild",
+   "body": "The Arabian oryx — once extinct in the wild — has rebounded to over 1,200 mature animals through decades of captive breeding and reintroduction across the Arabian Peninsula. Source: Finally Some Good News, animals & wildlife desk, updated Dec. 13, 2026 (via search results)."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Angel Studios earned its first No. 1 opening ever, TheWrap reported Dec. 13, 2026 (opened in full). Alejandro Monteverde's Zero A.D.: The Birth of Christ opened with an estimated $14 million from 3,355 theaters, just ahead of The Hunger Games: Sunrise on the Reaping's $13.1 million fourth weekend ($289 million domestic, $554 million global). Zero A.D. joins Angel's top 5 all time, alongside David ($22 million company record) and Young Washington ($19.6 million); Angel has passed $175 million in 2026 studio grosses. Teaches: a smaller studio wins by finding the open door — the right story at the right moment. Source: TheWrap, Dec. 13, 2026 (opened in full).",
+   "id": "seg-423-zero-ad-first-no1",
+   "src": "advt/seg-423-zero-ad-first-no1.mp3",
+   "title": "🎬 A First for Angel: Zero A.D. Gives the Indie Studio Its First No. 1",
+   "video": "advt/tickets.mp4",
+   "dur": 43
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Senate is scheduled to hold a procedural vote Monday, Dec. 14 at 5:30 p.m. on the five-year farm bill, Agri-Pulse reported Dec. 11, 2026 (opened in full). The House passed H.R. 11270, the Farm, Food, and National Security Act of 2026, by 376-43 on Dec. 11; Majority Leader John Thune said getting the bipartisan bill through the Senate is a top priority — it has been eight years since the last farm bill. Cloture needs 60 votes; if it advances, a final vote could come midweek, before the holiday adjournment. Teaches: farm bills shape food prices, rural jobs and conservation for five years at a time. Source: Agri-Pulse, Dec. 11, 2026 (opened in full).",
+   "id": "seg-424-farm-bill-senate",
+   "src": "advt/seg-424-farm-bill-senate.mp3",
+   "title": "🇺🇸 Monday at 5:30: The Senate Takes Up the First Farm Bill in Eight Years",
+   "video": "advt/desk.mp4",
+   "dur": 43
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,17 @@
    "title": "🇺🇸 Unanimous for Veterans: The Senate Passes a Sweeping Benefits Package",
    "video": "advt/desk.mp4",
    "dur": 44
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Universal is the first studio to pass $2 billion at the 2026 North American box office, Encoriva reported Dec. 13, 2026 (opened in full), citing Deadline, The Hollywood Reporter and Variety. It is the second time Universal has hit that mark, helped by The Odyssey and The Super Mario Galaxy Movie, with Disney's Avengers: Doomsday still to come over the holidays. Teaches: audiences still show up in person for big shared stories — and where audiences gather, music, jobs and new chances follow. Source: Encoriva Industry Pulse, Dec. 13, 2026 (opened in full), citing Deadline / THR / Variety.",
-   "id": "seg-414-universal-2b",
-   "src": "advt/seg-414-universal-2b.mp3",
-   "title": "🎬 First to Two Billion: Universal Tops the 2026 Box Office",
-   "video": "advt/party.mp4",
-   "dur": 39
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Grand Theft Auto VI: The Album holds No. 1 on the Billboard 200 for a second week with 109,000 equivalent album units, the Entertainment News Roundup reported Dec. 13, 2026 (opened in full), citing TheSource. It is the first soundtrack since A Star Is Born in 2018 to top the chart in its first two weeks. Teaches: music travels with the stories people live inside — a great song placed in a world people love can reach listeners everywhere. Source: Entertainment News Roundup / Fred Richani TSC News, Dec. 13, 2026 (opened in full), citing TheSource.",
-   "id": "seg-411-gta-vi-album",
-   "src": "advt/seg-411-gta-vi-album.mp3",
-   "title": "🎬 A Soundtrack on Top, Twice: GTA VI: The Album Holds No. 1",
-   "video": "advt/party.mp4",
-   "dur": 41
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "DICK VAN DYKE TURNS 101 — A CENTURY OF JOY, AND STILL DANCING",
-  "TIGERS RETURN AND BREED IN THAILAND'S SALAK PHRA SANCTUARY",
-  "SUNY RECONNECT: FREE DEGREES FOR ADULT LEARNERS IN HIGH-DEMAND FIELDS",
-  "JAMAICA'S ROCK IGUANA PASSES 1,000 RELEASED BACK INTO THE WILD",
-  "DEVILS HOLE PUPFISH REBOUND TO 137 IN THEIR ONE TINY CAVERN",
-  "TOGO ELECTRICITY ACCESS CLIMBS TO 77 PERCENT WITH SOLAR KITS"
+  "ZERO A.D. GIVES ANGEL STUDIOS ITS FIRST NUMBER ONE OPENING EVER",
+  "SENATE FARM BILL VOTE SET FOR MONDAY AT 5:30 PM — FIRST FULL BILL IN EIGHT YEARS",
+  "LEATHERBACK TURTLES SET A NESTING RECORD ON ECUADOR'S BEACHES",
+  "EUROPE PROPOSES PHASING OUT POULTRY CAGES OVER TWELVE YEARS",
+  "EETHA CROSSES 100 CRORES WORLDWIDE IN JUST TEN DAYS",
+  "ARABIAN ORYX REBOUNDS PAST 1,200 ANIMALS IN THE WILD"
  ],
- "updatedCT": "Dec 13, 2026, 5:35 PM CT"
+ "updatedCT": "Dec 13, 2026, 6:35 PM CT"
 }
