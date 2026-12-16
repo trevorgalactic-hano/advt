@@ -1,155 +1,155 @@
 {
-  "edition": "Hourly Update — Wednesday, December 16, 2026",
-  "updatedCT": "Dec 16, 2026, 6:35 AM CT",
-  "headlines": [
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "Saving Made Clearer: House Passes SECURE 2.0 Fixes 355–9",
-      "body": "The House passed the SECURE 2.0 Technical Corrections Act of 2026 by 355–9 on Monday evening, per PLANSPONSOR, Dec. 16, 2026 (opened in full). Introduced Dec. 11 by Rep. Jason Smith (R-Mo.) with Reps. Richard Neal (D-Mass.), Tim Walberg (R-Mich.) and Bobby Scott (D-Va.), the bipartisan bill clarifies automatic enrollment, student loan matching contributions, required minimum distributions, Roth catch-up contributions and retirement-plan eligibility for part-time employees, and would raise the required minimum distribution age to 75 for people born in 1959 or later. It now needs Senate passage and the President's signature. Source: PLANSPONSOR, Dec. 16, 2026."
-    },
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "Performers Win Streaming Pay: SAG-AFTRA Ratifies Netflix Contract With 96% Support",
-      "body": "SAG-AFTRA members ratified the union's new Netflix contract on Tuesday by 96.11% to 3.89%, per Deadline via Encoriva, Dec. 16, 2026 (opened in full). The agreements deliver an estimated $33 million in increased residuals and other improvements — residuals being the payments performers receive when their work is streamed again. Source: Deadline via Encoriva, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Tigers Are Breeding Again in Thailand's Salak Phra Sanctuary",
-      "body": "Researchers recorded five tigers in Thailand's Salak Phra Wildlife Sanctuary, including two born in the sanctuary, a decade after work to rebuild prey populations, per GoodWorld, Dec. 16, 2026 (opened in full), reporting a study in Restoration Ecology with Mahidol University. Three tigers had arrived from neighbouring protected areas; scientists say restoring prey and keeping habitats connected can help predators return, while continued monitoring is needed. Source: GoodWorld via Mongabay / Restoration Ecology, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Back to the Wild: Colombian Teams Release 185 Rescued Animals",
-      "body": "Conservation officials in Cartagena released 185 rescued wild animals back into nature, including 111 red-footed tortoises, 66 freshwater turtles and eight parakeets, per GoodWorld, Dec. 16, 2026 (opened in full). The joint operation involved CAR Cundinamarca, the National Police and Cardique, with veterinary assessments and habitat checks before release; another 139 animals entered soft-release programmes. Source: GoodWorld, Dec. 16, 2026."
-    },
-    {
-      "desk": "🪐 SPACE & SCIENCE",
-      "title": "A Clock Inside a Crystal: Thorium-229 Nuclear Clock Holds Its Lock for 30 Hours",
-      "body": "A solid-state thorium-229 crystal clock maintained a nuclear-resonance lock for 30 hours, per The Good News Brief, Dec. 16, 2026 (opened in full), reporting Phys.org. The clock used a 148.4-nanometer laser and reached a fractional frequency instability of 1.24 × 10⁻¹³ at 10,000 seconds — a step toward clocks that measure time from the heart of the atom itself. Source: The Good News Brief via Phys.org, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Silver for Her, Gold for the Team: Megan Keith Leads Britain in Belgrade",
-      "body": "Scottish runner Megan Keith won silver at the European Cross Country Championships in Belgrade — her fifth individual medal at the championships — and led Great Britain and Northern Ireland to the senior women's team gold, per GoodWorld, Dec. 16, 2026 (opened in full). Keith dueled Italy's Nadia Battocletti into the final lap on Dec. 13 before Battocletti edged ahead for the win. Source: GoodWorld, Dec. 16, 2026."
-    }
-  ],
-  "ticker": [
-    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "SAVING MADE CLEARER — HOUSE PASSES SECURE 2.0 FIXES 355–9, NOW TO THE SENATE",
-    "PERFORMERS WIN STREAMING PAY — SAG-AFTRA RATIFIES NETFLIX CONTRACT WITH 96% SUPPORT",
-    "TIGERS ARE BREEDING AGAIN — FIVE RECORDED IN THAILAND'S SALAK PHRA SANCTUARY",
-    "BACK TO THE WILD — COLOMBIAN TEAMS RELEASE 185 RESCUED ANIMALS",
-    "A CLOCK INSIDE A CRYSTAL — THORIUM-229 NUCLEAR CLOCK HOLDS ITS LOCK FOR 30 HOURS",
-    "SILVER FOR HER, GOLD FOR THE TEAM — MEGAN KEITH LEADS BRITAIN IN BELGRADE"
-  ],
-  "segments": [
-    {
-      "block": "Station ID",
-      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-      "dur": 38,
-      "id": "seg-01-station-id",
-      "src": "advt/seg-01-station-id.mp3",
-      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-537-secure-fixes",
-      "title": "🇺🇸 Saving Made Clearer: House Passes SECURE 2.0 Fixes 355–9",
-      "block": "Politics",
-      "desc": "The House passed the SECURE 2.0 Technical Corrections Act of 2026 by 355–9, per PLANSPONSOR, Dec. 16, 2026 (opened in full). Introduced Dec. 11 by Rep. Jason Smith with Reps. Richard Neal, Tim Walberg and Bobby Scott, the bipartisan bill clarifies automatic enrollment, student loan matching and eligibility for part-time workers, and would raise the required minimum distribution age to 75 for people born in 1959 or later; it now heads to the Senate. Teaches: small, clear fixes early help young workers build for later. Source: PLANSPONSOR, Dec. 16, 2026.",
-      "src": "advt/seg-537-secure-fixes.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-538-sag-netflix",
-      "title": "🎬 Performers Win Streaming Pay: SAG-AFTRA Ratifies Netflix Contract With 96% Support",
-      "block": "Entertainment",
-      "desc": "SAG-AFTRA members ratified the union's new Netflix contract by 96.11% to 3.89%, per Deadline via Encoriva, Dec. 16, 2026 (opened in full). The agreements deliver an estimated $33 million in increased residuals and other improvements; residuals are payments performers receive when their work is streamed again. Teaches: fair pay follows the work, even in the streaming age. Source: Deadline via Encoriva, Dec. 16, 2026.",
-      "src": "advt/seg-538-sag-netflix.mp3",
-      "video": "advt/party.mp4",
-      "dur": 40
-    },
-    {
-      "id": "seg-535-college-sports",
-      "title": "🇺🇸 One Rulebook for College Sports: House Passes the Protect College Sports Act 218–205",
-      "block": "Politics",
-      "desc": "The U.S. House passed the Protect College Sports Act by 218–205 on Dec. 15, sending the amended bill back to the Senate, per EIN Presswire, Dec. 16, 2026 (opened in full). Introduced by Senators Ted Cruz and Maria Cantwell, it would establish a clear, enforceable national rulebook for college sports covering NIL pay, transfers and eligibility, and preserve scholarships and roster spots; the Senate passed it 77–22 in September, backed by 32 conferences and more than 380 colleges and universities. Teaches: clear, fair rules help young people plan their education with confidence. Source: EIN Presswire, Dec. 16, 2026.",
-      "src": "advt/seg-535-college-sports.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 46
-    },
-    {
-      "id": "seg-536-iu-bmovie",
-      "title": "🎬 A Comeback Like a Premiere: IU Drops Her 'B-movie' Teaser at Midnight",
-      "block": "Entertainment",
-      "desc": "IU released the first music video teaser for 'B-movie' at midnight KST on Dec. 16 through EDAM Entertainment, per AllKpop, Dec. 16, 2026 (opened in full). The roughly 27-second teaser, the first of five planned videos, reunites her with actor Heo Nam Jun and adds a surprise cameo by film critic Lee Dong Jin in his trademark red-framed glasses; her sixth full album, her first in about six years, arrives Jan. 4, 2027, with the full video on Jan. 13. Teaches: a playful idea, done with care, can make a comeback feel like a premiere. Source: AllKpop via EDAM Entertainment, Dec. 16, 2026.",
-      "src": "advt/seg-536-iu-bmovie.mp3",
-      "video": "advt/party.mp4",
-      "dur": 47
-    },
-    {
-      "id": "seg-533-homeschool-recognition",
-      "block": "Politics",
-      "title": "🇺🇸 A Clearer Door to College: Homeschool Graduation Recognition Act Passes Both Chambers",
-      "desc": "H.R. 6392, the Home School Graduation Recognition Act, has passed both chambers of Congress with broad bipartisan support and no recorded vote in opposition, and is headed to the President, per the Homeschool Association of California, Dec. 16, 2026 (opened in full). It amends the Higher Education Act of 1965 to explicitly recognize legally homeschooled students as high school graduates for federal student aid, clarifying a separate-category status without adding new testing or oversight. Teaches: clear rules help every young person plan college with confidence. Source: Homeschool Association of California, Dec. 16, 2026.",
-      "src": "advt/seg-533-homeschool-recognition.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-534-bareilles-million",
-      "block": "Entertainment",
-      "title": "🎬 Music That Gives Back: Sara Bareilles' Good Grief Tour Raises $1 Million for Mental Health",
-      "desc": "Sara Bareilles has donated $1 million raised through her fall Good Grief tour to the National Alliance on Mental Illness (NAMI) and The Jed Foundation (JED), the nonprofits announced Dec. 15, per WhoCeleb, Dec. 16, 2026 (opened in full). The 27-show North American tour built giving in: $1 from each ticket through PLUS1 went to JED, and net proceeds from VIP upgrades benefited NAMI; JED supports teens and young adults through schools and colleges, NAMI offers free education and support for families. Teaches: art can carry care with it, long after the last song. Source: WhoCeleb via NAMI and The Jed Foundation, Dec. 16, 2026.",
-      "src": "advt/seg-534-bareilles-million.mp3",
-      "video": "advt/party.mp4",
-      "dur": 42
-    },
-    {
-      "id": "seg-531-gains-apprenticeships",
-      "block": "Politics",
-      "title": "🇺🇸 Earn While You Learn: The GAINS Act Draft Opens Apprenticeships Wider",
-      "desc": "Rep. Val Hoyle visited a Washington, D.C. apprenticeship program on Dec. 14 where trainees prepare for building operations and skilled trades careers, per DC News Line, Dec. 15, 2026 (opened in full). Her GAINS Act discussion draft, released Nov. 30 with comments open through March 30, 2027, would help more Americans complete Registered Apprenticeship Programs and expand the model beyond the building trades; registered apprentices average about $80,000 in starting salaries. Teaches: a paycheck and a skill can grow together. Source: DC News Line via Rep. Hoyle's office, Dec. 15, 2026.",
-      "src": "advt/seg-531-gains-apprenticeships.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 48
-    },
-    {
-      "id": "seg-532-eyes-of-ghana",
-      "block": "Entertainment",
-      "title": "🎬 Free to Watch, Oscar-Shortlisted: Kris Bowers' Music for The Eyes of Ghana",
-      "desc": "Composer Kris Bowers has had his music for The Eyes of Ghana named on the shortlist for the 99th Academy Awards — only 20 scores moved forward from 129 entries — per GhanaNews.net, Dec. 16, 2026 (opened in full). The film is free to watch on YouTube, and Breakwater reports more than 3 million views, putting the Ghana-focused production in front of international awards voters. Teaches: when you share great work openly, the audience can carry it all the way to Oscar season. Source: GhanaNews.net via Breakwater, Dec. 16, 2026.",
-      "src": "advt/seg-532-eyes-of-ghana.mp3",
-      "video": "advt/tickets.mp4",
-      "dur": 43
-    },
-    {
-      "id": "seg-529-downey-walk-fame",
-      "block": "Entertainment",
-      "title": "🎬 A Star Under His Feet: Robert Downey Jr. Receives the 2,866th Hollywood Walk of Fame Star",
-      "desc": "Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame on Dec. 15 at 6908 Hollywood Boulevard, near the El Capitan Theatre, per the Hollywood Walk of Fame / Hollywood Chamber of Commerce, Dec. 15, 2026 (opened in full). Guest speakers were Jodie Foster and Jon Favreau. The Academy Award winner, beloved as Tony Stark and Iron Man, returns to Marvel on Dec. 18 as Victor von Doom in Avengers: Doomsday. Teaches: a long career is built one honest performance at a time — and it is never too late to open a new chapter. Source: Hollywood Walk of Fame, Dec. 15, 2026.",
-      "src": "advt/seg-529-downey-walk-fame.mp3",
-      "video": "advt/party.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-530-miipuvuchi-shrew",
-      "block": "Space & Science",
-      "title": "🪐 Tiny and Brand New: The Miipuvuchi Shrew, America's First New Land Mammal Found in 88 Years",
-      "desc": "Scientists at the University of Colorado Boulder described Sorex miipuvuchi, the Miipuvuchi shrew, on Dec. 14 in the Journal of Mammalogy, per RingkasNow, Dec. 16, 2026 (opened in full). About three inches long and weighing less than a nickel, it is the first novel U.S. land mammal discovered from newly collected specimens since a Texas pocket mouse in 1938. The team, led by Christy McCain, confirmed it with micro-CT skull scans and genome sequencing; only nine individuals have been found, between 7,600 and 8,500 feet in the San Juan Mountains. Teaches: even a well-explored map still holds surprises for patient eyes. Source: RingkasNow via Journal of Mammalogy / CU Boulder, Dec. 2026.",
-      "src": "advt/seg-530-miipuvuchi-shrew.mp3",
-      "video": "advt/phoenix.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-527-fostering-future",
-      "block": "Politics",
-      "title": "🇺🇸 A Bigger Bridge Out of Foster Care: Congress Sends the Fostering the Future Act to the President",
-      "desc": "The Senate passed H.R. 7432, the Fostering the Future Act, by unanimous consent on Dec. 14, after House approval in May, per Launchpad Digital, Dec. 15, 2026 (opened in full), citing Congress.gov and the House Ways and Means Committee. It is the first comprehensive Chafee program reform since 1999: the education and training voucher cap rises from $5,000 to $12,000 a year, vouchers can cover apprenticeships and short-term credentials, and housing and legal help join transition planning. It still needs the President's signature. Teaches: a good law opens more than one honest road to a first career. Source: Launchpad Digital via Congress.gov and House Ways and Means, Dec. 2026.",
-      "src": "advt/seg-527-fostering-future.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 53
-    }
-  ]
+    "edition": "Hourly Update — Wednesday, December 16, 2026",
+    "updatedCT": "Dec 16, 2026, 7:35 AM CT",
+    "headlines": [
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "Paid to Help Democracy Work: New Bill Would Let Work-Study Pay Student Poll Workers",
+            "body": "The Student Civic Participation Act, introduced Tuesday by Rep. John Garamendi, Sen. Alex Padilla and Rep. Norma Torres, would add nonpartisan election activities to Federal Work-Study under Section 443 of the Higher Education Act, per The College Investor, Dec. 16, 2026 (opened in full). Students could be paid to register voters, share voting information and serve as poll workers for state, local and tribal governments, undoing an August 2025 Education Department bar; it would need reintroduction if it does not pass before the new Congress starts Jan. 3, 2027. Source: The College Investor, Dec. 16, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "A Voice That Lifts Others: Serena Ryder to Receive the 2027 Juno Humanitarian Award",
+            "body": "Seven-time Juno Award winner Serena Ryder will receive the 2027 Humanitarian Award for championing mental health awareness, reducing stigma and supporting the well-being of Canadians, per Taza Khabar 24, Dec. 16, 2026 (opened in full), citing CARAS via the Juno Awards, Dec. 15, 2026. It will be presented April 3, 2027 in Winnipeg during the 56th Juno Awards. Source: Taza Khabar 24 via CARAS / Juno Awards, Dec. 16, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Back From the Brink: Snail Thought Extinct Found Alive on Tahiti",
+            "body": "A living Partula cytherea, a Polynesian tree snail thought to be extinct, was found on Mount Marau, Tahiti, by an international conservation team, per London Zoo / ZSL, Dec. 16, 2026 (opened in full). This year's surveys and reintroductions led by ZSL's conservation zoos saw 3,763 zoo-bred snails from 11 species and subspecies reintroduced across French Polynesia, and a previously unknown Partula taeniata population was found on Moorea. Source: London Zoo / ZSL, Dec. 16, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "A Forest Grant for Orangutans: Borneo Project Wins Up to €100,000",
+            "body": "The Borneo Nature Foundation was selected from 495 applications across 75 countries as one of 37 organisations to receive an inaugural ISPO Impact Foundation grant — a Tier 1 award of up to €100,000 for Restoring Borneo's Forest for Orangutans, per the Borneo Nature Foundation, Dec. 16, 2026 (opened in full). The work will build 50 canal-blocking dams to rewet about 350 hectares of Sebangau peatland and plant 50,000 native seedlings across 40 hectares. Source: Borneo Nature Foundation, Dec. 16, 2026."
+        },
+        {
+            "desk": "🪐 SPACE & SCIENCE",
+            "title": "A Curl at the Edge of Our Bubble: NASA's IMAP Finds a Filament Never Seen Before",
+            "body": "NASA's Interstellar Mapping and Acceleration Probe (IMAP), in its first six months since its science mission began in February, found a curly, wispy internal structure called the filament at the edge of the heliosphere — the bubble that shields our solar system from cosmic radiation — per Engadget, Dec. 16, 2026 (opened in full), reporting NASA. Scientists had predicted the feature; IMAP's primary mission runs two years and could last more than five. Source: Engadget via NASA, Dec. 16, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "An Epic Leads the Oscar Race: 'The Odyssey' Takes Seven Shortlist Places",
+            "body": "Christopher Nolan's The Odyssey leads the Academy's shortlists in 12 categories for the 99th Academy Awards with seven places, including casting, cinematography, original score, sound and visual effects, per Taza Khabar 24, Dec. 16, 2026 (opened in full), citing Academy shortlists via A.V. Club and Awards Radar, Dec. 15, 2026. Fifteen films advanced in international feature from a record 104 eligible entries; nominees will be announced Jan. 21, 2027. Source: Taza Khabar 24 via the Academy, Dec. 16, 2026."
+        }
+    ],
+    "ticker": [
+        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+        "PAID TO HELP DEMOCRACY WORK — NEW BILL WOULD LET WORK-STUDY PAY STUDENT POLL WORKERS",
+        "A VOICE THAT LIFTS OTHERS — SERENA RYDER TO RECEIVE THE 2027 JUNO HUMANITARIAN AWARD",
+        "BACK FROM THE BRINK — SNAIL THOUGHT EXTINCT FOUND ALIVE ON TAHITI",
+        "A FOREST GRANT FOR ORANGUTANS — BORNEO PROJECT WINS UP TO €100,000",
+        "A CURL AT THE EDGE OF OUR BUBBLE — NASA'S IMAP FINDS A FILAMENT NEVER SEEN BEFORE",
+        "AN EPIC LEADS THE OSCAR RACE — 'THE ODYSSEY' TAKES SEVEN SHORTLIST PLACES"
+    ],
+    "segments": [
+        {
+            "block": "Station ID",
+            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+            "dur": 38,
+            "id": "seg-01-station-id",
+            "src": "advt/seg-01-station-id.mp3",
+            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "id": "seg-539-civic-workstudy",
+            "title": "🇺🇸 Paid to Help Democracy Work: New Bill Would Let Work-Study Pay Student Poll Workers",
+            "block": "Politics",
+            "desc": "The Student Civic Participation Act, introduced Tuesday by Rep. John Garamendi, Sen. Alex Padilla and Rep. Norma Torres, would add nonpartisan election activities to Federal Work-Study under Section 443 of the Higher Education Act, per The College Investor, Dec. 16, 2026 (opened in full). Students could be paid to register voters, share voting information and serve as poll workers for state, local and tribal governments, undoing an August 2025 Education Department bar; the bill would need reintroduction if it does not pass before the new Congress starts Jan. 3, 2027. Teaches: work-study is a paycheck you earn, not guaranteed aid — and civic work can be a first job with purpose. Source: The College Investor, Dec. 16, 2026.",
+            "src": "advt/seg-539-civic-workstudy.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 49
+        },
+        {
+            "id": "seg-540-serena-ryder",
+            "title": "🎬 A Voice That Lifts Others: Serena Ryder to Receive the 2027 Juno Humanitarian Award",
+            "block": "Entertainment",
+            "desc": "Seven-time Juno Award winner Serena Ryder will receive the 2027 Humanitarian Award for championing mental health awareness, reducing stigma and supporting the well-being of Canadians, per Taza Khabar 24, Dec. 16, 2026 (opened in full), citing CARAS via the Juno Awards, Dec. 15, 2026. The award will be presented April 3, 2027 at the RBC Convention Centre Winnipeg during the 56th Juno Awards, where Sheri Jones, Gilles Paquin and Holger Petersen will also receive Walt Grealis Special Achievement Awards. Teaches: use your platform to lift others, and success means so much more. Source: Taza Khabar 24 via CARAS / Juno Awards, Dec. 16, 2026.",
+            "src": "advt/seg-540-serena-ryder.mp3",
+            "video": "advt/party.mp4",
+            "dur": 46
+        },
+        {
+            "id": "seg-537-secure-fixes",
+            "title": "🇺🇸 Saving Made Clearer: House Passes SECURE 2.0 Fixes 355–9",
+            "block": "Politics",
+            "desc": "The House passed the SECURE 2.0 Technical Corrections Act of 2026 by 355–9, per PLANSPONSOR, Dec. 16, 2026 (opened in full). Introduced Dec. 11 by Rep. Jason Smith with Reps. Richard Neal, Tim Walberg and Bobby Scott, the bipartisan bill clarifies automatic enrollment, student loan matching and eligibility for part-time workers, and would raise the required minimum distribution age to 75 for people born in 1959 or later; it now heads to the Senate. Teaches: small, clear fixes early help young workers build for later. Source: PLANSPONSOR, Dec. 16, 2026.",
+            "src": "advt/seg-537-secure-fixes.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 45
+        },
+        {
+            "id": "seg-538-sag-netflix",
+            "title": "🎬 Performers Win Streaming Pay: SAG-AFTRA Ratifies Netflix Contract With 96% Support",
+            "block": "Entertainment",
+            "desc": "SAG-AFTRA members ratified the union's new Netflix contract by 96.11% to 3.89%, per Deadline via Encoriva, Dec. 16, 2026 (opened in full). The agreements deliver an estimated $33 million in increased residuals and other improvements; residuals are payments performers receive when their work is streamed again. Teaches: fair pay follows the work, even in the streaming age. Source: Deadline via Encoriva, Dec. 16, 2026.",
+            "src": "advt/seg-538-sag-netflix.mp3",
+            "video": "advt/party.mp4",
+            "dur": 40
+        },
+        {
+            "id": "seg-535-college-sports",
+            "title": "🇺🇸 One Rulebook for College Sports: House Passes the Protect College Sports Act 218–205",
+            "block": "Politics",
+            "desc": "The U.S. House passed the Protect College Sports Act by 218–205 on Dec. 15, sending the amended bill back to the Senate, per EIN Presswire, Dec. 16, 2026 (opened in full). Introduced by Senators Ted Cruz and Maria Cantwell, it would establish a clear, enforceable national rulebook for college sports covering NIL pay, transfers and eligibility, and preserve scholarships and roster spots; the Senate passed it 77–22 in September, backed by 32 conferences and more than 380 colleges and universities. Teaches: clear, fair rules help young people plan their education with confidence. Source: EIN Presswire, Dec. 16, 2026.",
+            "src": "advt/seg-535-college-sports.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 46
+        },
+        {
+            "id": "seg-536-iu-bmovie",
+            "title": "🎬 A Comeback Like a Premiere: IU Drops Her 'B-movie' Teaser at Midnight",
+            "block": "Entertainment",
+            "desc": "IU released the first music video teaser for 'B-movie' at midnight KST on Dec. 16 through EDAM Entertainment, per AllKpop, Dec. 16, 2026 (opened in full). The roughly 27-second teaser, the first of five planned videos, reunites her with actor Heo Nam Jun and adds a surprise cameo by film critic Lee Dong Jin in his trademark red-framed glasses; her sixth full album, her first in about six years, arrives Jan. 4, 2027, with the full video on Jan. 13. Teaches: a playful idea, done with care, can make a comeback feel like a premiere. Source: AllKpop via EDAM Entertainment, Dec. 16, 2026.",
+            "src": "advt/seg-536-iu-bmovie.mp3",
+            "video": "advt/party.mp4",
+            "dur": 47
+        },
+        {
+            "id": "seg-533-homeschool-recognition",
+            "block": "Politics",
+            "title": "🇺🇸 A Clearer Door to College: Homeschool Graduation Recognition Act Passes Both Chambers",
+            "desc": "H.R. 6392, the Home School Graduation Recognition Act, has passed both chambers of Congress with broad bipartisan support and no recorded vote in opposition, and is headed to the President, per the Homeschool Association of California, Dec. 16, 2026 (opened in full). It amends the Higher Education Act of 1965 to explicitly recognize legally homeschooled students as high school graduates for federal student aid, clarifying a separate-category status without adding new testing or oversight. Teaches: clear rules help every young person plan college with confidence. Source: Homeschool Association of California, Dec. 16, 2026.",
+            "src": "advt/seg-533-homeschool-recognition.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 45
+        },
+        {
+            "id": "seg-534-bareilles-million",
+            "block": "Entertainment",
+            "title": "🎬 Music That Gives Back: Sara Bareilles' Good Grief Tour Raises $1 Million for Mental Health",
+            "desc": "Sara Bareilles has donated $1 million raised through her fall Good Grief tour to the National Alliance on Mental Illness (NAMI) and The Jed Foundation (JED), the nonprofits announced Dec. 15, per WhoCeleb, Dec. 16, 2026 (opened in full). The 27-show North American tour built giving in: $1 from each ticket through PLUS1 went to JED, and net proceeds from VIP upgrades benefited NAMI; JED supports teens and young adults through schools and colleges, NAMI offers free education and support for families. Teaches: art can carry care with it, long after the last song. Source: WhoCeleb via NAMI and The Jed Foundation, Dec. 16, 2026.",
+            "src": "advt/seg-534-bareilles-million.mp3",
+            "video": "advt/party.mp4",
+            "dur": 42
+        },
+        {
+            "id": "seg-531-gains-apprenticeships",
+            "block": "Politics",
+            "title": "🇺🇸 Earn While You Learn: The GAINS Act Draft Opens Apprenticeships Wider",
+            "desc": "Rep. Val Hoyle visited a Washington, D.C. apprenticeship program on Dec. 14 where trainees prepare for building operations and skilled trades careers, per DC News Line, Dec. 15, 2026 (opened in full). Her GAINS Act discussion draft, released Nov. 30 with comments open through March 30, 2027, would help more Americans complete Registered Apprenticeship Programs and expand the model beyond the building trades; registered apprentices average about $80,000 in starting salaries. Teaches: a paycheck and a skill can grow together. Source: DC News Line via Rep. Hoyle's office, Dec. 15, 2026.",
+            "src": "advt/seg-531-gains-apprenticeships.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 48
+        },
+        {
+            "id": "seg-532-eyes-of-ghana",
+            "block": "Entertainment",
+            "title": "🎬 Free to Watch, Oscar-Shortlisted: Kris Bowers' Music for The Eyes of Ghana",
+            "desc": "Composer Kris Bowers has had his music for The Eyes of Ghana named on the shortlist for the 99th Academy Awards — only 20 scores moved forward from 129 entries — per GhanaNews.net, Dec. 16, 2026 (opened in full). The film is free to watch on YouTube, and Breakwater reports more than 3 million views, putting the Ghana-focused production in front of international awards voters. Teaches: when you share great work openly, the audience can carry it all the way to Oscar season. Source: GhanaNews.net via Breakwater, Dec. 16, 2026.",
+            "src": "advt/seg-532-eyes-of-ghana.mp3",
+            "video": "advt/tickets.mp4",
+            "dur": 43
+        },
+        {
+            "id": "seg-529-downey-walk-fame",
+            "block": "Entertainment",
+            "title": "🎬 A Star Under His Feet: Robert Downey Jr. Receives the 2,866th Hollywood Walk of Fame Star",
+            "desc": "Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame on Dec. 15 at 6908 Hollywood Boulevard, near the El Capitan Theatre, per the Hollywood Walk of Fame / Hollywood Chamber of Commerce, Dec. 15, 2026 (opened in full). Guest speakers were Jodie Foster and Jon Favreau. The Academy Award winner, beloved as Tony Stark and Iron Man, returns to Marvel on Dec. 18 as Victor von Doom in Avengers: Doomsday. Teaches: a long career is built one honest performance at a time — and it is never too late to open a new chapter. Source: Hollywood Walk of Fame, Dec. 15, 2026.",
+            "src": "advt/seg-529-downey-walk-fame.mp3",
+            "video": "advt/party.mp4",
+            "dur": 45
+        }
+    ]
 }
