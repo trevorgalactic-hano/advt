@@ -1,155 +1,155 @@
 {
-    "edition": "Hourly Update — Tuesday, December 15, 2026",
-    "updatedCT": "Dec 15, 2026, 10:35 PM CT",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "One Voice for Veterans: 26 Groups Unite Behind the Benefits Deal",
-            "body": "On Dec. 14, 26 veterans, military and family organizations sent a joint letter to House leadership urging passage of the Senate-amended Take Care of America's Veterans Act (H.R. 9237) without further amendment, before the end of the year, per Military.com, Dec. 15, 2026 (opened in full). Groups that had disagreed for months united after the Dec. 11 Senate compromise removed the disputed Section 108 rating changes and preserved the Major Richard Star Act, which would let about 59,000 combat-disabled retirees receive full military retirement pay alongside VA disability compensation. Source: Military.com, Dec. 15, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "Off-Script and Center Stage: Keke Palmer to Host the Actor Awards",
-            "body": "Keke Palmer will host the 33rd Annual Actor Awards Presented by SAG-AFTRA, announced Dec. 15, per the Actor Awards, Dec. 15, 2026 (opened in full). Acting's biggest night streams live on Netflix on Sunday, Feb. 28, 2027 at 8 p.m. ET / 5 p.m. PT; Palmer announced it in a teaser where she skips the teleprompter and ditches the rundown. The show honors actors only, across 15 categories, chosen by SAG-AFTRA's more than 160,000 members. Source: The Actor Awards / SAG-AFTRA, Dec. 15, 2026."
-        },
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "470 Phoenix Rise: UW-Green Bay Celebrates Its Winter Graduates",
-            "body": "UW-Green Bay will award degrees to 470 winter graduates in two ceremonies this Saturday, Dec. 19, at 9:30 a.m. and 2 p.m. at The Weidner, per UW-Green Bay News, Dec. 15, 2026 (opened in full). Fifty-seven percent are first-generation students — the first in their families to earn a degree — 43 percent are transfer students, and the class includes the university's first doctorates in Applied Leadership, at its 114th commencement. Source: UW-Green Bay News, Dec. 15, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "A Free Concert Inside the Game: BABYMETAL Brings METAL NITE to Fortnite",
-            "body": "BABYMETAL's free in-game concert METAL NITE opens on a Fortnite island on Saturday, Dec. 19 at 6 a.m. ET, per Digital Music News, Dec. 14, 2026 (opened in full), reporting Kulture Inc. and Alche Inc. The replayable show, built with Unreal Editor for Fortnite, features a new live remix of 'Gimme Chocolate!!' made for the event, and follows the group's largest-ever Americas tour, which ended in Mexico City on Dec. 12. Source: Digital Music News, Dec. 14, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Play That Pays It Forward: Gamers Raise About $5.2 Million in Two Weeks",
-            "body": "Jingle Jam 2026 closed on Dec. 15 with £3,809,729 — about $5.2 million — raised for eight charities in two weeks, per Upbeat, Dec. 15, 2026 (opened in full). More than 1,000 game streamers took part, supporting charities including Great Ormond Street Hospital Charity, Make-A-Wish, War Child UK, Campaign Against Living Miserably and WWF UK; one opening-day cats stream raised over £375,000 alone, and the festival's lifetime total passed £34.8 million since 2011. Source: Upbeat, Dec. 15, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "Quantum Jobs, No Physics Degree Required: New York Opens Its First Quantum Technician Program",
-            "body": "City Tech (CUNY) and QuantumNYC opened enrollment Dec. 15 for New York City's first Quantum Technician Certificate Program, per GlobeNewswire, Dec. 15, 2026 (opened in full). The 140-hour, 15-week program — evening and Saturday classes, hands-on labs, four digital badges and employer interviews — is open to high school graduates, advanced high school students, veterans and career changers, with no physics degree required; the first cohort begins Jan. 28, 2027. Source: GlobeNewswire via QuantumNYC, Dec. 15, 2026."
-        }
-    ],
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "ONE VOICE FOR VETERANS — 26 GROUPS UNITE BEHIND THE BENEFITS DEAL, HOUSE URGED TO FINISH IT",
-        "KEKE PALMER TO HOST THE ACTOR AWARDS — LIVE ON NETFLIX FEBRUARY 28, 2027",
-        "470 PHOENIX RISE — UW-GREEN BAY WINTER GRADUATES, 57 PERCENT FIRST-GENERATION",
-        "BABYMETAL BRINGS A FREE CONCERT TO FORTNITE — METAL NITE OPENS DECEMBER 19",
-        "GAMERS RAISE ABOUT $5.2 MILLION IN TWO WEEKS — JINGLE JAM CLOSES DECEMBER 15",
-        "QUANTUM JOBS WITHOUT A PHYSICS DEGREE — NEW YORK OPENS ITS FIRST TECHNICIAN PROGRAM"
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-521-uwgb-graduates",
-            "title": "🇺🇸 470 Phoenix Rise: UW-Green Bay Celebrates Its Winter Graduates",
-            "block": "American Politics",
-            "desc": "UW-Green Bay will award degrees to 470 winter graduates on Saturday, Dec. 19, in two ceremonies at The Weidner (9:30 a.m. and 2 p.m.), per UW-Green Bay News, Dec. 15, 2026 (opened in full). Fifty-seven percent are first-generation students, 43 percent transferred in, and the class includes the university's first doctorates in Applied Leadership. Teaches: a degree is never just one person's — it lifts everyone who comes after. Source: UW-Green Bay News, Dec. 15, 2026.",
-            "src": "advt/seg-521-uwgb-graduates.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-522-babymetal-fortnite",
-            "title": "🎬 A Free Concert Inside the Game: BABYMETAL Brings METAL NITE to Fortnite",
-            "block": "Entertainment",
-            "desc": "BABYMETAL's free in-game concert METAL NITE opens Dec. 19 at 6 a.m. ET on a Fortnite island built with Unreal Editor for Fortnite, per Digital Music News, Dec. 14, 2026 (opened in full). The replayable show features a new live remix of 'Gimme Chocolate!!' made for the event, following the group's biggest-ever Americas tour, which ended in Mexico City on Dec. 12. Teaches: technology can turn one stage into a doorway for every fan, everywhere. Source: Digital Music News, Dec. 14, 2026.",
-            "src": "advt/seg-522-babymetal-fortnite.mp3",
-            "video": "advt/party.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-519-health-extenders",
-            "title": "🇺🇸 Clear Prices for Care: House Passes Health Extenders Act 358-6",
-            "block": "American Politics",
-            "desc": "The House passed the Year-End Health Care Extenders and Improvement Act 358-6 on Dec. 15, per Launchpad Digital, Dec. 15, 2026 (opened in full), reporting UPI and MedPage Today. The 370-page bipartisan package funds community health centers, directs hospitals and insurers to post prices, reins in pharmacy benefit managers, and includes $1.3 billion to extend a Medicare physician pay boost; CBO estimates $12.49 billion over five years from 2027. It still needs Senate passage before year-end. Teaches: clear prices help families plan — transparency is a tool everyone can use. Source: Launchpad Digital via UPI and MedPage Today, Dec. 15, 2026.",
-            "src": "advt/seg-519-health-extenders.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 44
-        },
-        {
-            "id": "seg-520-iu-comeback",
-            "title": "🎬 Six Years in the Making: IU Announces Her Sixth Album and World Tour",
-            "block": "Entertainment",
-            "desc": "IU will release her sixth studio album on Jan. 4, 2027, EDAM Entertainment announced Dec. 15, per Topic, Dec. 15, 2026 (opened in full). It is her first full-length album in nearly six years since LILAC in March 2021, teased by an Instagram wipe to 'Unknown Person.' Her 'A Known Person' world tour starts in Bangkok Jan. 16-17, 2027, across 10 regions in Asia and Australia. Teaches: take your time, make the work honest, and a true return is worth the wait. Source: Topic via EDAM Entertainment, Dec. 15, 2026.",
-            "src": "advt/seg-520-iu-comeback.mp3",
-            "video": "advt/party.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-517-college-sports",
-            "title": "🇺🇸 Clear Rules for College Sports: House Passes the Protect College Sports Act 218-205",
-            "block": "American Politics",
-            "desc": "The House passed an amended Protect College Sports Act on Dec. 15, 218-205, with support from both parties, per USA Today, Dec. 15, 2026 (opened in full). It would set national NIL standards, limit transfers, cap international players at 20 percent of a roster, and rein in coaches' buyouts; supporters say it brings stability, critics call it an overreach. The Senate must approve the changes before Jan. 3, or the bill expires; the Senate passed its version 77-22 in September. Teaches: fair play starts with clear rules, agreed in the open, before the game begins. Source: USA Today, Dec. 15, 2026.",
-            "src": "advt/seg-517-college-sports.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 48
-        },
-        {
-            "id": "seg-518-slow-loris",
-            "title": "🌍 Found After 100 Years: The Bangka Slow Loris Is Alive on Bangka Island",
-            "block": "Global Good News",
-            "desc": "The Bangka slow loris, feared lost for nearly 100 years, has been confirmed alive on Indonesia's Bangka Island, per SpeciesRadar, Dec. 15, 2026 (opened in full), reporting World Animal News. The critically endangered, nocturnal primate weighs only about 300 to 700 grams; rescuers are releasing recovered lorises back into surviving forest, while habitat loss and the illegal pet trade still threaten it and scientists map the forest it needs. Teaches: a rediscovery is a second chance, not a victory — protection is what turns it into a comeback. Source: SpeciesRadar via World Animal News, Dec. 15, 2026.",
-            "src": "advt/seg-518-slow-loris.mp3",
-            "video": "advt/phoenix.mp4",
-            "dur": 46
-        },
-        {
-            "id": "seg-515-pa-scholarships",
-            "title": "🇺🇸 A New Door to Scholarships: Pennsylvania Joins the Federal Scholarship Tax Credit",
-            "block": "American Politics",
-            "desc": "Gov. Josh Shapiro opted Pennsylvania into the Federal Scholarship Tax Credit on Dec. 15, making it the 34th state to join, per 90.5 WESA, Dec. 15, 2026 (opened in full). From Jan. 1, individuals can earn a dollar-for-dollar federal credit up to $1,700 — $3,400 for couples — by donating to scholarship organizations; the Commonwealth Foundation estimates $700 million could help 1.8 million students with tuition, books, tutoring and special education. Teaches: when neighbors fund opportunity directly, more young people get a fair start. Source: 90.5 WESA and Commonwealth Foundation, Dec. 15, 2026.",
-            "src": "advt/seg-515-pa-scholarships.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 52
-        },
-        {
-            "id": "seg-516-eylsia-ai-trial",
-            "title": "🎬 Putting AI Music on Trial: Eylsia Nicolas Lets Her Fans Decide",
-            "block": "Entertainment",
-            "desc": "Singer Eylsia Nicolas announced Dec. 15 she will not perform live vocals to protect her speaking voice, after COVID left her told she might never sing again, per Morningstar via ACCESS Newswire, Dec. 15, 2026 (opened in full). She rebuilt using her own recordings and spatial audio, placing eight songs in Groover's indie Top Ten in one week in 2025. Her new identity, Eylsia Nicolas HHGC, says openly that technology may contribute to the vocal, while songwriting and vision stay hers; fans verdict at Eylsia.com. Teaches: honesty is the label — say what is human, say what is a tool, and let people judge. Source: Morningstar via ACCESS Newswire, Dec. 15, 2026.",
-            "src": "advt/seg-516-eylsia-ai-trial.mp3",
-            "video": "advt/party.mp4",
-            "dur": 56
-        },
-        {
-            "id": "seg-513-tsmc-texas",
-            "title": "🇺🇸 Chips, Jobs and Futures: TSMC's $22.6 Billion Texas Campus Brings 2,099 Jobs",
-            "block": "American Politics",
-            "desc": "TSMC has selected Brazos County, Texas for a new semiconductor manufacturing campus representing a $22.6 billion investment that will create 2,099 new jobs in the first phase, Gov. Greg Abbott announced Dec. 15, per the Office of the Texas Governor, Dec. 15, 2026 (opened in full). Texas extended a $31,485,000 Texas Enterprise Fund grant (with a $30,000 Veteran Created Job Bonus) and a $230 million Texas Semiconductor Innovation Fund grant; the project is also qualified under the JETI program. Local leaders said College Station students could build careers close to home. Teaches: when a place invests in skills, the future gets built locally. Source: Office of the Texas Governor, Dec. 15, 2026.",
-            "src": "advt/seg-513-tsmc-texas.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 48
-        },
-        {
-            "id": "seg-514-barbary-macaques",
-            "title": "🌍 Welcome Home: Missing Barbary Macaques Return to Their Group in Morocco",
-            "block": "Global Good News",
-            "desc": "Fes, a Barbary macaque, and her adopted youngster Fahim — missing during one of the harshest winters in ten years in Morocco's Tazekka National Park and presumed dead — reappeared at the Born to be Wild rehabilitation centre and, after months of health checks, were released again with Sofia; Ayoub's group welcomed them straight away, per AAP Animal Advocacy and Protection, Dec. 15, 2026 (opened in full). Nabil, recovered from knee surgery, also rejoined his group on Oct. 2; 29 macaques rescued from poaching and illegal trade have now been released through the project. Teaches: a good community never stops watching for its missing members. Source: AAP, Dec. 15, 2026.",
-            "src": "advt/seg-514-barbary-macaques.mp3",
-            "video": "advt/phoenix.mp4",
-            "dur": 48
-        },
-        {
-            "block": "American Politics",
-            "desc": "The Senate passed Sen. Steve Daines' bipartisan Foster Youth Education and Workforce Opportunity Act on Dec. 15, per Sen. Daines' office via Forth, Dec. 15, 2026 (opened in full). It modernizes Education and Training Vouchers for young people leaving foster care: the yearly cap rises from $5,000 to $12,000, vouchers can cover registered apprenticeships, career and technical education, GED attainment and short workforce programs, and states gain flexibility on barriers like rural transportation. About 20,000 young adults age out of foster care each year; the bill now needs House passage and a signature. Teaches: a first job starts with the right training — and there is more than one path to it. Source: Sen. Steve Daines via Forth, Dec. 15, 2026.",
-            "id": "seg-511-foster-workforce",
-            "src": "advt/seg-511-foster-workforce.mp3",
-            "title": "🇺🇸 More Paths to a First Job: Senate Passes the Foster Youth Education and Workforce Act",
-            "video": "advt/desk.mp4",
-            "dur": 50
-        }
-    ]
+  "edition": "Hourly Update — Tuesday, December 15, 2026",
+  "updatedCT": "Dec 15, 2026, 11:35 PM CT",
+  "headlines": [
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Back-to-Back Queen: Queen Latifah Returns to Host the 2027 American Music Awards",
+      "body": "Queen Latifah will return to host the American Music Awards in 2027, CBS and Dick Clark Productions confirmed Dec. 15, per KJWL, Dec. 15, 2026 (opened in full), reporting the announcement. The 53rd AMAs air live from the MGM Grand Garden Arena in Las Vegas on Sunday, May 30, 2027 at 8 p.m. ET / 5 p.m. PT on CBS and Paramount+. It is her second year in a row — the first back-to-back host since Tracee Ellis Ross in 2017-18 — and her third time overall, after first hosting in 1995. Source: KJWL via CBS and Dick Clark Productions, Dec. 15, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "Toys Rewired With Love: Calgary Volunteers Adapt Toys So More Children Can Play",
+      "body": "Volunteers in Calgary, Canada, are rewiring ordinary toys so children with limited hand movement can play, per Moose Mail News Live, Dec. 15, 2026 (opened in full), reporting CTV News by Kathy Le, Dec. 15, 2026. Staff at SMART Technologies adapted 20 toys in one afternoon for Hacking for the Holidays, run by Makers Making Change, a program of the Neil Squire Society — soldering in a jack so each toy runs from a big switch pressed by hand, foot or head. This year's campaign aims to deliver 2,500 adapted toys and switches across Canada, after more than 10,400 over four years. Source: Moose Mail via CTV News, Dec. 15, 2026."
+    },
+    {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "A Home for Those Who Served: $65 Million Roseburg Veterans' Home Outlines Its Next Steps",
+      "body": "Oregon Senators Ron Wyden and Jeff Merkley outlined the next steps Monday, Dec. 15, for Roseburg's proposed 154-bed state veterans' home, per The Roseburg Receiver, Dec. 15, 2026 (opened in full). The Senate's Dec. 11 passage authorized $65 million in federal funding as part of the Major Richard Star Take Care of America's Veterans Act; Congress must still appropriate the money, the VA must release it, and the House must still approve the package before construction can begin. Oregon has already committed its 35 percent share; the home would serve veterans across southern Oregon and northern California, where Douglas County alone is home to an estimated 10,000 veterans. Source: The Roseburg Receiver, Dec. 15, 2026."
+    },
+    {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "23,215 Toys for Treasure Valley Kids: Idaho's Largest Toy Drive Fills Eleven Trailers",
+      "body": "Boise's NewsTalk KBOI collected 23,215 toys, 229 bicycles, 2,786 books and $44,695 for the U.S. Marine Corps Reserve Toys for Tots program in the 10th annual Idaho's Largest Toy Drive, per Cumulus Media, Dec. 15, 2026 (opened in full). The 12-day drive, broadcast live from a Meridian parking lot Nov. 27 to Dec. 8 with Marine Corps Reserve Charlie Company, filled more than eleven 53-foot trailers and serves more than 35,000 children across Idaho's Treasure Valley. Source: Cumulus Media, Dec. 15, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "A New Shield for the Sea: Santa Cruz Creates a 2,180-Square-Kilometre Marine Reserve",
+      "body": "Santa Cruz province in Argentina voted unanimously to designate 2,180 square kilometres of the Argentine Sea near Cabo Vírgenes as a marine protected area, banning bottom trawling, per Fix The News, Dec. 13, 2026 (opened in full). The reserve adds to a run of ocean protections this year, as communities and governments set aside more of the sea where marine life can recover. Source: Fix The News, Dec. 13, 2026."
+    },
+    {
+      "desk": "🪐 SPACE & SCIENCE",
+      "title": "A Small Rocket, A Big Test: Japan Sets February 1 for the First Epsilon S Flight",
+      "body": "Japan's space agency JAXA has scheduled the first flight of its new Epsilon S rocket — Epsilon Rocket No. 7 — for Monday, Feb. 1, 2027, from the Uchinoura Space Center in Kagoshima, per Japanily, Dec. 6, 2026 (opened in full), reporting JAXA's Dec. 1 announcement. The 26.8-metre solid-fuel rocket will carry a test payload, not a customer satellite, into a sun-synchronous orbit about 53 minutes after liftoff, with a backup window through Mar. 31, 2027; scientists will track the payload by bouncing laser light off it. Source: Japanily via JAXA, Dec. 2026."
+    }
+  ],
+  "ticker": [
+    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+    "QUEEN LATIFAH RETURNS TO HOST THE 2027 AMERICAN MUSIC AWARDS — MAY 30 IN LAS VEGAS",
+    "CALGARY VOLUNTEERS REWIRE TOYS SO MORE CHILDREN CAN PLAY — 2,500 ADAPTED TOYS GOAL ACROSS CANADA",
+    "ROSEBURG VETERANS' HOME — $65 MILLION AUTHORIZED, NEXT STEPS OUTLINED FOR 154-BED HOME",
+    "23,215 TOYS COLLECTED IN IDAHO — TOYS FOR TOTS DRIVE FILLS ELEVEN TRAILERS",
+    "SANTA CRUZ CREATES 2,180-SQUARE-KILOMETRE MARINE RESERVE — BOTTOM TRAWLING BANNED",
+    "JAPAN SETS FEBRUARY 1 FOR FIRST EPSILON S FLIGHT — A TEST PAYLOAD, ON PURPOSE"
+  ],
+  "segments": [
+    {
+      "block": "Station ID",
+      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+      "dur": 38,
+      "id": "seg-01-station-id",
+      "src": "advt/seg-01-station-id.mp3",
+      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "id": "seg-523-queen-latifah-amas",
+      "title": "🎬 Back-to-Back Queen: Queen Latifah Returns to Host the 2027 American Music Awards",
+      "block": "Entertainment",
+      "desc": "Queen Latifah will return to host the American Music Awards in 2027, CBS and Dick Clark Productions confirmed Dec. 15, per KJWL, Dec. 15, 2026 (opened in full). The 53rd AMAs air live from the MGM Grand Garden Arena in Las Vegas on Sunday, May 30, 2027 at 8 p.m. ET / 5 p.m. PT on CBS and Paramount+; it is her second year in a row — the first back-to-back host since Tracee Ellis Ross in 2017-18 — and her third time overall, after 1995. Teaches: when you lead with warmth and craft, they ask you back. Source: KJWL via CBS and Dick Clark Productions, Dec. 15, 2026.",
+      "src": "advt/seg-523-queen-latifah-amas.mp3",
+      "video": "advt/party.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-524-adapted-toys",
+      "title": "🌍 Toys Rewired With Love: Calgary Volunteers Adapt Toys So More Children Can Play",
+      "block": "Global Good News",
+      "desc": "Volunteers in Calgary, Canada, are rewiring ordinary toys so children with limited hand movement can play, per CTV News, Dec. 15, 2026, via Moose Mail News Live (opened in full). Staff at SMART Technologies adapted 20 toys in one afternoon for Hacking for the Holidays, run by Makers Making Change (Neil Squire Society), soldering in a jack so each toy runs from a big switch pressed by hand, foot or head. This year's campaign aims to deliver 2,500 adapted toys and switches across Canada. Teaches: small, clever fixes can include everyone at playtime. Source: CTV News via Moose Mail, Dec. 15, 2026.",
+      "src": "advt/seg-524-adapted-toys.mp3",
+      "video": "advt/tomorrow.mp4",
+      "dur": 42
+    },
+    {
+      "id": "seg-521-uwgb-graduates",
+      "title": "🇺🇸 470 Phoenix Rise: UW-Green Bay Celebrates Its Winter Graduates",
+      "block": "American Politics",
+      "desc": "UW-Green Bay will award degrees to 470 winter graduates on Saturday, Dec. 19, in two ceremonies at The Weidner (9:30 a.m. and 2 p.m.), per UW-Green Bay News, Dec. 15, 2026 (opened in full). Fifty-seven percent are first-generation students, 43 percent transferred in, and the class includes the university's first doctorates in Applied Leadership. Teaches: a degree is never just one person's — it lifts everyone who comes after. Source: UW-Green Bay News, Dec. 15, 2026.",
+      "src": "advt/seg-521-uwgb-graduates.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-522-babymetal-fortnite",
+      "title": "🎬 A Free Concert Inside the Game: BABYMETAL Brings METAL NITE to Fortnite",
+      "block": "Entertainment",
+      "desc": "BABYMETAL's free in-game concert METAL NITE opens Dec. 19 at 6 a.m. ET on a Fortnite island built with Unreal Editor for Fortnite, per Digital Music News, Dec. 14, 2026 (opened in full). The replayable show features a new live remix of 'Gimme Chocolate!!' made for the event, following the group's biggest-ever Americas tour, which ended in Mexico City on Dec. 12. Teaches: technology can turn one stage into a doorway for every fan, everywhere. Source: Digital Music News, Dec. 14, 2026.",
+      "src": "advt/seg-522-babymetal-fortnite.mp3",
+      "video": "advt/party.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-519-health-extenders",
+      "title": "🇺🇸 Clear Prices for Care: House Passes Health Extenders Act 358-6",
+      "block": "American Politics",
+      "desc": "The House passed the Year-End Health Care Extenders and Improvement Act 358-6 on Dec. 15, per Launchpad Digital, Dec. 15, 2026 (opened in full), reporting UPI and MedPage Today. The 370-page bipartisan package funds community health centers, directs hospitals and insurers to post prices, reins in pharmacy benefit managers, and includes $1.3 billion to extend a Medicare physician pay boost; CBO estimates $12.49 billion over five years from 2027. It still needs Senate passage before year-end. Teaches: clear prices help families plan — transparency is a tool everyone can use. Source: Launchpad Digital via UPI and MedPage Today, Dec. 15, 2026.",
+      "src": "advt/seg-519-health-extenders.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 44
+    },
+    {
+      "id": "seg-520-iu-comeback",
+      "title": "🎬 Six Years in the Making: IU Announces Her Sixth Album and World Tour",
+      "block": "Entertainment",
+      "desc": "IU will release her sixth studio album on Jan. 4, 2027, EDAM Entertainment announced Dec. 15, per Topic, Dec. 15, 2026 (opened in full). It is her first full-length album in nearly six years since LILAC in March 2021, teased by an Instagram wipe to 'Unknown Person.' Her 'A Known Person' world tour starts in Bangkok Jan. 16-17, 2027, across 10 regions in Asia and Australia. Teaches: take your time, make the work honest, and a true return is worth the wait. Source: Topic via EDAM Entertainment, Dec. 15, 2026.",
+      "src": "advt/seg-520-iu-comeback.mp3",
+      "video": "advt/party.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-517-college-sports",
+      "title": "🇺🇸 Clear Rules for College Sports: House Passes the Protect College Sports Act 218-205",
+      "block": "American Politics",
+      "desc": "The House passed an amended Protect College Sports Act on Dec. 15, 218-205, with support from both parties, per USA Today, Dec. 15, 2026 (opened in full). It would set national NIL standards, limit transfers, cap international players at 20 percent of a roster, and rein in coaches' buyouts; supporters say it brings stability, critics call it an overreach. The Senate must approve the changes before Jan. 3, or the bill expires; the Senate passed its version 77-22 in September. Teaches: fair play starts with clear rules, agreed in the open, before the game begins. Source: USA Today, Dec. 15, 2026.",
+      "src": "advt/seg-517-college-sports.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 48
+    },
+    {
+      "id": "seg-518-slow-loris",
+      "title": "🌍 Found After 100 Years: The Bangka Slow Loris Is Alive on Bangka Island",
+      "block": "Global Good News",
+      "desc": "The Bangka slow loris, feared lost for nearly 100 years, has been confirmed alive on Indonesia's Bangka Island, per SpeciesRadar, Dec. 15, 2026 (opened in full), reporting World Animal News. The critically endangered, nocturnal primate weighs only about 300 to 700 grams; rescuers are releasing recovered lorises back into surviving forest, while habitat loss and the illegal pet trade still threaten it and scientists map the forest it needs. Teaches: a rediscovery is a second chance, not a victory — protection is what turns it into a comeback. Source: SpeciesRadar via World Animal News, Dec. 15, 2026.",
+      "src": "advt/seg-518-slow-loris.mp3",
+      "video": "advt/phoenix.mp4",
+      "dur": 46
+    },
+    {
+      "id": "seg-515-pa-scholarships",
+      "title": "🇺🇸 A New Door to Scholarships: Pennsylvania Joins the Federal Scholarship Tax Credit",
+      "block": "American Politics",
+      "desc": "Gov. Josh Shapiro opted Pennsylvania into the Federal Scholarship Tax Credit on Dec. 15, making it the 34th state to join, per 90.5 WESA, Dec. 15, 2026 (opened in full). From Jan. 1, individuals can earn a dollar-for-dollar federal credit up to $1,700 — $3,400 for couples — by donating to scholarship organizations; the Commonwealth Foundation estimates $700 million could help 1.8 million students with tuition, books, tutoring and special education. Teaches: when neighbors fund opportunity directly, more young people get a fair start. Source: 90.5 WESA and Commonwealth Foundation, Dec. 15, 2026.",
+      "src": "advt/seg-515-pa-scholarships.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 52
+    },
+    {
+      "id": "seg-516-eylsia-ai-trial",
+      "title": "🎬 Putting AI Music on Trial: Eylsia Nicolas Lets Her Fans Decide",
+      "block": "Entertainment",
+      "desc": "Singer Eylsia Nicolas announced Dec. 15 she will not perform live vocals to protect her speaking voice, after COVID left her told she might never sing again, per Morningstar via ACCESS Newswire, Dec. 15, 2026 (opened in full). She rebuilt using her own recordings and spatial audio, placing eight songs in Groover's indie Top Ten in one week in 2025. Her new identity, Eylsia Nicolas HHGC, says openly that technology may contribute to the vocal, while songwriting and vision stay hers; fans verdict at Eylsia.com. Teaches: honesty is the label — say what is human, say what is a tool, and let people judge. Source: Morningstar via ACCESS Newswire, Dec. 15, 2026.",
+      "src": "advt/seg-516-eylsia-ai-trial.mp3",
+      "video": "advt/party.mp4",
+      "dur": 56
+    },
+    {
+      "id": "seg-513-tsmc-texas",
+      "title": "🇺🇸 Chips, Jobs and Futures: TSMC's $22.6 Billion Texas Campus Brings 2,099 Jobs",
+      "block": "American Politics",
+      "desc": "TSMC has selected Brazos County, Texas for a new semiconductor manufacturing campus representing a $22.6 billion investment that will create 2,099 new jobs in the first phase, Gov. Greg Abbott announced Dec. 15, per the Office of the Texas Governor, Dec. 15, 2026 (opened in full). Texas extended a $31,485,000 Texas Enterprise Fund grant (with a $30,000 Veteran Created Job Bonus) and a $230 million Texas Semiconductor Innovation Fund grant; the project is also qualified under the JETI program. Local leaders said College Station students could build careers close to home. Teaches: when a place invests in skills, the future gets built locally. Source: Office of the Texas Governor, Dec. 15, 2026.",
+      "src": "advt/seg-513-tsmc-texas.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 48
+    }
+  ]
 }
