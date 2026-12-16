@@ -1,155 +1,155 @@
 {
-    "edition": "Hourly Update — Wednesday, December 16, 2026",
-    "updatedCT": "Dec 16, 2026, 8:35 AM CT",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "Food and Farms Move Forward Together: Senate Votes 83–6 to Take Up the Five-Year Farm Bill",
-            "body": "The Senate voted 83–6 Monday evening on a procedural motion to take up H.R. 11270, the Farm, Food, and National Security Act of 2026, after the House passed it 376–43 on Dec. 11, per nxtAcre, Dec. 14, 2026 (opened in full), citing House Roll Call 355 and Senate Roll Call 307. The bill would carry farm programs through fiscal 2031, delay the state SNAP cost share from fiscal 2028 to fiscal 2030, allow year-round E15 sales and raise farm loan limits; a final Senate vote could come as soon as Thursday, and if passed unchanged it would be the first five-year farm bill through Congress since 2018. Source: nxtAcre, Dec. 14, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "Seven Nights in One Stadium: BTS Adds Nine Japan Shows to End Its Arirang Tour",
-            "body": "BTS unveiled the final dates for its Arirang world tour on Monday, adding nine concerts in Japan, per Korea JoongAng Daily, Dec. 14, 2026 (opened in full), citing BigHit Music. The band plays Sapporo Dome March 27–28, 2027, then MUFG Stadium (Japan National Stadium) in Tokyo April 8, 10, 11, 24, 25, 27 and 28 — the first artist to hold seven concerts there on a single tour. The nine shows are expected to draw about 660,000 fans, bringing the tour to 95 shows in 35 cities. Source: Korea JoongAng Daily via BigHit Music, Dec. 14, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "Off-Script and Center Stage: Keke Palmer to Host the 33rd Actor Awards on Netflix",
-            "body": "Award-winning actor, singer and producer Keke Palmer will host the 33rd Annual Actor Awards Presented by SAG-AFTRA, streaming live on Netflix Sunday, Feb. 28, 2027 at 8 p.m. ET / 5 p.m. PT, per the Actor Awards / SAG-AFTRA, Dec. 15, 2026 (opened in full). Palmer announced it in a teaser skipping the teleprompter — 'this year, we're going off-script' — and the show, produced with Silent House Productions, is the only televised ceremony exclusively honoring actors in TV and film. Source: Actor Awards / SAG-AFTRA, Dec. 15, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "The Missing Link for Jaguars: Brazil Creates a 45,000-Hectare Refuge of Life",
-            "body": "The Government of Mato Grosso, with Panthera and a global coalition of funders, has created the Onça-Pintada (Jaguar) Wildlife Refuge in Brazil's Pantanal, per Panthera, Dec. 2026 (opened in full). The 45,000-hectare refuge, backed by a $15 million investment, links Pantanal Matogrossense National Park with Encontro das Águas State Park and completes the missing link in a 3.5-million-hectare corridor with Bolivia's San Matías Reserve — an area larger than Belgium, home to an estimated 1,000 jaguars on the Brazilian side alone. Source: Panthera, Dec. 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Planted by Volunteers, Grown by Birds: A Rebuilt Forest Helps Endangered Hihi Raise More Chicks",
-            "body": "On New Zealand's Tiritiri Matangi Island, volunteers planted nearly 280,000 native trees and shrubs over four decades ago, and hihi (stitchbird) nesting pairs in taller, denser canopy now hatch more eggs and raise more chicks, per Positive News Club, Dec. 16, 2026 (opened in full), reporting a study led by the University of Sheffield with the Zoological Society of London and New Zealand partners. The forest today shares only about 7% similarity with the original planting — birds dispersing seeds reshaped it naturally. Source: Positive News Club, Dec. 16, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "A Mystery in the Bubble's Tail: NASA's IMAP Finds a Structure No One Can Explain Yet",
-            "body": "NASA's Interstellar Mapping and Acceleration Probe (IMAP), in its first six months since its science mission began in February, found a new structure sitting between the known lobes in the heliotail — and researchers say they do not yet know what produces it, per RingkasNow, Dec. 16, 2026 (opened in full), reporting NASA results presented at the American Geophysical Union meeting Dec. 7–8. IMAP also found the Ribbon far narrower than expected and placed our solar system where two interstellar clouds overlap; its primary mission runs two years and could last more than five. Source: RingkasNow via NASA, Dec. 16, 2026."
-        }
-    ],
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "FOOD AND FARMS MOVE FORWARD TOGETHER — SENATE VOTES 83–6 TO TAKE UP THE FIVE-YEAR FARM BILL",
-        "SEVEN NIGHTS IN ONE STADIUM — BTS ADDS NINE JAPAN SHOWS TO END ITS ARIRANG TOUR",
-        "OFF-SCRIPT AND CENTER STAGE — KEKE PALMER TO HOST THE 33RD ACTOR AWARDS ON NETFLIX",
-        "THE MISSING LINK FOR JAGUARS — BRAZIL CREATES A 45,000-HECTARE REFUGE OF LIFE",
-        "PLANTED BY VOLUNTEERS, GROWN BY BIRDS — A REBUILT FOREST HELPS ENDANGERED HIHI RAISE MORE CHICKS",
-        "A MYSTERY IN THE BUBBLE'S TAIL — NASA'S IMAP FINDS A STRUCTURE NO ONE CAN EXPLAIN YET"
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-541-farm-bill-senate",
-            "title": "🇺🇸 Food and Farms Move Forward Together: Senate Votes 83–6 to Take Up the Five-Year Farm Bill",
-            "block": "Politics",
-            "desc": "The Senate voted 83–6 Monday evening to take up H.R. 11270, the Farm, Food, and National Security Act of 2026, after the House passed it 376–43 on Dec. 11, per nxtAcre, Dec. 14, 2026 (opened in full). The bill would carry farm programs through fiscal 2031, delay the state SNAP cost share from fiscal 2028 to fiscal 2030, allow year-round E15 sales and raise farm loan limits; a final Senate vote could come as soon as Thursday. Teaches: a farm bill is not just farms — it is food help, rural loans, and fuel, all in one law. Source: nxtAcre, Dec. 14, 2026.",
-            "src": "advt/seg-541-farm-bill-senate.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-542-bts-japan-finale",
-            "title": "🎬 Seven Nights in One Stadium: BTS Adds Nine Japan Shows to End Its Arirang Tour",
-            "block": "Entertainment",
-            "desc": "BTS unveiled the final dates for its Arirang world tour, adding nine concerts in Japan — Sapporo March 27–28, 2027 and seven shows at Tokyo's MUFG Stadium in April, the first artist to hold seven concerts there on a single tour, per Korea JoongAng Daily, Dec. 14, 2026 (opened in full), citing BigHit Music. The nine shows are expected to draw about 660,000 fans, bringing the tour to 95 shows in 35 cities. Teaches: a great finale is planned, not rushed. Source: Korea JoongAng Daily via BigHit Music, Dec. 14, 2026.",
-            "src": "advt/seg-542-bts-japan-finale.mp3",
-            "video": "advt/party.mp4",
-            "dur": 44
-        },
-        {
-            "id": "seg-539-civic-workstudy",
-            "title": "🇺🇸 Paid to Help Democracy Work: New Bill Would Let Work-Study Pay Student Poll Workers",
-            "block": "Politics",
-            "desc": "The Student Civic Participation Act, introduced Tuesday by Rep. John Garamendi, Sen. Alex Padilla and Rep. Norma Torres, would add nonpartisan election activities to Federal Work-Study under Section 443 of the Higher Education Act, per The College Investor, Dec. 16, 2026 (opened in full). Students could be paid to register voters, share voting information and serve as poll workers for state, local and tribal governments, undoing an August 2025 Education Department bar; the bill would need reintroduction if it does not pass before the new Congress starts Jan. 3, 2027. Teaches: work-study is a paycheck you earn, not guaranteed aid — and civic work can be a first job with purpose. Source: The College Investor, Dec. 16, 2026.",
-            "src": "advt/seg-539-civic-workstudy.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 49
-        },
-        {
-            "id": "seg-540-serena-ryder",
-            "title": "🎬 A Voice That Lifts Others: Serena Ryder to Receive the 2027 Juno Humanitarian Award",
-            "block": "Entertainment",
-            "desc": "Seven-time Juno Award winner Serena Ryder will receive the 2027 Humanitarian Award for championing mental health awareness, reducing stigma and supporting the well-being of Canadians, per Taza Khabar 24, Dec. 16, 2026 (opened in full), citing CARAS via the Juno Awards, Dec. 15, 2026. The award will be presented April 3, 2027 at the RBC Convention Centre Winnipeg during the 56th Juno Awards, where Sheri Jones, Gilles Paquin and Holger Petersen will also receive Walt Grealis Special Achievement Awards. Teaches: use your platform to lift others, and success means so much more. Source: Taza Khabar 24 via CARAS / Juno Awards, Dec. 16, 2026.",
-            "src": "advt/seg-540-serena-ryder.mp3",
-            "video": "advt/party.mp4",
-            "dur": 46
-        },
-        {
-            "id": "seg-537-secure-fixes",
-            "title": "🇺🇸 Saving Made Clearer: House Passes SECURE 2.0 Fixes 355–9",
-            "block": "Politics",
-            "desc": "The House passed the SECURE 2.0 Technical Corrections Act of 2026 by 355–9, per PLANSPONSOR, Dec. 16, 2026 (opened in full). Introduced Dec. 11 by Rep. Jason Smith with Reps. Richard Neal, Tim Walberg and Bobby Scott, the bipartisan bill clarifies automatic enrollment, student loan matching and eligibility for part-time workers, and would raise the required minimum distribution age to 75 for people born in 1959 or later; it now heads to the Senate. Teaches: small, clear fixes early help young workers build for later. Source: PLANSPONSOR, Dec. 16, 2026.",
-            "src": "advt/seg-537-secure-fixes.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-538-sag-netflix",
-            "title": "🎬 Performers Win Streaming Pay: SAG-AFTRA Ratifies Netflix Contract With 96% Support",
-            "block": "Entertainment",
-            "desc": "SAG-AFTRA members ratified the union's new Netflix contract by 96.11% to 3.89%, per Deadline via Encoriva, Dec. 16, 2026 (opened in full). The agreements deliver an estimated $33 million in increased residuals and other improvements; residuals are payments performers receive when their work is streamed again. Teaches: fair pay follows the work, even in the streaming age. Source: Deadline via Encoriva, Dec. 16, 2026.",
-            "src": "advt/seg-538-sag-netflix.mp3",
-            "video": "advt/party.mp4",
-            "dur": 40
-        },
-        {
-            "id": "seg-535-college-sports",
-            "title": "🇺🇸 One Rulebook for College Sports: House Passes the Protect College Sports Act 218–205",
-            "block": "Politics",
-            "desc": "The U.S. House passed the Protect College Sports Act by 218–205 on Dec. 15, sending the amended bill back to the Senate, per EIN Presswire, Dec. 16, 2026 (opened in full). Introduced by Senators Ted Cruz and Maria Cantwell, it would establish a clear, enforceable national rulebook for college sports covering NIL pay, transfers and eligibility, and preserve scholarships and roster spots; the Senate passed it 77–22 in September, backed by 32 conferences and more than 380 colleges and universities. Teaches: clear, fair rules help young people plan their education with confidence. Source: EIN Presswire, Dec. 16, 2026.",
-            "src": "advt/seg-535-college-sports.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 46
-        },
-        {
-            "id": "seg-536-iu-bmovie",
-            "title": "🎬 A Comeback Like a Premiere: IU Drops Her 'B-movie' Teaser at Midnight",
-            "block": "Entertainment",
-            "desc": "IU released the first music video teaser for 'B-movie' at midnight KST on Dec. 16 through EDAM Entertainment, per AllKpop, Dec. 16, 2026 (opened in full). The roughly 27-second teaser, the first of five planned videos, reunites her with actor Heo Nam Jun and adds a surprise cameo by film critic Lee Dong Jin in his trademark red-framed glasses; her sixth full album, her first in about six years, arrives Jan. 4, 2027, with the full video on Jan. 13. Teaches: a playful idea, done with care, can make a comeback feel like a premiere. Source: AllKpop via EDAM Entertainment, Dec. 16, 2026.",
-            "src": "advt/seg-536-iu-bmovie.mp3",
-            "video": "advt/party.mp4",
-            "dur": 47
-        },
-        {
-            "id": "seg-533-homeschool-recognition",
-            "block": "Politics",
-            "title": "🇺🇸 A Clearer Door to College: Homeschool Graduation Recognition Act Passes Both Chambers",
-            "desc": "H.R. 6392, the Home School Graduation Recognition Act, has passed both chambers of Congress with broad bipartisan support and no recorded vote in opposition, and is headed to the President, per the Homeschool Association of California, Dec. 16, 2026 (opened in full). It amends the Higher Education Act of 1965 to explicitly recognize legally homeschooled students as high school graduates for federal student aid, clarifying a separate-category status without adding new testing or oversight. Teaches: clear rules help every young person plan college with confidence. Source: Homeschool Association of California, Dec. 16, 2026.",
-            "src": "advt/seg-533-homeschool-recognition.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 45
-        },
-        {
-            "id": "seg-534-bareilles-million",
-            "block": "Entertainment",
-            "title": "🎬 Music That Gives Back: Sara Bareilles' Good Grief Tour Raises $1 Million for Mental Health",
-            "desc": "Sara Bareilles has donated $1 million raised through her fall Good Grief tour to the National Alliance on Mental Illness (NAMI) and The Jed Foundation (JED), the nonprofits announced Dec. 15, per WhoCeleb, Dec. 16, 2026 (opened in full). The 27-show North American tour built giving in: $1 from each ticket through PLUS1 went to JED, and net proceeds from VIP upgrades benefited NAMI; JED supports teens and young adults through schools and colleges, NAMI offers free education and support for families. Teaches: art can carry care with it, long after the last song. Source: WhoCeleb via NAMI and The Jed Foundation, Dec. 16, 2026.",
-            "src": "advt/seg-534-bareilles-million.mp3",
-            "video": "advt/party.mp4",
-            "dur": 42
-        },
-        {
-            "id": "seg-531-gains-apprenticeships",
-            "block": "Politics",
-            "title": "🇺🇸 Earn While You Learn: The GAINS Act Draft Opens Apprenticeships Wider",
-            "desc": "Rep. Val Hoyle visited a Washington, D.C. apprenticeship program on Dec. 14 where trainees prepare for building operations and skilled trades careers, per DC News Line, Dec. 15, 2026 (opened in full). Her GAINS Act discussion draft, released Nov. 30 with comments open through March 30, 2027, would help more Americans complete Registered Apprenticeship Programs and expand the model beyond the building trades; registered apprentices average about $80,000 in starting salaries. Teaches: a paycheck and a skill can grow together. Source: DC News Line via Rep. Hoyle's office, Dec. 15, 2026.",
-            "src": "advt/seg-531-gains-apprenticeships.mp3",
-            "video": "advt/desk.mp4",
-            "dur": 48
-        }
-    ]
+  "edition": "Hourly Update — Wednesday, December 16, 2026",
+  "updatedCT": "Dec 16, 2026, 9:35 AM CT",
+  "headlines": [
+    {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "Care They Earned, Paid in Full: Senate Passes the Major Richard Star Veterans Act",
+      "body": "The Senate passed the Major Richard Star Take Care of America's Veterans Act by voice vote on Friday, per the U.S. Senate Committee on Veterans' Affairs via 50 States Today, Dec. 16, 2026 (opened in full), with details also reported by the Washington Digest, Dec. 15, 2026 (opened in full). The bipartisan package, combining more than 60 proposals, would let 59,000 combat-injured veterans keep both their military retirement pay and their VA disability compensation, give 8,000 catastrophically wounded warriors an additional $10,000 a year, let surviving spouses remarry before age 55 without losing benefits, and extend health coverage and workforce support to family caregivers. It now heads to the House, where supporters urge passage before Christmas so it can reach the President's desk. Source: Senate Committee on Veterans' Affairs via 50 States Today, Dec. 16, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Forty Years Later, the Bear Is His: Gus Van Sant to Receive Berlin's Honorary Golden Bear",
+      "body": "The Berlin International Film Festival announced on Dec. 16 that American director Gus Van Sant will receive its Honorary Golden Bear for lifetime achievement at the opening ceremony on Feb. 10, 2027, at the Berlinale Palast, per Flicker Magazine, Dec. 16, 2026 (opened in full), reporting the Berlinale announcement. The 77th Berlinale runs Feb. 10–21, 2027. Van Sant, 74, first screened in Berlin in 1986 with Mala Noche, won the festival's first Teddy Award in 1987, competed four times without winning the Golden Bear, and went on to direct Good Will Hunting and Milk. Berlinale director Tricia Tuttle called welcoming him back 40 years after his Teddy especially joyful. Source: Flicker Magazine via Berlinale, Dec. 16, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "A Ranch Becomes a Refuge: $25 Million Gift Turns Wooleen Station Into a Wildlife Sanctuary",
+      "body": "A former Australian outback ranch will become a vast wildlife sanctuary after a donation of around $25 million from the Luckock Family Foundation — the largest sum ever donated by a UK philanthropist to an Australian conservation project — enabled the Australian Wildlife Conservancy to purchase Wooleen Station, per Good News Network, Dec. 16, 2026 (opened in full). The 498-square-mile (1,289-square-kilometer) property in Western Australia's Murchison bioregion supports 228 bird species, including the threatened Australian painted-snipe. AWC, which currently manages 1.7% of Australia's landmass, aims to safeguard 5% by 2035 and will study reintroducing species such as the bilby, numbat, western quoll and burrowing bettong. Source: Good News Network, Dec. 16, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Twelve Premieres, One Tiger: Rotterdam Unveils Its 2027 Competition for Emerging Filmmakers",
+      "body": "The International Film Festival Rotterdam revealed its full IFFR 2027 programme on Dec. 16, per IFFR, Dec. 16, 2026 (opened in full). The 56th edition runs Jan. 28 to Feb. 7, 2027, with 448 features and shorts from nearly 90 countries. Its Tiger Competition showcases emerging voices with 12 world premieres competing for the Tiger Award worth €40,000 and two Special Jury Awards of €10,000 each; the Big Screen Competition adds 12 more world premieres and Bright Future showcases 20 feature-length debuts. Source: IFFR, Dec. 16, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Opera for Everyone: New York City to Raffle 70,000 Metropolitan Opera Tickets",
+      "body": "New York City is partnering with the Metropolitan Opera to raffle 70,000 opera tickets — 10,000 tickets monthly through June 2027 — to ensure residents can attend regardless of income, per Finally Some Good News, Dec. 16, 2026 (opened in full). The programme aims to make world-class art more accessible to everyone in the city. Source: Finally Some Good News, Dec. 16, 2026."
+    },
+    {
+      "desk": "🪐 SPACE & SCIENCE",
+      "title": "A Postcard From Home: Europa Clipper Snaps Earth on Its Way to Jupiter",
+      "body": "NASA's Europa Clipper captured images of Earth as it flew past on Dec. 3, using our planet's gravity for a boost toward the Jupiter system, per Phys.org, Dec. 9, 2026 (opened in full), reporting NASA/JPL-Caltech. Its E-THEMIS instrument scanned Earth every eight hours to produce an infrared image at about 16 miles per pixel, one star tracker caught a crescent Earth, and the mission team spotted the spacecraft about 36 hours later with the 200-inch Hale Telescope at Palomar Observatory. Clipper will enter orbit around Jupiter in April 2030 and make dozens of flybys of the icy moon Europa. Source: Phys.org via NASA/JPL-Caltech, Dec. 9, 2026."
+    }
+  ],
+  "ticker": [
+    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+    "CARE THEY EARNED, PAID IN FULL — SENATE PASSES THE MAJOR RICHARD STAR VETERANS ACT",
+    "FORTY YEARS LATER, THE BEAR IS HIS — GUS VAN SANT TO RECEIVE BERLIN'S HONORARY GOLDEN BEAR",
+    "A RANCH BECOMES A REFUGE — $25 MILLION GIFT TURNS WOOLEEN STATION INTO A WILDLIFE SANCTUARY",
+    "TWELVE PREMIERES, ONE TIGER — ROTTERDAM UNVEILS ITS 2027 COMPETITION",
+    "OPERA FOR EVERYONE — NEW YORK CITY TO RAFFLE 70,000 METROPOLITAN OPERA TICKETS",
+    "A POSTCARD FROM HOME — EUROPA CLIPPER SNAPS EARTH ON ITS WAY TO JUPITER"
+  ],
+  "segments": [
+    {
+      "block": "Station ID",
+      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+      "dur": 38,
+      "id": "seg-01-station-id",
+      "src": "advt/seg-01-station-id.mp3",
+      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "id": "seg-543-veterans-star-act",
+      "title": "🇺🇸 Care They Earned, Paid in Full: Senate Passes the Major Richard Star Veterans Act",
+      "block": "Politics",
+      "desc": "The Senate passed the Major Richard Star Take Care of America's Veterans Act by voice vote on Friday, per the Senate Committee on Veterans' Affairs via 50 States Today, Dec. 16, 2026 (opened in full). The bipartisan package would let 59,000 combat-injured veterans keep both military retirement pay and VA disability compensation, add $10,000 a year for 8,000 catastrophically wounded warriors, protect surviving spouses who remarry, and extend help to family caregivers; it now heads to the House. Teaches: keeping a promise means fixing the fine print that breaks it. Source: Senate Committee on Veterans' Affairs via 50 States Today, Dec. 16, 2026.",
+      "src": "advt/seg-543-veterans-star-act.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 48
+    },
+    {
+      "id": "seg-544-gus-van-sant-bear",
+      "title": "🎬 Forty Years Later, the Bear Is His: Gus Van Sant to Receive Berlin's Honorary Golden Bear",
+      "block": "Entertainment",
+      "desc": "Berlin will honor American director Gus Van Sant with its Honorary Golden Bear for lifetime achievement on Feb. 10, 2027, at the opening ceremony of the 77th Berlinale, which runs Feb. 10–21, per Flicker Magazine, Dec. 16, 2026 (opened in full), reporting the Berlinale announcement. Van Sant first screened in Berlin in 1986, won its first Teddy Award a year later, and went on to make Good Will Hunting and Milk; at 74, after four competition visits without a Bear, he finally gets one. Teaches: a lifetime of curious, daring work can bring you home with honor. Source: Flicker Magazine via Berlinale, Dec. 16, 2026.",
+      "src": "advt/seg-544-gus-van-sant-bear.mp3",
+      "video": "advt/tickets.mp4",
+      "dur": 49
+    },
+    {
+      "id": "seg-541-farm-bill-senate",
+      "title": "🇺🇸 Food and Farms Move Forward Together: Senate Votes 83–6 to Take Up the Five-Year Farm Bill",
+      "block": "Politics",
+      "desc": "The Senate voted 83–6 Monday evening to take up H.R. 11270, the Farm, Food, and National Security Act of 2026, after the House passed it 376–43 on Dec. 11, per nxtAcre, Dec. 14, 2026 (opened in full). The bill would carry farm programs through fiscal 2031, delay the state SNAP cost share from fiscal 2028 to fiscal 2030, allow year-round E15 sales and raise farm loan limits; a final Senate vote could come as soon as Thursday. Teaches: a farm bill is not just farms — it is food help, rural loans, and fuel, all in one law. Source: nxtAcre, Dec. 14, 2026.",
+      "src": "advt/seg-541-farm-bill-senate.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-542-bts-japan-finale",
+      "title": "🎬 Seven Nights in One Stadium: BTS Adds Nine Japan Shows to End Its Arirang Tour",
+      "block": "Entertainment",
+      "desc": "BTS unveiled the final dates for its Arirang world tour, adding nine concerts in Japan — Sapporo March 27–28, 2027 and seven shows at Tokyo's MUFG Stadium in April, the first artist to hold seven concerts there on a single tour, per Korea JoongAng Daily, Dec. 14, 2026 (opened in full), citing BigHit Music. The nine shows are expected to draw about 660,000 fans, bringing the tour to 95 shows in 35 cities. Teaches: a great finale is planned, not rushed. Source: Korea JoongAng Daily via BigHit Music, Dec. 14, 2026.",
+      "src": "advt/seg-542-bts-japan-finale.mp3",
+      "video": "advt/party.mp4",
+      "dur": 44
+    },
+    {
+      "id": "seg-539-civic-workstudy",
+      "title": "🇺🇸 Paid to Help Democracy Work: New Bill Would Let Work-Study Pay Student Poll Workers",
+      "block": "Politics",
+      "desc": "The Student Civic Participation Act, introduced Tuesday by Rep. John Garamendi, Sen. Alex Padilla and Rep. Norma Torres, would add nonpartisan election activities to Federal Work-Study under Section 443 of the Higher Education Act, per The College Investor, Dec. 16, 2026 (opened in full). Students could be paid to register voters, share voting information and serve as poll workers for state, local and tribal governments, undoing an August 2025 Education Department bar; the bill would need reintroduction if it does not pass before the new Congress starts Jan. 3, 2027. Teaches: work-study is a paycheck you earn, not guaranteed aid — and civic work can be a first job with purpose. Source: The College Investor, Dec. 16, 2026.",
+      "src": "advt/seg-539-civic-workstudy.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 49
+    },
+    {
+      "id": "seg-540-serena-ryder",
+      "title": "🎬 A Voice That Lifts Others: Serena Ryder to Receive the 2027 Juno Humanitarian Award",
+      "block": "Entertainment",
+      "desc": "Seven-time Juno Award winner Serena Ryder will receive the 2027 Humanitarian Award for championing mental health awareness, reducing stigma and supporting the well-being of Canadians, per Taza Khabar 24, Dec. 16, 2026 (opened in full), citing CARAS via the Juno Awards, Dec. 15, 2026. The award will be presented April 3, 2027 at the RBC Convention Centre Winnipeg during the 56th Juno Awards, where Sheri Jones, Gilles Paquin and Holger Petersen will also receive Walt Grealis Special Achievement Awards. Teaches: use your platform to lift others, and success means so much more. Source: Taza Khabar 24 via CARAS / Juno Awards, Dec. 16, 2026.",
+      "src": "advt/seg-540-serena-ryder.mp3",
+      "video": "advt/party.mp4",
+      "dur": 46
+    },
+    {
+      "id": "seg-537-secure-fixes",
+      "title": "🇺🇸 Saving Made Clearer: House Passes SECURE 2.0 Fixes 355–9",
+      "block": "Politics",
+      "desc": "The House passed the SECURE 2.0 Technical Corrections Act of 2026 by 355–9, per PLANSPONSOR, Dec. 16, 2026 (opened in full). Introduced Dec. 11 by Rep. Jason Smith with Reps. Richard Neal, Tim Walberg and Bobby Scott, the bipartisan bill clarifies automatic enrollment, student loan matching and eligibility for part-time workers, and would raise the required minimum distribution age to 75 for people born in 1959 or later; it now heads to the Senate. Teaches: small, clear fixes early help young workers build for later. Source: PLANSPONSOR, Dec. 16, 2026.",
+      "src": "advt/seg-537-secure-fixes.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 45
+    },
+    {
+      "id": "seg-538-sag-netflix",
+      "title": "🎬 Performers Win Streaming Pay: SAG-AFTRA Ratifies Netflix Contract With 96% Support",
+      "block": "Entertainment",
+      "desc": "SAG-AFTRA members ratified the union's new Netflix contract by 96.11% to 3.89%, per Deadline via Encoriva, Dec. 16, 2026 (opened in full). The agreements deliver an estimated $33 million in increased residuals and other improvements; residuals are payments performers receive when their work is streamed again. Teaches: fair pay follows the work, even in the streaming age. Source: Deadline via Encoriva, Dec. 16, 2026.",
+      "src": "advt/seg-538-sag-netflix.mp3",
+      "video": "advt/party.mp4",
+      "dur": 40
+    },
+    {
+      "id": "seg-535-college-sports",
+      "title": "🇺🇸 One Rulebook for College Sports: House Passes the Protect College Sports Act 218–205",
+      "block": "Politics",
+      "desc": "The U.S. House passed the Protect College Sports Act by 218–205 on Dec. 15, sending the amended bill back to the Senate, per EIN Presswire, Dec. 16, 2026 (opened in full). Introduced by Senators Ted Cruz and Maria Cantwell, it would establish a clear, enforceable national rulebook for college sports covering NIL pay, transfers and eligibility, and preserve scholarships and roster spots; the Senate passed it 77–22 in September, backed by 32 conferences and more than 380 colleges and universities. Teaches: clear, fair rules help young people plan their education with confidence. Source: EIN Presswire, Dec. 16, 2026.",
+      "src": "advt/seg-535-college-sports.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 46
+    },
+    {
+      "id": "seg-536-iu-bmovie",
+      "title": "🎬 A Comeback Like a Premiere: IU Drops Her 'B-movie' Teaser at Midnight",
+      "block": "Entertainment",
+      "desc": "IU released the first music video teaser for 'B-movie' at midnight KST on Dec. 16 through EDAM Entertainment, per AllKpop, Dec. 16, 2026 (opened in full). The roughly 27-second teaser, the first of five planned videos, reunites her with actor Heo Nam Jun and adds a surprise cameo by film critic Lee Dong Jin in his trademark red-framed glasses; her sixth full album, her first in about six years, arrives Jan. 4, 2027, with the full video on Jan. 13. Teaches: a playful idea, done with care, can make a comeback feel like a premiere. Source: AllKpop via EDAM Entertainment, Dec. 16, 2026.",
+      "src": "advt/seg-536-iu-bmovie.mp3",
+      "video": "advt/party.mp4",
+      "dur": 47
+    },
+    {
+      "id": "seg-533-homeschool-recognition",
+      "block": "Politics",
+      "title": "🇺🇸 A Clearer Door to College: Homeschool Graduation Recognition Act Passes Both Chambers",
+      "desc": "H.R. 6392, the Home School Graduation Recognition Act, has passed both chambers of Congress with broad bipartisan support and no recorded vote in opposition, and is headed to the President, per the Homeschool Association of California, Dec. 16, 2026 (opened in full). It amends the Higher Education Act of 1965 to explicitly recognize legally homeschooled students as high school graduates for federal student aid, clarifying a separate-category status without adding new testing or oversight. Teaches: clear rules help every young person plan college with confidence. Source: Homeschool Association of California, Dec. 16, 2026.",
+      "src": "advt/seg-533-homeschool-recognition.mp3",
+      "video": "advt/desk.mp4",
+      "dur": 45
+    }
+  ]
 }
