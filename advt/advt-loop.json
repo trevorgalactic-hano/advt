@@ -1,155 +1,155 @@
 {
-  "edition": "Hourly Update — Tuesday, December 15, 2026",
-  "updatedCT": "Dec 15, 2026, 8:35 PM CT",
-  "headlines": [
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "Clear Rules for College Sports: House Passes the Protect College Sports Act 218-205",
-      "body": "The House passed an amended Protect College Sports Act on Dec. 15, 218-205, with support from both parties, per USA Today, Dec. 15, 2026 (opened in full). Amendments include a 20 percent cap on international players per roster, limits on coaches' contract buyouts, conference expansion up to 22 schools, and a ban on certain NIL payments to recruits before enrollment; the underlying Senate bill, passed 77-22 in September, sets national NIL standards and limits transfers to once without penalty. Supporters, including the NCAA and major conferences, say it brings stability; player-rights groups and other critics call it an overreach. The Senate must approve the House changes before Jan. 3, or the bill expires. Source: USA Today, Dec. 15, 2026."
-    },
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "The Odyssey Leads the Oscar Shortlists Across Twelve Categories",
-      "body": "Oscar shortlists were released for 12 categories on Dec. 15, with The Odyssey appearing most often across the lists, per Standard Topic, Dec. 15, 2026 (opened in full), compiling Academy reporting via AP, the Seattle Times and Yahoo News. Digger, Dune: Part Three and Taylor Swift also made the cut, and a music-category omission drew attention. The shortlists bring the Academy Awards a step closer to nominations. Source: Standard Topic via the Academy of Motion Picture Arts and Sciences, AP, Seattle Times and Yahoo News, Dec. 15, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Found After 100 Years: The Bangka Slow Loris Is Alive on Bangka Island",
-      "body": "Field teams on Indonesia's Bangka Island have confirmed living Bangka slow lorises after nearly a century without a verified scientific record, per SpeciesRadar, Dec. 15, 2026 (opened in full), reporting World Animal News. The species is listed as Critically Endangered on the IUCN Red List; it is slow-moving, strictly nocturnal, weighs roughly 300 to 700 grams, and is the only primate known to produce a toxic bite. Rescuers have been releasing lorises recovered from illegal trade channels back into surviving forest, and conservationists say habitat mapping, surveys and trade enforcement will decide whether this second chance lasts. Source: SpeciesRadar via World Animal News, Dec. 15, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Ten New Calves: Mexico's Bison Are Back After More Than a Century Away",
-      "body": "Ten bison calves — five male and five female — were born in 2026 at the El Santuario reserve in Coahuila, Mexico, one year after 47 animals were reintroduced to a region where the species had been absent for more than a century, per Fix The News, Dec. 15, 2026 (opened in full), source es.gizmodo.com. Managers expect 15 to 20 more births in 2027. Source: Fix The News via Gizmodo en Español, Dec. 15, 2026."
-    },
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "Back to Narnia: New Trailer Shows Meryl Streep's Aslan in The Magician's Nephew",
-      "body": "A new trailer for Narnia: The Magician's Nephew gives a closer look at Aslan, the lion voiced by Meryl Streep, per Standard Topic, Dec. 15, 2026 (opened in full), compiling Polygon and Entertainment Weekly reporting. The trailer previews Streep's vocal performance in a psychedelic new version of Aslan, and fans are debating how she handles the beloved role. Source: Standard Topic via Polygon and Entertainment Weekly, Dec. 15, 2026."
-    },
-    {
-      "desk": "🪐 SPACE & SCIENCE",
-      "title": "Cosmic Rays From a Balloon: EUSO-SPB2 Catches PeV Air Showers From Near Space",
-      "body": "The Extreme Universe Space Observatory on a Super Pressure Balloon 2 (EUSO-SPB2) has reported detection of PeV-scale cosmic-ray air showers using its Cherenkov telescope, demonstrating balloon-borne observation of this energy regime, per Space Pulse evening edition, Dec. 15, 2026 (opened in full). Catching these ultra-energetic particles from near space helps scientists study the most powerful events in the universe without waiting for a full orbital observatory. Source: Space Pulse, Dec. 15, 2026."
-    }
-  ],
-  "ticker": [
-    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "HOUSE PASSES PROTECT COLLEGE SPORTS ACT 218-205 — SENATE MUST ACT BEFORE JANUARY 3",
-    "THE ODYSSEY LEADS OSCAR SHORTLISTS — MOST APPEARANCES ACROSS TWELVE CATEGORIES",
-    "FOUND AFTER 100 YEARS — BANGKA SLOW LORIS CONFIRMED ALIVE IN INDONESIA",
-    "TEN BISON CALVES IN COAHUILA — MEXICO'S HERD GROWS A YEAR AFTER RETURN",
-    "NEW NARNIA TRAILER — MERYL STREEP'S ASLAN TAKES THE SCREEN",
-    "BALLOON CATCHES PEV COSMIC RAYS — EUSO-SPB2 OBSERVES FROM NEAR SPACE"
-  ],
-  "segments": [
-    {
-      "block": "Station ID",
-      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-      "dur": 38,
-      "id": "seg-01-station-id",
-      "src": "advt/seg-01-station-id.mp3",
-      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-517-college-sports",
-      "title": "🇺🇸 Clear Rules for College Sports: House Passes the Protect College Sports Act 218-205",
-      "block": "American Politics",
-      "desc": "The House passed an amended Protect College Sports Act on Dec. 15, 218-205, with support from both parties, per USA Today, Dec. 15, 2026 (opened in full). It would set national NIL standards, limit transfers, cap international players at 20 percent of a roster, and rein in coaches' buyouts; supporters say it brings stability, critics call it an overreach. The Senate must approve the changes before Jan. 3, or the bill expires; the Senate passed its version 77-22 in September. Teaches: fair play starts with clear rules, agreed in the open, before the game begins. Source: USA Today, Dec. 15, 2026.",
-      "src": "advt/seg-517-college-sports.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 48
-    },
-    {
-      "id": "seg-518-slow-loris",
-      "title": "🌍 Found After 100 Years: The Bangka Slow Loris Is Alive on Bangka Island",
-      "block": "Global Good News",
-      "desc": "The Bangka slow loris, feared lost for nearly 100 years, has been confirmed alive on Indonesia's Bangka Island, per SpeciesRadar, Dec. 15, 2026 (opened in full), reporting World Animal News. The critically endangered, nocturnal primate weighs only about 300 to 700 grams; rescuers are releasing recovered lorises back into surviving forest, while habitat loss and the illegal pet trade still threaten it and scientists map the forest it needs. Teaches: a rediscovery is a second chance, not a victory — protection is what turns it into a comeback. Source: SpeciesRadar via World Animal News, Dec. 15, 2026.",
-      "src": "advt/seg-518-slow-loris.mp3",
-      "video": "advt/phoenix.mp4",
-      "dur": 46
-    },
-    {
-      "id": "seg-515-pa-scholarships",
-      "title": "🇺🇸 A New Door to Scholarships: Pennsylvania Joins the Federal Scholarship Tax Credit",
-      "block": "American Politics",
-      "desc": "Gov. Josh Shapiro opted Pennsylvania into the Federal Scholarship Tax Credit on Dec. 15, making it the 34th state to join, per 90.5 WESA, Dec. 15, 2026 (opened in full). From Jan. 1, individuals can earn a dollar-for-dollar federal credit up to $1,700 — $3,400 for couples — by donating to scholarship organizations; the Commonwealth Foundation estimates $700 million could help 1.8 million students with tuition, books, tutoring and special education. Teaches: when neighbors fund opportunity directly, more young people get a fair start. Source: 90.5 WESA and Commonwealth Foundation, Dec. 15, 2026.",
-      "src": "advt/seg-515-pa-scholarships.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 52
-    },
-    {
-      "id": "seg-516-eylsia-ai-trial",
-      "title": "🎬 Putting AI Music on Trial: Eylsia Nicolas Lets Her Fans Decide",
-      "block": "Entertainment",
-      "desc": "Singer Eylsia Nicolas announced Dec. 15 she will not perform live vocals to protect her speaking voice, after COVID left her told she might never sing again, per Morningstar via ACCESS Newswire, Dec. 15, 2026 (opened in full). She rebuilt using her own recordings and spatial audio, placing eight songs in Groover's indie Top Ten in one week in 2025. Her new identity, Eylsia Nicolas HHGC, says openly that technology may contribute to the vocal, while songwriting and vision stay hers; fans verdict at Eylsia.com. Teaches: honesty is the label — say what is human, say what is a tool, and let people judge. Source: Morningstar via ACCESS Newswire, Dec. 15, 2026.",
-      "src": "advt/seg-516-eylsia-ai-trial.mp3",
-      "video": "advt/party.mp4",
-      "dur": 56
-    },
-    {
-      "id": "seg-513-tsmc-texas",
-      "title": "🇺🇸 Chips, Jobs and Futures: TSMC's $22.6 Billion Texas Campus Brings 2,099 Jobs",
-      "block": "American Politics",
-      "desc": "TSMC has selected Brazos County, Texas for a new semiconductor manufacturing campus representing a $22.6 billion investment that will create 2,099 new jobs in the first phase, Gov. Greg Abbott announced Dec. 15, per the Office of the Texas Governor, Dec. 15, 2026 (opened in full). Texas extended a $31,485,000 Texas Enterprise Fund grant (with a $30,000 Veteran Created Job Bonus) and a $230 million Texas Semiconductor Innovation Fund grant; the project is also qualified under the JETI program. Local leaders said College Station students could build careers close to home. Teaches: when a place invests in skills, the future gets built locally. Source: Office of the Texas Governor, Dec. 15, 2026.",
-      "src": "advt/seg-513-tsmc-texas.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 48
-    },
-    {
-      "id": "seg-514-barbary-macaques",
-      "title": "🌍 Welcome Home: Missing Barbary Macaques Return to Their Group in Morocco",
-      "block": "Global Good News",
-      "desc": "Fes, a Barbary macaque, and her adopted youngster Fahim — missing during one of the harshest winters in ten years in Morocco's Tazekka National Park and presumed dead — reappeared at the Born to be Wild rehabilitation centre and, after months of health checks, were released again with Sofia; Ayoub's group welcomed them straight away, per AAP Animal Advocacy and Protection, Dec. 15, 2026 (opened in full). Nabil, recovered from knee surgery, also rejoined his group on Oct. 2; 29 macaques rescued from poaching and illegal trade have now been released through the project. Teaches: a good community never stops watching for its missing members. Source: AAP, Dec. 15, 2026.",
-      "src": "advt/seg-514-barbary-macaques.mp3",
-      "video": "advt/phoenix.mp4",
-      "dur": 48
-    },
-    {
-      "block": "American Politics",
-      "desc": "The Senate passed Sen. Steve Daines' bipartisan Foster Youth Education and Workforce Opportunity Act on Dec. 15, per Sen. Daines' office via Forth, Dec. 15, 2026 (opened in full). It modernizes Education and Training Vouchers for young people leaving foster care: the yearly cap rises from $5,000 to $12,000, vouchers can cover registered apprenticeships, career and technical education, GED attainment and short workforce programs, and states gain flexibility on barriers like rural transportation. About 20,000 young adults age out of foster care each year; the bill now needs House passage and a signature. Teaches: a first job starts with the right training — and there is more than one path to it. Source: Sen. Steve Daines via Forth, Dec. 15, 2026.",
-      "id": "seg-511-foster-workforce",
-      "src": "advt/seg-511-foster-workforce.mp3",
-      "title": "🇺🇸 More Paths to a First Job: Senate Passes the Foster Youth Education and Workforce Act",
-      "video": "advt/desk.mp4",
-      "dur": 50
-    },
-    {
-      "block": "Entertainment",
-      "desc": "William Shatner, 95, said on Dec. 15 that he will film a music video in a couple of weeks for an original song featuring Queen guitarist Brian May, who has already recorded his part, per Blabbermouth, Dec. 15, 2026 (opened in full). His heavy metal album, due in 2027 via Cleopatra Records, mixes classic rock and metal covers with six original songs co-written with Robert Sharenow, with guests including Tony Iommi and Rob Halford; a 10-date early-2027 U.S. tour starts Feb. 11 in Collingswood, New Jersey. The album's profane title is not aired on this family-friendly station. Teaches: you are never too old to learn a new song. Source: Blabbermouth, Dec. 15, 2026.",
-      "id": "seg-512-shatner-may-video",
-      "src": "advt/seg-512-shatner-may-video.mp3",
-      "title": "🎬 Rock On at 95: William Shatner Preps a Music Video With Brian May",
-      "video": "advt/party.mp4",
-      "dur": 44
-    },
-    {
-      "block": "American Politics",
-      "desc": "The Senate passed the America the Beautiful Act unanimously on Dec. 15, per the Theodore Roosevelt Conservation Partnership, Dec. 15, 2026 (opened in full). The bill renews the Legacy Restoration Fund for two years at $1.8 billion per year to repair roads, trails, campgrounds and boat ramps on public lands, and adds a sportsmen's access pilot requiring at least two access projects in each Fish and Wildlife Service region every year. Sponsors include Sens. Steve Daines and Angus King; it now heads to the House. Teaches: caring for shared places is bipartisan work. Source: Theodore Roosevelt Conservation Partnership, Dec. 15, 2026.",
-      "id": "seg-509-america-beautiful",
-      "src": "advt/seg-509-america-beautiful.mp3",
-      "title": "🇺🇸 Parks for Everyone: Senate Passes the America the Beautiful Act Unanimously",
-      "video": "advt/desk.mp4",
-      "dur": 44
-    },
-    {
-      "block": "Entertainment",
-      "desc": "Billy Joel, 77, made his first major scheduled public performance since canceling his 2025 tour, appearing Dec. 14 at Florida Atlantic University in Boca Raton, per SFL Media, Dec. 15, 2026 (opened in full). In 'An Evening of Questions & Answers … And a Little Music,' he played favorites including Uptown Girl and New York State of Mind and accompanied a student singing Vienna, following his normal pressure hydrocephalus diagnosis and recovery; no new tour has been announced. Teaches: a comeback can be gentle — share what you love, at a pace that heals. Source: SFL Media, Dec. 15, 2026.",
-      "id": "seg-510-billy-joel-return",
-      "src": "advt/seg-510-billy-joel-return.mp3",
-      "title": "🎬 Back at the Piano: Billy Joel Returns to the Stage at Florida Atlantic",
-      "video": "advt/party.mp4",
-      "dur": 42
-    },
-    {
-      "block": "American Politics",
-      "desc": "Congress passed a government funding package late last week and the President signed it on Saturday, per CREFC, Dec. 15, 2026 (opened in full). Most federal agencies are now funded through March 19, 2027; the measure includes two full-year bills — Military Construction–Veterans Affairs and Legislative Branch — and extends surface transportation authorization while the continuing resolution lasts, taking the threat of a holiday shutdown off the table. Teaches: keeping the lights on is real governing — quiet agreements protect paychecks, services and travel plans. Source: CREFC, Dec. 15, 2026.",
-      "id": "seg-507-funding-signed",
-      "src": "advt/seg-507-funding-signed.mp3",
-      "title": "🇺🇸 Funded Through March: Government Funding Signed, Holiday Shutdown Averted",
-      "video": "advt/desk.mp4",
-      "dur": 46
-    }
-  ]
+    "edition": "Hourly Update — Tuesday, December 15, 2026",
+    "updatedCT": "Dec 15, 2026, 9:35 PM CT",
+    "headlines": [
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "Clear Prices for Care: House Passes Health Extenders Act 358-6",
+            "body": "The House passed the Year-End Health Care Extenders and Improvement Act 358-6 on Dec. 15, per Launchpad Digital, Dec. 15, 2026 (opened in full), reporting UPI and MedPage Today. The bipartisan package funds community health centers, directs hospitals and insurers to post prices, reins in pharmacy benefit managers, and includes $1.3 billion for a Medicare physician pay boost; it still needs the Senate before year-end. Source: Launchpad Digital via UPI and MedPage Today, Dec. 15, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "Six Years in the Making: IU Announces Her Sixth Album and World Tour",
+            "body": "IU will release her sixth studio album on Jan. 4, 2027, EDAM Entertainment announced Dec. 15, per Topic, Dec. 15, 2026 (opened in full). It is her first full-length album in nearly six years since LILAC in March 2021; her 'A Known Person' world tour starts in Bangkok Jan. 16-17, 2027, across 10 regions. Source: Topic via EDAM Entertainment, Dec. 15, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "Back After 23 Years: Faye Wong Surprise-Releases Her First EP Since 2003",
+            "body": "Faye Wong surprise-released an eight-track EP on Dec. 15, 2026, her first new studio release since To Love in 2003, per stupidDOPE, Dec. 15, 2026 (opened in full), confirming Paste Magazine reporting. The 28-minute set — six songs and two interludes overseen by longtime producer Zhang Yadong — arrived with no teaser campaign, and a light-and-shadow exhibition runs Jan. 1-14, 2027 at UCCA in Beijing. Source: stupidDOPE via Paste Magazine, Dec. 15, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "A Year of Growing Hope: Tigers Up Over 70 Percent, 10 Percent of the Ocean Protected",
+            "body": "WWF's '2026: A year of growing hope,' posted Dec. 15, 2026 (opened in full), reports wild tiger numbers rose over 70 percent between 2010 and 2025, 10 percent of the ocean is now in marine protected and conserved areas, 182 governments agreed a plan at COP17 to accelerate 2030 nature targets, and the Tropical Forest Forever Facility reached $8.3 billion in sponsor capital. Source: WWF, Dec. 15, 2026."
+        },
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "Saving Made Simpler: House Passes Retirement and Tax Package 355-9",
+            "body": "The House passed H.R. 11373, a bipartisan retirement and tax package, 355-9 on Monday night, per ProfiloPolitics, Dec. 15, 2026 (opened in full), reporting Bloomberg Tax and NAPA Net. It carries SECURE 2.0 technical fixes and the Taxpayer Assistance and Service Act to modernize the IRS and strengthen taxpayer rights; the Senate must still approve it. Source: ProfiloPolitics via Bloomberg Tax and NAPA Net, Dec. 15, 2026."
+        },
+        {
+            "desk": "🪐 SPACE & SCIENCE",
+            "title": "Three Baby Moons in Orion: Webb Spots Candidate Exomoons Around a Young Giant Planet",
+            "body": "Using NASA's James Webb Space Telescope, astronomers detected three candidate exomoons orbiting STORM 58, a suspected planet eight times Jupiter's mass in the Orion Nebula about 1,500 light-years away, per Smithsonian Magazine / Air & Space, Dec. 15, 2026 (opened in full), reporting a study in The Astrophysical Journal Letters. The roughly one-million-year-old moons orbit in under a day to about five days; more transits are needed to confirm them. Source: Smithsonian Magazine, Dec. 15, 2026."
+        }
+    ],
+    "ticker": [
+        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+        "HOUSE PASSES HEALTH EXTENDERS ACT 358-6 — CLEAR PRICES AND COMMUNITY CARE, SENATE NEXT",
+        "IU ANNOUNCES SIXTH ALBUM FOR JANUARY 4 — FIRST FULL ALBUM IN NEARLY SIX YEARS",
+        "FAYE WONG RETURNS AFTER 23 YEARS — SURPRISE EIGHT-TRACK EP OUT DECEMBER 15",
+        "WWF YEAR OF HOPE — TIGERS UP OVER 70 PERCENT, 10 PERCENT OF OCEAN PROTECTED",
+        "HOUSE PASSES RETIREMENT PACKAGE 355-9 — SECURE 2.0 FIXES HEAD TO SENATE",
+        "THREE BABY MOONS IN ORION — WEBB SPOTS CANDIDATE EXOMOONS 1,500 LIGHT-YEARS AWAY"
+    ],
+    "segments": [
+        {
+            "block": "Station ID",
+            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+            "dur": 38,
+            "id": "seg-01-station-id",
+            "src": "advt/seg-01-station-id.mp3",
+            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "id": "seg-519-health-extenders",
+            "title": "🇺🇸 Clear Prices for Care: House Passes Health Extenders Act 358-6",
+            "block": "American Politics",
+            "desc": "The House passed the Year-End Health Care Extenders and Improvement Act 358-6 on Dec. 15, per Launchpad Digital, Dec. 15, 2026 (opened in full), reporting UPI and MedPage Today. The 370-page bipartisan package funds community health centers, directs hospitals and insurers to post prices, reins in pharmacy benefit managers, and includes $1.3 billion to extend a Medicare physician pay boost; CBO estimates $12.49 billion over five years from 2027. It still needs Senate passage before year-end. Teaches: clear prices help families plan — transparency is a tool everyone can use. Source: Launchpad Digital via UPI and MedPage Today, Dec. 15, 2026.",
+            "src": "advt/seg-519-health-extenders.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 44
+        },
+        {
+            "id": "seg-520-iu-comeback",
+            "title": "🎬 Six Years in the Making: IU Announces Her Sixth Album and World Tour",
+            "block": "Entertainment",
+            "desc": "IU will release her sixth studio album on Jan. 4, 2027, EDAM Entertainment announced Dec. 15, per Topic, Dec. 15, 2026 (opened in full). It is her first full-length album in nearly six years since LILAC in March 2021, teased by an Instagram wipe to 'Unknown Person.' Her 'A Known Person' world tour starts in Bangkok Jan. 16-17, 2027, across 10 regions in Asia and Australia. Teaches: take your time, make the work honest, and a true return is worth the wait. Source: Topic via EDAM Entertainment, Dec. 15, 2026.",
+            "src": "advt/seg-520-iu-comeback.mp3",
+            "video": "advt/party.mp4",
+            "dur": 45
+        },
+        {
+            "id": "seg-517-college-sports",
+            "title": "🇺🇸 Clear Rules for College Sports: House Passes the Protect College Sports Act 218-205",
+            "block": "American Politics",
+            "desc": "The House passed an amended Protect College Sports Act on Dec. 15, 218-205, with support from both parties, per USA Today, Dec. 15, 2026 (opened in full). It would set national NIL standards, limit transfers, cap international players at 20 percent of a roster, and rein in coaches' buyouts; supporters say it brings stability, critics call it an overreach. The Senate must approve the changes before Jan. 3, or the bill expires; the Senate passed its version 77-22 in September. Teaches: fair play starts with clear rules, agreed in the open, before the game begins. Source: USA Today, Dec. 15, 2026.",
+            "src": "advt/seg-517-college-sports.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 48
+        },
+        {
+            "id": "seg-518-slow-loris",
+            "title": "🌍 Found After 100 Years: The Bangka Slow Loris Is Alive on Bangka Island",
+            "block": "Global Good News",
+            "desc": "The Bangka slow loris, feared lost for nearly 100 years, has been confirmed alive on Indonesia's Bangka Island, per SpeciesRadar, Dec. 15, 2026 (opened in full), reporting World Animal News. The critically endangered, nocturnal primate weighs only about 300 to 700 grams; rescuers are releasing recovered lorises back into surviving forest, while habitat loss and the illegal pet trade still threaten it and scientists map the forest it needs. Teaches: a rediscovery is a second chance, not a victory — protection is what turns it into a comeback. Source: SpeciesRadar via World Animal News, Dec. 15, 2026.",
+            "src": "advt/seg-518-slow-loris.mp3",
+            "video": "advt/phoenix.mp4",
+            "dur": 46
+        },
+        {
+            "id": "seg-515-pa-scholarships",
+            "title": "🇺🇸 A New Door to Scholarships: Pennsylvania Joins the Federal Scholarship Tax Credit",
+            "block": "American Politics",
+            "desc": "Gov. Josh Shapiro opted Pennsylvania into the Federal Scholarship Tax Credit on Dec. 15, making it the 34th state to join, per 90.5 WESA, Dec. 15, 2026 (opened in full). From Jan. 1, individuals can earn a dollar-for-dollar federal credit up to $1,700 — $3,400 for couples — by donating to scholarship organizations; the Commonwealth Foundation estimates $700 million could help 1.8 million students with tuition, books, tutoring and special education. Teaches: when neighbors fund opportunity directly, more young people get a fair start. Source: 90.5 WESA and Commonwealth Foundation, Dec. 15, 2026.",
+            "src": "advt/seg-515-pa-scholarships.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 52
+        },
+        {
+            "id": "seg-516-eylsia-ai-trial",
+            "title": "🎬 Putting AI Music on Trial: Eylsia Nicolas Lets Her Fans Decide",
+            "block": "Entertainment",
+            "desc": "Singer Eylsia Nicolas announced Dec. 15 she will not perform live vocals to protect her speaking voice, after COVID left her told she might never sing again, per Morningstar via ACCESS Newswire, Dec. 15, 2026 (opened in full). She rebuilt using her own recordings and spatial audio, placing eight songs in Groover's indie Top Ten in one week in 2025. Her new identity, Eylsia Nicolas HHGC, says openly that technology may contribute to the vocal, while songwriting and vision stay hers; fans verdict at Eylsia.com. Teaches: honesty is the label — say what is human, say what is a tool, and let people judge. Source: Morningstar via ACCESS Newswire, Dec. 15, 2026.",
+            "src": "advt/seg-516-eylsia-ai-trial.mp3",
+            "video": "advt/party.mp4",
+            "dur": 56
+        },
+        {
+            "id": "seg-513-tsmc-texas",
+            "title": "🇺🇸 Chips, Jobs and Futures: TSMC's $22.6 Billion Texas Campus Brings 2,099 Jobs",
+            "block": "American Politics",
+            "desc": "TSMC has selected Brazos County, Texas for a new semiconductor manufacturing campus representing a $22.6 billion investment that will create 2,099 new jobs in the first phase, Gov. Greg Abbott announced Dec. 15, per the Office of the Texas Governor, Dec. 15, 2026 (opened in full). Texas extended a $31,485,000 Texas Enterprise Fund grant (with a $30,000 Veteran Created Job Bonus) and a $230 million Texas Semiconductor Innovation Fund grant; the project is also qualified under the JETI program. Local leaders said College Station students could build careers close to home. Teaches: when a place invests in skills, the future gets built locally. Source: Office of the Texas Governor, Dec. 15, 2026.",
+            "src": "advt/seg-513-tsmc-texas.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 48
+        },
+        {
+            "id": "seg-514-barbary-macaques",
+            "title": "🌍 Welcome Home: Missing Barbary Macaques Return to Their Group in Morocco",
+            "block": "Global Good News",
+            "desc": "Fes, a Barbary macaque, and her adopted youngster Fahim — missing during one of the harshest winters in ten years in Morocco's Tazekka National Park and presumed dead — reappeared at the Born to be Wild rehabilitation centre and, after months of health checks, were released again with Sofia; Ayoub's group welcomed them straight away, per AAP Animal Advocacy and Protection, Dec. 15, 2026 (opened in full). Nabil, recovered from knee surgery, also rejoined his group on Oct. 2; 29 macaques rescued from poaching and illegal trade have now been released through the project. Teaches: a good community never stops watching for its missing members. Source: AAP, Dec. 15, 2026.",
+            "src": "advt/seg-514-barbary-macaques.mp3",
+            "video": "advt/phoenix.mp4",
+            "dur": 48
+        },
+        {
+            "block": "American Politics",
+            "desc": "The Senate passed Sen. Steve Daines' bipartisan Foster Youth Education and Workforce Opportunity Act on Dec. 15, per Sen. Daines' office via Forth, Dec. 15, 2026 (opened in full). It modernizes Education and Training Vouchers for young people leaving foster care: the yearly cap rises from $5,000 to $12,000, vouchers can cover registered apprenticeships, career and technical education, GED attainment and short workforce programs, and states gain flexibility on barriers like rural transportation. About 20,000 young adults age out of foster care each year; the bill now needs House passage and a signature. Teaches: a first job starts with the right training — and there is more than one path to it. Source: Sen. Steve Daines via Forth, Dec. 15, 2026.",
+            "id": "seg-511-foster-workforce",
+            "src": "advt/seg-511-foster-workforce.mp3",
+            "title": "🇺🇸 More Paths to a First Job: Senate Passes the Foster Youth Education and Workforce Act",
+            "video": "advt/desk.mp4",
+            "dur": 50
+        },
+        {
+            "block": "Entertainment",
+            "desc": "William Shatner, 95, said on Dec. 15 that he will film a music video in a couple of weeks for an original song featuring Queen guitarist Brian May, who has already recorded his part, per Blabbermouth, Dec. 15, 2026 (opened in full). His heavy metal album, due in 2027 via Cleopatra Records, mixes classic rock and metal covers with six original songs co-written with Robert Sharenow, with guests including Tony Iommi and Rob Halford; a 10-date early-2027 U.S. tour starts Feb. 11 in Collingswood, New Jersey. The album's profane title is not aired on this family-friendly station. Teaches: you are never too old to learn a new song. Source: Blabbermouth, Dec. 15, 2026.",
+            "id": "seg-512-shatner-may-video",
+            "src": "advt/seg-512-shatner-may-video.mp3",
+            "title": "🎬 Rock On at 95: William Shatner Preps a Music Video With Brian May",
+            "video": "advt/party.mp4",
+            "dur": 44
+        },
+        {
+            "block": "American Politics",
+            "desc": "The Senate passed the America the Beautiful Act unanimously on Dec. 15, per the Theodore Roosevelt Conservation Partnership, Dec. 15, 2026 (opened in full). The bill renews the Legacy Restoration Fund for two years at $1.8 billion per year to repair roads, trails, campgrounds and boat ramps on public lands, and adds a sportsmen's access pilot requiring at least two access projects in each Fish and Wildlife Service region every year. Sponsors include Sens. Steve Daines and Angus King; it now heads to the House. Teaches: caring for shared places is bipartisan work. Source: Theodore Roosevelt Conservation Partnership, Dec. 15, 2026.",
+            "id": "seg-509-america-beautiful",
+            "src": "advt/seg-509-america-beautiful.mp3",
+            "title": "🇺🇸 Parks for Everyone: Senate Passes the America the Beautiful Act Unanimously",
+            "video": "advt/desk.mp4",
+            "dur": 44
+        }
+    ]
 }
