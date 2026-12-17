@@ -1,156 +1,156 @@
 {
-  "edition": "Hourly Update — Wednesday, December 16, 2026",
-  "updatedCT": "Dec 16, 2026, 5:35 PM CT",
-  "headlines": [
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "A Career Plan by Eighth Grade: Ohio's New Law Starts the Future Early",
-      "body": "Ohio's Senate Bill 328, signed by Governor Mike DeWine on Dec. 15, 2026, brings career exploration into public middle schools, per the Ohio Business Roundtable, Dec. 16, 2026 (opened in full). Students entering sixth grade in fall 2027 get dedicated career exploration, hands-on learning and at least one coaching session, and by the end of eighth grade each completes a personal academic and career plan with family input, updated through high school. The law also directs state agencies to report how graduates of Ohio education and training programs do in the workforce. Source: Ohio Business Roundtable, Dec. 16, 2026."
-    },
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "A Perfect Circle Returns: 32 Tour Dates and a Brand-New Single",
-      "body": "A Perfect Circle announced a 32-date North American tour for spring 2027 alongside a new single, 'To Whom It May Concern,' on Dec. 16, 2026, per Coconops, Dec. 16, 2026 (opened in full), reporting WKLC. The run opens April 13 in Vancouver, British Columbia and closes June 13 in Phoenix, Arizona, including Red Rocks Amphitheatre and the Hollywood Bowl. Puscifer supports the six Canadian dates and the April 25 Detroit show; The Cult supports from April 27 in Boston through the finale. Source: Coconops via WKLC, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "First Targeted Drug for Sjögren's Disease Wins FDA Approval",
-      "body": "The FDA has approved Novartis's Khondaya, the first targeted drug for Sjögren's disease, per Apprised.news, Dec. 16, 2026 (opened in full), reporting STAT News. Patients with the autoimmune condition now have a targeted treatment option for the first time. Source: Apprised.news via STAT News, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Helping 74,000 Survivors Rebuild: Anti-Trafficking Founder Wins First IOM Crossroads Award",
-      "body": "The International Organization for Migration gave its inaugural Crossroads Award to Hasina Kharbhih, whose organization has prevented trafficking and helped 74,000 survivors rebuild their lives across Asia, per Apprised.news, Dec. 16, 2026 (opened in full), reporting the IOM. Source: Apprised.news via IOM, Dec. 16, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "863 Trees and 9,000 Native Shrubs: A Michigan Teen's Plant It Forward Takes Root",
-      "body": "Thirteen-year-old Nethanya Fonseka's Plant It Forward brought students, volunteers and officials together to plant 863 trees and more than 9,000 native shrubs, restoring native plants through a microforest in Warren, Michigan, per Apprised.news, Dec. 16, 2026 (opened in full). Source: Apprised.news, Dec. 16, 2026."
-    },
-    {
-      "desk": "🪐 SPACE & SCIENCE",
-      "title": "Fifty Flights Strong: NASA's Quiet X-59 Completes Its 50th Flight",
-      "body": "NASA's X-59 quiet supersonic research aircraft completed its historic 50th flight on Dec. 15, 2026, per NASA Blogs, Dec. 16, 2026 (opened in full). Flying from NASA's Armstrong Flight Research Center in Edwards, California, the flight closed out a year of progress and brings the team closer to measuring the aircraft's unique sounds in the coming year. Source: NASA Blogs, Dec. 16, 2026."
-    }
-  ],
-  "ticker": [
-    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "A CAREER PLAN BY EIGHTH GRADE — OHIO'S SB 328 BRINGS COACHING AND HANDS-ON EXPLORATION TO MIDDLE SCHOOLS",
-    "A PERFECT CIRCLE RETURNS — 32 NORTH AMERICAN DATES IN SPRING 2027 PLUS NEW SINGLE 'TO WHOM IT MAY CONCERN'",
-    "FIRST TARGETED DRUG FOR SJÖGREN'S DISEASE WINS FDA APPROVAL",
-    "HELPING 74,000 SURVIVORS REBUILD — ANTI-TRAFFICKING FOUNDER WINS FIRST IOM CROSSROADS AWARD",
-    "863 TREES, 9,000 NATIVE SHRUBS — MICHIGAN TEEN'S PLANT IT FORWARD TAKES ROOT IN WARREN",
-    "FIFTY FLIGHTS STRONG — NASA'S QUIET X-59 COMPLETES ITS 50TH FLIGHT",
-    "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
-  ],
-  "segments": [
-    {
-      "block": "Station ID",
-      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-      "dur": 38,
-      "id": "seg-01-station-id",
-      "src": "advt/seg-01-station-id.mp3",
-      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-559-ohio-career-plan",
-      "title": "🇺🇸 A Career Plan by Eighth Grade: Ohio's New Law Starts the Future Early",
-      "block": "Politics",
-      "desc": "Ohio's Senate Bill 328, signed by Governor Mike DeWine on Dec. 15, 2026, brings career exploration into public middle schools, per the Ohio Business Roundtable, Dec. 16, 2026 (opened in full). Students entering sixth grade in fall 2027 get dedicated career exploration, hands-on learning and at least one coaching session, and by the end of eighth grade each completes a personal academic and career plan with their family, updated through high school. Teaches: you graduate to something when you start planning early. Source: Ohio Business Roundtable, Dec. 16, 2026.",
-      "src": "advt/seg-559-ohio-career-plan.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-560-perfect-circle-tour",
-      "title": "🎬 A Perfect Circle Returns: 32 Tour Dates and a Brand-New Single",
-      "block": "Entertainment",
-      "desc": "A Perfect Circle announced a 32-date North American tour for spring 2027 alongside a new single, 'To Whom It May Concern,' on Dec. 16, 2026, per Coconops, Dec. 16, 2026 (opened in full), reporting WKLC. The run opens April 13 in Vancouver and closes June 13 in Phoenix, with stops at Red Rocks and the Hollywood Bowl; Puscifer supports the Canadian dates and The Cult joins from Boston onward. It is the band's second new song of 2026, after 'Starless' hit No. 1 at active rock radio. Teaches: keep creating, and the road opens up again. Source: Coconops via WKLC, Dec. 16, 2026.",
-      "src": "advt/seg-560-perfect-circle-tour.mp3",
-      "video": "advt/tickets.mp4",
-      "dur": 43
-    },
-    {
-      "id": "seg-557-airmen-digital",
-      "title": "🇺🇸 Pilots Go Digital: Senate Passes the Airmen Certificate Accessibility Act",
-      "block": "Politics",
-      "desc": "The Senate passed the Airmen Certificate Accessibility Act on Dec. 15, 2026 by unanimous consent, per the Congressional Record via JustAbouts, Dec. 16, 2026 (opened in full). The House passed H.R. 2247 in March, so it heads to the President. Pilots could present an FAA airman or medical certificate in physical or authenticated digital form during inspections, stored on a device or in the cloud, with FAA implementing rules due by Nov. 30, 2028. Teaches: modern tools work best with clear, trusted rules. Source: Congressional Record via JustAbouts, Dec. 16, 2026.",
-      "src": "advt/seg-557-airmen-digital.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 42
-    },
-    {
-      "id": "seg-558-chance-tour",
-      "title": "🎬 Ten Years of Coloring Book: Chance the Rapper Takes the Celebration to Europe",
-      "block": "Entertainment",
-      "desc": "Chance the Rapper announced the Coloring Book 10-Year Euro & UK Tour on Dec. 16, 2026, per Official Charts, Dec. 16, 2026 (opened in full). Ten shows run Apr. 29, 2027 in Paris to May 17 in Amsterdam, including London's O2 Academy Brixton on May 13 and Manchester Academy on May 15, following a 43-date North American leg; tickets go on sale Friday, Dec. 18. Coloring Book made Chance the first independent artist to win a Grammy. Teaches: independence plus craft can carry a mixtape around the world. Source: Official Charts, Dec. 16, 2026.",
-      "src": "advt/seg-558-chance-tour.mp3",
-      "video": "advt/tickets.mp4",
-      "dur": 41
-    },
-    {
-      "id": "seg-555-celine-comeback",
-      "title": "🎬 I Will Go On: Celine Dion's Comeback Gets Its Own Documentary",
-      "block": "Entertainment",
-      "desc": "Prime Video announced Celine Dion: I Will Go On on Dec. 16, 2026, a new documentary from Oscar-nominated filmmaker Irene Taylor, per CelineDion.com, Dec. 16, 2026 (opened in full). It picks up after I Am: Celine Dion, tracing her journey from her surprise performance atop the Eiffel Tower at the 2024 Paris Olympics, seen by more than a billion people, through months of preparation for her record-setting Paris return, where she performed for more than half a million fans. Teaches: a comeback is built step by step, with patience, hope, and hard work. Source: CelineDion.com / Prime Video, Dec. 16, 2026.",
-      "src": "advt/seg-555-celine-comeback.mp3",
-      "video": "advt/tickets.mp4",
-      "dur": 47
-    },
-    {
-      "id": "seg-556-careers-electric",
-      "title": "🇺🇸 College Credit, Tools and a $2,000 Stipend: North Carolina Triples Its Careers Electric Academies",
-      "block": "Politics",
-      "desc": "Governor Josh Stein announced Dec. 16, 2026 that North Carolina's Careers Electric Summer Academies will triple, from 12 communities to 27 in 2027, per EIN Presswire, Dec. 16, 2026 (opened in full). More than 600 high school students across about 50 districts will earn college credit, hands-on training, tools and a $2,000 completion stipend for well-paying electrical careers; in the pilot, 94% graduated and nearly 75% moved on to more training, an apprenticeship or a job. Teaches: when schools, employers and government work together, a first career step can start early. Source: EIN Presswire via NCBCE, Dec. 16, 2026.",
-      "src": "advt/seg-556-careers-electric.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 48
-    },
-    {
-      "id": "seg-553-bhutan-malaria-free",
-      "block": "Global Good News",
-      "title": "🌍 Malaria-Free After Six Decades: WHO Certifies Bhutan",
-      "desc": "The World Health Organization certified Bhutan as malaria-free on Dec. 16, 2026, per WHO, Dec. 16, 2026 (opened in full). Nearly 40,000 cases were reported at the 1994 peak; the last indigenous case was in November 2021, free treatment starts the day of diagnosis, and Bhutan is the 48th certified country. Teaches: big health victories are built day by day, by communities that stay the course. Source: World Health Organization, Dec. 16, 2026.",
-      "src": "advt/seg-553-bhutan-malaria-free.mp3",
-      "dur": 44,
-      "video": "advt/phoenix.mp4"
-    },
-    {
-      "id": "seg-554-erra-epic",
-      "block": "Entertainment",
-      "title": "🎬 120 Lost Lines, Found Again: Scholars Recover the Babylonian Erra Epic",
-      "desc": "Researchers in Munich and Baghdad recovered about 120 previously unknown lines of the Erra Epic, per Phys.org, Dec. 16, 2026 (opened in full). Restored Iraq National Museum tablets and the AI tool eBL matching fragments worldwide make about 90% of the roughly 800-line epic readable — the biggest expansion in about 100 years. Teaches: new tools work best when curious people across borders work together. Source: Phys.org via LMU Munich, Dec. 16, 2026.",
-      "src": "advt/seg-554-erra-epic.mp3",
-      "dur": 49,
-      "video": "advt/tickets.mp4"
-    },
-    {
-      "id": "seg-551-stevens-exchange",
-      "block": "Politics",
-      "title": "🇺🇸 Nine Thousand Young Leaders, One Virtual Bridge: Stevens Initiative Connects U.S. and MENA Youth",
-      "desc": "New U.S. State Department funding will connect 9,000 young people ages 18–24 in the United States and the Middle East and North Africa through virtual exchanges from late 2026 through August 2029, per the Aspen Institute / Stevens Initiative, Dec. 16, 2026 (opened in full). Participants build leadership, entrepreneurship and STEM skills together, reaching at least 32 states and 17 MENA countries, led by five U.S. organizations. Teaches: friendship and skill-building can cross any border when young people meet as partners. Source: Aspen Institute, Stevens Initiative, Dec. 16, 2026.",
-      "src": "advt/seg-551-stevens-exchange.mp3",
-      "dur": 51,
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-552-sphere-orlando",
-      "block": "Entertainment",
-      "title": "🎬 A Sphere for Orlando: 18,000 Seats of Light Beside Epic Universe",
-      "desc": "Sphere Entertainment and Universal Destinations & Experiences announced Dec. 16 their intent to develop an approximately 18,000-seat Sphere venue adjacent to Universal Epic Universe in Orlando, per USA Today, Dec. 16, 2026 (opened in full). It would host immersive Sphere Experiences, live residencies and marquee events, projecting about 2,000 construction jobs and 3,000 jobs once operational and more than $3.6 billion in annual economic impact; the plan is subject to definitive agreements and no timeline was announced. Teaches: big dreams start as a clear plan, then partners build them step by step. Source: USA Today via Florida Today, Dec. 16, 2026.",
-      "src": "advt/seg-552-sphere-orlando.mp3",
-      "dur": 51,
-      "video": "advt/tickets.mp4"
-    },
-    {
-      "id": "seg-549-galleri-cancer-test",
-      "block": "Politics",
-      "title": "🇺🇸 One Blood Draw, Many Cancers Watched: FDA Approves the First Multi-Cancer Test",
-      "desc": "The FDA has approved Galleri, the first multi-cancer detection blood test, for adults 50 and older, per the U.S. Food and Drug Administration, Dec. 15, 2026 (opened in full). One prescription blood draw screens for signals from about 100 cancer types, including many with no standard screening today; approval rests on PATHFINDER 2 (about 35,000 adults) and the NHS-Galleri trial (more than 140,000). It adds to regular screenings and does not replace them. Teaches: finding a warning sign early gives doctors and families more choices, sooner. Source: U.S. Food and Drug Administration, Dec. 15, 2026.",
-      "src": "advt/seg-549-galleri-cancer-test.mp3",
-      "dur": 50,
-      "video": "advt/desk.mp4"
-    }
-  ]
+    "edition": "Hourly Update — Wednesday, December 16, 2026",
+    "updatedCT": "Dec 16, 2026, 6:35 PM CT",
+    "headlines": [
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "A Future Worth Fostering: Congress Passes Help for Young People Leaving Foster Care",
+            "body": "The Senate passed the Fostering the Future Act, H.R. 7432, by unanimous consent on Monday, Dec. 15, 2026, and it heads to the President's desk, per the Office of Rep. Nathaniel Moran, Dec. 16, 2026 (opened in full), and the Youth Law Center, Dec. 16, 2026 (opened in full). It raises the Education and Training Voucher from $5,000 to $12,000 a year, adds housing support through age 26, and simplifies the application; H.R. 1520 signed Dec. 12 also raised Chafee funding from $143 million to $163 million. Source: Office of Rep. Nathaniel Moran and Youth Law Center, Dec. 16, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "Tank Crowns His Biggest Year: The Experience Tour Comes in 2027",
+            "body": "Tank announced The Experience Tour, a 2027 headlining run with Live Nation Urban and special guest Eric Bellinger, per antiMusic, Dec. 15, 2026 (opened in full), reporting Strong Arm Media. The tour opens Mar. 12 in Brooklyn, then Philadelphia, Baltimore, Washington, Dallas and Houston; public tickets go on sale Thursday, Dec. 17. His single 'Yes' became his 12th No. 1 on Billboard's Adult R&B Airplay chart, the most ever by a male artist. Source: antiMusic via Strong Arm Media, Dec. 15, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "160 Million Doses, 21 Million Children: WHO's Big Catch-Up Reaches the Kids Who Missed Out",
+            "body": "WHO and its partners concluded the three-year Big Catch-Up campaign, delivering almost 160 million vaccine doses to an estimated 21 million children in 36 countries between 2023 and March 2026, per the WHO Director-General's remarks, Dec. 16, 2026 (opened in full). Global life expectancy has almost fully recovered to pre-pandemic levels at 73.3 years, vaccination coverage has almost completely recovered, and measles deaths are at a historic low. Source: World Health Organization, Dec. 16, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Tigers Are Breeding Again in Thailand's Salak Phra Sanctuary",
+            "body": "Researchers recorded five Indochinese tigers in Thailand's Salak Phra Wildlife Sanctuary, including two born in the sanctuary, a decade after work to rebuild prey populations began, per GoodWorld, Dec. 16, 2026 (opened in full), reporting the study in Restoration Ecology. Camera traps at 238 locations in 2025 photographed three adults that moved in from neighboring protected areas and two cubs, and the Western Forest Complex tiger population has grown from about 40 in 2007 to more than 140 in 2024. Source: GoodWorld via Restoration Ecology and Mongabay, Dec. 16, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "185 Rescued Animals Go Home: Colombian Wildlife Teams Release Them Back Into Nature",
+            "body": "Conservation officials in Cartagena released 185 rescued wild animals back into nature, including 111 tortoises, 66 freshwater turtles and eight parrots, in an operation involving CAR Cundinamarca, the police and Cardique, per GoodWorld, Dec. 16, 2026 (opened in full). Source: GoodWorld, Dec. 16, 2026."
+        },
+        {
+            "desk": "🪐 SPACE & SCIENCE",
+            "title": "A Job Well Done in X-Rays: NASA's NICER Telescope Ends Operations After Extra Years of Service",
+            "body": "NASA ended science operations for the NICER X-ray telescope on the International Space Station after it operated six and a half years beyond its initial prime mission, per NASA, Dec. 16, 2026 (opened in full). Ground controllers using Canadarm2 and Dextre stowed the payload on Tuesday, Dec. 15; meanwhile the Expedition 75 crew studied human stem cells and muscle cells and trained with spacesuit gear. Source: NASA Space Station Blog, Dec. 16, 2026."
+        }
+    ],
+    "ticker": [
+        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+        "A FUTURE WORTH FOSTERING — CONGRESS PASSES HELP FOR YOUNG PEOPLE LEAVING FOSTER CARE, VOUCHERS UP TO $12,000",
+        "TANK CROWNS HIS BIGGEST YEAR — THE EXPERIENCE TOUR COMES IN 2027, TICKETS ON SALE DEC. 17",
+        "160 MILLION DOSES, 21 MILLION CHILDREN — WHO'S BIG CATCH-UP REACHES THE KIDS WHO MISSED OUT",
+        "TIGERS ARE BREEDING AGAIN IN THAILAND'S SALAK PHRA SANCTUARY",
+        "185 RESCUED ANIMALS GO HOME IN COLOMBIA",
+        "NASA'S NICER X-RAY TELESCOPE ENDS OPERATIONS AFTER SIX AND A HALF EXTRA YEARS",
+        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
+    ],
+    "segments": [
+        {
+            "block": "Station ID",
+            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+            "dur": 38,
+            "id": "seg-01-station-id",
+            "src": "advt/seg-01-station-id.mp3",
+            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "id": "seg-561-fostering-future",
+            "title": "🇺🇸 A Future Worth Fostering: Congress Passes Help for Young People Leaving Foster Care",
+            "block": "Politics",
+            "desc": "The Senate passed the Fostering the Future Act, H.R. 7432, by unanimous consent on Monday, Dec. 15, 2026, and it heads to the President's desk, per the Office of Rep. Nathaniel Moran, Dec. 16, 2026 (opened in full), and the Youth Law Center, Dec. 16, 2026 (opened in full). It raises the Education and Training Voucher for young people leaving foster care from $5,000 to $12,000 a year, adds housing support through age 26, and simplifies the application; separately, H.R. 1520 signed Dec. 12 raised Chafee program funding from $143 million to $163 million, the first increase since 1999. Teaches: a strong start in adult life takes both opportunity and a stable home. Source: Office of Rep. Nathaniel Moran and Youth Law Center, Dec. 16, 2026.",
+            "src": "advt/seg-561-fostering-future.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 40
+        },
+        {
+            "id": "seg-562-tank-experience",
+            "title": "🎬 Tank Crowns His Biggest Year: The Experience Tour Comes in 2027",
+            "block": "Entertainment",
+            "desc": "Tank announced The Experience Tour, a 2027 headlining run with Live Nation Urban and special guest Eric Bellinger, bringing his 11th studio album EXPERIENCE to the stage, per antiMusic, Dec. 15, 2026 (opened in full), reporting Strong Arm Media. The tour opens Mar. 12 in Brooklyn, then Philadelphia, Baltimore, Washington, Dallas and Houston; public tickets go on sale Thursday, Dec. 17. His single 'Yes' became his 12th No. 1 on Billboard's Adult R&B Airplay chart, the most ever by a male artist. Teaches: keep honing your craft, and every year can be your biggest yet. Source: antiMusic via Strong Arm Media, Dec. 15, 2026.",
+            "src": "advt/seg-562-tank-experience.mp3",
+            "video": "advt/tickets.mp4",
+            "dur": 47
+        },
+        {
+            "id": "seg-559-ohio-career-plan",
+            "title": "🇺🇸 A Career Plan by Eighth Grade: Ohio's New Law Starts the Future Early",
+            "block": "Politics",
+            "desc": "Ohio's Senate Bill 328, signed by Governor Mike DeWine on Dec. 15, 2026, brings career exploration into public middle schools, per the Ohio Business Roundtable, Dec. 16, 2026 (opened in full). Students entering sixth grade in fall 2027 get dedicated career exploration, hands-on learning and at least one coaching session, and by the end of eighth grade each completes a personal academic and career plan with their family, updated through high school. Teaches: you graduate to something when you start planning early. Source: Ohio Business Roundtable, Dec. 16, 2026.",
+            "src": "advt/seg-559-ohio-career-plan.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 45
+        },
+        {
+            "id": "seg-560-perfect-circle-tour",
+            "title": "🎬 A Perfect Circle Returns: 32 Tour Dates and a Brand-New Single",
+            "block": "Entertainment",
+            "desc": "A Perfect Circle announced a 32-date North American tour for spring 2027 alongside a new single, 'To Whom It May Concern,' on Dec. 16, 2026, per Coconops, Dec. 16, 2026 (opened in full), reporting WKLC. The run opens April 13 in Vancouver and closes June 13 in Phoenix, with stops at Red Rocks and the Hollywood Bowl; Puscifer supports the Canadian dates and The Cult joins from Boston onward. It is the band's second new song of 2026, after 'Starless' hit No. 1 at active rock radio. Teaches: keep creating, and the road opens up again. Source: Coconops via WKLC, Dec. 16, 2026.",
+            "src": "advt/seg-560-perfect-circle-tour.mp3",
+            "video": "advt/tickets.mp4",
+            "dur": 43
+        },
+        {
+            "id": "seg-557-airmen-digital",
+            "title": "🇺🇸 Pilots Go Digital: Senate Passes the Airmen Certificate Accessibility Act",
+            "block": "Politics",
+            "desc": "The Senate passed the Airmen Certificate Accessibility Act on Dec. 15, 2026 by unanimous consent, per the Congressional Record via JustAbouts, Dec. 16, 2026 (opened in full). The House passed H.R. 2247 in March, so it heads to the President. Pilots could present an FAA airman or medical certificate in physical or authenticated digital form during inspections, stored on a device or in the cloud, with FAA implementing rules due by Nov. 30, 2028. Teaches: modern tools work best with clear, trusted rules. Source: Congressional Record via JustAbouts, Dec. 16, 2026.",
+            "src": "advt/seg-557-airmen-digital.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 42
+        },
+        {
+            "id": "seg-558-chance-tour",
+            "title": "🎬 Ten Years of Coloring Book: Chance the Rapper Takes the Celebration to Europe",
+            "block": "Entertainment",
+            "desc": "Chance the Rapper announced the Coloring Book 10-Year Euro & UK Tour on Dec. 16, 2026, per Official Charts, Dec. 16, 2026 (opened in full). Ten shows run Apr. 29, 2027 in Paris to May 17 in Amsterdam, including London's O2 Academy Brixton on May 13 and Manchester Academy on May 15, following a 43-date North American leg; tickets go on sale Friday, Dec. 18. Coloring Book made Chance the first independent artist to win a Grammy. Teaches: independence plus craft can carry a mixtape around the world. Source: Official Charts, Dec. 16, 2026.",
+            "src": "advt/seg-558-chance-tour.mp3",
+            "video": "advt/tickets.mp4",
+            "dur": 41
+        },
+        {
+            "id": "seg-555-celine-comeback",
+            "title": "🎬 I Will Go On: Celine Dion's Comeback Gets Its Own Documentary",
+            "block": "Entertainment",
+            "desc": "Prime Video announced Celine Dion: I Will Go On on Dec. 16, 2026, a new documentary from Oscar-nominated filmmaker Irene Taylor, per CelineDion.com, Dec. 16, 2026 (opened in full). It picks up after I Am: Celine Dion, tracing her journey from her surprise performance atop the Eiffel Tower at the 2024 Paris Olympics, seen by more than a billion people, through months of preparation for her record-setting Paris return, where she performed for more than half a million fans. Teaches: a comeback is built step by step, with patience, hope, and hard work. Source: CelineDion.com / Prime Video, Dec. 16, 2026.",
+            "src": "advt/seg-555-celine-comeback.mp3",
+            "video": "advt/tickets.mp4",
+            "dur": 47
+        },
+        {
+            "id": "seg-556-careers-electric",
+            "title": "🇺🇸 College Credit, Tools and a $2,000 Stipend: North Carolina Triples Its Careers Electric Academies",
+            "block": "Politics",
+            "desc": "Governor Josh Stein announced Dec. 16, 2026 that North Carolina's Careers Electric Summer Academies will triple, from 12 communities to 27 in 2027, per EIN Presswire, Dec. 16, 2026 (opened in full). More than 600 high school students across about 50 districts will earn college credit, hands-on training, tools and a $2,000 completion stipend for well-paying electrical careers; in the pilot, 94% graduated and nearly 75% moved on to more training, an apprenticeship or a job. Teaches: when schools, employers and government work together, a first career step can start early. Source: EIN Presswire via NCBCE, Dec. 16, 2026.",
+            "src": "advt/seg-556-careers-electric.mp3",
+            "video": "advt/desk.mp4",
+            "dur": 48
+        },
+        {
+            "id": "seg-553-bhutan-malaria-free",
+            "block": "Global Good News",
+            "title": "🌍 Malaria-Free After Six Decades: WHO Certifies Bhutan",
+            "desc": "The World Health Organization certified Bhutan as malaria-free on Dec. 16, 2026, per WHO, Dec. 16, 2026 (opened in full). Nearly 40,000 cases were reported at the 1994 peak; the last indigenous case was in November 2021, free treatment starts the day of diagnosis, and Bhutan is the 48th certified country. Teaches: big health victories are built day by day, by communities that stay the course. Source: World Health Organization, Dec. 16, 2026.",
+            "src": "advt/seg-553-bhutan-malaria-free.mp3",
+            "dur": 44,
+            "video": "advt/phoenix.mp4"
+        },
+        {
+            "id": "seg-554-erra-epic",
+            "block": "Entertainment",
+            "title": "🎬 120 Lost Lines, Found Again: Scholars Recover the Babylonian Erra Epic",
+            "desc": "Researchers in Munich and Baghdad recovered about 120 previously unknown lines of the Erra Epic, per Phys.org, Dec. 16, 2026 (opened in full). Restored Iraq National Museum tablets and the AI tool eBL matching fragments worldwide make about 90% of the roughly 800-line epic readable — the biggest expansion in about 100 years. Teaches: new tools work best when curious people across borders work together. Source: Phys.org via LMU Munich, Dec. 16, 2026.",
+            "src": "advt/seg-554-erra-epic.mp3",
+            "dur": 49,
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "id": "seg-552-sphere-orlando",
+            "block": "Entertainment",
+            "title": "🎬 A Sphere for Orlando: 18,000 Seats of Light Beside Epic Universe",
+            "desc": "Sphere Entertainment and Universal Destinations & Experiences announced Dec. 16 their intent to develop an approximately 18,000-seat Sphere venue adjacent to Universal Epic Universe in Orlando, per USA Today, Dec. 16, 2026 (opened in full). It would host immersive Sphere Experiences, live residencies and marquee events, projecting about 2,000 construction jobs and 3,000 jobs once operational and more than $3.6 billion in annual economic impact; the plan is subject to definitive agreements and no timeline was announced. Teaches: big dreams start as a clear plan, then partners build them step by step. Source: USA Today via Florida Today, Dec. 16, 2026.",
+            "src": "advt/seg-552-sphere-orlando.mp3",
+            "dur": 51,
+            "video": "advt/tickets.mp4"
+        }
+    ]
 }
