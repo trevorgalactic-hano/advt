@@ -1,155 +1,155 @@
 {
-    "edition": "Hourly Update — Thursday, December 17, 2026",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "Parks Get Fixed, Trails Stay Open: Congress Passes the America the Beautiful Act",
-            "body": "Congress passed the bipartisan America the Beautiful Act on Dec. 17, sending it to the President, per Sen. Mike Crapo's office, Dec. 17, 2026 (opened in full) and PeopleForBikes, Dec. 17, 2026 (opened in full). The bill reauthorizes the Legacy Restoration Fund through FY 2028 at up to $1.8 billion a year for roads, trails, campgrounds and buildings in national parks, forests and wildlife refuges; the Sierra Club, Dec. 17, 2026 (opened in full), notes the National Park Service alone faces a repair backlog of more than $24 billion and would receive up to $1.26 billion a year. Source: Sen. Mike Crapo / PeopleForBikes / Sierra Club, Dec. 17, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "Booksellers Save Lives: James Patterson Awards $500 Each to 600 Independent Booksellers",
-            "body": "Author James Patterson, in partnership with the American Booksellers Association, awarded $500 to each of 600 independent booksellers and $5,000 each to 10 bookstores for special projects, per the Associated Press, Dec. 16, 2026 (via search) and the ABA's 2026 recipient list (opened in full). The $5,000 projects include a literacy initiative for homeless children at Detroit Book City in Oak Park, Michigan, and structural repairs at Firefly Bookstore in Kutztown, Pennsylvania. Patterson said, 'Booksellers save lives. Period.' Source: Associated Press / American Booksellers Association, Dec. 16, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "An Area Larger Than Queensland: Australia Now Protects 25.5% of Its Land",
-            "body": "Australia now protects 25.5% of its land — 196 million hectares, an area larger than Queensland — after protecting more than 4.8 million additional hectares in 2026, per Australia's Minister for the Environment and Water, Murray Watt, Dec. 2026 (opened in full). The largest addition was the Simpson Desert Indigenous Protected Area at 4.7 million hectares, home to the greater bilby, night parrot and princess parrot; Indigenous Protected Areas now make up more than half of Australia's protected estate, and more than $138 million is committed to secure over 20 million more hectares. Source: Australian Government, Minister for the Environment and Water, Dec. 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Magnus the Great: OCEARCH Tags Its Largest Male White Shark Ever, 15 Feet 11 Inches",
-            "body": "OCEARCH tagged Magnus, a mature male white shark measuring 15 feet 11 inches and an estimated 2,215 pounds off Surf City, North Carolina — the largest male white shark it has ever tagged, sampled and released in the western North Atlantic — during a 23-day winter expedition that tagged six sharks in all, per OCEARCH via GlobeNewswire, Dec. 17, 2026 (opened in full). Sand tiger sharks Anne and Rain became the first of their species on the OCEARCH Global Shark Tracker, inviting the public to follow along and learn. Source: OCEARCH via GlobeNewswire, Dec. 17, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "Earth's Oceans Shine From 10 Million Miles: OSIRIS-APEX Catches the Glint That Could Reveal Distant Seas",
-            "body": "NASA's asteroid-bound OSIRIS-APEX spacecraft turned its instruments back toward Earth from about 10 million miles away and clearly detected the glint of sunlight reflected by Earth's oceans, per NASA Science, Dec. 16, 2026 (opened in full), reporting findings published in Nature on Dec. 16, 2026. Earth filled only about one percent of the field of view, yet the signal — collected by its visible and infrared spectrometer and confirmed by its cameras — was clear, and it will help future missions like the Habitable Worlds Observatory look for oceans on rocky exoplanets. Source: NASA Science, Dec. 16, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "A Gift From the Early Universe: Two Supermassive Black Holes Found Just 570 Light-Years Apart",
-            "body": "Astronomers confirmed two supermassive black holes just 570 light-years apart in the system MG B2016+112, whose light took 11.8 billion years to reach Earth — the tightest confirmed pair from the early universe, when it was only about two billion years old — using NASA's Chandra X-ray Observatory and the European Southern Observatory's Very Large Telescope, per Smithsonian Magazine, Dec. 17, 2026 (opened in full). The findings, published Dec. 9 in The Astrophysical Journal and The Astrophysical Journal Letters, were made possible by gravitational lensing, and suggest galaxy mergers helped black holes grow. Source: Smithsonian Magazine, Dec. 17, 2026."
-        }
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "Congress passed the bipartisan America the Beautiful Act on Dec. 17, sending it to the President, per Sen. Mike Crapo's office, Dec. 17, 2026 (opened in full) and PeopleForBikes, Dec. 17, 2026 (opened in full). The bill reauthorizes the Legacy Restoration Fund through FY 2028 at up to $1.8 billion a year to fix roads, trails, campgrounds and visitor buildings in national parks, forests and wildlife refuges; the Sierra Club notes the Park Service faces more than $24 billion in overdue repairs. Teaches: shared places stay open when we maintain them together, a little repair at a time. Source: Sen. Mike Crapo / PeopleForBikes / Sierra Club, Dec. 17, 2026.",
-            "dur": 51,
-            "id": "seg-617-beautiful-act",
-            "src": "advt/seg-617-beautiful-act.mp3",
-            "title": "🇺🇸 Parks Get Fixed, Trails Stay Open: Congress Passes the America the Beautiful Act",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Author James Patterson, with the American Booksellers Association, awarded $500 to each of 600 independent booksellers and $5,000 each to 10 bookstores for special projects, per the Associated Press, Dec. 16, 2026 and the ABA recipient list (opened in full). Projects include a literacy initiative for homeless children at Detroit Book City and structural repairs at Firefly Bookstore in Kutztown, Pennsylvania; Patterson has given these holiday bonuses since 2015. Teaches: success is sweeter when you share it with the community that helped you grow. Source: Associated Press / American Booksellers Association, Dec. 16, 2026.",
-            "dur": 49,
-            "id": "seg-618-patterson-books",
-            "src": "advt/seg-618-patterson-books.mp3",
-            "title": "🎬 Booksellers Save Lives: James Patterson Awards 600 Independent Booksellers",
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "The Senate unanimously passed S.1784, the MAPS Act (Mapping America's Pharmaceutical Supply Act), on Dec. 17, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full) and Sen. Gary Peters' office, Dec. 17, 2026 (opened in full). The bill directs HHS to map essential medicine supply chains and use data analytics to identify vulnerabilities before they become shortages. Teaches: you cannot fix what you cannot see — a clear map turns a surprise shortage into a problem you can prepare for. Source: U.S. Senate Daily Press / Sen. Gary Peters, Dec. 17, 2026.",
-            "dur": 50,
-            "id": "seg-615-maps-act",
-            "src": "advt/seg-615-maps-act.mp3",
-            "title": "🇺🇸 A Map for Medicine: Senate Unanimously Passes the MAPS Act",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Grand Theft Auto VI delivered the biggest video game launch in U.S. history in dollar sales, per Circana's November 2026 report via GamesBeat, Dec. 17, 2026 (opened in full). With Nintendo's Ocarina of Time remake, it lifted U.S. November game spending to a record $7.14 billion, up 31% year over year, beating 2020's $6.97 billion; in about ten days it became the best-selling game life-to-date on both PlayStation 5 and Xbox Series consoles. Teaches: this record is counted in dollars, not copies — knowing how a record is measured helps you read any big headline. Source: Circana via GamesBeat, Dec. 17, 2026.",
-            "dur": 55,
-            "id": "seg-616-gta-record",
-            "src": "advt/seg-616-gta-record.mp3",
-            "title": "🎬 The Biggest Launch Ever: GTA VI Tops U.S. Game History",
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Elton John performed a rare concert for Spotify's Billions Club Live at Central Hall Westminster in London on Dec. 17, per USA Today, Dec. 17, 2026 (opened in full). He has largely stepped back from performing amid vision loss in his right eye; the invite-only crowd of top fans numbered fewer than 2,000 — perhaps his smallest in decades. Six of his songs have passed one billion streams, and he duetted with Lola Young and hinted at a surprise for 2027. Teaches: great songs keep growing when listeners keep sharing them. Source: USA Today, Dec. 17, 2026.",
-            "id": "seg-613-elton-billions",
-            "src": "advt/seg-613-elton-billions.mp3",
-            "title": "🎬 A Legend in a Small Room: Elton John Plays a Rare Billions Club Concert",
-            "video": "advt/party.mp4",
-            "dur": 50
-        },
-        {
-            "block": "Global Good News",
-            "desc": "Sleep in Heavenly Peace volunteers delivered a record 4,977 beds to children in need during Deliveries Across America, per EIN Presswire, Dec. 17, 2026 (opened in full). 287 chapters served 3,018 families, beating the 3,500-bed goal by more than 1,400; every bed was installed free with a new mattress, pillow and bedding, and one Colorado Springs home received 13 beds. SHP has delivered nearly 440,000 beds since 2012. Teaches: rest is a foundation — a good night's sleep helps a child grow, learn and dream. Source: EIN Presswire / Sleep in Heavenly Peace, Dec. 17, 2026.",
-            "id": "seg-614-heavenly-beds",
-            "src": "advt/seg-614-heavenly-beds.mp3",
-            "title": "🌍 A Bed of Their Own: Volunteers Deliver a Record 4,977 Beds to Children",
-            "video": "advt/party.mp4",
-            "dur": 49
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Christmas church bells follow intricate mathematical patterns, per Positron Today, Dec. 18, 2026 (opened in full), reporting Scientific American. In the 16th and 17th centuries, English ringers developed change ringing — swapping neighboring bells in planned sequences to sound every possible order without repeating one — anticipating group theory and Hamiltonian cycles long before mathematicians described them. Teaches: play and pattern belong together — music can carry real mathematics. Source: Positron Today / Scientific American, Dec. 18, 2026.",
-            "dur": 46,
-            "id": "seg-611-christmas-bells",
-            "src": "advt/seg-611-christmas-bells.mp3",
-            "title": "🎬 How Christmas Bells Turn Mathematics Into Music",
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "Global Good News",
-            "desc": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to nicotine pouches and future nicotine products, with further measures on advertising, displays, packaging and flavours planned next year. Teaches: protecting children works best early — clear rules, set calmly, before harm spreads. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026.",
-            "dur": 46,
-            "id": "seg-612-ireland-pouches",
-            "src": "advt/seg-612-ireland-pouches.mp3",
-            "title": "🌍 Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Peacock has ordered The Chairman, a drama series starring Eddie Murphy with Guy Ritchie directing, per Serious Business Network, Dec. 17, 2026 (opened in full). It is Murphy's first live-action scripted series role and his first series-regular television job since leaving Saturday Night Live in 1984; John-Henry Butterworth and Georgia Lee serve as showrunners. Teaches: a great career can still surprise you — keep growing, and the next role can be unlike anything before. Source: Serious Business Network, Dec. 17, 2026.",
-            "id": "seg-609-eddie-chairman",
-            "src": "advt/seg-609-eddie-chairman.mp3",
-            "title": "🎬 A New Chair for a Legend: Eddie Murphy Leads Peacock's 'The Chairman'",
-            "video": "advt/tickets.mp4",
-            "dur": 41
-        },
-        {
-            "block": "Global Good News",
-            "desc": "Seventeen-year-old Edwin Chen co-founded re:Serve with his friend Eason Chen, collecting surplus food from local restaurants and grocery stores and delivering it to 900 New York families a month, per The Positopian Daily, Dec. 17, 2026 (opened in full), reporting Points of Light. The effort has moved more than 18,000 pounds of food that would have gone unused, and student chapters have started in Hong Kong and mainland China. Teaches: look at what is being wasted, and you may find exactly what your neighbors need. Source: The Positopian Daily / Points of Light, Dec. 17, 2026.",
-            "id": "seg-610-reserve-food",
-            "src": "advt/seg-610-reserve-food.mp3",
-            "title": "🌍 Young Hands, Full Tables: A Teen Turns Leftovers Into Groceries for 900 Families",
-            "video": "advt/party.mp4",
-            "dur": 40
-        },
-        {
-            "block": "Politics",
-            "desc": "Congress has passed the Rotorcraft Operations Transparency and Oversight Reform, or ROTOR, Act, 413-9 in the House after the Senate passed it unanimously, sending it to President Trump's desk, per USA TODAY, Dec. 16, 2026 (opened in full). The act requires aircraft to broadcast and receive location data and closes loopholes for military aircraft, answering the families of the 67 people aboard American Airlines Flight 5342, lost in the Jan. 29, 2025 midair collision with an Army Black Hawk over the Potomac near Reagan National Airport. House Transportation Chairman Sam Graves called it a carefully crafted agreement; Rep. Rick Larsen said it would create an enduring safety legacy. Teaches: safety improves when everyone shares the same clear picture. Source: USA TODAY, Dec. 16, 2026.",
-            "id": "seg-607-rotor-act",
-            "src": "advt/seg-607-rotor-act.mp3",
-            "title": "🇺🇸 Safer Skies: Congress Passes the ROTOR Act 413–9",
-            "video": "advt/desk.mp4",
-            "dur": 36
-        }
-    ],
-    "station": "ADVT — Awake Dream Vision Team",
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "PARKS GET FIXED, TRAILS STAY OPEN — CONGRESS PASSES THE AMERICA THE BEAUTIFUL ACT",
-        "BOOKSELLERS SAVE LIVES — JAMES PATTERSON AWARDS $500 EACH TO 600 INDEPENDENT BOOKSELLERS",
-        "AN AREA LARGER THAN QUEENSLAND — AUSTRALIA NOW PROTECTS 25.5% OF ITS LAND",
-        "EARTH'S OCEANS SHINE FROM 10 MILLION MILES — OSIRIS-APEX CATCHES THE GLINT",
-        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
-    ],
-    "updatedCT": "Dec 17, 2026, 10:35 PM CT"
+  "station": "ADVT — Awake Dream Vision Team",
+  "edition": "Hourly Update — Thursday, December 17, 2026",
+  "updatedCT": "Dec 17, 2026, 11:35 PM CT",
+  "ticker": [
+    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+    "A PERFECT GAME — SHARONDA COX WINS SURVIVOR 51 UNANIMOUSLY, 9–0–0",
+    "ONE BURST, TWO IMAGES? — A CITIZEN SCIENTIST SPOTS A POSSIBLE LENSED GAMMA-RAY BURST",
+    "RETIREMENT PLANS, THEIR OWN RULES — SENATE PASSES THE MULTIEMPLOYER EXCEPTION",
+    "HOME TO THE BLACK FOREST — ORPHANED LYNX FANTOM BEGINS LIFE IN THE WILD",
+    "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
+  ],
+  "headlines": [
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "A Perfect Game: Sharonda Cox Wins 'Survivor 51' Unanimously, 9–0–0",
+      "body": "Sharonda Cox, 34, an OB/GYN resident from Pompano Beach, Florida, won Survivor season 51 on Dec. 16 in a historic 9-0-0 jury vote over Devin Way and Eric Macksoud, per USA TODAY, Dec. 16, 2026 (opened in full). She never received a vote against her all season and earned every jury vote — the first woman to win unanimously and only the third perfect game in the show's history — for the $1 million prize. Source: USA TODAY, Dec. 16, 2026."
+    },
+    {
+      "desk": "🪐 SPACE & SCIENCE",
+      "title": "One Burst, Two Images? A Citizen Scientist Spots a Possible Gravitationally Lensed Gamma-Ray Burst",
+      "body": "NASA's Astronomy Picture of the Day, Dec. 18, 2026 (opened in full), reports two gamma-ray bursts from nearly the same location with nearly the same brightness pattern — GRB 251115A (Fermi, Nov. 15, 2025) and GRB 251214B (Fermi and Swift, Dec. 14). Citizen scientist Cameron Buccellato, who found the pair using AI, proposes they are two images of one burst bent by gravity; independent checking is ongoing, and confirmation would be the first clear case of GRB lensing. Source: NASA Science / APOD, Dec. 18, 2026."
+    },
+    {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "Retirement Plans, Their Own Rules: Senate Passes the Multiemployer Auto-Enrollment Exception",
+      "body": "By unanimous consent on Dec. 17, the Senate passed H.R. 6685, amending the Internal Revenue Code to establish an exception for multiemployer plan participants to the requirements for automatic enrollment, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full). The House had passed the bipartisan measure earlier; Senate passage sends it toward the President. Source: U.S. Senate Daily Press, Dec. 17, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "Home to the Black Forest: Orphaned Lynx Fantom Begins Life in the Wild",
+      "body": "Fantom, a lynx found orphaned at two months old in Slovenia in August 2025, has been released into Germany's Black Forest after more than a year of care across Ljubljana Zoo, a wildlife centre in Sachsenhagen and a preparation enclosure in Karlsruhe, per Rising Flow Positive News Daily, Dec. 17, 2026 (opened in full), reporting N1 Slovenia. His Carpathian lineage adds diversity to a local population of about 15, in a year when the Black Forest recorded wild-born lynx cubs for the first time in roughly 180 years. Source: Rising Flow / N1 Slovenia, Dec. 17, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "From Saskatchewan Soil: Researchers Find a New Antibiotic That Kills Tuberculosis Bacteria",
+      "body": "Scientists have identified a new antibiotic called saskamycin in soil samples taken from a farm in Saskatchewan, Canada, per Finally Some Good News, week of Dec. 14–20, 2026 (opened in full). Laboratory testing shows the compound is highly effective against the bacteria that cause tuberculosis, offering a potential breakthrough for treating drug-resistant infections. Source: Finally Some Good News, Dec. 18, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "Home After Seven Years: A Vietnamese Boy Reunites With His Mother",
+      "body": "After being separated from his family at age seven, Ma Tien Kieu has been verified and returned home to Thai Nguyen, Vietnam, per Finally Some Good News, week of Dec. 14–20, 2026 (opened in full). Local police in Quang Ngai facilitated the reunion after confirming his identity, allowing the 14-year-old to return to his mother. Source: Finally Some Good News, Dec. 18, 2026."
+    }
+  ],
+  "segments": [
+    {
+      "block": "Station ID",
+      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+      "dur": 38,
+      "id": "seg-01-station-id",
+      "src": "advt/seg-01-station-id.mp3",
+      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "id": "seg-619-survivor-perfect",
+      "title": "🎬 A Perfect Game: Sharonda Cox Wins 'Survivor 51' Unanimously, 9–0–0",
+      "desc": "Sharonda Cox, 34, an OB/GYN resident from Pompano Beach, Florida, won Survivor season 51 on Dec. 16 in a historic 9-0-0 jury vote over Devin Way and Eric Macksoud, per USA TODAY, Dec. 16, 2026 (opened in full). She is the first woman to win unanimously and only the third player to play a perfect game — no votes cast against her all season and every jury vote to win — for the $1 million prize. Teaches: steady kindness and trust, built person by person, can be a winning strategy. Source: USA TODAY, Dec. 16, 2026.",
+      "src": "advt/seg-619-survivor-perfect.mp3",
+      "video": "advt/tickets.mp4",
+      "block": "Entertainment",
+      "dur": 48
+    },
+    {
+      "id": "seg-620-grb-lens",
+      "title": "🪐 One Burst, Two Images? A Citizen Scientist Spots a Possible Gravitationally Lensed Gamma-Ray Burst",
+      "desc": "NASA's Astronomy Picture of the Day, Dec. 18, 2026 (opened in full), reports that two gamma-ray bursts — GRB 251115A, detected by NASA's Fermi on Nov. 15, 2025, and GRB 251214B, detected Dec. 14 by Fermi and Swift — came from nearly the same location with nearly the same brightness pattern. Citizen scientist Cameron Buccellato, who found the pair using AI, proposes they are two images of the same burst, gravitationally lensed; if confirmed it would be the first clear case for GRB lensing, and independent checking is ongoing. Teaches: careful looking, and asking one good question, can open new science. Source: NASA Science / APOD, Dec. 18, 2026.",
+      "src": "advt/seg-620-grb-lens.mp3",
+      "video": "advt/jupiter.mp4",
+      "block": "Space & Science",
+      "dur": 51
+    },
+    {
+      "block": "American Politics",
+      "desc": "Congress passed the bipartisan America the Beautiful Act on Dec. 17, sending it to the President, per Sen. Mike Crapo's office, Dec. 17, 2026 (opened in full) and PeopleForBikes, Dec. 17, 2026 (opened in full). The bill reauthorizes the Legacy Restoration Fund through FY 2028 at up to $1.8 billion a year to fix roads, trails, campgrounds and visitor buildings in national parks, forests and wildlife refuges; the Sierra Club notes the Park Service faces more than $24 billion in overdue repairs. Teaches: shared places stay open when we maintain them together, a little repair at a time. Source: Sen. Mike Crapo / PeopleForBikes / Sierra Club, Dec. 17, 2026.",
+      "dur": 51,
+      "id": "seg-617-beautiful-act",
+      "src": "advt/seg-617-beautiful-act.mp3",
+      "title": "🇺🇸 Parks Get Fixed, Trails Stay Open: Congress Passes the America the Beautiful Act",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "Author James Patterson, with the American Booksellers Association, awarded $500 to each of 600 independent booksellers and $5,000 each to 10 bookstores for special projects, per the Associated Press, Dec. 16, 2026 and the ABA recipient list (opened in full). Projects include a literacy initiative for homeless children at Detroit Book City and structural repairs at Firefly Bookstore in Kutztown, Pennsylvania; Patterson has given these holiday bonuses since 2015. Teaches: success is sweeter when you share it with the community that helped you grow. Source: Associated Press / American Booksellers Association, Dec. 16, 2026.",
+      "dur": 49,
+      "id": "seg-618-patterson-books",
+      "src": "advt/seg-618-patterson-books.mp3",
+      "title": "🎬 Booksellers Save Lives: James Patterson Awards 600 Independent Booksellers",
+      "video": "advt/party.mp4"
+    },
+    {
+      "block": "American Politics",
+      "desc": "The Senate unanimously passed S.1784, the MAPS Act (Mapping America's Pharmaceutical Supply Act), on Dec. 17, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full) and Sen. Gary Peters' office, Dec. 17, 2026 (opened in full). The bill directs HHS to map essential medicine supply chains and use data analytics to identify vulnerabilities before they become shortages. Teaches: you cannot fix what you cannot see — a clear map turns a surprise shortage into a problem you can prepare for. Source: U.S. Senate Daily Press / Sen. Gary Peters, Dec. 17, 2026.",
+      "dur": 50,
+      "id": "seg-615-maps-act",
+      "src": "advt/seg-615-maps-act.mp3",
+      "title": "🇺🇸 A Map for Medicine: Senate Unanimously Passes the MAPS Act",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "Grand Theft Auto VI delivered the biggest video game launch in U.S. history in dollar sales, per Circana's November 2026 report via GamesBeat, Dec. 17, 2026 (opened in full). With Nintendo's Ocarina of Time remake, it lifted U.S. November game spending to a record $7.14 billion, up 31% year over year, beating 2020's $6.97 billion; in about ten days it became the best-selling game life-to-date on both PlayStation 5 and Xbox Series consoles. Teaches: this record is counted in dollars, not copies — knowing how a record is measured helps you read any big headline. Source: Circana via GamesBeat, Dec. 17, 2026.",
+      "dur": 55,
+      "id": "seg-616-gta-record",
+      "src": "advt/seg-616-gta-record.mp3",
+      "title": "🎬 The Biggest Launch Ever: GTA VI Tops U.S. Game History",
+      "video": "advt/tickets.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "Elton John performed a rare concert for Spotify's Billions Club Live at Central Hall Westminster in London on Dec. 17, per USA Today, Dec. 17, 2026 (opened in full). He has largely stepped back from performing amid vision loss in his right eye; the invite-only crowd of top fans numbered fewer than 2,000 — perhaps his smallest in decades. Six of his songs have passed one billion streams, and he duetted with Lola Young and hinted at a surprise for 2027. Teaches: great songs keep growing when listeners keep sharing them. Source: USA Today, Dec. 17, 2026.",
+      "id": "seg-613-elton-billions",
+      "src": "advt/seg-613-elton-billions.mp3",
+      "title": "🎬 A Legend in a Small Room: Elton John Plays a Rare Billions Club Concert",
+      "video": "advt/party.mp4",
+      "dur": 50
+    },
+    {
+      "block": "Global Good News",
+      "desc": "Sleep in Heavenly Peace volunteers delivered a record 4,977 beds to children in need during Deliveries Across America, per EIN Presswire, Dec. 17, 2026 (opened in full). 287 chapters served 3,018 families, beating the 3,500-bed goal by more than 1,400; every bed was installed free with a new mattress, pillow and bedding, and one Colorado Springs home received 13 beds. SHP has delivered nearly 440,000 beds since 2012. Teaches: rest is a foundation — a good night's sleep helps a child grow, learn and dream. Source: EIN Presswire / Sleep in Heavenly Peace, Dec. 17, 2026.",
+      "id": "seg-614-heavenly-beds",
+      "src": "advt/seg-614-heavenly-beds.mp3",
+      "title": "🌍 A Bed of Their Own: Volunteers Deliver a Record 4,977 Beds to Children",
+      "video": "advt/party.mp4",
+      "dur": 49
+    },
+    {
+      "block": "Entertainment",
+      "desc": "Christmas church bells follow intricate mathematical patterns, per Positron Today, Dec. 18, 2026 (opened in full), reporting Scientific American. In the 16th and 17th centuries, English ringers developed change ringing — swapping neighboring bells in planned sequences to sound every possible order without repeating one — anticipating group theory and Hamiltonian cycles long before mathematicians described them. Teaches: play and pattern belong together — music can carry real mathematics. Source: Positron Today / Scientific American, Dec. 18, 2026.",
+      "dur": 46,
+      "id": "seg-611-christmas-bells",
+      "src": "advt/seg-611-christmas-bells.mp3",
+      "title": "🎬 How Christmas Bells Turn Mathematics Into Music",
+      "video": "advt/party.mp4"
+    },
+    {
+      "block": "Global Good News",
+      "desc": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to nicotine pouches and future nicotine products, with further measures on advertising, displays, packaging and flavours planned next year. Teaches: protecting children works best early — clear rules, set calmly, before harm spreads. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026.",
+      "dur": 46,
+      "id": "seg-612-ireland-pouches",
+      "src": "advt/seg-612-ireland-pouches.mp3",
+      "title": "🌍 Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "Peacock has ordered The Chairman, a drama series starring Eddie Murphy with Guy Ritchie directing, per Serious Business Network, Dec. 17, 2026 (opened in full). It is Murphy's first live-action scripted series role and his first series-regular television job since leaving Saturday Night Live in 1984; John-Henry Butterworth and Georgia Lee serve as showrunners. Teaches: a great career can still surprise you — keep growing, and the next role can be unlike anything before. Source: Serious Business Network, Dec. 17, 2026.",
+      "id": "seg-609-eddie-chairman",
+      "src": "advt/seg-609-eddie-chairman.mp3",
+      "title": "🎬 A New Chair for a Legend: Eddie Murphy Leads Peacock's 'The Chairman'",
+      "video": "advt/tickets.mp4",
+      "dur": 41
+    }
+  ]
 }
