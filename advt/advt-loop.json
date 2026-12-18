@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "How Christmas Bells Turn Mathematics Into Music",
-   "body": "Christmas church bells follow intricate mathematical patterns: in the 16th and 17th centuries, English ringers developed change ringing, swapping neighboring bells in planned sequences to sound every possible order without repeating one — anticipating group theory and Hamiltonian cycles, per Positron Today, Dec. 18, 2026 (opened in full), reporting Scientific American. Source: Positron Today / Scientific American, Dec. 18, 2026."
+   "title": "A Legend in a Small Room: Elton John Plays a Rare Billions Club Concert",
+   "body": "Elton John performed a rare concert for Spotify's Billions Club Live at Central Hall Westminster in London on Dec. 17, per USA Today, Dec. 17, 2026 (opened in full). The invite-only crowd of top fans numbered fewer than 2,000 — perhaps his smallest in decades — celebrating six of his songs past one billion streams; he duetted with Lola Young and hinted at a surprise for 2027. Source: USA Today, Dec. 17, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
-   "body": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to pouches and future nicotine products; further measures on advertising and packaging are planned next year. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026."
+   "title": "A Bed of Their Own: Volunteers Deliver a Record 4,977 Beds to Children",
+   "body": "Sleep in Heavenly Peace volunteers delivered a record 4,977 beds to children during Deliveries Across America — 287 chapters, 3,018 families, 2,313 volunteers and 8,481 volunteer hours, beating the 3,500-bed goal and last year's 3,268, per EIN Presswire, Dec. 17, 2026 (opened in full). Each bed was installed free with a new mattress, pillow and bedding. Source: EIN Presswire / Sleep in Heavenly Peace, Dec. 17, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Help That Reaches Students: Senate Passes the Improving Mental Health Access for Students Act",
+   "body": "The Senate passed S.1924, the Improving Mental Health Access for Students Act, by voice vote on Dec. 17, as amended by the Kennedy-Booker substitute amendment, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full). Source: U.S. Senate Daily Press, Dec. 17, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "$25 Billion and About 18,000 Jobs: Micron Plans Its First U.S. Advanced Packaging Plant in New York",
+   "body": "Micron announced a planned $25 billion investment in its first U.S. advanced packaging facility for high-bandwidth memory in Marcy, N.Y., expected to create approximately 18,000 jobs including 3,000 direct jobs, with a pilot line from 2028 and production from 2031, per the Semiconductor Industry Association, Dec. 17, 2026 (opened in full). A $150 million Community Investment Fund will support workforce development, education, childcare and housing in the Mohawk Valley. Source: Semiconductor Industry Association, Dec. 17, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Africa Reaches a Historic High in Visa-Free Travel",
-   "body": "Africans can now travel visa-free in 30.5% of intra-African travel scenarios, the highest share since tracking began in 2016, per Positron Today, Dec. 17, 2026 (opened in full), reporting AllAfrica on the 2026 Visa Openness Index from the African Development Bank Group and the African Union Commission. Togo made the biggest leap, joining Benin, The Gambia and Rwanda at the top. Source: Positron Today / AllAfrica, Dec. 17, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Nearly 84 Million Americans Volunteered — a 24-Year High",
-   "body": "More than 83.8 million Americans volunteered in 2025, 30.6% of the population and the highest rate in 24 years, with 83% of those surveyed saying volunteering helped them feel more empathy and 71% more connected to their community, per Positron Today, Dec. 17, 2026 (opened in full), reporting Good Good Good / Points of Light. Source: Positron Today / Good Good Good, Dec. 17, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "The Largest Salmon Restoration Ever Offers a Guide for Conservation's Future",
-   "body": "After years of advocacy led by Yurok leader Amy Bowers Cordalis, a $200 million settlement and an agreement to remove four dams in 2023 and 2024 made the Klamath project the largest dam removal in U.S. history and the biggest salmon restoration project ever, per Positron Today, Dec. 18, 2026 (opened in full), reporting Good Good Good. Source: Positron Today / Good Good Good, Dec. 18, 2026."
+   "title": "340 Children, One Caring Town: Good Shepherd Delivers Christmas Gifts in Vicksburg",
+   "body": "Good Shepherd's Christmas program provided gifts for 340 children in Vicksburg and Warren County, Mississippi, with local businesses, community members and volunteers from Ergon, the Warren County Sheriff's Office and the Vicksburg Police Department purchasing and distributing the gifts, per the Vicksburg Daily News, Dec. 17, 2026 (opened in full). Source: Vicksburg Daily News, Dec. 17, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Robot Arm Learns to Remember Where It Put Things",
-   "body": "A memory system from MIT and Carnegie Mellon helped a robotic arm pick up and put away cubes about 92 percent of the time across simulated and physical tests, per GoodWorld, Dec. 17, 2026 (opened in full). Source: GoodWorld, Dec. 17, 2026."
+   "title": "One Step Closer to Flight: NASA and Boeing Begin Starliner-1 Readiness Reviews",
+   "body": "NASA's Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for Starliner-1, an uncrewed engineering evaluation flight targeting no earlier than 2:35 p.m. EST on Jan. 19 from Cape Canaveral, per NASA, Dec. 17, 2026 (opened in full). The flight will stress-test the propulsion system and gather data toward certification for crewed missions as early as 2028. Source: NASA, Dec. 17, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Elton John performed a rare concert for Spotify's Billions Club Live at Central Hall Westminster in London on Dec. 17, per USA Today, Dec. 17, 2026 (opened in full). He has largely stepped back from performing amid vision loss in his right eye; the invite-only crowd of top fans numbered fewer than 2,000 — perhaps his smallest in decades. Six of his songs have passed one billion streams, and he duetted with Lola Young and hinted at a surprise for 2027. Teaches: great songs keep growing when listeners keep sharing them. Source: USA Today, Dec. 17, 2026.",
+   "id": "seg-613-elton-billions",
+   "src": "advt/seg-613-elton-billions.mp3",
+   "title": "🎬 A Legend in a Small Room: Elton John Plays a Rare Billions Club Concert",
+   "video": "advt/party.mp4",
+   "dur": 50
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Sleep in Heavenly Peace volunteers delivered a record 4,977 beds to children in need during Deliveries Across America, per EIN Presswire, Dec. 17, 2026 (opened in full). 287 chapters served 3,018 families, beating the 3,500-bed goal by more than 1,400; every bed was installed free with a new mattress, pillow and bedding, and one Colorado Springs home received 13 beds. SHP has delivered nearly 440,000 beds since 2012. Teaches: rest is a foundation — a good night's sleep helps a child grow, learn and dream. Source: EIN Presswire / Sleep in Heavenly Peace, Dec. 17, 2026.",
+   "id": "seg-614-heavenly-beds",
+   "src": "advt/seg-614-heavenly-beds.mp3",
+   "title": "🌍 A Bed of Their Own: Volunteers Deliver a Record 4,977 Beds to Children",
+   "video": "advt/party.mp4",
+   "dur": 49
   },
   {
    "block": "Entertainment",
@@ -122,35 +140,16 @@
    "title": "🇺🇸 Partnership Gets a Welcome: Senate Passes the PARTNER Act, Completing Passage in Both Chambers",
    "video": "advt/desk.mp4",
    "dur": 43
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Spotify announced on Dec. 17, 2026 that it has rebuilt its Local Files experience, per Spotify's Newsroom, Dec. 17, 2026 (opened in full). Listeners can now import their own audio straight from the Create menu — Import to Your Library — and play it in Your Library's Local Files collection on any device, from phone to laptop to TV. Everything imported is private by default; an eligible track can be shared with up to 10 people, with access removable anytime, and imported files can join any playlist while staying visible only to the owner and those shared with. The feature is for personal listening, not releasing music: no royalties, no monetization, and no appearance in search, recommendations or charts. It is rolling out on mobile and desktop to Free and Premium listeners aged 18+ in select markets; TechCrunch, Dec. 17, 2026 (opened in full), reports limits of 10 hours for Free and 100 hours for Premium, with existing Local Files carrying over outside the limit. Teaches: keep what you create close, and share it on your own terms. Source: Spotify Newsroom, Dec. 17, 2026; corroborated by TechCrunch, Dec. 17, 2026.",
-   "id": "seg-604-spotify-your-audio",
-   "src": "advt/seg-604-spotify-your-audio.mp3",
-   "title": "🎬 Your Audio, Everywhere You Listen: Spotify Lets You Carry Your Own Recordings Across Devices",
-   "video": "advt/party.mp4",
-   "dur": 41
-  },
-  {
-   "block": "Politics",
-   "desc": "The Senate passed H.R. 2768, the Benton MacKaye National Scenic Trail Feasibility Study Act of 2026, without amendment by unanimous consent on Dec. 17, 2026, sending it to the President, per the Benton MacKaye Trail Association's Dec. 17, 2026 update (opened in full). The House passed the bill on June 2, 2026. It requires the Department of Agriculture to complete a feasibility study within two years on designating the 288-mile Benton MacKaye Trail — running through Georgia, Tennessee and North Carolina from Springer Mountain — as a National Scenic Trail, which would make it the country's 12th; the last designation was in 2009. House sponsor Rep. Chuck Fleischmann (TN), with Reps. Steve Cohen, Chuck Edwards and Lucy McBath; Senate companion S. 1376 led by Sen. Thom Tillis with Sens. Raphael Warnock and Ted Budd. About 95% of the trail is already on public land, and tens of thousands of hikers walk it every year. Teaches: some paths are worth protecting step by step, together. Source: Benton MacKaye Trail Association, Dec. 17, 2026; corroborated by What's The Vote, Dec. 17, 2026 and the Senate Wrap Up for Dec. 16, 2026.",
-   "dur": 41,
-   "id": "seg-601-benton-trail",
-   "src": "advt/seg-601-benton-trail.mp3",
-   "title": "🇺🇸 A Trail Worth Protecting: Senate Sends the Benton MacKaye Study to the President",
-   "video": "advt/desk.mp4"
   }
  ],
+ "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "HOW CHRISTMAS BELLS TURN MATHEMATICS INTO MUSIC",
-  "IRELAND BANS NICOTINE POUCH SALES TO CHILDREN — EFFECTIVE IMMEDIATELY",
-  "AFRICA REACHES A HISTORIC HIGH IN VISA-FREE TRAVEL",
-  "NEARLY 84 MILLION AMERICANS VOLUNTEERED — A 24-YEAR HIGH",
-  "THE LARGEST SALMON RESTORATION EVER — A GUIDE FOR CONSERVATION'S FUTURE",
+  "A LEGEND IN A SMALL ROOM — ELTON JOHN PLAYS A RARE BILLIONS CLUB CONCERT",
+  "A BED OF THEIR OWN — VOLUNTEERS DELIVER A RECORD 4,977 BEDS TO CHILDREN",
+  "HELP THAT REACHES STUDENTS — SENATE PASSES THE IMPROVING MENTAL HEALTH ACCESS FOR STUDENTS ACT",
+  "$25 BILLION AND ABOUT 18,000 JOBS — MICRON PLANS A NEW YORK PACKAGING PLANT",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
  ],
- "updatedCT": "Dec 17, 2026, 7:35 PM CT",
- "station": "ADVT — Awake Dream Vision Team"
+ "updatedCT": "Dec 17, 2026, 8:35 PM CT"
 }
