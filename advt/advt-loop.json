@@ -1,45 +1,45 @@
 {
   "station": "ADVT — Awake Dream Vision Team",
-  "edition": "Hourly Update — Thursday, December 17, 2026",
-  "updatedCT": "Dec 17, 2026, 11:35 PM CT",
+  "edition": "Hourly Update — Friday, December 18, 2026",
+  "updatedCT": "Dec 18, 2026, 12:35 AM CT",
   "ticker": [
     "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "A PERFECT GAME — SHARONDA COX WINS SURVIVOR 51 UNANIMOUSLY, 9–0–0",
-    "ONE BURST, TWO IMAGES? — A CITIZEN SCIENTIST SPOTS A POSSIBLE LENSED GAMMA-RAY BURST",
-    "RETIREMENT PLANS, THEIR OWN RULES — SENATE PASSES THE MULTIEMPLOYER EXCEPTION",
-    "HOME TO THE BLACK FOREST — ORPHANED LYNX FANTOM BEGINS LIFE IN THE WILD",
+    "ONE STEP FROM A FINAL VOTE — SENATE CLEARS FARM BILL HURDLE 92–7",
+    "AFTER 30 YEARS, RAY GUNN ARRIVES — BRAD BIRD'S ANIMATED NOIR STREAMS WORLDWIDE TODAY",
+    "BACK TO SCHOOL WITH A BEAT — MADONNA TEAMS WITH KAYTRANADA FOR 'SCHOOL' REMIX",
+    "A MISSING LINK FOR JAGUARS — NEW RESERVE JOINS 8.6 MILLION-ACRE CORRIDOR IN BRAZIL",
     "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
   ],
   "headlines": [
     {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "One Step From a Final Vote: Senate Clears Farm Bill Hurdle, 92–7",
+      "body": "The Senate voted 92-7 on Dec. 17 to invoke cloture on H.R. 11270, the Farm, Food, and National Security Act of 2026, clearing the last procedural hurdle before a final vote, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full) and SignalData, Dec. 17, 2026 (opened in full), reporting Senate Roll Call 315. The House passed the five-year bill 376-43 on Dec. 11; it would fund farm and nutrition programs through FY2031, delay the SNAP cost shift to states by two years, and allow year-round E15 sales. Source: U.S. Senate Daily Press / SignalData, Dec. 17, 2026."
+    },
+    {
       "desk": "🎬 ENTERTAINMENT",
-      "title": "A Perfect Game: Sharonda Cox Wins 'Survivor 51' Unanimously, 9–0–0",
-      "body": "Sharonda Cox, 34, an OB/GYN resident from Pompano Beach, Florida, won Survivor season 51 on Dec. 16 in a historic 9-0-0 jury vote over Devin Way and Eric Macksoud, per USA TODAY, Dec. 16, 2026 (opened in full). She never received a vote against her all season and earned every jury vote — the first woman to win unanimously and only the third perfect game in the show's history — for the $1 million prize. Source: USA TODAY, Dec. 16, 2026."
+      "title": "After 30 Years, Ray Gunn Arrives: Brad Bird's Animated Noir Streams Worldwide",
+      "body": "Ray Gunn reaches Netflix worldwide on Dec. 18, 2026, two weeks after its limited theatrical run began Dec. 4, per MovieNews, Dec. 17, 2026 (opened in full), reporting Softonic. Conceived by Brad Bird in the 1990s and shelved, the PG film stars Sam Rockwell as the last human detective in retro-future Metropia, with Scarlett Johansson and Tom Waits; it premiered at BFI London on Oct. 10, holds a 90% Rotten Tomatoes score from 139 reviews, and is a Golden Globe nominee for animated feature. Source: MovieNews / Softonic, Dec. 17, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Back to School With a Beat: Madonna Teams With Kaytranada for 'School' Remix",
+      "body": "Madonna teamed with Grammy-winning producer Kaytranada for a remix of her single 'School,' released Friday, Dec. 18, per Just Jared, Dec. 18, 2026 (opened in full). The song is on her 15th studio album Confessions II, which debuted at No. 1 on the Billboard 200 in July — her 10th chart-topping album — and heads into 2027 with five Grammy nominations. Source: Just Jared, Dec. 18, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "A Missing Link for Jaguars: New Reserve Joins an 8.6 Million-Acre Corridor in Brazil",
+      "body": "Brazil's Mato Grosso state announced the creation of the 110,000-acre Jaguar Wildlife Refuge in December, completing an 8.6 million-acre corridor through the Pantanal, the world's largest wetland, per Good News Network, Dec. 17, 2026 (opened in full), reporting Panthera. The corridor, larger than Belgium, is home to an estimated 1,000 jaguars and connects Pantanal Matogrossense National Park and Encontro das Águas State Park, backed by a $15 million coalition investment. Source: Good News Network / Panthera, Dec. 17, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "Jobs Saved at the Last Minute: Poundland Deal Preserves More Than 10,000 Jobs",
+      "body": "Poundland was rescued in a last-minute deal that saves more than 10,000 jobs, per Apprised.news Good News, Dec. 18, 2026 (opened in full), reporting BBC. The deal ended weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland. Source: Apprised.news / BBC, Dec. 18, 2026."
     },
     {
       "desk": "🪐 SPACE & SCIENCE",
-      "title": "One Burst, Two Images? A Citizen Scientist Spots a Possible Gravitationally Lensed Gamma-Ray Burst",
-      "body": "NASA's Astronomy Picture of the Day, Dec. 18, 2026 (opened in full), reports two gamma-ray bursts from nearly the same location with nearly the same brightness pattern — GRB 251115A (Fermi, Nov. 15, 2025) and GRB 251214B (Fermi and Swift, Dec. 14). Citizen scientist Cameron Buccellato, who found the pair using AI, proposes they are two images of one burst bent by gravity; independent checking is ongoing, and confirmation would be the first clear case of GRB lensing. Source: NASA Science / APOD, Dec. 18, 2026."
-    },
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "Retirement Plans, Their Own Rules: Senate Passes the Multiemployer Auto-Enrollment Exception",
-      "body": "By unanimous consent on Dec. 17, the Senate passed H.R. 6685, amending the Internal Revenue Code to establish an exception for multiemployer plan participants to the requirements for automatic enrollment, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full). The House had passed the bipartisan measure earlier; Senate passage sends it toward the President. Source: U.S. Senate Daily Press, Dec. 17, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Home to the Black Forest: Orphaned Lynx Fantom Begins Life in the Wild",
-      "body": "Fantom, a lynx found orphaned at two months old in Slovenia in August 2025, has been released into Germany's Black Forest after more than a year of care across Ljubljana Zoo, a wildlife centre in Sachsenhagen and a preparation enclosure in Karlsruhe, per Rising Flow Positive News Daily, Dec. 17, 2026 (opened in full), reporting N1 Slovenia. His Carpathian lineage adds diversity to a local population of about 15, in a year when the Black Forest recorded wild-born lynx cubs for the first time in roughly 180 years. Source: Rising Flow / N1 Slovenia, Dec. 17, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "From Saskatchewan Soil: Researchers Find a New Antibiotic That Kills Tuberculosis Bacteria",
-      "body": "Scientists have identified a new antibiotic called saskamycin in soil samples taken from a farm in Saskatchewan, Canada, per Finally Some Good News, week of Dec. 14–20, 2026 (opened in full). Laboratory testing shows the compound is highly effective against the bacteria that cause tuberculosis, offering a potential breakthrough for treating drug-resistant infections. Source: Finally Some Good News, Dec. 18, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Home After Seven Years: A Vietnamese Boy Reunites With His Mother",
-      "body": "After being separated from his family at age seven, Ma Tien Kieu has been verified and returned home to Thai Nguyen, Vietnam, per Finally Some Good News, week of Dec. 14–20, 2026 (opened in full). Local police in Quang Ngai facilitated the reunion after confirming his identity, allowing the 14-year-old to return to his mother. Source: Finally Some Good News, Dec. 18, 2026."
+      "title": "Roman Makes a Star Nearly Disappear: Telescope Blocks 99.9999% of Starlight",
+      "body": "NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae using its Coronagraph Instrument, in a demonstration revealed by NASA on Dec. 15, 2026, per Eye on London, Dec. 18, 2026 (opened in full). Its mirrors adjust at about 10 picometres — a tenth of a hydrogen atom — in a step toward photographing Earth-like planets and preparing for the Habitable Worlds Observatory. Source: Eye on London, Dec. 18, 2026, reporting NASA."
     }
   ],
   "segments": [
@@ -51,6 +51,24 @@
       "src": "advt/seg-01-station-id.mp3",
       "title": "🌅 ADVT Grand Open — The Dream Is Awake",
       "video": "advt/desk.mp4"
+    },
+    {
+      "id": "seg-621-farm-bill-forward",
+      "title": "🇺🇸 One Step From a Final Vote: Senate Clears Farm Bill Hurdle, 92–7",
+      "desc": "The Senate voted 92-7 on Dec. 17 to invoke cloture on H.R. 11270, the Farm, Food, and National Security Act of 2026, per the U.S. Senate Daily Press, Dec. 17, 2026 (opened in full) and SignalData, Dec. 17, 2026 (opened in full). The House passed it 376-43 on Dec. 11; it would fund farm and nutrition programs through FY2031, delay the SNAP cost shift to states by two years, and allow year-round E15 sales. Teaches: when food and farms are at stake, broad agreement can still move big work forward. Source: U.S. Senate Daily Press / SignalData, Dec. 17, 2026.",
+      "src": "advt/seg-621-farm-bill-forward.mp3",
+      "video": "advt/desk.mp4",
+      "block": "American Politics",
+      "dur": 40
+    },
+    {
+      "id": "seg-622-ray-gunn-arrives",
+      "title": "🎬 After 30 Years, Ray Gunn Arrives: Brad Bird's Animated Noir Streams Worldwide",
+      "desc": "Ray Gunn streams worldwide on Netflix on Dec. 18, 2026, per MovieNews, Dec. 17, 2026 (opened in full), reporting Softonic. Conceived by Brad Bird in the 1990s and shelved, then revived, the PG film stars Sam Rockwell as the last human detective in retro-future Metropia, with Scarlett Johansson and Tom Waits; it premiered at BFI London, opened in theaters Dec. 4, and is a Golden Globe nominee for animated feature. Teaches: a good story can wait patiently, and still find its moment. Source: MovieNews / Softonic, Dec. 17, 2026.",
+      "src": "advt/seg-622-ray-gunn-arrives.mp3",
+      "video": "advt/tickets.mp4",
+      "block": "Entertainment",
+      "dur": 42
     },
     {
       "id": "seg-619-survivor-perfect",
@@ -132,24 +150,6 @@
       "src": "advt/seg-611-christmas-bells.mp3",
       "title": "🎬 How Christmas Bells Turn Mathematics Into Music",
       "video": "advt/party.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to nicotine pouches and future nicotine products, with further measures on advertising, displays, packaging and flavours planned next year. Teaches: protecting children works best early — clear rules, set calmly, before harm spreads. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026.",
-      "dur": 46,
-      "id": "seg-612-ireland-pouches",
-      "src": "advt/seg-612-ireland-pouches.mp3",
-      "title": "🌍 Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "Peacock has ordered The Chairman, a drama series starring Eddie Murphy with Guy Ritchie directing, per Serious Business Network, Dec. 17, 2026 (opened in full). It is Murphy's first live-action scripted series role and his first series-regular television job since leaving Saturday Night Live in 1984; John-Henry Butterworth and Georgia Lee serve as showrunners. Teaches: a great career can still surprise you — keep growing, and the next role can be unlike anything before. Source: Serious Business Network, Dec. 17, 2026.",
-      "id": "seg-609-eddie-chairman",
-      "src": "advt/seg-609-eddie-chairman.mp3",
-      "title": "🎬 A New Chair for a Legend: Eddie Murphy Leads Peacock's 'The Chairman'",
-      "video": "advt/tickets.mp4",
-      "dur": 41
     }
   ]
 }
