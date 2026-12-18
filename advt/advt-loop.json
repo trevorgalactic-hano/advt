@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A New Chair for a Legend: Eddie Murphy Leads Peacock's 'The Chairman'",
-   "body": "Peacock has ordered The Chairman, a drama series starring Eddie Murphy with Guy Ritchie directing, per Serious Business Network, Dec. 17, 2026 (opened in full). It is Murphy's first live-action scripted series role and his first series-regular TV job since leaving Saturday Night Live in 1984. Source: Serious Business Network, Dec. 17, 2026."
+   "title": "How Christmas Bells Turn Mathematics Into Music",
+   "body": "Christmas church bells follow intricate mathematical patterns: in the 16th and 17th centuries, English ringers developed change ringing, swapping neighboring bells in planned sequences to sound every possible order without repeating one — anticipating group theory and Hamiltonian cycles, per Positron Today, Dec. 18, 2026 (opened in full), reporting Scientific American. Source: Positron Today / Scientific American, Dec. 18, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Young Hands, Full Tables: A Teen Turns Leftovers Into Groceries for 900 Families",
-   "body": "Edwin Chen, 17, co-founded re:Serve with Eason Chen, collecting surplus food from restaurants and grocers for 900 New York families a month — more than 18,000 pounds moved so far, with student chapters now in Hong Kong and mainland China, per The Positopian Daily, Dec. 17, 2026 (opened in full), reporting Points of Light. Source: The Positopian Daily / Points of Light, Dec. 17, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "50,000 Tiles, One Flag: Students in All 50 States Build a Giant 'My America' Mosaic",
-   "body": "More than 50,000 tiles decorated by students at 1,900-plus schools in all 50 states, D.C. and the territories now form a roughly 180-by-50-foot American flag mosaic, unveiled Dec. 16 in Danvers, Mass., for the nation's 250th, per The Upbeat Daily Plus 10, Dec. 17, 2026 (opened in full), reporting Empower Peace via PR Newswire. Source: The Upbeat Daily / PR Newswire, Dec. 17, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "First Skater Since 1968: Alysa Liu Is the AP Female Athlete of the Year",
-   "body": "Olympic champion figure skater Alysa Liu, 21, of Clovis, Calif., was named AP Female Athlete of the Year, edging A'ja Wilson by one vote — only the second figure skater to win, after Peggy Fleming in 1968, per The Upbeat Daily Plus 10, Dec. 17, 2026 (opened in full), reporting The Associated Press via theScore. Source: The Upbeat Daily / AP, Dec. 17, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "330 New Jobs at $28 an Hour: Howmet Invests $120 Million in Whitehall, Michigan",
-   "body": "Howmet Corp. will build a new plant on its Whitehall, Mich., campus to make superalloy ingots, investing at least $120 million and creating at least 330 jobs starting at $28 an hour plus benefits, per The Upbeat Daily, Dec. 17, 2026 (opened in full), reporting the Michigan Economic Development Corp. Source: The Upbeat Daily / Michigan Economic Development Corp., Dec. 17, 2026."
+   "title": "Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
+   "body": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to pouches and future nicotine products; further measures on advertising and packaging are planned next year. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A First Book for Every Baby: Connecticut Hospitals Send Newborns Home Reading",
-   "body": "The nonprofit Read to Grow has unveiled 'Where Love Grows,' a board book by Janet Costa Bates and Lynn Gaines — a free copy will go to every family having a baby at Connecticut's 23 birthing hospitals, an estimated 35,000 a year, per The Positopian Daily, Dec. 17, 2026 (opened in full), reporting CT Mirror. Source: The Positopian Daily / CT Mirror, Dec. 17, 2026."
+   "title": "Africa Reaches a Historic High in Visa-Free Travel",
+   "body": "Africans can now travel visa-free in 30.5% of intra-African travel scenarios, the highest share since tracking began in 2016, per Positron Today, Dec. 17, 2026 (opened in full), reporting AllAfrica on the 2026 Visa Openness Index from the African Development Bank Group and the African Union Commission. Togo made the biggest leap, joining Benin, The Gambia and Rwanda at the top. Source: Positron Today / AllAfrica, Dec. 17, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Nearly 84 Million Americans Volunteered — a 24-Year High",
+   "body": "More than 83.8 million Americans volunteered in 2025, 30.6% of the population and the highest rate in 24 years, with 83% of those surveyed saying volunteering helped them feel more empathy and 71% more connected to their community, per Positron Today, Dec. 17, 2026 (opened in full), reporting Good Good Good / Points of Light. Source: Positron Today / Good Good Good, Dec. 17, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "The Largest Salmon Restoration Ever Offers a Guide for Conservation's Future",
+   "body": "After years of advocacy led by Yurok leader Amy Bowers Cordalis, a $200 million settlement and an agreement to remove four dams in 2023 and 2024 made the Klamath project the largest dam removal in U.S. history and the biggest salmon restoration project ever, per Positron Today, Dec. 18, 2026 (opened in full), reporting Good Good Good. Source: Positron Today / Good Good Good, Dec. 18, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "A Robot Arm Learns to Remember Where It Put Things",
+   "body": "A memory system from MIT and Carnegie Mellon helped a robotic arm pick up and put away cubes about 92 percent of the time across simulated and physical tests, per GoodWorld, Dec. 17, 2026 (opened in full). Source: GoodWorld, Dec. 17, 2026."
   }
  ],
  "segments": [
@@ -40,6 +40,24 @@
    "id": "seg-01-station-id",
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Christmas church bells follow intricate mathematical patterns, per Positron Today, Dec. 18, 2026 (opened in full), reporting Scientific American. In the 16th and 17th centuries, English ringers developed change ringing — swapping neighboring bells in planned sequences to sound every possible order without repeating one — anticipating group theory and Hamiltonian cycles long before mathematicians described them. Teaches: play and pattern belong together — music can carry real mathematics. Source: Positron Today / Scientific American, Dec. 18, 2026.",
+   "dur": 46,
+   "id": "seg-611-christmas-bells",
+   "src": "advt/seg-611-christmas-bells.mp3",
+   "title": "🎬 How Christmas Bells Turn Mathematics Into Music",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Ireland has immediately banned the sale of nicotine pouches to children, with sellers facing a fine of up to €4,000, up to six months in prison, or both, per Positron Today, Dec. 17, 2026 (opened in full), reporting The Journal (Ireland). The law extends existing tobacco and vape rules to nicotine pouches and future nicotine products, with further measures on advertising, displays, packaging and flavours planned next year. Teaches: protecting children works best early — clear rules, set calmly, before harm spreads. Source: Positron Today / The Journal (Ireland), Dec. 17, 2026.",
+   "dur": 46,
+   "id": "seg-612-ireland-pouches",
+   "src": "advt/seg-612-ireland-pouches.mp3",
+   "title": "🌍 Ireland Bans Nicotine Pouch Sales to Children, Effective Immediately",
    "video": "advt/desk.mp4"
   },
   {
@@ -122,35 +140,17 @@
    "src": "advt/seg-601-benton-trail.mp3",
    "title": "🇺🇸 A Trail Worth Protecting: Senate Sends the Benton MacKaye Study to the President",
    "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Capcom's Mega Man: Dual Override launches April 23, 2027, per Xbox Wire, Dec. 17, 2026 (opened in full), with the date announced during the Mega Man Anniversary Special on Dec. 16, 2026. It is the 12th main installment in the series and the first since Mega Man 11 in 2018, arriving for the franchise's 40th anniversary, on Nintendo Switch and Switch 2, PlayStation 4 and 5, Xbox One and Series X/S, and Windows. Mega Man and Proto Man are both playable, each with their own combat style, alongside the new Override system and Custom Chips; newly revealed Robot Masters include the Build Men and Sand Woman, with Magnet Man returning as Magnet Man R. Pre-orders are open now: Standard Edition $39.99, Deluxe Edition $49.99. Teaches: a classic stays classic by daring to learn new moves. Source: Xbox Wire (Capcom), Dec. 17, 2026; corroborated by Polygon and Nintendo Life, Dec. 17, 2026.",
-   "dur": 40,
-   "id": "seg-602-mega-man",
-   "src": "advt/seg-602-mega-man.mp3",
-   "title": "🎬 The Blue Bomber Returns: Mega Man: Dual Override Lands April 23, 2027",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Politics",
-   "desc": "The House voted 405-7 on Dec. 17, 2026 to give final approval to the Connected Vehicle Security Act, sending it to President Trump, per the Detroit Free Press, Dec. 17, 2026 (opened in full). The Senate passed it unanimously on Dec. 16 after raising the foreign-ownership trigger to 25% from 2027, dropping to 20% in 2030. The bill bars vehicles and connected vehicle software and hardware made in China, or by companies with significant Chinese ownership, from sale in the United States for at least 15 years, codifying existing rules on connected vehicles that collect and transmit data; supporters including Sen. Elissa Slotkin, Sen. Bernie Moreno, Rep. John Moolenaar and Rep. Debbie Dingell framed it as protecting manufacturing, privacy and national security, and the UAW called it a defensive measure for up to a million American auto jobs. Teaches: protecting privacy and protecting paychecks can ride in the same car. Source: Detroit Free Press, Dec. 17, 2026; corroborated by USA TODAY, Dec. 17, 2026.",
-   "dur": 44,
-   "id": "seg-599-connected-vehicles",
-   "src": "advt/seg-599-connected-vehicles.mp3",
-   "title": "🇺🇸 Privacy and Paychecks in the Same Car: House Sends the Connected Vehicle Security Act to the President",
-   "video": "advt/desk.mp4"
   }
  ],
- "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "A NEW CHAIR FOR A LEGEND — EDDIE MURPHY LEADS PEACOCK'S 'THE CHAIRMAN'",
-  "YOUNG HANDS, FULL TABLES — A TEEN FEEDS 900 FAMILIES WITH SURPLUS FOOD",
-  "50,000 TILES, ONE FLAG — STUDENTS IN ALL 50 STATES BUILD A GIANT MOSAIC",
-  "FIRST SKATER SINCE 1968 — ALYSA LIU IS AP FEMALE ATHLETE OF THE YEAR",
-  "330 NEW JOBS — HOWMET INVESTS $120 MILLION IN MICHIGAN",
+  "HOW CHRISTMAS BELLS TURN MATHEMATICS INTO MUSIC",
+  "IRELAND BANS NICOTINE POUCH SALES TO CHILDREN — EFFECTIVE IMMEDIATELY",
+  "AFRICA REACHES A HISTORIC HIGH IN VISA-FREE TRAVEL",
+  "NEARLY 84 MILLION AMERICANS VOLUNTEERED — A 24-YEAR HIGH",
+  "THE LARGEST SALMON RESTORATION EVER — A GUIDE FOR CONSERVATION'S FUTURE",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
  ],
- "updatedCT": "Dec 17, 2026, 6:35 PM CT"
+ "updatedCT": "Dec 17, 2026, 7:35 PM CT",
+ "station": "ADVT — Awake Dream Vision Team"
 }
