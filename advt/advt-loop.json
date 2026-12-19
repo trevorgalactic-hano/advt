@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Your First Paycheck, Your Choice: Congress Passes a Retirement Savings Bill for Workers Who Switch Jobs",
-   "body": "Congress has passed H.R. 6685, per What's My Politics and United Herald (Dec. 18, 2026): the Senate approved it without objection on Dec. 17 after the House passed it Dec. 8. The bill would let certain retirement plans shared by multiple employers choose whether to enroll workers automatically instead of being required to; presidential approval was not yet verified as of Dec. 18. For a young adult starting out, the takeaway is simple: read the enrollment form and start early, even small. Source: What's My Politics / United Herald, Dec. 2026."
+   "title": "First Farm Bill in Eight Years: Congress Passes It 88–9 in the Senate",
+   "body": "Congress has passed the first farm bill since 2018, per USA TODAY: the Senate voted 88–9 on Dec. 18, 2026 after the House voted 376–43. The Farm, Food, and National Security Act delays a shift in SNAP food assistance costs to the states until October 2029, makes year-round E15 gasoline sales permanent, and reshapes farm loans, disaster help and conservation. For young adults starting out, it is a grocery-bill story as much as a farm story. Source: USA TODAY, Dec. 18, 2026; NBC News via NewsUnc."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Thirteen Years to First Place: BESTie Wins Its First Music Show Trophy",
-   "body": "Girl group BESTie has claimed its first-ever music show trophy, 13 years after debut, per Soompi and Star News (Dec. 18, 2026). Their 2013 track took first place on Music Bank's K-Chart, announced on the show's website while the year-end song festival filled the broadcast; CORTIS placed second and ILLIT third. A first win, arriving late, still counts as a first win. Source: Soompi / Star News, Dec. 2026."
+   "title": "Heroes Return: My Hero Academia Gets a New Post-Finale Movie",
+   "body": "Toho has announced a fifth My Hero Academia theatrical feature — an original story set after the franchise's ending — revealed at Jump Festa, per Variety (Dec. 19, 2026). Manga creator Horikoshi Kohei joins as chief executive producer, so the new chapter stays guided by the person who built the world. Source: Variety via Encoriva, Dec. 19, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Stray Kids Top iTunes in 17 Territories With SKZ-REPLAY 2026 Pt.2",
-   "body": "Stray Kids' new digital album SKZ-REPLAY 2026 Pt.2, released Dec. 17, reached No. 1 on iTunes Top Albums charts in 17 territories by Friday morning, including the United States, Canada, Australia and Mexico, per Star News via Asia Artist Awards and Yonhap News Agency (Dec. 17-18, 2026). Source: Star News / Yonhap, Dec. 2026."
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A Stronger Start After Foster Care: Vouchers Rise From $5,000 to $12,000",
+   "body": "The Fostering the Future Act cleared Congress by unanimous consent and heads to the President's desk, per the House Ways and Means Committee (Dec. 15, 2026). It makes the first comprehensive overhaul of the Chafee Foster Care Program since 1999, raising the maximum Education and Training Voucher from $5,000 to $12,000 and letting vouchers cover short-term workforce training, apprenticeships and credentials, alongside housing-voucher alignment. Source: House Ways and Means Committee, Dec. 15, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "211 Crabs Walk Free: Odisha Women Rescue Horseshoe Crabs From Ghost Nets",
-   "body": "From April to May, women volunteers in Odisha, India cleared more than 2,270 discarded ghost fishing nets and rescued 211 horseshoe crabs at breeding hotspots, according to Wildlife Trust of India data reported by The Better India and featured in The Good News Brief on Dec. 19, 2026. Patient hands, one net at a time, gave an ancient species room to breed again. Source: Wildlife Trust of India via The Better India, Dec. 19, 2026."
+   "title": "$1.075 Billion to Fight Hunger: Food Banks Get Room to Breathe",
+   "body": "Feeding America confirmed on Dec. 15, 2026 that its eligible partner food banks received $1 billion in unrestricted funding from MacKenzie Scott, with another $75 million to the national organization, per GoodWorld News (Dec. 19, 2026). Unrestricted means each local food bank can spend it where its own neighbors need it most. Source: Feeding America via GoodWorld News, Dec. 19, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Sixty Years of Friendship, On Camera: The Stones Celebrate Keith Richards",
+   "body": "The Rolling Stones celebrated guitarist Keith Richards' birthday with a new video showcasing his enduring friendship with longtime bandmate Mick Jagger, per Rolling Stone, featured in Soho News on Dec. 19, 2026. A lesson for every young band: the music lasts longest when the friendship does. Source: Rolling Stone via Soho News, Dec. 19, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Filament at the Edge: NASA's IMAP Finds the Solar System's Border Is Scalloped, Not Smooth",
-   "body": "NASA says the first six months of its IMAP mission have revealed a wispy structure called the filament at the edge of the heliosphere, per NASA Science, also reported by Smithsonian Magazine. The finding suggests that edge is scalloped and changes over time rather than smooth and fixed — first evidence of a predicted vortex, presented at the American Geophysical Union meeting Dec. 7-8, 2026. NASA is careful: it is an opening map, not a finished one. Source: NASA Science, Dec. 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Gingerbread Man Tours the World for One Kindergarten Class",
-   "body": "In Pilot Grove, teacher Stacy Young arranged for businesses, sports teams and attractions to send back letters and visual evidence of a gingerbread man's world tour for her kindergarteners, per CBS News, featured in The Good News Brief on Dec. 19, 2026 — a classroom lesson in geography, kindness and how far a good story can travel. Source: CBS News, Dec. 19, 2026."
+   "title": "Building Blocks of Life, Found on an Asteroid: Bennu Keeps Giving",
+   "body": "Scientists analyzing dust NASA's OSIRIS-REx brought back from asteroid Bennu have found phosphoesters — molecules that help form the backbone of DNA and RNA and power ATP, the energy currency of cells — reported in Nature on Dec. 2, 2026, with a NASA statement on Dec. 11, per Space.com. It is the first direct evidence that space chemistry can forge these critical bonds without biology. Source: Nature / NASA via Space.com, Dec. 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congress passed the first farm bill since 2018: the Senate voted 88-9 on Dec. 18, 2026 after the House voted 376-43, per USA TODAY. The bill delays a shift in SNAP food assistance costs to the states until Oct. 2029 and makes year-round E15 gasoline sales permanent. Teaches: a farm bill is also a grocery bill — fields, paychecks and dinner tables are connected. Source: USA TODAY, Dec. 18, 2026.",
+   "dur": 39,
+   "id": "seg-681-farm-bill-first",
+   "src": "advt/seg-681-farm-bill-first.mp3",
+   "title": "🇺🇸 First Farm Bill in Eight Years: Farmers Get a Plan, Families Keep Food Help Steady",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Toho announced a fifth My Hero Academia theatrical film — an original story set after the series finale — revealed at Jump Festa, per Variety (Dec. 19, 2026). Creator Horikoshi Kohei joins as chief executive producer, guiding the new chapter. Teaches: endings can be doors — a world built with care has room for one more honest adventure. Source: Variety via Encoriva, Dec. 19, 2026.",
+   "dur": 36,
+   "id": "seg-682-hero-academia-movie",
+   "src": "advt/seg-682-hero-academia-movie.mp3",
+   "title": "🎬 Heroes Return: My Hero Academia Gets a New Post-Finale Movie",
+   "video": "advt/tickets.mp4"
   },
   {
    "block": "American Politics",
@@ -131,35 +149,17 @@
    "src": "advt/seg-672-kizz-december.mp3",
    "title": "🎬 December Gets Its Own Anthem: Kizz Daniel Drops 'December'",
    "video": "advt/party.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "North Carolina's Careers Electric Summer Academies will expand from 12 communities in 2026 to 27 in 2027, Governor Josh Stein announced Dec. 16, 2026 in Raleigh, per his office via GSM Global News (opened in full). The roughly eight-week academies, run by the North Carolina Business Committee for Education with community colleges, K-12 schools and employers, will reach more than 600 high school students across about 50 school districts. Students earn college credit, registered pre-apprenticeship pathways and career advising, and completers receive a $2,000 stipend. The 2026 pilot enrolled 212 students, of whom 199 — 94 percent — graduated; the Siemens Foundation has committed $3 million. Teaches: pay young people to learn a real trade, and they will show up and finish. Source: North Carolina Governor's Office via GSM Global News, Dec. 18, 2026.",
-   "dur": 45,
-   "id": "seg-669-nc-electric-academies",
-   "src": "advt/seg-669-nc-electric-academies.mp3",
-   "title": "🇺🇸 Earn While You Learn: North Carolina Triples Its Electric Academies for Teens",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Nayyi Navelli, starring Yami Gautam Dhar, has become Prime Video India's most-watched Hindi film of 2026 in its opening weekend, Bollywood Hungama reported Dec. 19, 2026 (opened in full). The fantasy family entertainer premiered Dec. 11, took the No. 1 spot on Prime Video's Global Top 10 Non-English Movies chart, and is the platform's biggest Hindi film launch ever, now streaming across 240 countries and territories. Presented by Amazon MGM Studios and Colour Yellow, produced by Aanand L Rai and Himanshu Sharma and directed by Balaji Mohan, it blends mythology, fantasy, comedy and family drama around a bride whose arrival transforms the Awasthi household in Meerut. Teaches: a warm story the whole family can watch together can travel the whole world. Source: Bollywood Hungama, Dec. 19, 2026.",
-   "dur": 41,
-   "id": "seg-670-nayyi-navelli",
-   "src": "advt/seg-670-nayyi-navelli.mp3",
-   "title": "🎬 A Family Film Goes Global: 'Nayyi Navelli' Tops Prime Video India",
-   "video": "advt/tickets.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "YOUR FIRST PAYCHECK, YOUR CHOICE — CONGRESS PASSES RETIREMENT SAVINGS BILL H.R. 6685",
-  "THIRTEEN YEARS TO FIRST PLACE — BESTIE WINS ITS FIRST MUSIC SHOW TROPHY",
-  "STRAY KIDS TOP ITUNES IN 17 TERRITORIES WITH SKZ-REPLAY 2026 PT.2",
-  "211 CRABS WALK FREE — ODISHA WOMEN CLEAR 2,270 GHOST NETS",
-  "A FILAMENT AT THE EDGE — NASA IMAP FINDS THE HELIOSPHERE BORDER IS SCALLOPED",
-  "A GINGERBREAD MAN TOURS THE WORLD FOR ONE KINDERGARTEN CLASS"
+  "FIRST FARM BILL IN EIGHT YEARS — SENATE PASSES IT 88–9, HOUSE 376–43",
+  "HEROES RETURN — MY HERO ACADEMIA GETS A NEW POST-FINALE MOVIE",
+  "A STRONGER START AFTER FOSTER CARE — TRAINING VOUCHERS RISE TO $12,000",
+  "$1.075 BILLION TO FIGHT HUNGER — FOOD BANKS GET ROOM TO BREATHE",
+  "THE STONES CELEBRATE KEITH RICHARDS — SIXTY YEARS OF FRIENDSHIP",
+  "BUILDING BLOCKS OF LIFE FOUND ON ASTEROID BENNU"
  ],
- "updatedCT": "Dec 19, 2026, 5:35 AM CT"
+ "updatedCT": "Dec 19, 2026, 6:35 AM CT"
 }
