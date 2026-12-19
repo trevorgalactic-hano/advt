@@ -3,33 +3,28 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "New Skills for Those Who Served: Congress Expands AI and Chip Training for Veterans",
-   "body": "Congress has passed a plan to expand the VET TEC program to artificial intelligence and semiconductor manufacturing for veterans, per Rep. Abe Hamadeh's office (Dec. 17, 2026). The provision, inside the Major Richard Star Take Care of America's Veterans Act, was approved by the House 372-51 and heads to the President; the VA will work with industry on high-demand training, with no expected added federal spending over ten years, per the Congressional Budget Office. Sources: Rep. Abe Hamadeh, Dec. 17, 2026; AZ Free News, Dec. 18, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Still Standing With His Band: Elton John Returns to a London Stage",
-   "body": "Elton John performed with his full band in Britain for the first time since 2023, at Central Hall Westminster on Dec. 17, 2026 for Spotify's Billions Club Live, per reports published Dec. 19, 2026. He welcomed Lola Young to sing 'Don't Go Breaking My Heart' with him. Source: Out of Space, Dec. 19, 2026."
+   "title": "A Bigger Start: Congress Doubles the Foster Youth Training Voucher to $12,000",
+   "body": "Congress has approved the Fostering the Future Act (H.R. 7432), per Intel Daily (Dec. 19, 2026). The maximum education and training voucher for young people who experienced foster care rises from $5,000 to $12,000, usable for college, apprenticeships, high school equivalency and certain extra instruction; eligibility now reaches those in foster care at age 14 or older, the Senate cleared the bill by unanimous consent, and states can also help with security deposits, moving costs and utilities. Most changes take effect a year after enactment. Source: Intel Daily, Dec. 19, 2026, reporting the enrolled bill dated Dec. 16, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Hopping Robots for an Icy Moon: NASA Advances LEAP for Enceladus to Phase II",
-   "body": "NASA selected LEAP — Legged Exploration Across the Plume — for Phase II of its Innovative Advanced Concepts program on Dec. 18, 2026, one of 11 concepts awarded up to $750,000 each over two years. Led by Justin Yim at the University of Illinois Urbana-Champaign, the small jumping and rolling robots would sample ocean-derived material from jets near Enceladus's south pole. Phase II will refine the jumping mechanism, cold-temperature models and autonomous jump planning. Source: NASA, Dec. 18, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Longer Lives, Record High: UK Life Expectancy Reaches 83.3 Years for Women, 79.4 for Men",
-   "body": "Life expectancy at birth in the UK reached its highest level ever recorded — 83.3 years for females and 79.4 years for males — in Office for National Statistics data for 2023 to 2025, published Dec. 10, 2026. Life expectancy at age 65 also hit record highs, driven largely by lower death rates among people aged 60 and over; the ONS notes these are period figures, not a forecast for any one person. Source: Office for National Statistics, Dec. 10, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Coasts That Protect Themselves: Indonesia Restores 13,500 Hectares of Mangroves and Seagrass",
-   "body": "Indonesia's Ministry of Marine Affairs and Fisheries is restoring 13,500 hectares of mangroves and seagrass — 7,500 hectares in Sumatra, 5,000 on Java's north coast and 1,000 in East Lombok — with private companies and civil society groups, per ANTARA. The work develops blue carbon while protecting coasts and marine life; Indonesia has identified about 588,000 hectares of potential restoration sites nationwide. Sources: ANTARA via Indonesian Updates, Nov. 22, 2026; RRI, Dec. 11, 2026; GoodGoodGood, Dec. 19, 2026."
+   "title": "Earth's Ocean Glint From 10 Million Miles: A Rehearsal for Finding Seas on Other Worlds",
+   "body": "NASA's OSIRIS-APEX spacecraft detected sunlight glinting off Earth's oceans from about 10 million miles away, when Earth filled only about one percent of its view, per a study published in Nature on Dec. 16, 2026. The spacecraft looked homeward during its September 2025 gravity assist on its way to asteroid Apophis; the same glint could one day reveal seas on a rocky planet around another star, and the data helps prepare NASA's future Habitable Worlds Observatory. Sources: Nature, Dec. 16, 2026; NASA via Voyager Files, Dec. 17, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "One Year of Fire and Ash: Avatar Collector's Edition Brings 12 Deleted Scenes Home",
-   "body": "Avatar: Fire and Ash marks its first anniversary on Dec. 19, 2026, after earning about $1.49 billion worldwide, per Box Office Mojo. Its Collector's Edition arrived Dec. 8, 2026 on Digital and 4K Ultra HD with 12 deleted scenes and more than nine hours of bonus material, over six hours never seen before. Sources: Box Office Mojo; FilmBuzz, Dec. 2026."
+   "title": "Announced Friday, Arriving Monday: MIKE's New 20-Track Album and a 2027 Tour",
+   "body": "New York rapper and producer MIKE announced a 20-track album, Hang in There, It Gets Worse, on Dec. 18, 2026, out Monday, Dec. 21 via 10k, with a new single, A Little More, featuring Max B, per Pitchfork reporting. He closes his joint tour with Earl Sweatshirt at the Hollywood Palladium on Dec. 19, plays a hometown release show in Brooklyn, then tours North America and Europe in 2027 on the Path to Nowhere 2k27 run, opening April 6 in Washington, DC. Sources: Pitchfork via Culturivo and Imprint, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Eight Countries Beat the Leading Infectious Cause of Blindness, and 21 Million Children Caught Up on Vaccines",
+   "body": "Eight more countries eliminated trachoma, the world's leading infectious cause of blindness, in 2026 — Algeria, Australia, El Salvador, Eritrea, Libya, Namibia, Timor-Leste and Tunisia — the World Health Organization said on Dec. 16, 2026. WHO's three-year Big Catch-Up campaign also delivered almost 160 million vaccine doses to an estimated 21 million children in 36 countries, and measles deaths are now at a historic low globally. Source: WHO Director-General's remarks, Dec. 16, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Service Into Tech Careers: ServiceNow Puts $3 Million Behind City Year Young Adults",
+   "body": "ServiceNow has committed $3 million over three years to City Year, announced Dec. 8, 2026, expanding pathways from national service into technology careers for AmeriCorps members who serve as student success coaches in schools. The partnership supports more than 25,000 students across 73 schools in seven locations, and adds a Discover ServiceNow early-career cohort, RiseUp micro-credentials in AI-adjacent skills, mentoring, mock interviews and resume reviews. Source: City Year, Dec. 8, 2026."
   }
  ],
  "segments": [
@@ -41,6 +36,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congress has approved the Fostering the Future Act, a bipartisan overhaul of support for young people leaving foster care, per Intel Daily (Dec. 19, 2026). The bill, H.R. 7432, raises the maximum education and training voucher from $5,000 to $12,000, usable for college, apprenticeships, high school equivalency and certain extra instruction; eligibility now reaches young people who were in foster care at age 14 or older, and states can help with deposits, moving costs and utilities. The Senate cleared it by unanimous consent; most changes take effect a year after enactment. Teaches: a fair start is not one road — it is real help on the road you choose. Source: Intel Daily, Dec. 19, 2026, reporting the enrolled Fostering the Future Act (H.R. 7432, dated Dec. 16, 2026).",
+   "dur": 46,
+   "id": "seg-691-foster-future",
+   "src": "advt/seg-691-foster-future.mp3",
+   "title": "🇺🇸 A Bigger Start: Congress Doubles the Foster Youth Training Voucher to $12,000",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA's OSIRIS-APEX spacecraft caught sunlight glinting off Earth's oceans from about 10 million miles away, when Earth filled only about one percent of its view, per a study published in Nature on Dec. 16, 2026 and reported by Voyager Files (Dec. 17, 2026). The spacecraft — formerly OSIRIS-REx, which returned asteroid Bennu material in 2023 — looked homeward during its September 2025 gravity assist on its way to asteroid Apophis. The same ocean glint could one day reveal seas on a rocky planet around another star, and the data helps prepare NASA's future Habitable Worlds Observatory. Teaches: test your idea where you know the answer, then trust it where you do not. Sources: Nature, Dec. 16, 2026; NASA via Voyager Files, Dec. 17, 2026.",
+   "dur": 47,
+   "id": "seg-692-ocean-glint",
+   "src": "advt/seg-692-ocean-glint.mp3",
+   "title": "🪐 Earth's Ocean Glint From 10 Million Miles: A Rehearsal for Finding Seas on Other Worlds",
+   "video": "advt/jupiter.mp4"
   },
   {
    "block": "American Politics",
@@ -131,35 +144,16 @@
    "src": "advt/seg-682-hero-academia-movie.mp3",
    "title": "🎬 Heroes Return: My Hero Academia Gets a New Post-Finale Movie",
    "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Congress passed H.R. 6685: the Senate approved it without objection on Dec. 17, 2026 after the House passed it Dec. 8, per What's My Politics and United Herald (Dec. 18, 2026). It would let certain multiemployer retirement plans choose whether to enroll workers automatically; presidential approval was not yet verified as of Dec. 18. Teaches: read your first enrollment form — starting early, even small, gives savings time to grow. Source: What's My Politics / United Herald, Dec. 2026.",
-   "dur": 46,
-   "id": "seg-679-retirement-choice",
-   "src": "advt/seg-679-retirement-choice.mp3",
-   "title": "🇺🇸 Your First Paycheck, Your Choice: Congress Passes a Retirement Savings Bill for Workers Who Switch Jobs",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Girl group BESTie won its first-ever music show trophy 13 years after debut, per Soompi and Star News (Dec. 18, 2026): their 2013 track took first place on Music Bank's K-Chart, announced on the show's website during the year-end festival, ahead of CORTIS and ILLIT. Teaches: a first win can arrive late and still be a first win — finished work can meet its audience years later. Source: Soompi / Star News, Dec. 2026.",
-   "dur": 43,
-   "id": "seg-680-bestie-first-trophy",
-   "src": "advt/seg-680-bestie-first-trophy.mp3",
-   "title": "🎬 Thirteen Years to First Place: BESTie Wins Its First Music Show Trophy",
-   "video": "advt/party.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "NEW SKILLS FOR THOSE WHO SERVED — CONGRESS EXPANDS AI AND CHIP TRAINING FOR VETERANS",
-  "STILL STANDING WITH HIS BAND — ELTON JOHN RETURNS TO A LONDON STAGE",
-  "HOPPING ROBOTS FOR AN ICY MOON — NASA ADVANCES LEAP FOR ENCELADUS",
-  "LONGER LIVES, RECORD HIGH — UK LIFE EXPECTANCY REACHES 83.3 YEARS FOR WOMEN",
-  "COASTS THAT PROTECT THEMSELVES — INDONESIA RESTORES 13,500 HECTARES OF MANGROVES",
-  "ONE YEAR OF FIRE AND ASH — AVATAR COLLECTOR'S EDITION BRINGS 12 DELETED SCENES HOME"
+  "A BIGGER START — CONGRESS DOUBLES THE FOSTER YOUTH TRAINING VOUCHER TO $12,000",
+  "EARTH'S OCEAN GLINT FROM 10 MILLION MILES — NASA REHEARSES FINDING SEAS ON OTHER WORLDS",
+  "ANNOUNCED FRIDAY, ARRIVING MONDAY — MIKE'S NEW 20-TRACK ALBUM AND A 2027 TOUR",
+  "EIGHT COUNTRIES BEAT THE LEADING INFECTIOUS CAUSE OF BLINDNESS",
+  "SERVICE INTO TECH CAREERS — SERVICENOW PUTS $3 MILLION BEHIND CITY YEAR"
  ],
- "updatedCT": "Dec 19, 2026, 10:35 AM CT"
+ "updatedCT": "Dec 19, 2026, 11:35 AM CT"
 }
