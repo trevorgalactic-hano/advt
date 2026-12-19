@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Legend Sings to a Superstar: Randy Newman's New Song Honors Taylor Swift",
-   "body": "Randy Newman has released 'Take Me Back (My Night of Glory),' a song about duetting with Taylor Swift at the Toy Story 5 premiere — his first non-soundtrack release in six years, per Rolling Stone (Dec. 18, 2026). The 83-year-old marvels that a superstar sang his song in his key, and places Swift alongside Paul McCartney, Paul Simon and Bruce Springsteen as a songwriter who truly cares about the craft. For young artists, it is a masterclass in generosity between generations. Source: Rolling Stone via Consequence and Billboard, Dec. 18, 2026."
+   "title": "A Date to Circle: Jujutsu Kaisen Season 4 Arrives October 2027",
+   "body": "Jujutsu Kaisen Season 4: The Culling Game Part 2 will debut in October 2027, revealed at Jump Festa '27 on Dec. 19, 2026, per Anime News Network. A new trailer introduced Ami Koshimizu as Hana Kurusu and Miyuki Sawashiro as Angel, with Takeru Sato directing and Shota Goshozono as chief director. Source: Anime News Network, Dec. 19, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Whole Country Beats a Disease: Bhutan Certified Malaria-Free",
-   "body": "The World Health Organization has certified Bhutan malaria-free after the Himalayan kingdom recorded no home-grown cases for nearly four years, per UN News (Dec. 16, 2026). Health workers reached remote mountain villages, tracked every case and kept going until the number stayed at zero. Source: UN News via Humanitarian Explorer, Dec. 16, 2026."
+   "title": "Cleaner Air, Growing Economy: South Korea's Emissions Fall 18.9%",
+   "body": "South Korea's greenhouse gas emissions in 2024 were 18.9% below 2018, at 691.59 million tons, per its Ministry of Climate, Energy and Environment (Dec. 9, 2026). Its transparency report credits less coal and more carbon-free power, and goes to the UN at the end of December. Sources: Ministry via New Era Korea / Aju Press, Dec. 9, 2026."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Forests Win in the Farm Bill: Tree-Planting Grants and Nursery Help",
-   "body": "Beyond the headlines, the new Farm, Food, and National Security Act carries real wins for America's forests, per the National Association of State Foresters (Dec. 18, 2026): a new Tree Planting Grant Program, partnerships for reforestation nurseries and seed orchards with $5 million a year authorized, and a modernized Volunteer Fire Assistance program. For young adults, that means conservation jobs and healthier forests close to home. Source: National Association of State Foresters, Dec. 18, 2026."
+   "title": "Hands-On Training Grows: $300,000 for Heavy Equipment Students in North Carolina",
+   "body": "Southeastern Community College has received $300,000 through the North Carolina Community College System's 2026 High-Cost Workforce Start-Up Grant to buy excavators, dozers and skid steers and expand heavy equipment training, part of a $600,000 partnership award with Brunswick Community College, which will launch its program in January 2027. Source: Southeastern Community College, Dec. 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "$5 Million to Train Mining Engineers: WVU Wins a Federal PROSPECT Prize",
+   "body": "The U.S. Department of Energy named West Virginia University a Phase 1 winner of its $5 million PROSPECT prize to train mining engineers and critical minerals professionals, one of 16 universities selected, per the Morgantown Daily News (Dec. 19, 2026). Plans include scholarships, extended-reality labs and college credit for eligible high schoolers. Source: Morgantown Daily News, Dec. 19, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "A Songwriter's Honor, at Last: Lou Reed Joins the Songwriters Hall of Fame",
+   "body": "Lou Reed, Velvet Underground co-founder, has been elected a posthumous inductee into the Songwriters Hall of Fame, per Pitchfork (Dec. 18, 2026). His widow Laurie Anderson will accept the honor at a ceremony in early 2027. Source: Pitchfork via a Songwriters Hall of Fame representative, Dec. 18, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Eight Medals at the Warrior Games: An Adaptive Athlete's Huge Week",
-   "body": "Adaptive athlete Tukiau Salanoa-Tuioti earned eight medals — four gold, two silver and two bronze — at the 2026 Warrior Games in San Antonio, per GoodWorld News (Dec. 19, 2026). The Warrior Games celebrate wounded, ill and injured service members and veterans competing at the highest level. Source: GoodWorld News, Dec. 19, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Timing a Solar Storm to Within Half an Hour: NASA's PUNCH Learns to Track the Sun",
-   "body": "In a test using data from a past eruption, NASA's PUNCH mission let researchers follow a cloud of solar material almost all the way to Earth, timing its arrival to within half an hour, per GoodWorld News (Dec. 19, 2026). Better solar-storm timing means better warnings for satellites, power grids and astronauts. Source: NASA PUNCH via GoodWorld News, Dec. 19, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Home for Teachers, Right at School: Ghana Village Solves Its Attendance Problem",
-   "body": "The Vibrant Village Foundation has handed over a four-bedroom teachers' quarters in Sina, Ghana, so teachers can live on site and be in class on time, per Humanitarian Explorer (Dec. 18, 2026). A practical fix — housing — aimed squarely at keeping good teachers in the village and kids learning every day. Source: Vibrant Village Foundation via Humanitarian Explorer, Dec. 18, 2026."
+   "title": "From Resort Plans to a Preserve: 122 Acres in Hawaii Protected Forever",
+   "body": "eBay founder Pierre Omidyar and his wife Pam have donated 122 acres overlooking Hanalei Bay on Kauai — valued at $91.9 million, the largest gift in Hawaii Land Trust history — to become the Hanalei Iki Preserve, per People and Good News Network (Dec. 10-14, 2026). The land, once slated for a luxury resort, includes a centuries-old fishpond and habitat for endangered native birds and bats. Sources: People, Dec. 10, 2026; Good News Network, Dec. 14, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Jujutsu Kaisen Season 4: The Culling Game Part 2 will debut in October 2027, revealed at Jump Festa '27 on Dec. 19, 2026, per Anime News Network. A promotional video introduced Ami Koshimizu as Hana Kurusu and Miyuki Sawashiro as Angel (Tenshi); Takeru Sato directs with Shota Goshozono as chief director. Teaches: a date turns waiting into anticipation — makers get time to do the work well, and fans get something real to look forward to together. Source: Anime News Network, Dec. 19, 2026, reporting Jump Festa '27.",
+   "dur": 43,
+   "id": "seg-685-jujutsu-season4",
+   "src": "advt/seg-685-jujutsu-season4.mp3",
+   "title": "🎬 A Date to Circle: Jujutsu Kaisen Season 4 Arrives October 2027",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "South Korea's greenhouse gas emissions in 2024 were 18.9% below their 2018 level, at 691.59 million tons, down 1.9% from a year earlier, per the Ministry of Climate, Energy and Environment (Dec. 9, 2026). The second Biennial Transparency Report, approved Dec. 9 for submission to the UN, credits less coal power and more carbon-free power such as renewables and nuclear, even as the economy grew. Teaches: decoupling — progress does not have to cost the planet. Sources: Ministry via New Era Korea and Aju Press, Dec. 9, 2026; GoodGoodGood, Dec. 19, 2026.",
+   "dur": 46,
+   "id": "seg-686-korea-emissions",
+   "src": "advt/seg-686-korea-emissions.mp3",
+   "title": "🌍 Cleaner Air, Growing Economy: South Korea's Emissions Fall 18.9%",
+   "video": "advt/tomorrow.mp4"
   },
   {
    "block": "Entertainment",
@@ -131,35 +149,17 @@
    "src": "advt/seg-676-manas-deer.mp3",
    "title": "🌍 From Five to 174: Manas Swamp Deer Make a Patient Comeback",
    "video": "advt/phoenix.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The U.S. Department of Commerce announced Dec. 18, 2026 it will invest $48.9 million to bring large-scale shipbuilding and 2,000 jobs to the Port of Pensacola, per the Pensacola News Journal (opened in full). Birdon America will build ships there; $33M covers port site work including a Momentum Academy Training Center, $12M rebuilds Berth 6 (damaged since Hurricane Ivan in 2004), $2M funds Pensacola State College training for welders, electricians and shipfitters, and $1.9M expands the University of West Florida's vessel engineering program with Birdon internships. Birdon has committed to 2,000 jobs by 2035, averaging more than $80,000 a year. A 50-year lease still needs Pensacola City Council approval. Teaches: build the training with the factory, and a whole town can step into good work together. Source: Pensacola News Journal, Dec. 18, 2026.",
-   "dur": 43,
-   "id": "seg-673-pensacola-shipbuilding",
-   "src": "advt/seg-673-pensacola-shipbuilding.mp3",
-   "title": "🇺🇸 Ships, Skills and 2,000 Jobs: $48.9 Million Brings Shipbuilding to Pensacola",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Elton John and CMAT's 'Step Into Christmas' reached Number One on the UK Official Singles Chart on Dec. 18, 2026, for the first time, 53 years after its original release, per NME (opened in full). Written by Elton John and Bernie Taupin in 1973 as a thank-you to fans, it first peaked at No. 24. The reworked Amazon Music duet version with CMAT, aided by new physical editions, climbed from No. 4; it is Elton's 11th UK No. 1 and CMAT's first, breaks Kate Bush's record for the longest journey to No. 1 (37 years for 'Running Up That Hill'), and gives Elton the longest span between a solo artist's first and most recent UK No. 1s — 50 years and five months since 1976. Teaches: a joyful song made with care is never finished; it can find a whole new audience generations later. Source: NME, Dec. 19, 2026. Note: seg-215 (Dec. 9) covered the song's separate U.S. Billboard Hot 100 debut; this is the distinct UK No. 1 milestone.",
-   "dur": 44,
-   "id": "seg-674-elton-cmat-christmas",
-   "src": "advt/seg-674-elton-cmat-christmas.mp3",
-   "title": "🎬 53 Years to Number One: Elton John and CMAT Make Christmas Chart History",
-   "video": "advt/party.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "A LEGEND SINGS TO A SUPERSTAR — RANDY NEWMAN HONORS TAYLOR SWIFT IN SONG",
-  "A WHOLE COUNTRY BEATS A DISEASE — BHUTAN CERTIFIED MALARIA-FREE",
-  "FORESTS WIN IN THE FARM BILL — TREE-PLANTING GRANTS AND NURSERY HELP",
-  "EIGHT MEDALS AT THE WARRIOR GAMES FOR ADAPTIVE ATHLETE SALANOA-TUIOTI",
-  "NASA PUNCH TIMES A SOLAR STORM TO WITHIN HALF AN HOUR",
-  "A HOME FOR TEACHERS IN GHANA — HOUSING THAT KEEPS CLASS IN SESSION"
+  "A DATE TO CIRCLE — JUJUTSU KAISEN SEASON 4 ARRIVES OCTOBER 2027",
+  "CLEANER AIR, GROWING ECONOMY — SOUTH KOREA'S EMISSIONS FALL 18.9%",
+  "HANDS-ON TRAINING GROWS — $300,000 FOR HEAVY EQUIPMENT STUDENTS IN NORTH CAROLINA",
+  "$5 MILLION TO TRAIN MINING ENGINEERS — WVU WINS FEDERAL PROSPECT PRIZE",
+  "LOU REED JOINS THE SONGWRITERS HALL OF FAME, LAURIE ANDERSON TO ACCEPT",
+  "FROM RESORT PLANS TO A PRESERVE — 122 ACRES IN HAWAII PROTECTED FOREVER"
  ],
- "updatedCT": "Dec 19, 2026, 7:35 AM CT"
+ "updatedCT": "Dec 19, 2026, 8:35 AM CT"
 }
