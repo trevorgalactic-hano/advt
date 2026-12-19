@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Saturday, December 19, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "First Farm Bill in Eight Years: Congress Passes It 88–9 in the Senate",
-   "body": "Congress has passed the first farm bill since 2018, per USA TODAY: the Senate voted 88–9 on Dec. 18, 2026 after the House voted 376–43. The Farm, Food, and National Security Act delays a shift in SNAP food assistance costs to the states until October 2029, makes year-round E15 gasoline sales permanent, and reshapes farm loans, disaster help and conservation. For young adults starting out, it is a grocery-bill story as much as a farm story. Source: USA TODAY, Dec. 18, 2026; NBC News via NewsUnc."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Heroes Return: My Hero Academia Gets a New Post-Finale Movie",
-   "body": "Toho has announced a fifth My Hero Academia theatrical feature — an original story set after the franchise's ending — revealed at Jump Festa, per Variety (Dec. 19, 2026). Manga creator Horikoshi Kohei joins as chief executive producer, so the new chapter stays guided by the person who built the world. Source: Variety via Encoriva, Dec. 19, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Stronger Start After Foster Care: Vouchers Rise From $5,000 to $12,000",
-   "body": "The Fostering the Future Act cleared Congress by unanimous consent and heads to the President's desk, per the House Ways and Means Committee (Dec. 15, 2026). It makes the first comprehensive overhaul of the Chafee Foster Care Program since 1999, raising the maximum Education and Training Voucher from $5,000 to $12,000 and letting vouchers cover short-term workforce training, apprenticeships and credentials, alongside housing-voucher alignment. Source: House Ways and Means Committee, Dec. 15, 2026."
+   "title": "A Legend Sings to a Superstar: Randy Newman's New Song Honors Taylor Swift",
+   "body": "Randy Newman has released 'Take Me Back (My Night of Glory),' a song about duetting with Taylor Swift at the Toy Story 5 premiere — his first non-soundtrack release in six years, per Rolling Stone (Dec. 18, 2026). The 83-year-old marvels that a superstar sang his song in his key, and places Swift alongside Paul McCartney, Paul Simon and Bruce Springsteen as a songwriter who truly cares about the craft. For young artists, it is a masterclass in generosity between generations. Source: Rolling Stone via Consequence and Billboard, Dec. 18, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "$1.075 Billion to Fight Hunger: Food Banks Get Room to Breathe",
-   "body": "Feeding America confirmed on Dec. 15, 2026 that its eligible partner food banks received $1 billion in unrestricted funding from MacKenzie Scott, with another $75 million to the national organization, per GoodWorld News (Dec. 19, 2026). Unrestricted means each local food bank can spend it where its own neighbors need it most. Source: Feeding America via GoodWorld News, Dec. 19, 2026."
+   "title": "A Whole Country Beats a Disease: Bhutan Certified Malaria-Free",
+   "body": "The World Health Organization has certified Bhutan malaria-free after the Himalayan kingdom recorded no home-grown cases for nearly four years, per UN News (Dec. 16, 2026). Health workers reached remote mountain villages, tracked every case and kept going until the number stayed at zero. Source: UN News via Humanitarian Explorer, Dec. 16, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Sixty Years of Friendship, On Camera: The Stones Celebrate Keith Richards",
-   "body": "The Rolling Stones celebrated guitarist Keith Richards' birthday with a new video showcasing his enduring friendship with longtime bandmate Mick Jagger, per Rolling Stone, featured in Soho News on Dec. 19, 2026. A lesson for every young band: the music lasts longest when the friendship does. Source: Rolling Stone via Soho News, Dec. 19, 2026."
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Forests Win in the Farm Bill: Tree-Planting Grants and Nursery Help",
+   "body": "Beyond the headlines, the new Farm, Food, and National Security Act carries real wins for America's forests, per the National Association of State Foresters (Dec. 18, 2026): a new Tree Planting Grant Program, partnerships for reforestation nurseries and seed orchards with $5 million a year authorized, and a modernized Volunteer Fire Assistance program. For young adults, that means conservation jobs and healthier forests close to home. Source: National Association of State Foresters, Dec. 18, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Eight Medals at the Warrior Games: An Adaptive Athlete's Huge Week",
+   "body": "Adaptive athlete Tukiau Salanoa-Tuioti earned eight medals — four gold, two silver and two bronze — at the 2026 Warrior Games in San Antonio, per GoodWorld News (Dec. 19, 2026). The Warrior Games celebrate wounded, ill and injured service members and veterans competing at the highest level. Source: GoodWorld News, Dec. 19, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Building Blocks of Life, Found on an Asteroid: Bennu Keeps Giving",
-   "body": "Scientists analyzing dust NASA's OSIRIS-REx brought back from asteroid Bennu have found phosphoesters — molecules that help form the backbone of DNA and RNA and power ATP, the energy currency of cells — reported in Nature on Dec. 2, 2026, with a NASA statement on Dec. 11, per Space.com. It is the first direct evidence that space chemistry can forge these critical bonds without biology. Source: Nature / NASA via Space.com, Dec. 2026."
+   "title": "Timing a Solar Storm to Within Half an Hour: NASA's PUNCH Learns to Track the Sun",
+   "body": "In a test using data from a past eruption, NASA's PUNCH mission let researchers follow a cloud of solar material almost all the way to Earth, timing its arrival to within half an hour, per GoodWorld News (Dec. 19, 2026). Better solar-storm timing means better warnings for satellites, power grids and astronauts. Source: NASA PUNCH via GoodWorld News, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Home for Teachers, Right at School: Ghana Village Solves Its Attendance Problem",
+   "body": "The Vibrant Village Foundation has handed over a four-bedroom teachers' quarters in Sina, Ghana, so teachers can live on site and be in class on time, per Humanitarian Explorer (Dec. 18, 2026). A practical fix — housing — aimed squarely at keeping good teachers in the village and kids learning every day. Source: Vibrant Village Foundation via Humanitarian Explorer, Dec. 18, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Randy Newman released 'Take Me Back (My Night of Glory),' a song about duetting with Taylor Swift at the Toy Story 5 premiere — his first non-soundtrack release in six years, per Rolling Stone (Dec. 18, 2026). He places Swift alongside McCartney, Simon and Springsteen as a songwriter who cares about the craft. Teaches: generosity is a superpower — lift the next generation and the music carries everyone further. Source: Rolling Stone via Consequence and Billboard, Dec. 18, 2026.",
+   "dur": 46,
+   "id": "seg-683-newman-swift-song",
+   "src": "advt/seg-683-newman-swift-song.mp3",
+   "title": "🎬 A Legend Sings to a Superstar: Randy Newman's New Song Honors Taylor Swift",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Bhutan has been certified malaria-free by the World Health Organization after nearly four years with no home-grown cases, per UN News (Dec. 16, 2026). Health workers reached remote mountain villages and tracked every case until the number stayed at zero. Teaches: big victories are built from small promises kept, over and over. Source: UN News via Humanitarian Explorer, Dec. 16, 2026.",
+   "dur": 40,
+   "id": "seg-684-bhutan-malaria-free",
+   "src": "advt/seg-684-bhutan-malaria-free.mp3",
+   "title": "🌍 A Whole Country Beats a Disease: Bhutan Certified Malaria-Free",
+   "video": "advt/tomorrow.mp4"
   },
   {
    "block": "American Politics",
@@ -131,35 +149,17 @@
    "src": "advt/seg-674-elton-cmat-christmas.mp3",
    "title": "🎬 53 Years to Number One: Elton John and CMAT Make Christmas Chart History",
    "video": "advt/party.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The Senate passed the EMPOWER for Health Act on Friday, Dec. 18, 2026, per Edit USA (opened in full). The bill widens a federal loan repayment program offering up to $100,000 for three years of full-time service in underserved communities (HRSA); it expressly counts care for children on Medicaid, counts fellows' accredited training, research and teaching toward full-time service (at least half direct clinical care), adds middle-school students to Area Health Education Center career outreach, and extends several health workforce programs through fiscal 2031. The House still needs to act; no new application round was announced. Teaches: reward service where it is needed most, and more healers will go there. Source: Edit USA, Dec. 18, 2026.",
-   "dur": 43,
-   "id": "seg-671-empower-pediatric",
-   "src": "advt/seg-671-empower-pediatric.mp3",
-   "title": "🇺🇸 Care for Kids, Help Pay the Loan: Senate Passes the EMPOWER for Health Act",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Kizz Daniel released his new single 'December' today via EMPIRE and Flyboy Inc., J Sharpe Agency PR announced Dec. 18, 2026, per The Hype Magazine (opened in full) — a high-energy record celebrating life, abundance and good times, fusing infectious rhythms and pulsating percussion. Rolling Stone (U.S.) has hailed Kizz Daniel as 'Afropop's unfailing hitmaker.' The single arrives while 'Owo Oluwa' continues as a global hit and following his viral collaboration on Zinoleesky's 'Loner,' and closes out his 2026 as anticipation builds for his forthcoming album Radio Gidi (no release date stated). Teaches: name the moment, celebrate it out loud, and people will dance right into it with you. Source: The Hype Magazine, Dec. 18, 2026.",
-   "dur": 40,
-   "id": "seg-672-kizz-december",
-   "src": "advt/seg-672-kizz-december.mp3",
-   "title": "🎬 December Gets Its Own Anthem: Kizz Daniel Drops 'December'",
-   "video": "advt/party.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "FIRST FARM BILL IN EIGHT YEARS — SENATE PASSES IT 88–9, HOUSE 376–43",
-  "HEROES RETURN — MY HERO ACADEMIA GETS A NEW POST-FINALE MOVIE",
-  "A STRONGER START AFTER FOSTER CARE — TRAINING VOUCHERS RISE TO $12,000",
-  "$1.075 BILLION TO FIGHT HUNGER — FOOD BANKS GET ROOM TO BREATHE",
-  "THE STONES CELEBRATE KEITH RICHARDS — SIXTY YEARS OF FRIENDSHIP",
-  "BUILDING BLOCKS OF LIFE FOUND ON ASTEROID BENNU"
+  "A LEGEND SINGS TO A SUPERSTAR — RANDY NEWMAN HONORS TAYLOR SWIFT IN SONG",
+  "A WHOLE COUNTRY BEATS A DISEASE — BHUTAN CERTIFIED MALARIA-FREE",
+  "FORESTS WIN IN THE FARM BILL — TREE-PLANTING GRANTS AND NURSERY HELP",
+  "EIGHT MEDALS AT THE WARRIOR GAMES FOR ADAPTIVE ATHLETE SALANOA-TUIOTI",
+  "NASA PUNCH TIMES A SOLAR STORM TO WITHIN HALF AN HOUR",
+  "A HOME FOR TEACHERS IN GHANA — HOUSING THAT KEEPS CLASS IN SESSION"
  ],
- "updatedCT": "Dec 19, 2026, 6:35 AM CT"
+ "updatedCT": "Dec 19, 2026, 7:35 AM CT"
 }
