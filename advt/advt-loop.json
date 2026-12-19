@@ -43,6 +43,24 @@
    "video": "advt/desk.mp4"
   },
   {
+   "block": "Space & Science",
+   "desc": "An evergreen teaching segment from the station's own studio — no breaking news, just the house learning method: learn one idea, build one tiny thing with it, then teach it back in a single sentence. A qubit — a blend of zero and one — is the example: said plainly, it becomes friendly and clear. Teaches: small steps, repeated, beat big cramming every time. Source: ADVT studio evergreen, from Trevor Galactic's quantum learning path.",
+   "id": "seg-659-teach-it-back",
+   "src": "advt/seg-659-teach-it-back.mp3",
+   "title": "🪐 Spark by Spark: Learn One Idea, Build One Thing, Teach It Back",
+   "video": "advt/tomorrow.mp4",
+   "dur": 40
+  },
+  {
+   "block": "Entertainment",
+   "desc": "An evergreen segment from the station's own universe — Space Cadet, the new album by Trevor Galactic, leads trevorgalactic.com (checked live this run): the album cover, a ten-song player, and the games that go with it — Galactic Go and the Arcade — below, music first with no clutter. Teaches: when a page has one clear purpose, people relax, listen longer, and remember more. Source: trevorgalactic.com, checked live Dec. 18, 2026.",
+   "id": "seg-660-space-cadet-simple",
+   "src": "advt/seg-660-space-cadet-simple.mp3",
+   "title": "🎬 Music First, Kept Simple: Space Cadet Leads the Homepage",
+   "video": "advt/jupiter.mp4",
+   "dur": 37
+  },
+  {
    "block": "American Politics",
    "desc": "The U.S. Department of Agriculture announced a final rule on Dec. 18, 2026 to strengthen the pipeline of American agricultural scientists, per USDA (opened in full). The rule aligns trainee support across National Institute of Food and Agriculture competitive grant programs, directing stipends and assistantships to U.S. citizens and lawful permanent residents, effective Jan. 19, 2027. Under Secretary Dr. Scott Hutchins said producers need a strong domestic pipeline of scientific talent; NIFA Director Dr. Jaye Hamby stressed mentoring, hands-on research and university partnerships. Teaches: big discoveries start when young people are trained on purpose. Source: USDA, Dec. 18, 2026.",
    "id": "seg-657-usda-ag-scientists",
@@ -131,29 +149,13 @@
    "src": "advt/seg-649-x-ambassadors-incomplete.mp3",
    "video": "advt/party.mp4",
    "dur": 50
-  },
-  {
-   "id": "seg-648-workforce-austin",
-   "title": "🇺🇸 Training That Leads to a Job That Lasts: Philadelphia Names a Workforce Leader",
-   "block": "American Politics",
-   "desc": "The William Penn Foundation announced Dec. 18, 2026 that Dannyelle Austin will be the first Program Director for its Workforce Training and Services program, starting Jan. 28, 2027, per the William Penn Foundation, Dec. 18, 2026 (opened in full). She will oversee $5 million–$7 million a year in grantmaking to help Philadelphia residents prepare for, secure and retain family-sustaining employment. At Launchpad she grew a tuition-free, stipended program to nearly 300 young adults, with more than 85 percent completing and every graduate finishing a paid internship; the Foundation's goal is 10,000 people completing training by 2035, with 85 percent still employed a year later. Teaches: training works best when it leads to a real job, with support to stay in it. Source: William Penn Foundation, Dec. 18, 2026.",
-   "src": "advt/seg-648-workforce-austin.mp3",
-   "video": "advt/desk.mp4",
-   "dur": 50
-  },
-  {
-   "id": "seg-647-rex-orange-demos",
-   "title": "🎬 Two Songs Set Free: Rex Orange County Shares His Year-End Demos",
-   "block": "Entertainment",
-   "desc": "Rex Orange County shared a two-pack of demos on Dec. 18, 2026 — 'hate this city' and 'goodbye to love' — per Vireom, Dec. 18, 2026 (opened in full), reporting Billboard's Friday Music Guide. Fresh off his sixth album Dream Fatigue in early November, he said he wanted to set the songs free: 'hate this city' was written during the Dream Fatigue sessions and samples a favorite Bill Withers song, while 'goodbye to love' is a Carpenters cover he has held since 2020. Teaches: sharing work you love, even in demo form, can be a generous way to close a year. Source: Vireom, reporting Billboard, Dec. 18, 2026.",
-   "src": "advt/seg-647-rex-orange-demos.mp3",
-   "video": "advt/party.mp4",
-   "dur": 37
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "SPARK BY SPARK — LEARN ONE IDEA, BUILD ONE THING, TEACH IT BACK",
+  "MUSIC FIRST, KEPT SIMPLE — SPACE CADET LEADS THE HOMEPAGE",
   "GROWING TOMORROW'S AG SCIENTISTS — USDA RULE BUILDS A STUDENT PIPELINE",
   "'NKATEKO' MEANS BLESSING — METROBEATZ RSA EXPANDS HIS ALBUM TO 18 TRACKS",
   "294 NEW GRADUATES — COLORADO SCHOOL OF MINES HOLDS MIDYEAR COMMENCEMENT",
@@ -162,5 +164,5 @@
   "$10.5 MILLION FOR YOUNG MINDS — CIGNA FOUNDATION BACKS YOUTH MENTAL HEALTH",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM LEADS TREVORGALACTIC.COM, WITH GALACTIC GO AND THE ARCADE"
  ],
- "updatedCT": "Dec 18, 2026, 6:35 PM CT"
+ "updatedCT": "Dec 18, 2026, 7:35 PM CT"
 }
