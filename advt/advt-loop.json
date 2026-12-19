@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Saturday, December 19, 2026",
  "headlines": [
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Date to Circle: Jujutsu Kaisen Season 4 Arrives October 2027",
-   "body": "Jujutsu Kaisen Season 4: The Culling Game Part 2 will debut in October 2027, revealed at Jump Festa '27 on Dec. 19, 2026, per Anime News Network. A new trailer introduced Ami Koshimizu as Hana Kurusu and Miyuki Sawashiro as Angel, with Takeru Sato directing and Shota Goshozono as chief director. Source: Anime News Network, Dec. 19, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Cleaner Air, Growing Economy: South Korea's Emissions Fall 18.9%",
-   "body": "South Korea's greenhouse gas emissions in 2024 were 18.9% below 2018, at 691.59 million tons, per its Ministry of Climate, Energy and Environment (Dec. 9, 2026). Its transparency report credits less coal and more carbon-free power, and goes to the UN at the end of December. Sources: Ministry via New Era Korea / Aju Press, Dec. 9, 2026."
-  },
-  {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Hands-On Training Grows: $300,000 for Heavy Equipment Students in North Carolina",
-   "body": "Southeastern Community College has received $300,000 through the North Carolina Community College System's 2026 High-Cost Workforce Start-Up Grant to buy excavators, dozers and skid steers and expand heavy equipment training, part of a $600,000 partnership award with Brunswick Community College, which will launch its program in January 2027. Source: Southeastern Community College, Dec. 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "$5 Million to Train Mining Engineers: WVU Wins a Federal PROSPECT Prize",
-   "body": "The U.S. Department of Energy named West Virginia University a Phase 1 winner of its $5 million PROSPECT prize to train mining engineers and critical minerals professionals, one of 16 universities selected, per the Morgantown Daily News (Dec. 19, 2026). Plans include scholarships, extended-reality labs and college credit for eligible high schoolers. Source: Morgantown Daily News, Dec. 19, 2026."
+   "title": "Welding Bays Next Door to the Factory: 40 More Students a Year in Muncie",
+   "body": "Progress Rail and Ivy Tech Community College in Muncie, Indiana are expanding training for welders and locomotive wiring technicians, per Caterpillar (Dec. 17, 2026). A $300,000 investment adds 10 welding bays and a hands-on wiring lab next to Progress Rail's plant; the full welding program should serve about 40 more students a year from early 2027. Sources: Caterpillar, Dec. 17, 2026; Trains, Dec. 18, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "A Songwriter's Honor, at Last: Lou Reed Joins the Songwriters Hall of Fame",
-   "body": "Lou Reed, Velvet Underground co-founder, has been elected a posthumous inductee into the Songwriters Hall of Fame, per Pitchfork (Dec. 18, 2026). His widow Laurie Anderson will accept the honor at a ceremony in early 2027. Source: Pitchfork via a Songwriters Hall of Fame representative, Dec. 18, 2026."
+   "title": "$13 Billion to Creators: Fans' Small Monthly Support Adds Up on Patreon",
+   "body": "Patreon has paid more than $13 billion to creators since 2013, per Variety via CEO Jack Conte (Dec. 14-15, 2026). The first $1 billion took about six years and the most recent about five months; the platform hosts more than 300,000 creators and more than 25 million paid memberships. Sources: Variety via Net Influencer, Dec. 15, 2026; GoodGoodGood, Dec. 19, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Scholarships First: Penn State Wins $5 Million to Grow Mining Engineers",
+   "body": "The U.S. Department of Energy awarded Penn State $5 million through its PROSPECT Implementation Prize, announced Dec. 17, 2026, part of $70 million for 16 mining schools, per Penn State (Dec. 18, 2026). More than half will go directly to undergraduate students, supporting scholarships, summer research, a new mining engineering minor and new certificates. Source: Penn State University, Dec. 18, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "From Resort Plans to a Preserve: 122 Acres in Hawaii Protected Forever",
-   "body": "eBay founder Pierre Omidyar and his wife Pam have donated 122 acres overlooking Hanalei Bay on Kauai — valued at $91.9 million, the largest gift in Hawaii Land Trust history — to become the Hanalei Iki Preserve, per People and Good News Network (Dec. 10-14, 2026). The land, once slated for a luxury resort, includes a centuries-old fishpond and habitat for endangered native birds and bats. Sources: People, Dec. 10, 2026; Good News Network, Dec. 14, 2026."
+   "title": "Clean Water, Saved Lives: Better Water and Sanitation Have Saved 3.8 Million Lives Since 2000",
+   "body": "Improvements in drinking water, sanitation and hygiene worldwide have saved an estimated 3.8 million lives since 2000, including an estimated 285,000 in 2023 alone, per a new World Health Organization report reported by GoodGoodGood (Dec. 19, 2026). Source: WHO via GoodGoodGood, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Acid Rain Fades: U.S. and EU Sulfur Dioxide Emissions Down About 94% From Their Peaks",
+   "body": "Sulfur dioxide emissions in the United States and European Union have fallen by around 94% from their 1970s and 1980s peaks, per Our World in Data reported by GoodGoodGood (Dec. 19, 2026). Scrubbers, lower-sulfur coal and burning less coal drove the drop in a main cause of acid rain. Source: Our World in Data via GoodGoodGood, Dec. 19, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Clean Energy Skills for 5,500: Massachusetts Awards Nearly $20 Million in Training Grants",
+   "body": "Massachusetts awarded nearly $20 million through 77 Massachusetts Clean Energy Center grants to prepare more than 5,500 residents for clean energy and climatetech jobs, announced Nov. 18, 2026 at Roxbury Community College, per MassCEC. Grants cover training, equipment and student career pathways. Source: Massachusetts Clean Energy Center, Nov. 18, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Progress Rail, a Caterpillar company, and Ivy Tech Community College in Muncie, Indiana are expanding training for welders and locomotive wiring technicians, per Caterpillar (Dec. 17, 2026). A $300,000 investment through Caterpillar's Building the Future Workforce Initiative adds 10 welding bays and a hands-on wiring skills lab at the campus next to Progress Rail's plant; the welding program is at capacity and the bays should serve about 40 more students a year from early 2027. Teaches: when learning sits next door to the job, the distance between a first lesson and a first paycheck gets much shorter. Sources: Caterpillar, Dec. 17, 2026; Trains and Railway Age, Dec. 18, 2026.",
+   "dur": 42,
+   "id": "seg-687-progress-rail-welding",
+   "src": "advt/seg-687-progress-rail-welding.mp3",
+   "title": "🇺🇸 Welding Bays Next Door to the Factory: 40 More Students a Year in Muncie",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Patreon says it has paid more than $13 billion to musicians, podcasters and other creators since its 2013 launch, per Variety via CEO Jack Conte (Dec. 14-15, 2026). The first $1 billion took about six years; the most recent $1 billion took about five months. The platform hosts more than 300,000 creators and more than 25 million paid memberships. Teaches: small, steady support from many people adds up — a membership turns an audience into a community that sustains the work it loves. Sources: Variety via Net Influencer and Muzer, Dec. 15, 2026; GoodGoodGood, Dec. 19, 2026.",
+   "dur": 47,
+   "id": "seg-688-patreon-creators",
+   "src": "advt/seg-688-patreon-creators.mp3",
+   "title": "🎬 $13 Billion to Creators: Fans' Small Monthly Support Adds Up on Patreon",
+   "video": "advt/party.mp4"
   },
   {
    "block": "Entertainment",
@@ -131,35 +149,17 @@
    "src": "advt/seg-678-webb-hebe.mp3",
    "title": "🪐 The First Sunrise: Webb May Have Found the Universe's First Stars in Hebe",
    "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Morgan State University in Baltimore welcomed the largest fall graduating class in its 159-year history — 688 graduates (474 bachelor's, 159 master's, a record 55 doctoral) — capping nearly 2,000 degrees in 2026, up 16% in a year, per Morgan State via EIN Presswire (opened in full). Senator Angela Alsobrooks keynoted: hope is a choice made every morning. Teaches: your timeline does not determine your worth; keep going and reach back to open doors. Source: EIN Presswire / Morgan State University, Dec. 19, 2026.",
-   "dur": 43,
-   "id": "seg-675-morgan-record",
-   "src": "advt/seg-675-morgan-record.mp3",
-   "title": "🇺🇸 A Record Class Walks: Morgan State Graduates Its Largest Fall Class Ever — 688 Strong",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Global Good News",
-   "desc": "Eastern swamp deer in Assam's Manas National Park grew from five in 2006 to 174 by April 2023 after 36 deer were moved from Kaziranga and villagers helped guard them, Elevated India reported (opened in full), citing Scientific Reports; the herd had fallen from 500+ in the 1980s. On Dec. 16, 2026 the park opened the Bodoland Wildlife Rescue and Rehabilitation Centre. Teaches: a comeback takes years of steady care — and it can work. Source: Elevated India, Dec. 19, 2026.",
-   "dur": 41,
-   "id": "seg-676-manas-deer",
-   "src": "advt/seg-676-manas-deer.mp3",
-   "title": "🌍 From Five to 174: Manas Swamp Deer Make a Patient Comeback",
-   "video": "advt/phoenix.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "A DATE TO CIRCLE — JUJUTSU KAISEN SEASON 4 ARRIVES OCTOBER 2027",
-  "CLEANER AIR, GROWING ECONOMY — SOUTH KOREA'S EMISSIONS FALL 18.9%",
-  "HANDS-ON TRAINING GROWS — $300,000 FOR HEAVY EQUIPMENT STUDENTS IN NORTH CAROLINA",
-  "$5 MILLION TO TRAIN MINING ENGINEERS — WVU WINS FEDERAL PROSPECT PRIZE",
-  "LOU REED JOINS THE SONGWRITERS HALL OF FAME, LAURIE ANDERSON TO ACCEPT",
-  "FROM RESORT PLANS TO A PRESERVE — 122 ACRES IN HAWAII PROTECTED FOREVER"
+  "WELDING BAYS NEXT DOOR TO THE FACTORY — 40 MORE STUDENTS A YEAR IN MUNCIE",
+  "$13 BILLION TO CREATORS — FANS' SMALL MONTHLY SUPPORT ADDS UP ON PATREON",
+  "SCHOLARSHIPS FIRST — PENN STATE WINS $5 MILLION TO GROW MINING ENGINEERS",
+  "CLEAN WATER, SAVED LIVES — 3.8 MILLION LIVES SAVED SINCE 2000",
+  "ACID RAIN FADES — SULFUR DIOXIDE DOWN ABOUT 94% FROM ITS PEAKS",
+  "CLEAN ENERGY SKILLS FOR 5,500 — MASSACHUSETTS AWARDS NEARLY $20 MILLION"
  ],
- "updatedCT": "Dec 19, 2026, 8:35 AM CT"
+ "updatedCT": "Dec 19, 2026, 9:35 AM CT"
 }
