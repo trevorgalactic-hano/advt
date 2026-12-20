@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Saturday, December 19, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Strong Communities Act Passes the Senate",
-   "body": "The Senate passed S. 1316, the Strong Communities Act, as amended, by unanimous consent on Dec. 19, 2026, per the U.S. Senate Daily Press Gallery — Senator Gary Peters achieved unanimous consent at 3:24 p.m. The bipartisan bill lets COPS grant funds pay for local recruits to attend schools or academies if they agree to serve in law enforcement agencies in their own communities, with at least four years of service near home. It still needs the House. Sources: U.S. Senate Daily Press Gallery, Dec. 19, 2026; GovInfo, S. 1316 text."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Faye Wong Returns After 23 Years With a Surprise EP",
-   "body": "Faye Wong surprise-released Named Faye Wong on Dec. 15, 2026, per The FADER — her first new studio project in 23 years, since To Love (2003). The eight-track EP has six songs and two interludes, made with longtime collaborator Zhang Yadong, and UMG Taiwan confirmed it. A related exhibition runs Jan. 1-14, 2027 at Beijing's UCCA Center for Contemporary Art. Sources: The FADER, Dec. 15, 2026; Hypebeast, Dec. 2026; DMUSICX Weekly, Dec. 19, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "House Passes Health Package 358-6 to Block the 2027 Medicare Doctor Pay Cut",
-   "body": "The House passed the Health Care Extenders and Improvement Act by 358-6, per Future News USA (Dec. 19, 2026), reporting Becker's Hospital Review. The bipartisan package would raise Medicare physician payments by about 2.4% for 2027 instead of letting a scheduled cut take effect, ban spread pricing by pharmacy benefit managers in Medicaid, and write hospital price-posting into law. Nothing takes effect unless the Senate passes the same text and the President signs it. Sources: Future News USA, Dec. 19, 2026; Becker's Hospital Review via Future News USA."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Ayra Starr and Obongjayar Release 'Something Good'",
-   "body": "Ayra Starr and Obongjayar released 'Something Good' on Dec. 18, 2026, per DancehallMag and Pop Culture Pit — the second single from the Children of Blood and Bone soundtrack, executive produced by Tems. Ayra Starr also makes her acting debut in the film, directed by Gina Prince-Bythewood from Tomi Adeyemi's novel, which premiered in Lagos on Dec. 8 and opens in theatres Jan. 15, 2027, the same day the full soundtrack arrives. Sources: DancehallMag, Dec. 18, 2026; Imprint Entertainment via Pop Culture Pit, Dec. 19, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Mother Dingo Leads a Traveller to Her Buried Pup",
-   "body": "Wildlife educator Chris Wallace freed a young dingo pup trapped beneath sand in a collapsed den in Australia's Simpson Desert and reunited it with its mother, per GoodWorld (Dec. 19, 2026), reporting ABC News and Good News Network. Wallace told ABC News on Dec. 6 that the mother howled near his vehicle to get his attention; he dug the pup free and used bottled water to clear sand from its face. Sources: GoodWorld, Dec. 19, 2026; ABC News Australia via GoodWorld; People, Dec. 2026."
+   "title": "Randy Newman Releases His First Non-Soundtrack Song in Six Years",
+   "body": "Randy Newman released Take Me Back (My Night of Glory) on Dec. 18, 2026, per TomAI (Dec. 19, 2026), reporting Entertainment Weekly and Nonesuch Records — his first non-soundtrack song in six years. The solo piano-and-vocal track looks back to June, when the 83-year-old Newman and Taylor Swift sang You've Got a Friend in Me together at the Toy Story 5 premiere in Los Angeles. Sources: TomAI, Dec. 19, 2026; Entertainment Weekly; Parade; Nonesuch Records; Stereogum."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Roman Telescope Commissioning Data Finds Ancient Galaxy Candidates",
-   "body": "The Nancy Grace Roman Space Telescope's commissioning data, covering 1.156 square degrees across Abell 3128, EDF-N and COSMOS, has yielded candidate galaxies like GN-z11 at redshift about 10, plus galaxy pairs and clustering data from redshift 5 to 10, per Space Pulse (Dec. 19, 2026), reporting arXiv. The same dataset identified 197 probable galaxy-scale strong gravitational lenses. Sources: Space Pulse, Dec. 19, 2026; arXiv via Space Pulse."
+   "title": "Tiny Colorado Shrew Is the First New U.S. Land Mammal Found in Nearly 90 Years",
+   "body": "Scientists have described the Miipuvuchi shrew, 3 inches long and lighter than a nickel, found in Colorado's San Juan Mountains — the first land mammal discovered in the United States in nearly nine decades, per Phys.org and AFP (Dec. 19, 2026). Named after the Ute word for tiny, it was confirmed by CT scans and genomic analysis in work led by University of Colorado Boulder professor Christy McCain, published in the Journal of Mammalogy. Sources: Phys.org / AFP, Dec. 19, 2026; Journal of Mammalogy; University of Colorado Boulder."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Bipartisan Veterans Package Heads to the President",
+   "body": "Congress has passed H.R. 9237, the Major Richard Star Take Care of America's Veterans Act — the House agreed to the Senate version 372-51 on Dec. 16, 2026, per the American Society of Anesthesiologists (Dec. 17, 2026) and Congress.gov. The package of 60-plus bipartisan measures would let about 59,000 combat-injured veterans receive both retirement and disability pay, strengthen VA physician recruitment, and expand VA VET TEC tech training to artificial intelligence and semiconductor careers, per AZ Free News (Dec. 19, 2026). It awaits the President's signature and is not law yet. Sources: ASA, Dec. 17, 2026; AZ Free News, Dec. 19, 2026; 3MinuteRead, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "eBay Founder Donates 122 Acres on Kauai to Conservation",
+   "body": "eBay founder Pierre Omidyar and his wife Pam have donated 122 acres of land on Kauai's north shore overlooking Hanalei Bay — land once slated for a luxury resort — to Hawaii Land Trust, a nonprofit that preserves natural and cultural lands across the Hawaiian Islands, per GoodGoodGood (Dec. 19, 2026). Sources: GoodGoodGood, Dec. 19, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "NASA Funds 11 Futuristic Concepts, From Enceladus Robots to a Giant Starshade",
+   "body": "NASA's Innovative Advanced Concepts (NIAC) program has awarded continued funding to 11 projects, per Space Pulse (Dec. 19, 2026) — including the STASH torpor suite for astronaut health, LEAP jumping robots for Saturn's moon Enceladus, the MAGGIE solar-electric aircraft for Mars, and the HOEE 100-meter starshade concept for imaging Earth-like exoplanets. Sources: Space Pulse, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Volunteering Hits a Record: 83.8 Million People Gave Their Time in 2025",
+   "body": "A new study found that 83.8 million people volunteered across the United States in 2025 — an all-time high, per GoodGoodGood's weekly roundup (Dec. 19, 2026). It is a bright sign for young adults starting out: giving time is also how skills, mentors and first jobs are found. Sources: GoodGoodGood, Dec. 19, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Randy Newman released Take Me Back (My Night of Glory) on Dec. 18, 2026, per TomAI (Dec. 19, 2026), reporting Entertainment Weekly, Parade, Nonesuch Records and Stereogum — his first non-soundtrack song in six years. The solo piano-and-vocal track, recorded in his Los Angeles home studio, looks back to June, when the 83-year-old Newman and Taylor Swift sang You've Got a Friend in Me together at the Toy Story 5 premiere in Los Angeles; Newman wrote the film's score and Swift wrote a song for it. He first performed it Dec. 8 at Largo at the Coronet, with Swift in the audience. Teaches: a three-minute piano song can hold a whole career of gratitude. Sources: TomAI, Dec. 19, 2026; Entertainment Weekly; Nonesuch Records.",
+   "dur": 44,
+   "id": "seg-711-randy-newman-glory",
+   "src": "advt/seg-711-randy-newman-glory.mp3",
+   "title": "🎬 Randy Newman's First Non-Soundtrack Song in Six Years Is About Singing With Taylor Swift",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Scientists have described the Miipuvuchi shrew (Sorex miipuvuchi), a tiny new species found in Colorado's southern Rocky Mountains — the first land mammal discovered in the United States in nearly nine decades, per Phys.org and AFP (Dec. 19, 2026). It is 3 inches (7.6 cm) long, lighter than a nickel, and named after the Ute word for tiny. University of Colorado Boulder professor Christy McCain led the work, published in the Journal of Mammalogy; CT scans and genomic analysis confirmed a distinct species living only between 7,600 and 8,500 feet in the San Juan Mountains. The last U.S. land mammal found from new specimens was a Texas pocket mouse in 1938. Teaches: there are still new things to find in your own backyard, if you look closely and patiently. Sources: Phys.org / AFP, Dec. 19, 2026; Journal of Mammalogy; University of Colorado Boulder.",
+   "dur": 46,
+   "id": "seg-712-miipuvuchi-shrew",
+   "src": "advt/seg-712-miipuvuchi-shrew.mp3",
+   "title": "🪐 Three Inches Long: A Tiny Colorado Shrew Is the First New U.S. Land Mammal Found in Nearly 90 Years",
+   "video": "advt/jupiter.mp4"
   },
   {
    "block": "Politics",
@@ -131,36 +149,17 @@
    "src": "advt/seg-702-jaguar-refuge.mp3",
    "title": "🌍 Brazil's New Jaguar Refuge Is Larger Than Belgium",
    "video": "advt/tomorrow.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Rockstar Games has handed France's National Library (BnF) a vast collection of sketches, documents and drafts from Grand Theft Auto VI for safekeeping, per Smithsonian Magazine (Dec. 18, 2026), reporting AFP. Handed over on Dec. 3, 2026, the archive includes internal documents never shown before — intermediate stages, sketches and working versions — preserved like a writer's drafts among the library's more than 40 million items, alongside works by Hugo and Mozart. The BnF has collected more than 25,000 video game-related items since 1992; researchers can access the GTA VI materials beginning in 2027. Teaches: save your drafts — the messy middle is how the next creators learn. Sources: Smithsonian Magazine, Dec. 18, 2026; AFP via Smithsonian; Game Dev Wire, Dec. 19, 2026.",
-   "id": "seg-699-gta-library",
-   "src": "advt/seg-699-gta-library.mp3",
-   "title": "🎬 Like a Writer's Drafts: France's National Library Will Preserve How GTA VI Was Made",
-   "video": "advt/tickets.mp4",
-   "dur": 44
-  },
-  {
-   "block": "Space & Science",
-   "desc": "A SpaceX Falcon 9 launched 24 Amazon Leo broadband satellites on mission LF-04 from Space Launch Complex 40 at Cape Canaveral Space Force Station at 6:18 a.m. EST on Dec. 19, 2026, per Amazon Leo and Spaceflight Now (Dec. 19, 2026). Amazon confirmed contact with all 24, deployed at about 465 kilometers (289 miles), expanding the constellation to more than 450 satellites in orbit; they will be raised to about 630 kilometers (392 miles) after checkouts, overseen by Amazon's operations center in Redmond, Washington. First-stage booster B1080 flew its 30th mission and landed on the droneship A Shortfall of Gravitas. It was the fourth of 13 planned Falcon 9 missions for Leo, formerly Project Kuiper. Teaches: build big things step by step, reuse what works, and even rivals can cooperate. Sources: Amazon Leo mission updates, Dec. 19, 2026; Spaceflight Now via Andromeda Observer and Space.com, Dec. 19, 2026.",
-   "id": "seg-700-amazon-leo",
-   "src": "advt/seg-700-amazon-leo.mp3",
-   "title": "🪐 Past 450 in Orbit: Falcon 9 Launches 24 More Amazon Leo Satellites",
-   "video": "advt/jupiter.mp4",
-   "dur": 46
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "STRONG COMMUNITIES ACT PASSES THE SENATE",
-  "FAYE WONG RETURNS AFTER 23 YEARS WITH A SURPRISE EP",
-  "HOUSE PASSES HEALTH PACKAGE 358-6 TO BLOCK THE 2027 MEDICARE DOCTOR PAY CUT",
-  "AYRA STARR AND OBONGJAYAR RELEASE 'SOMETHING GOOD'",
-  "A MOTHER DINGO LEADS A TRAVELLER TO HER BURIED PUP",
-  "ROMAN TELESCOPE FINDS ANCIENT GALAXY CANDIDATES",
+  "RANDY NEWMAN'S FIRST NON-SOUNDTRACK SONG IN SIX YEARS IS ABOUT SINGING WITH TAYLOR SWIFT",
+  "TINY COLORADO SHREW IS THE FIRST NEW U.S. LAND MAMMAL FOUND IN NEARLY 90 YEARS",
+  "BIPARTISAN VETERANS PACKAGE HEADS TO THE PRESIDENT",
+  "EBAY FOUNDER DONATES 122 ACRES ON KAUAI TO CONSERVATION",
+  "NASA FUNDS 11 FUTURISTIC CONCEPTS, FROM ENCELADUS ROBOTS TO A GIANT STARSHADE",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING AT TREVORGALACTIC.COM"
  ],
- "updatedCT": "Dec 19, 2026, 8:35 PM CT"
+ "updatedCT": "Dec 19, 2026, 9:35 PM CT"
 }
