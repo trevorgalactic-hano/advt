@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 20, 2026",
  "headlines": [
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Dune: Part Three Heads for a Franchise-Best $85 Million Weekend",
-   "body": "Denis Villeneuve's trilogy finale took about $40 million on Friday, Dec. 18, including previews, and is heading for about $85 million for the weekend — ahead of Dune: Part Two's $82.5 million franchise record — even while opening the same weekend as a record-chasing Avengers film, per Deadline estimates. Opening audiences gave it an A- CinemaScore. Sources: Deadline via Collider, Dec. 19, 2026; SlashFilm, Dec. 19, 2026; Orbit News Network, Dec. 19, 2026."
-  },
-  {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Virginia Beach Expands Paid College Internships From 20 to About 48",
-   "body": "Virginia Beach has grown its paid, year-round college internship program from 20 interns in 2023 to about 48 expected in 2026, across city departments, after a $50,000 budget infusion created eight new paid roles and funding was continued for four straight years — a paid first step into public service for young adults. Sources: All Virginia News, Dec. 19, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Egyptian Archaeologists Uncover a Rare Burial Collection in Luxor",
-   "body": "Egyptian archaeologists have uncovered a rare burial collection in Luxor, per GoodWorld (Dec. 19, 2026) — a reminder that careful digging can still bring new chapters of an ancient city to light for students and historians everywhere. Sources: GoodWorld, Dec. 19, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "All Four Evangelion Rebuild Films Arrive on Netflix Worldwide",
-   "body": "The four Evangelion Rebuild films, released from 2007 to 2021, joined Netflix worldwide on Dec. 18, 2026, completing the collection alongside the television series and both 1997 films, and ending their years on Prime Video, per Orbit News Network. Sources: Orbit News Network, Dec. 19, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Traveller Frees a Dingo Pup Trapped Beneath Desert Sand",
-   "body": "A wildlife educator travelling through Australia's Simpson Desert freed a young dingo from a collapsed den and reunited it with its mother, per GoodWorld (Dec. 19, 2026). A small act of attention, a family back together. Sources: GoodWorld, Dec. 19, 2026."
+   "title": "Senate Passes Protect College Sports Act 71-27, Heads to the President's Desk",
+   "body": "The U.S. Senate voted 71-27 early Sunday morning, Dec. 20, 2026, to pass the Protect College Sports Act, per USA TODAY (Dec. 20, 2026). The bill sets national standards for name, image and likeness pay, limits athletes to one transfer without penalty, and keeps five years of eligibility. The House cleared it Dec. 15. It is not law until the President signs it. Sources: USA TODAY, Dec. 20, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Four Satellites Help Scientists Time a Solar Storm to Within Half an Hour",
-   "body": "In a test using data from a past eruption, NASA's PUNCH mission — four satellites working as one — let researchers follow a cloud of solar material almost all the way to Earth and time a solar storm to within half an hour, per GoodWorld (Dec. 19, 2026), reporting NASA's PUNCH mission. Better timing means better warnings for power grids and satellites. Sources: GoodWorld, Dec. 19, 2026; NASA PUNCH mission."
+   "title": "NASA Sends Single Photons Between a Flying Plane and the Ground in a U.S. First",
+   "body": "NASA announced Dec. 18, 2026 that its QUARC team at Glenn Research Center sent individual particles of light from a Pilatus PC-12 aircraft to a rooftop telescope in Cleveland — a first for U.S. researchers, per NASA via The Defense News (Dec. 19, 2026). Lead engineer John Lekki said the test worked close to expectations. Sources: NASA, Dec. 18, 2026; The Defense News, Dec. 19, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "My Hero Academia Gets a Fifth Movie, With Its Creator in Charge for the First Time",
+   "body": "A fifth My Hero Academia anime film was announced Dec. 19, 2026 at Jump Festa 2027 in Chiba, Japan, per Oricon and Anime News Network. Creator Kohei Horikoshi will serve as executive producer for the first time, telling an untold story: the moment One For All's last embers fade from Deku, and his U.A. High life after that. Kenji Nagasaki directs at BONES FILM; no release date yet. Sources: Oricon, Dec. 19, 2026; Anime News Network, Dec. 19, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Avengers: Doomsday Reaches $318.4 Million Worldwide in Two Days",
+   "body": "Avengers: Doomsday reached $318.4 million worldwide through Friday, Dec. 18, 2026 — $243.4 million across 49 international markets plus a record $75 million in North American previews — per Deadline estimates reported by Orbit News Network (Dec. 19, 2026). Deadline puts the North American weekend at $360 million to $380 million, chasing the $360 million opening record. Figures are estimates until studio weekend numbers land Sunday. Sources: Deadline via Orbit News Network, Dec. 19, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Women in Odisha Rescue Horseshoe Crabs From Discarded Fishing Nets",
+   "body": "Volunteers in Odisha, India — including 60-year-old Pratima Parida — freed horseshoe crabs from ghost nets and returned stranded animals to the sea, per The Better India (Dec. 19, 2026). From April to May, volunteers cleared more than 2,270 ghost nets and rescued 211 horseshoe crabs at breeding hotspots, according to Wildlife Trust of India data. Sources: The Better India, Dec. 19, 2026; Wildlife Trust of India."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Boat-Based Fossil Search Leads to a Newly Named Dinosaur in Zimbabwe",
+   "body": "A fossil search that began from a boat has led to a newly named dinosaur in Zimbabwe, per GoodWorld (Dec. 19, 2026). A lucky day on the water became a new chapter in the fossil record — proof that careful looking still finds wonders. Sources: GoodWorld, Dec. 19, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Politics",
+   "desc": "The U.S. Senate voted 71-27 early Sunday morning, Dec. 20, 2026, to pass the Protect College Sports Act and send it to President Trump's desk, per USA TODAY (Dec. 20, 2026). The bill sets national standards for name, image and likeness pay, limits athletes to one transfer without penalty, and keeps five years of eligibility. The House cleared it Dec. 15. It is not law until the President signs it. Teaches: big changes take both chambers, then a signature. Sources: USA TODAY, Dec. 20, 2026.",
+   "dur": 37,
+   "id": "seg-719-college-sports-act",
+   "src": "advt/seg-719-college-sports-act.mp3",
+   "title": "🇺🇸 Senate Passes Protect College Sports Act 71-27, Heads to the President's Desk",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA announced Dec. 18, 2026 that its QUARC team at Glenn Research Center sent individual particles of light — single photons — from a Pilatus PC-12 aircraft to a rooftop telescope in Cleveland, a first for U.S. researchers, per NASA via The Defense News (Dec. 19, 2026). Lead engineer John Lekki said the test worked close to expectations. Two more flight campaigns will try sharing quantum entanglement over distance. Teaches: future quantum networks may fly, bridging gaps fibre cables cannot cross. Sources: NASA, Dec. 18, 2026; The Defense News, Dec. 19, 2026.",
+   "dur": 42,
+   "id": "seg-720-nasa-quarc-photons",
+   "src": "advt/seg-720-nasa-quarc-photons.mp3",
+   "title": "🪐 NASA Sends Single Photons Between a Flying Plane and the Ground in a U.S. First",
+   "video": "advt/jupiter.mp4"
   },
   {
    "block": "Politics",
@@ -131,36 +149,18 @@
    "title": "🎬 Faye Wong Returns After 23 Years With a Surprise EP",
    "video": "advt/party.mp4",
    "dur": 40
-  },
-  {
-   "block": "Politics",
-   "desc": "Congress cleared the bipartisan America the Beautiful Act this week, per the Associated Press via Brownstone Worldwide (Dec. 19, 2026) and Lamp & Trail (Dec. 18, 2026): the Senate gave final approval on Dec. 17, 2026 after the House voted 408-15 on Dec. 16, led by Senators Steve Daines (R-MT) and Angus King (I-ME). The bill renews the National Parks and Public Land Legacy Restoration Fund through fiscal 2028, up to $1.8 billion a year for two years, to fix trails, campgrounds, roads and water systems; the National Park Service alone faces a maintenance backlog of about $24 billion. The fund dates to the 2020 Great American Outdoors Act. The bill heads to President Trump, who is expected to sign; a signature had not been confirmed at publication. Teaches: stewardship means fixing what we already love. Sources: Associated Press, Dec. 2026; House Natural Resources Committee; Sen. John Hoeven, Dec. 2026.",
-   "id": "seg-707-parks-beautiful",
-   "src": "advt/seg-707-parks-beautiful.mp3",
-   "title": "🇺🇸 Congress Clears $1.8 Billion a Year to Fix America's Parks",
-   "video": "advt/desk.mp4",
-   "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Saturday Night Live airs its annual Christmas episode tonight, Saturday, December 19, 2026, at 11:30 p.m. ET on NBC and Peacock, per Radio Jox (Dec. 19, 2026). Timothee Chalamet hosts for the fourth time, one day after Dune: Part Three opened in theaters, and Charli xcx is the musical guest — her fourth turn as musical guest and sixth appearance overall. She caps a busy 2026 with two albums — February's Wuthering Heights soundtrack, which opened at No. 8 on the Billboard 200, and July's Music, Fashion, Film, which climbed to No. 3 — a Lollapalooza headline run and three 2027 Grammy nominations. She told readers Dec. 10 she plans to step back from solo recording for most of 2027 to write and produce for other artists. Teaches: writing for others can be the biggest stage of all. Source: Radio Jox, Dec. 19, 2026.",
-   "id": "seg-708-snl-charli",
-   "src": "advt/seg-708-snl-charli.mp3",
-   "title": "🎬 SNL's Christmas Finale Tonight: Chalamet Hosts, Charli xcx Sings",
-   "video": "advt/party.mp4",
-   "dur": 50
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "DUNE: PART THREE HEADS FOR A FRANCHISE-BEST $85 MILLION WEEKEND",
-  "VIRGINIA BEACH EXPANDS PAID COLLEGE INTERNSHIPS FROM 20 TO ABOUT 48",
-  "EGYPTIAN ARCHAEOLOGISTS UNCOVER A RARE BURIAL COLLECTION IN LUXOR",
-  "ALL FOUR EVANGELION REBUILD FILMS ARRIVE ON NETFLIX WORLDWIDE",
-  "TRAVELLER FREES A DINGO PUP TRAPPED BENEATH DESERT SAND",
-  "FOUR SATELLITES HELP SCIENTISTS TIME A SOLAR STORM TO WITHIN HALF AN HOUR",
+  "SENATE PASSES PROTECT COLLEGE SPORTS ACT 71-27, HEADS TO THE PRESIDENT'S DESK",
+  "NASA SENDS SINGLE PHOTONS BETWEEN A FLYING PLANE AND THE GROUND IN A U.S. FIRST",
+  "MY HERO ACADEMIA GETS A FIFTH MOVIE, WITH ITS CREATOR IN CHARGE FOR THE FIRST TIME",
+  "AVENGERS: DOOMSDAY REACHES $318.4 MILLION WORLDWIDE IN TWO DAYS",
+  "WOMEN IN ODISHA RESCUE HORSESHOE CRABS FROM DISCARDED FISHING NETS",
+  "BOAT-BASED FOSSIL SEARCH LEADS TO A NEWLY NAMED DINOSAUR IN ZIMBABWE",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING AT TREVORGALACTIC.COM"
  ],
- "updatedCT": "Dec 20, 2026, 12:35 AM CT"
+ "updatedCT": "Dec 20, 2026, 1:35 AM CT"
 }
