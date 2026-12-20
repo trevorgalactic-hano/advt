@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Sunday, December 20, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Senate Confirms 103 Nominees in One 50-47 Package, Topping 700 for the Congress",
-   "body": "The U.S. Senate confirmed 103 executive nominees in a single package by a 50-47 vote early Sunday, Dec. 20, 2026, per the Senate Judiciary Committee. The Judiciary names in the package were five U.S. Attorneys, nine U.S. Marshals, four U.S. Sentencing Commissioners and a U.S. Parole Commissioner, with agency leaders and ambassadors in the wider package, per USA TODAY. The Senate has now confirmed more than 700 executive nominees since January 2025. Sources: Senate Judiciary Committee, Dec. 20, 2026; USA TODAY, Dec. 20, 2026."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Song Hye-kyo Wins Rookie Award in 30th Year Since Debut",
-   "body": "Song Hye-kyo won the Rookie Award at the 4th Pinggyego Awards in the 30th year since her debut, per Sportschosun via Top News 24 (Dec. 20, 2026). The ceremony premiered Dec. 20 on the DdeunDdeun YouTube channel. The award recognized her talk-show appearance with hosts Yoo Jae-suk and Yang Se-chan, alongside co-star Gong Yoo; producers chose the winners from 32 episodes and 38 guests, and she accepted by video message. Sources: Sportschosun via Top News 24, Dec. 20, 2026; allkpop."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Cuba Ends 2026 With 1,500 Megawatts of Solar Capacity",
-   "body": "Cuba ends 2026 with 1,500 megawatts of installed solar capacity, per Apprised News (Dec. 20, 2026) reporting Africanews. More than 190,000 Cuban homes now have solar panels, expanding power supply. It is a concrete, countable milestone — megawatts installed and homes reached. Sources: Africanews via Apprised News, Dec. 20, 2026."
+   "title": "Timothée Chalamet Hosts SNL's Christmas Episode With Charli XCX",
+   "body": "Timothée Chalamet hosts Saturday Night Live's Christmas episode on Dec. 20, 2026, with Charli XCX as musical guest, per Billboard. It is Chalamet's fourth time hosting and Charli XCX's fourth appearance on the program, and the final SNL episode of 2026 — one day after Chalamet's Dune: Part Three opened in theaters. Sources: Billboard via UpcomingSounds, Dec. 20, 2026; We Are Pop Culture, Dec. 20, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Telescope Sharpens Its Vision 1,000 Times a Second to Split Twin Red Dwarfs",
-   "body": "A new adaptive optics system on the Gran Telescopio Canarias corrects for atmospheric blur 1,000 times per second, per Plaintext Today (Dec. 20, 2026). It allowed the ground-based telescope to separate the two red dwarf stars in the DG Canum Venaticorum system in infrared images — sharpening the view from the ground instead of waiting for space. Sources: Plaintext Today, Dec. 20, 2026."
+   "title": "Crew-13 Dragon to Switch Space Station Ports on December 21",
+   "body": "Four Crew-13 astronauts — NASA's Jessica Watkins and Luke Delaney, Canada's Joshua Kutryk and Roscosmos cosmonaut Sergey Teteryatnikov — will undock their SpaceX Dragon on Dec. 21, 2026 and redock it at the Harmony module's space-facing port, per NASA. The brief flight clears Harmony's forward port for Boeing's Starliner-1 mission and will be the sixth crewed Dragon port relocation at the station. Sources: NASA via IWN News, Dec. 18, 2026."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "'The Fellowship of the Ring' Turns 25",
-   "body": "'The Fellowship of the Ring,' the first film in Peter Jackson's Lord of the Rings trilogy, turned 25 years old, per Plaintext Today (Dec. 20, 2026). NPR looked back at how it was made and its place in film history — a quarter-century on, the journey that introduced a generation to Middle-earth is still being retold and rewatched. Sources: NPR via Plaintext Today, Dec. 20, 2026."
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Senate Unanimously Approves a New Workplace Ethics Rule",
+   "body": "Lawmakers unanimously approved a rule barring senators from romantic relationships with other senators or any Senate employees, per USA TODAY (Dec. 20, 2026), in the Senate's final sprint before the holidays. USA TODAY described the shift as prompted by an ethical reckoning on Capitol Hill this year. It is a plain, constructive standard: clear boundaries at work protect everyone. Sources: USA TODAY, Dec. 20, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Guwahati Hospital Completes First Multi-Organ Harvest in India's Northeast",
-   "body": "Guwahati Medical College and Hospital has successfully performed its first multi-organ harvest, following the donation of six organs by 54-year-old Simanta Goswami, per Finally Some Good News (Dec. 20, 2026). A first for Northeast India — one act of donation, six organs, and a new capability proven for the region. Sources: Finally Some Good News, Dec. 20, 2026."
+   "title": "AI Meal Swaps Make Everyday Meals Healthier and Cheaper in Tests",
+   "body": "Researchers developed an AI system that finds one to three ingredient swaps to make everyday meals healthier and cheaper, per Plaintext Today (Dec. 20, 2026). In computer tests, the swaps improved nutritional quality by 10% and cut meal costs by up to 34% — small changes a young cook starting out can actually use. Sources: Plaintext Today, Dec. 20, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "One Catalyst That Can Run Seven Different Reactions",
+   "body": "Scripps Research chemists designed a single palladium catalyst that can carry out seven different reactions to make chiral molecules — 3D molecules that are hard to produce and are used in drug discovery — per Plaintext Today (Dec. 20, 2026), reporting results published in Science. One tool doing seven jobs could widen what drug researchers can build. Sources: Science via Plaintext Today, Dec. 20, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "A 23,000-Year-Old Burial Shows Ice Age Journeys Across a Continent",
+   "body": "Researchers sequenced ancient genomes from southwestern France and report in Nature that a woman buried about 23,000 years ago at Cuzoul de Vers carried Siberian DNA, per Plaintext Today (Dec. 20, 2026). They say it points to long-distance contact between populations during the last ice age — people were traveling and connecting far earlier than we often picture. Sources: Nature via Plaintext Today, Dec. 20, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Timothée Chalamet hosts Saturday Night Live's Christmas episode on Dec. 20, 2026, with Charli XCX as musical guest, per Billboard (Dec. 20, 2026). It is Chalamet's fourth time hosting and Charli XCX's fourth appearance on the program, and it is the final SNL episode of 2026. The episode lands one day after Chalamet's Dune: Part Three opened in theaters. Teaches: a holiday tradition stays fresh when familiar faces return in new roles. Sources: Billboard via UpcomingSounds, Dec. 20, 2026; We Are Pop Culture, Dec. 20, 2026.",
+   "id": "seg-729-snl-christmas",
+   "src": "advt/seg-729-snl-christmas.mp3",
+   "title": "🎬 Timothée Chalamet Hosts SNL's Christmas Episode With Charli XCX",
+   "video": "advt/party.mp4",
+   "dur": 40
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Four Crew-13 astronauts will undock their SpaceX Dragon from the International Space Station and redock it to another port on Monday, Dec. 21, 2026, per NASA. NASA astronauts Jessica Watkins and Luke Delaney, Canadian Space Agency astronaut Joshua Kutryk and Roscosmos cosmonaut Sergey Teteryatnikov will move from the forward port of the Harmony module to its space-facing port, clearing the forward port for Boeing's Starliner-1 mission. It will be the sixth time a crewed Dragon has changed ports at the station. Teaches: sometimes progress is making room, so the next crew can arrive. Sources: NASA station update and media advisory via IWN News, Dec. 18, 2026.",
+   "id": "seg-730-crew13-dragon",
+   "src": "advt/seg-730-crew13-dragon.mp3",
+   "title": "🪐 Crew-13 Dragon to Switch Space Station Ports on December 21",
+   "video": "advt/jupiter.mp4",
+   "dur": 46
   },
   {
    "block": "Politics",
@@ -131,36 +149,18 @@
    "src": "advt/seg-720-nasa-quarc-photons.mp3",
    "title": "🪐 NASA Sends Single Photons Between a Flying Plane and the Ground in a U.S. First",
    "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "Politics",
-   "desc": "The City of Virginia Beach has expanded its college internship program from 20 interns in 2023 to about 48 expected in 2026, per All Virginia News (Dec. 19, 2026). The roles are paid and run year-round across city departments, after a $50,000 budget infusion created eight new paid roles, with dedicated funding continued for four consecutive years. Teaches: a first job should open the door, not charge you to walk through it — paid first steps let every student afford to start. Sources: All Virginia News, Dec. 19, 2026.",
-   "dur": 40,
-   "id": "seg-717-virginia-beach-internships",
-   "src": "advt/seg-717-virginia-beach-internships.mp3",
-   "title": "🇺🇸 Virginia Beach Triples Paid College Internships, From 20 to About 48",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Dune: Part Three took about $40 million on Friday, December 18, 2026, including previews, and is heading for about $85 million for its opening weekend — ahead of Dune: Part Two's $82.5 million franchise record — per Deadline estimates reported Dec. 19, 2026 by Collider, SlashFilm and Orbit News Network. It opened second, the same weekend as a record-chasing Avengers film, and opening audiences gave it an A- CinemaScore. Teaches: you do not have to beat everyone to do your best work yet. Sources: Deadline via Collider, Dec. 19, 2026; SlashFilm, Dec. 19, 2026; Orbit News Network, Dec. 19, 2026.",
-   "dur": 40,
-   "id": "seg-718-dune-franchise-best",
-   "src": "advt/seg-718-dune-franchise-best.mp3",
-   "title": "🎬 Dune: Part Three Heads for a Franchise-Best $85 Million Weekend",
-   "video": "advt/tickets.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "SENATE CONFIRMS 103 NOMINEES IN ONE 50-47 PACKAGE, TOPPING 700 FOR THE CONGRESS",
-  "SONG HYE-KYO WINS ROOKIE AWARD IN 30TH YEAR SINCE DEBUT",
-  "CUBA ENDS 2026 WITH 1,500 MEGAWATTS OF SOLAR CAPACITY",
-  "TELESCOPE SHARPENS ITS VISION 1,000 TIMES A SECOND TO SPLIT TWIN RED DWARFS",
-  "'THE FELLOWSHIP OF THE RING' TURNS 25",
-  "GUWAHATI HOSPITAL COMPLETES FIRST MULTI-ORGAN HARVEST IN INDIA'S NORTHEAST",
+  "TIMOTHÉE CHALAMET HOSTS SNL'S CHRISTMAS EPISODE WITH CHARLI XCX",
+  "CREW-13 DRAGON TO SWITCH SPACE STATION PORTS ON DECEMBER 21",
+  "SENATE UNANIMOUSLY APPROVES A NEW WORKPLACE ETHICS RULE",
+  "AI MEAL SWAPS MAKE EVERYDAY MEALS HEALTHIER AND CHEAPER IN TESTS",
+  "ONE CATALYST THAT CAN RUN SEVEN DIFFERENT REACTIONS",
+  "A 23,000-YEAR-OLD BURIAL SHOWS ICE AGE JOURNEYS ACROSS A CONTINENT",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING AT TREVORGALACTIC.COM"
  ],
- "updatedCT": "Dec 20, 2026, 5:35 AM CT"
+ "updatedCT": "Dec 20, 2026, 6:35 AM CT"
 }
