@@ -3,33 +3,33 @@
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Minnesota Housing Approves $170.8 Million for 2,341 Homes and About 3,800 Jobs",
-   "body": "The Minnesota Housing board of directors approved 56 projects totaling $170.8 million to create and preserve 2,341 apartments, single-family homes and manufactured home community lots in all regions of the state, per Minnesota Housing (Dec. 20, 2026). The investments will support communities in increasing the availability of homes people can afford and create about 3,800 jobs, and one project will give young people in YouthBuild hands-on construction experience. Sources: Minnesota Housing, Dec. 20, 2026, via Global Career Finder, Dec. 20, 2026."
+   "title": "Senate Passes Bipartisan AI Chip Export Controls by Unanimous Consent; House Votes Monday",
+   "body": "The Senate passed a bipartisan package of AI chip export controls by unanimous consent early Sunday, Dec. 20, 2026, reported as S.6088, the Export Controls Modernization Act, per Tested Intelligence (Dec. 20, 2026). It folds together the AI OVERWATCH Act (Senators Banks and Warren), the Chip Security Act (Senator Cotton) and the MATCH Act (Senators Ricketts and Kim), tightening exports of advanced AI chips to countries of concern; the House is expected to consider it Monday, Dec. 21. Sources: Tested Intelligence, Dec. 20, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Olivia Rodrigo Reclaims Billboard 200 No. 1 for a Sixth Week, Her Longest Run on Top",
-   "body": "Olivia Rodrigo's 'you seem pretty sad for a girl so in love' returns to No. 1 on the Billboard 200 for a sixth total week, becoming her longest-leading chart-topper after earning 80,000 equivalent album units in the U.S. during the latest tracking week, per ShowBiz.com (Dec. 20, 2026). Sources: ShowBiz.com, Dec. 20, 2026, reporting Billboard 200."
+   "title": "Olympic Champion Tabby Stoecker Wins Strictly Come Dancing in a Three-Way Tie Final",
+   "body": "Tabby Stoecker, 26, who won mixed team skeleton gold at the Winter Olympics in Italy ten months ago, won Strictly Come Dancing 2026 on Saturday, Dec. 19, with professional partner Mark Karmalita, per the BBC (Dec. 20, 2026). All three final couples tied on 118 of 120 points with the judges, her Charleston earned a perfect 40, and the public vote decided the glitterball trophy. Sources: BBC, Dec. 20, 2026; Hello Magazine, Dec. 20, 2026; Radio Times, Dec. 19, 2026."
   },
   {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Vince Guaraldi's 'A Charlie Brown Christmas' Reaches Six-Times Platinum, Jazz's Best-Selling Album",
-   "body": "Vince Guaraldi's 1965 soundtrack A Charlie Brown Christmas has reached six-times platinum status, representing 6 million U.S. album sales and streaming equivalents, per ShowBiz.com (Dec. 19, 2026), cementing its standing as the best-selling jazz album of all time — a gentle holiday classic still finding new listeners sixty years on. Sources: ShowBiz.com, Dec. 19, 2026."
+   "title": "'You Can See Everything' Wins Four Philadelphia Film Critics Awards, Including Best Film",
+   "body": "The Philadelphia Film Critics Circle named You Can See Everything the Best Film of 2026 at its tenth annual awards on Saturday, Dec. 19, 2026, per the Circle's own announcement. The film, directed by Nathan Fielder and Lance Oppenheim, won four awards in all: Best Film, Best Director, Best Documentary, and the Steve Friedman Award for driving major public discourse. Sources: Philadelphia Film Critics Circle, Dec. 19, 2026; AwardsWatch, Dec. 19, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Grandmother's Advent Calendar Tradition Reaches a Fourth Generation in Goa",
-   "body": "Leila Badyari Castelino grew up in Goa taking turns with five siblings to open the Advent calendar their grandmother brought from Germany, per The Positopian Daily (Dec. 20, 2026). The simple family tradition has now reached a fourth generation — a reminder that the smallest rituals, kept with love, can outlast everything else. Sources: The Positopian Daily, Dec. 20, 2026."
+   "title": "Nottingham Engineers Build a Rotary Speaker With No Moving Parts",
+   "body": "Engineers in Nottingham have built a rotary speaker without moving parts, featured among GoodWorld's Technology for Good stories on Dec. 20, 2026 — a classic sound, reimagined with clever design instead of spinning machinery. Sources: GoodWorld, Dec. 20, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Rocket Lab's Electron Readies LOXSAT 1, a NASA-Supported Cryogenic Fuel Demo, for Dec. 21",
+   "body": "Rocket Lab's Electron is targeted to launch LOXSAT 1 from New Zealand on Dec. 21, 2026 at 01:45 UTC, carrying a NASA-supported Eta Space payload to demonstrate cryogenic liquid oxygen fluid management in orbit on a Photon-LEO bus, per Space Pulse (Dec. 20, 2026) — learning to store super-cold fuel in space is a key step toward longer voyages. Sources: Space Pulse, Dec. 20, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Wheeling Elks Pack 114 Holiday Food Boxes in About 20 Minutes, a Tradition Since 1967",
-   "body": "Volunteers at Wheeling Elks Lodge No. 28 in Wheeling, West Virginia, packed 114 holiday food boxes in about 20 minutes, continuing a yearly giving tradition that dates back to 1967, per Parade (Dec. 20, 2026), reporting WTOV. The boxes go to families, elderly residents and children's groups named by churches and community organizations. Sources: Parade, Dec. 20, 2026, reporting WTOV."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Gokai Captain Wins Japan's M-1 Grand Prix 2026 With Six of Nine Final Votes",
-   "body": "The comedy duo Gokai Captain rose from third place in the opening round to become the 22nd M-1 Grand Prix champion at the December 20, 2026 televised final in Japan, winning six of nine final votes, per the Associated Press via WORLDLINE (Dec. 20, 2026). Sources: Associated Press via WORLDLINE, Dec. 20, 2026."
+   "title": "Syracuse Port Survey Finds 34 Sea Slug Species, Including One New to Science",
+   "body": "A survey of the port of Syracuse has found 34 sea slug species, including one new to science, per The Good News Brief (Dec. 20, 2026) — a reminder that even busy working harbors can hide discoveries waiting for someone patient enough to look closely. Sources: The Good News Brief, Dec. 20, 2026."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-755-ai-chip-controls",
+   "title": "🇺🇸 Senate Passes Bipartisan AI Chip Export Controls by Unanimous Consent; House Votes Monday",
+   "block": "American Politics",
+   "desc": "The Senate passed a bipartisan AI chip export package by unanimous consent early Sunday, Dec. 20, 2026, folding together the AI OVERWATCH Act (Banks and Warren), the Chip Security Act (Cotton) and the MATCH Act (Ricketts and Kim), per Tested Intelligence (Dec. 20, 2026). It tightens exports of advanced AI chips to countries of concern, adds anti-smuggling security features, and presses allies to align their controls; the House takes it up Monday. Teaches: rules written together, in public, tend to last. Sources: Tested Intelligence, Dec. 20, 2026.",
+   "src": "advt/seg-755-ai-chip-controls.mp3",
+   "dur": 50,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-756-strictly-tabby",
+   "title": "🎬 Olympic Champion Tabby Stoecker Wins Strictly Come Dancing in a Three-Way Tie Final",
+   "block": "Entertainment",
+   "desc": "Tabby Stoecker, 26, the Olympic skeleton racer who won mixed team gold at the Winter Olympics in Italy ten months ago, won Strictly Come Dancing 2026 on Saturday with partner Mark Karmalita, in his first year on the show, per the BBC (Dec. 20, 2026). All three final couples tied on 118 points, her Charleston scored a perfect 40, and the public vote decided the trophy. Teaches: skills travel — the bravery that learns one hard thing can learn the next. Sources: BBC, Dec. 20, 2026; Hello Magazine, Dec. 20, 2026; Radio Times, Dec. 19, 2026.",
+   "src": "advt/seg-756-strictly-tabby.mp3",
+   "dur": 43,
+   "video": "advt/party.mp4"
   },
   {
    "id": "seg-753-minnesota-housing",
@@ -131,35 +149,19 @@
    "src": "advt/seg-746-royal-variety.mp3",
    "video": "advt/party.mp4",
    "dur": 45
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Beyoncé's Bee Keeper Collector's Box, sold in September 2026 for $948.01 with a listing that said vinyls were not included, began arriving Dec. 18, 2026 holding her entire discography on vinyl, per Stereogum, USA TODAY and Billboard. Inside the 500 numbered boxes: first-ever vinyl pressings of I Am… Sasha Fierce, 4, and Everything Is Love, plus a signed copy of Renaissance and a plaque reading 'For the keeping of a life's work.' Teaches: a life's work is worth keeping carefully, and patience is sometimes rewarded with a beautiful surprise. Sources: USA TODAY, Dec. 18, 2026; Billboard, Dec. 19, 2026; Stereogum, Dec. 19, 2026.",
-   "id": "seg-743-beyonce-box",
-   "src": "advt/seg-743-beyonce-box.mp3",
-   "title": "🎬 Beyoncé's 'Empty' $948 Box Arrives Full of Surprise Vinyl",
-   "video": "advt/party.mp4",
-   "dur": 50
-  },
-  {
-   "block": "Global Good News",
-   "desc": "Atlantic bluefin tuna have returned to British waters after more than six decades away, per Phys.org reporting marine researcher Samantha Garrard of Plymouth Marine Laboratory (The Conversation, Dec. 18, 2026). A 15-year ICCAT recovery plan begun in 2006 brought stricter catch limits, better monitoring and action against illegal fishing; the fish have returned regularly since 2014, and in October 2026 bluefin were commercially caught, landed and sold in Wales for the first time ever, by small rod-and-reel boats. Scientists caution the recovery still needs careful guarding. Teaches: give a wild neighbor time, limits and respect, and even a giant can find its way home. Sources: Phys.org, Dec. 18, 2026; Daily Galaxy, Dec. 20, 2026.",
-   "id": "seg-744-bluefin-return",
-   "src": "advt/seg-744-bluefin-return.mp3",
-   "title": "🌍 Atlantic Bluefin Tuna Return to British Waters After Six Decades",
-   "video": "advt/tomorrow.mp4",
-   "dur": 44
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "SENATE PASSES BIPARTISAN AI CHIP EXPORT CONTROLS BY UNANIMOUS CONSENT; HOUSE VOTES MONDAY",
+  "OLYMPIC CHAMPION TABBY STOECKER WINS STRICTLY COME DANCING IN A THREE-WAY TIE FINAL",
+  "'YOU CAN SEE EVERYTHING' WINS FOUR PHILADELPHIA FILM CRITICS AWARDS, INCLUDING BEST FILM",
+  "NOTTINGHAM ENGINEERS BUILD A ROTARY SPEAKER WITH NO MOVING PARTS",
+  "ROCKET LAB'S ELECTRON READIES LOXSAT 1, A NASA-SUPPORTED CRYOGENIC FUEL DEMO, FOR DEC. 21",
+  "SYRACUSE PORT SURVEY FINDS 34 SEA SLUG SPECIES, INCLUDING ONE NEW TO SCIENCE",
   "MINNESOTA HOUSING APPROVES $170.8 MILLION FOR 2,341 HOMES AND ABOUT 3,800 JOBS",
-  "OLIVIA RODRIGO RECLAIMS BILLBOARD 200 NO. 1 FOR A SIXTH WEEK, HER LONGEST RUN ON TOP",
-  "VINCE GUARALDI'S 'A CHARLIE BROWN CHRISTMAS' REACHES SIX-TIMES PLATINUM",
-  "A GRANDMOTHER'S ADVENT CALENDAR TRADITION REACHES A FOURTH GENERATION IN GOA",
-  "WHEELING ELKS PACK 114 HOLIDAY FOOD BOXES IN ABOUT 20 MINUTES, A TRADITION SINCE 1967",
-  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING AT TREVORGALACTIC.COM"
+  "OLIVIA RODRIGO RECLAIMS BILLBOARD 200 NO. 1 FOR A SIXTH WEEK, HER LONGEST RUN ON TOP"
  ],
- "updatedCT": "Dec 20, 2026, 6:35 PM CT"
+ "updatedCT": "Dec 20, 2026, 7:35 PM CT"
 }
