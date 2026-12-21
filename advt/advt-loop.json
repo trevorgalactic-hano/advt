@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Monday, December 21, 2026",
  "headlines": [
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "A Bigger First Step: Congress Approves the Fostering the Future Act for Young People Leaving Foster Care",
-   "body": "Congress has approved the Fostering the Future Act (H.R. 7432), per Intel Daily (Dec. 19, 2026). The Senate cleared it by unanimous consent after the House passed it unanimously — the first comprehensive overhaul of the Chafee Foster Care Program since 1999. The maximum education and training voucher rises from $5,000 to $12,000 and can cover apprenticeships, equivalency programs and job credentials, with states able to help with deposits, moving costs and utilities. Source: Intel Daily, Dec. 19, 2026."
-  },
-  {
    "desk": "🎬 ENTERTAINMENT",
-   "title": "Two Number Ones in One Year: Don Toliver's 'NITROUS' Debuts at No. 1",
-   "body": "Don Toliver's NITROUS debuted at No. 1 on the Billboard 200 with 207,000 equivalent album units in the week ending Dec. 10, per Luminate via Billboard, reported Dec. 20, 2026. It is his second No. 1 of 2026 after OCTANE, making him the first solo artist to land two No. 1 albums this year, and its 75,000 sales were his best sales week yet. Source: Kinova Music / Hypebeast, Dec. 20, 2026, reporting Billboard and Luminate."
+   "title": "Laughter at 5,895 Metres: A Comedian Sets the Altitude Record on Kilimanjaro",
+   "body": "American orthodontist Blaine Langberg performed a 30-minute stand-up set at 5,895 metres on Tanzania's Kilimanjaro after six days of climbing, for fellow hikers, guides and porters. Guinness World Records confirmed it as the highest stand-up comedy gig on land, passing the 5,309-metre mark set at Everest base camp in 2023; Guinness featured the record on Dec. 17, 2026. Source: Guinness World Records via GoodWorld, Dec. 21, 2026."
   },
   {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "One Light, Caught in Flight: NASA Sends Single Photons Between a Plane and the Ground",
-   "body": "NASA said on Dec. 18, 2026 that researchers sent individual particles of light between a Pilatus PC-12 aircraft and a rooftop telescope at Glenn Research Center in Cleveland — a first for U.S. researchers. Lead engineer John Lekki said the test worked beautifully. It is the first of three planned flight campaigns toward secure quantum networks. Source: NASA, Dec. 18, 2026, via Voyager Files, Dec. 21, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "350 Second Chances: Endangered Laurel Dace Hatch in Tennessee and Move to a Bigger Home",
+   "body": "Around 350 young Laurel Dace, a critically endangered freshwater fish, have moved to Wolf Creek National Fish Hatchery after successful breeding at the Tennessee Aquarium, per the U.S. Fish and Wildlife Service via GoodWorld (Dec. 21, 2026). Bred from Youngs Creek and Bumbee Creek stock and transported by volunteers, the fish now have room to grow; they have not yet been released into the wild. Source: U.S. Fish and Wildlife Service via GoodWorld, Dec. 21, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
    "title": "413 Pieces of a Connected Ancient World: Mongolian Tomb Yields Artifacts From Afar",
-   "body": "A joint Mongolian and Korean archaeological team has completed excavation of a major Xiongnu tomb, recovering 413 artifacts including a glass cup thought to have Roman origins, per GoodWorld (Dec. 21, 2026). The finds show how far goods and ideas travelled across ancient Eurasia, long before modern trade routes. Source: GoodWorld, Dec. 21, 2026."
+   "body": "A joint Mongolian and Korean team has completed excavation of Tomb 160 at Duurlig Nars, the largest known Xiongnu tomb in Mongolia at 14.5 metres deep, recovering 413 artifacts including a glass cup thought to have Roman origins, plus jade ornaments and silver decorations, per the National Museum of Korea via GoodWorld (Dec. 21, 2026). The finds offer evidence of cultural exchange across Eurasia around 2,000 years ago; the cup's Roman origin is still under investigation. Source: GoodWorld, Dec. 21, 2026."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
    "title": "A Telescope Aloft Over Antarctica: NASA Launches the First Balloon of the Season",
-   "body": "NASA's first scientific balloon of the 2026-2027 Antarctic season lifted off near McMurdo Station on Dec. 19 NZDT, carrying the EXCITE telescope to about 127,000 feet, per NASA (Dec. 21, 2026). EXCITE is designed to study the atmospheres of exoplanets, worlds beyond our solar system, from high above most of Earth's own air. Source: NASA, Dec. 21, 2026."
+   "body": "NASA's first scientific balloon of the 2026-2027 Antarctic season lifted off near McMurdo Station on Dec. 19 NZDT, carrying the EXCITE telescope to about 127,000 feet, per NASA (Dec. 21, 2026). EXCITE is designed to study the atmospheres of exoplanets from high above most of Earth's own air. The launch is the completed flight stage of a mission whose readiness ADVT headlined on Dec. 9. Source: NASA, Dec. 21, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Four Star Clusters Point the Way: An Almost Invisible Galaxy Hides in Perseus",
+   "body": "A University of Toronto team spotted an unusual grouping of four star clusters in the Perseus cluster, and images from three observatories revealed a faint glow around it — the almost invisible galaxy CDG-2, per GoodWorld (Dec. 21, 2026). Sometimes the faintest light is found by noticing the bright companions gathered around it. Source: GoodWorld, Dec. 21, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Laughter at the Top of a Mountain: A Comedian Sets an Altitude Record on Kilimanjaro",
-   "body": "American orthodontist Blaine Langberg performed a 30-minute comedy set at 5,895 metres on Tanzania's Kilimanjaro, earning a Guinness World Records title, per GoodWorld (Dec. 21, 2026). A stand-up show at the summit pairs endurance with joy — proof a serious climb can still end in laughter. Source: GoodWorld, Dec. 21, 2026."
+   "title": "A Thank-You Visit: Luna the Spaniel Returns to the Lifeboat Crew Who Carried Her to Safety",
+   "body": "After surgery for injuries from a cliff fall in Wales, Luna the spaniel made a special trip back to visit the volunteer lifeboat crew who carried her to safety, per GoodWorld (Dec. 21, 2026). A rescue story that ends with a thank-you visit — gratitude, delivered in person. Source: GoodWorld, Dec. 21, 2026."
   }
  ],
  "segments": [
@@ -43,21 +43,21 @@
    "video": "advt/desk.mp4"
   },
   {
-   "id": "seg-781-foster-future",
-   "block": "American Politics",
-   "title": "🇺🇸 A Bigger First Step: Congress Approves the Fostering the Future Act for Young People Leaving Foster Care",
-   "desc": "Congress has approved the Fostering the Future Act (H.R. 7432), per Intel Daily (Dec. 19, 2026): the Senate cleared it by unanimous consent and the House passed it unanimously, the first comprehensive overhaul of the Chafee Foster Care Program since 1999. It raises the maximum education and training voucher from $5,000 to $12,000, covering college, apprenticeships, equivalency and job credentials, and helps states support deposits, moving costs and utilities. Teaches: starting out is easier when education, training and housing move together. Source: Intel Daily, Dec. 19, 2026.",
-   "src": "advt/seg-781-foster-future.mp3",
-   "video": "advt/desk.mp4",
-   "dur": 41
+   "id": "seg-783-tennessee-fish",
+   "block": "Global Good News",
+   "title": "🌍 350 Second Chances: Endangered Laurel Dace Hatch in Tennessee and Move to a Bigger Home",
+   "desc": "Around 350 young Laurel Dace, a critically endangered freshwater fish, have moved to Wolf Creek National Fish Hatchery after successful breeding at the Tennessee Aquarium, per the U.S. Fish and Wildlife Service via GoodWorld (Dec. 21, 2026). The fish came from Youngs Creek and Bumbee Creek stock; volunteers helped transport them so they have room to grow. They have not yet been released into the wild. Teaches: saving a species starts small — breed with care, make room, and keep going. Source: U.S. Fish and Wildlife Service via GoodWorld, Dec. 21, 2026.",
+   "src": "advt/seg-783-tennessee-fish.mp3",
+   "video": "advt/phoenix.mp4",
+   "dur": 39
   },
   {
-   "id": "seg-782-nasa-quantum",
-   "block": "Space & Science",
-   "title": "🪐 One Light, Caught in Flight: NASA Sends Single Photons Between a Plane and the Ground",
-   "desc": "NASA said on Dec. 18, 2026 that its researchers sent individual particles of light between a Pilatus PC-12 aircraft and a rooftop telescope at Glenn Research Center in Cleveland — a first for U.S. researchers, per NASA via Voyager Files (Dec. 21, 2026). Lead engineer John Lekki said the test worked beautifully. It is the first of three flight campaigns toward secure quantum networks; entanglement distribution is a next goal, not yet demonstrated. Teaches: big networks start with one light, sent carefully, and caught. Source: NASA, Dec. 18, 2026, via Voyager Files.",
-   "src": "advt/seg-782-nasa-quantum.mp3",
-   "video": "advt/jupiter.mp4",
+   "id": "seg-784-kilimanjaro-comedy",
+   "block": "Entertainment",
+   "title": "🎬 Laughter at 5,895 Metres: A Comedian Sets the Altitude Record on Kilimanjaro",
+   "desc": "American orthodontist Blaine Langberg performed a 30-minute stand-up set at 5,895 metres on Tanzania's Kilimanjaro after six days of climbing, earning a Guinness World Records title for the highest stand-up comedy gig on land, featured by Guinness on Dec. 17, 2026, per GoodWorld (Dec. 21, 2026). The previous mark was 5,309 metres at Everest base camp in 2023. Teaches: joy travels anywhere, even to a summit, if you prepare and bring it with you. Source: Guinness World Records via GoodWorld, Dec. 21, 2026.",
+   "src": "advt/seg-784-kilimanjaro-comedy.mp3",
+   "video": "advt/party.mp4",
    "dur": 41
   },
   {
@@ -154,12 +154,12 @@
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "A BIGGER FIRST STEP — CONGRESS APPROVES THE FOSTERING THE FUTURE ACT FOR YOUNG PEOPLE LEAVING FOSTER CARE",
-  "TWO NUMBER ONES IN ONE YEAR — DON TOLIVER'S 'NITROUS' DEBUTS AT NO. 1",
-  "ONE LIGHT, CAUGHT IN FLIGHT — NASA SENDS SINGLE PHOTONS BETWEEN A PLANE AND THE GROUND",
+  "LAUGHTER AT 5,895 METRES — A COMEDIAN SETS THE ALTITUDE RECORD ON KILIMANJARO",
+  "350 SECOND CHANCES — ENDANGERED LAUREL DACE HATCH IN TENNESSEE",
   "413 PIECES OF A CONNECTED ANCIENT WORLD — MONGOLIAN TOMB YIELDS ARTIFACTS FROM AFAR",
   "A TELESCOPE ALOFT OVER ANTARCTICA — NASA LAUNCHES THE FIRST BALLOON OF THE SEASON",
-  "LAUGHTER AT THE TOP OF A MOUNTAIN — A COMEDIAN SETS AN ALTITUDE RECORD ON KILIMANJARO",
+  "FOUR STAR CLUSTERS POINT THE WAY — AN ALMOST INVISIBLE GALAXY HIDES IN PERSEUS",
+  "A THANK-YOU VISIT — LUNA THE SPANIEL RETURNS TO HER RESCUERS",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
  ],
  "updatedCT": "Dec 21, 2026, 8:35 AM CT"
