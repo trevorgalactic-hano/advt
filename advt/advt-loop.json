@@ -1,167 +1,166 @@
 {
-  "edition": "Hourly Update — Sunday, December 20, 2026",
-  "headlines": [
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "California Awards Over $806 Million to Build 2,091 Affordable Homes Near Transit and Protect 25,308 Acres of Farmland",
-      "body": "California's Strategic Growth Council awards total more than $806 million, led by Round 10 of the Affordable Housing and Sustainable Communities program: $746.6 million for 20 projects creating 2,091 rent-restricted homes across eight regions, announced Dec. 18, 2026, per the State of California. More than half the homes are for extremely low-income and very low-income households, and a further $60 million permanently protects 25,308 acres of farmland and rangeland in 15 counties. Sources: State of California (CA.gov), Dec. 18, 2026, via WRE News, Dec. 20, 2026; GSM Global News, Dec. 20, 2026."
-    },
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "'Dan Da Dan' Gets a Season 3 in July 2027 and Its First-Ever Movie, the Zuma Arc, in Theaters in 2028",
-      "body": "Announced at Jump Festa 2027 on Dec. 20, 2026: the anime Dan Da Dan returns for a third season in July 2027, directed by Tetsuya Wakano, and gets its first standalone feature film, adapting the Zuma Arc, in theaters in 2028, directed by Fuga Yamashiro, per Business Wire (Dec. 19, 2026). Studio Science SARU animates both, and Konomi Kohara joins the cast as Vamola. Sources: Business Wire via Morningstar, Dec. 19, 2026; Polygon, Dec. 20, 2026; Gizmodo, Dec. 20, 2026."
-    },
-    {
-      "desk": "🪐 SPACE & SCIENCE",
-      "title": "A Microneedle Wearable Tracks Five Biomarkers and Runs on Power From a Bicycle Ride",
-      "body": "A microneedle wearable that monitors five biomarkers at once gave stable glucose and pH readings in human tests, both at rest and during cycling, per Medical Xpress (Dec. 20, 2026) — and a bicycle-wheel generator powered its wireless data transmission, so the workout powered the health check. Sources: Medical Xpress, Dec. 20, 2026, via The Good News Brief, Dec. 20, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Three Fishermen Brought Safely Into Harbour After an Engine Room Emergency",
-      "body": "Volunteer rescuers towed a disabled fishing vessel safely into Shoreham Harbour after smoke was reported in its engine room, per GoodWorld's Happy Endings stories (Dec. 20, 2026) — three fishermen home safe because volunteers answered the call. Sources: GoodWorld, Dec. 20, 2026."
-    },
-    {
-      "desk": "🪐 SPACE & SCIENCE",
-      "title": "Ancient Star DESI 1917 Holds Less Than a Millionth of the Sun's Iron, a Window Onto the First Stars",
-      "body": "Astronomers using ESO's Very Large Telescope and partner observatories have identified DESI 1917 as one of the most iron-poor stars known, with less than one-millionth of the Sun's iron content, per Space Pulse (Dec. 20, 2026) — a rare chemical window onto the first generation of stars. Sources: Space Pulse, Dec. 20, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "World Athletics Names Kenyan Marathoner Sabastian Sawe's London Run Its Moment of the Year",
-      "body": "Kenyan marathon runner Sabastian Sawe received World Athletics' Moment of the Year award in Monaco on Nov. 29, 2026, honoring his historic London Marathon performance, per GoodWorld (Dec. 20, 2026). Sources: GoodWorld, Dec. 20, 2026, reporting World Athletics."
-    }
-  ],
-  "segments": [
-    {
-      "block": "Station ID",
-      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-      "dur": 38,
-      "id": "seg-01-station-id",
-      "src": "advt/seg-01-station-id.mp3",
-      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-757-dan-da-dan",
-      "title": "🎬 'Dan Da Dan' Gets a Season 3 in July 2027 and Its First-Ever Movie, the Zuma Arc, in Theaters in 2028",
-      "block": "Entertainment",
-      "desc": "Announced at Jump Festa 2027 on Dec. 20, 2026: Dan Da Dan returns for Season 3 in July 2027 and gets its first standalone feature film, adapting the fan-favorite Zuma Arc, in theaters in 2028, per Business Wire (Dec. 19, 2026). Studio Science SARU animates both; Tetsuya Wakano directs the season, Fuga Yamashiro directs the film, and Konomi Kohara joins as the voice of Vamola. Teaches: a story people love can keep growing, one chapter at a time. Sources: Business Wire via Morningstar, Dec. 19, 2026; Polygon, Dec. 20, 2026; Gizmodo, Dec. 20, 2026.",
-      "src": "advt/seg-757-dan-da-dan.mp3",
-      "dur": 44,
-      "video": "advt/party.mp4"
-    },
-    {
-      "id": "seg-758-microneedle-wearable",
-      "title": "🪐 A Microneedle Wearable Tracks Five Biomarkers and Runs on Power From a Bicycle Ride",
-      "block": "Space & Science",
-      "desc": "Researchers have tested a microneedle wearable that monitors five biomarkers at once, per Medical Xpress via The Good News Brief (Dec. 20, 2026). In human tests it gave stable glucose and pH readings at rest and during cycling, and a bicycle-wheel generator powered its wireless data transmission — the workout powered the health check. Teaches: the best tools work with what you are already doing. Sources: Medical Xpress, Dec. 20, 2026, via The Good News Brief, Dec. 20, 2026.",
-      "src": "advt/seg-758-microneedle-wearable.mp3",
-      "dur": 38,
-      "video": "advt/tomorrow.mp4"
-    },
-    {
-      "id": "seg-755-ai-chip-controls",
-      "title": "🇺🇸 Senate Passes Bipartisan AI Chip Export Controls by Unanimous Consent; House Votes Monday",
-      "block": "American Politics",
-      "desc": "The Senate passed a bipartisan AI chip export package by unanimous consent early Sunday, Dec. 20, 2026, folding together the AI OVERWATCH Act (Banks and Warren), the Chip Security Act (Cotton) and the MATCH Act (Ricketts and Kim), per Tested Intelligence (Dec. 20, 2026). It tightens exports of advanced AI chips to countries of concern, adds anti-smuggling security features, and presses allies to align their controls; the House takes it up Monday. Teaches: rules written together, in public, tend to last. Sources: Tested Intelligence, Dec. 20, 2026.",
-      "src": "advt/seg-755-ai-chip-controls.mp3",
-      "dur": 50,
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-756-strictly-tabby",
-      "title": "🎬 Olympic Champion Tabby Stoecker Wins Strictly Come Dancing in a Three-Way Tie Final",
-      "block": "Entertainment",
-      "desc": "Tabby Stoecker, 26, the Olympic skeleton racer who won mixed team gold at the Winter Olympics in Italy ten months ago, won Strictly Come Dancing 2026 on Saturday with partner Mark Karmalita, in his first year on the show, per the BBC (Dec. 20, 2026). All three final couples tied on 118 points, her Charleston scored a perfect 40, and the public vote decided the trophy. Teaches: skills travel — the bravery that learns one hard thing can learn the next. Sources: BBC, Dec. 20, 2026; Hello Magazine, Dec. 20, 2026; Radio Times, Dec. 19, 2026.",
-      "src": "advt/seg-756-strictly-tabby.mp3",
-      "dur": 43,
-      "video": "advt/party.mp4"
-    },
-    {
-      "id": "seg-753-minnesota-housing",
-      "title": "🇺🇸 Minnesota Housing Approves $170.8 Million for 2,341 Homes and About 3,800 Jobs",
-      "block": "American Politics",
-      "desc": "The Minnesota Housing board approved 56 projects totaling $170.8 million to create and preserve 2,341 homes across Minnesota, per Minnesota Housing (Dec. 20, 2026). The investments will support about 3,800 jobs, and young people in YouthBuild will gain hands-on construction experience helping build homes in their community. Teaches: a good project can shelter families today and train the builders of tomorrow. Sources: Minnesota Housing, Dec. 20, 2026, via Global Career Finder, Dec. 20, 2026.",
-      "src": "advt/seg-753-minnesota-housing.mp3",
-      "dur": 47,
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-754-olivia-sixth-week",
-      "title": "🎬 Olivia Rodrigo Reclaims Billboard 200 No. 1 for a Sixth Week, Her Longest Run on Top",
-      "block": "Entertainment",
-      "desc": "Olivia Rodrigo's 'you seem pretty sad for a girl so in love' returned to No. 1 on the Billboard 200 for a sixth total week, becoming her longest-leading chart-topper, per ShowBiz.com (Dec. 20, 2026). It earned 80,000 equivalent album units in the U.S. in the latest tracking week. Teaches: a strong debut opens the door, but songs people return to are what keep you there. Sources: ShowBiz.com, Dec. 20, 2026, reporting Billboard 200.",
-      "src": "advt/seg-754-olivia-sixth-week.mp3",
-      "dur": 42,
-      "video": "advt/party.mp4"
-    },
-    {
-      "id": "seg-751-fostering-future",
-      "title": "🇺🇸 Fostering the Future Act Signed Into Law, Opening Education, Housing and Career Support to Foster Youth",
-      "block": "American Politics",
-      "desc": "President Trump signed the Fostering the Future Act, championed by First Lady Melania Trump, per The Sun (Dec. 20, 2026). The bipartisan law modernizes the 1999 John H. Chafee Foster Care Program and improves access to education, housing, employment, legal assistance, family support, savings and career opportunities for young people in the foster system. Teaches: a strong start is built, with help, at the right time. Sources: The Sun, Dec. 20, 2026 (AP/Reuters photos).",
-      "src": "advt/seg-751-fostering-future.mp3",
-      "dur": 46,
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-752-elton-cmat",
-      "title": "🎬 Elton John and CMAT's 'Step Into Christmas' Reaches UK No. 1 After 53 Years",
-      "block": "Entertainment",
-      "desc": "Elton John's 1973 festive classic 'Step Into Christmas' reached No. 1 on the UK Official Singles Chart for the first time on Dec. 18, 2026, as a new duet with Irish singer-songwriter CMAT, beating Wham!'s 'Last Christmas' by 712 chart units, per The Table Read Magazine (Dec. 20, 2026). It sets three records: longest wait for a No. 1 (53 years), longest span between a solo artist's first and latest No. 1 (50 years, 5 months), and oldest artist to top the chart (79). Teaches: good work does not expire. Sources: The Table Read Magazine, Dec. 20, 2026, reporting Official Charts.",
-      "src": "advt/seg-752-elton-cmat.mp3",
-      "dur": 53,
-      "video": "advt/party.mp4"
-    },
-    {
-      "id": "seg-749-wifi-shelters",
-      "title": "🇺🇸 New York's WiFi for Homeless Act Brings Internet Access to Shelters Statewide",
-      "block": "American Politics",
-      "desc": "Governor Kathy Hochul signed the WiFi for Homeless Act (S.8026-A / A.1755-A) on Dec. 20, 2026, sponsored by Senator Kristen Gonzalez and Assemblymember Karines Reyes. It will require homeless facilities across New York State to provide residents with internet access — the gateway to job and housing applications, school, caseworkers and benefits. Teaches: give people the tools to apply, learn, and connect, and the next step gets closer. Sources: VOCAL-NY, Dec. 20, 2026; Sen. Gonzalez statement via VOCAL-NY, Dec. 20, 2026.",
-      "src": "advt/seg-749-wifi-shelters.mp3",
-      "dur": 44,
-      "video": "advt/desk.mp4"
-    },
-    {
-      "id": "seg-750-mae-music-healer",
-      "title": "🎬 Mae Martin Headlines Birdsong's 'Mae the Music Be Your Healer' Christmas Fundraiser in Toronto Tonight",
-      "block": "Entertainment",
-      "desc": "Mae Martin headlines the Birdsong New Music Foundation's annual Christmas fundraiser, Mae the Music Be Your Healer, tonight, Dec. 20, 2026 at Lula Lounge in Toronto (doors 6:30 p.m., show 8 p.m.). The foundation, founded in 2018 by Margaret Konopacki in memory of her son David, helps musicians living with mental illness publish new, personal music for healing and hope; 20 musicians and eight Birdsong artists perform, and Martin joined its board in January 2026. Teaches: when we make room for honest songs, music can help carry people through. Sources: Birdsong New Music Foundation via HowDidIMissThat and Destination Toronto, Dec. 20, 2026; Blast Toronto, Dec. 2026; Cashbox Canada, Dec. 11, 2026.",
-      "src": "advt/seg-750-mae-music-healer.mp3",
-      "dur": 46,
-      "video": "advt/party.mp4"
-    },
-    {
-      "id": "seg-747-starship-scrub",
-      "title": "🪐 Starship Flight 16 Stands Down for a Ground Propellant Leak, Tries Again Dec. 21",
-      "block": "Space & Science",
-      "desc": "SpaceX stood down from Starship Flight 16 on Dec. 20, 2026 after a leak in the ground-side propellant loading system triggered an automatic abort at about T-minus 21 minutes at Starbase, per NASASpaceFlight and SpaceX's livestream. Teams safely drained Booster 23 and Ship 43; the issue was ground equipment, not the rocket. Backup windows are Dec. 21 and 22 for the first double catch. Teaches: a scrub is not failure — it is the safety system doing its job. Sources: NASASpaceFlight, Dec. 20, 2026; SpacePolicyOnline, Dec. 20, 2026.",
-      "src": "advt/seg-747-starship-scrub.mp3",
-      "video": "advt/jupiter.mp4",
-      "dur": 45
-    },
-    {
-      "id": "seg-748-galleri-test",
-      "title": "🇺🇸 FDA Approves First Multi-Cancer Blood Test That Screens for About 100 Types From One Draw",
-      "block": "Politics",
-      "desc": "The FDA approved Galleri on Dec. 15, 2026, the first multi-cancer detection test of its kind, per the FDA. The prescription blood test from GRAIL is for adults 50 and older not already being evaluated for suspected cancer, and looks for signals from about 100 cancer types in one draw. The FDA is clear it can miss cancers and does not replace regular screenings. Teaches: early clues help most when we understand both their power and their limits. Sources: FDA, Dec. 15, 2026; AJMC, Dec. 16, 2026.",
-      "src": "advt/seg-748-galleri-test.mp3",
-      "video": "advt/desk.mp4",
-      "dur": 43
-    }
-  ],
-  "station": "ADVT — Awake Dream Vision Team",
-  "ticker": [
-    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "CALIFORNIA AWARDS OVER $806 MILLION TO BUILD 2,091 AFFORDABLE HOMES NEAR TRANSIT",
-    "'DAN DA DAN' GETS A SEASON 3 IN JULY 2027 AND ITS FIRST-EVER MOVIE IN 2028",
-    "A MICRONEEDLE WEARABLE TRACKS FIVE BIOMARKERS AND RUNS ON POWER FROM A BICYCLE RIDE",
-    "THREE FISHERMEN BROUGHT SAFELY INTO HARBOUR AFTER AN ENGINE ROOM EMERGENCY",
-    "ANCIENT STAR DESI 1917 HOLDS LESS THAN A MILLIONTH OF THE SUN'S IRON",
-    "WORLD ATHLETICS NAMES SABASTIAN SAWE'S LONDON RUN ITS MOMENT OF THE YEAR",
-    "SENATE PASSES BIPARTISAN AI CHIP EXPORT CONTROLS BY UNANIMOUS CONSENT; HOUSE VOTES MONDAY",
-    "OLYMPIC CHAMPION TABBY STOECKER WINS STRICTLY COME DANCING IN A THREE-WAY TIE FINAL"
-  ],
-  "updatedCT": "Dec 20, 2026, 8:35 PM CT"
+ "edition": "Hourly Update — Sunday, December 20, 2026",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "First Paycheck, Real Skills: Alexandria Opens Summer Youth Job Applications at $13.75 an Hour",
+   "body": "Alexandria, Virginia's Summer Youth Employment Program opened applications Dec. 16, 2026, and they stay open through Jan. 31, 2027, per The Zebra Press (Dec. 20, 2026). Students ages 14 to 21 can earn $13.75 an hour over six weeks, July 5 through Aug. 13, 2027, gaining experience with local employers, nonprofits or government agencies, supported by career exploration and workplace-skills workshops. The City pays participant wages directly; host organizations provide supervision and meaningful assignments. Sources: The Zebra Press, Dec. 20, 2026; City of Alexandria Workforce Development Center; 2027 recruitment flyer."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "The Kid LAROI Turns His A Perfect World Tour Into a Concert Film, Out Now",
+   "body": "The tour is over, and The Kid LAROI has turned it into a film: A Perfect World Tour, a concert film directed by Alex Lill, is out now, per the Dec. 18, 2026 announcement from his team, reported by Kazi Magazine. Lill built the documentary around LAROI's sold-out show at The Greek Theatre in Los Angeles, intercut with behind-the-scenes footage from the North American, Asian and European legs of the 2026 tour. It arrives one week after 'Tears In The Snow (Christmas Without You),' his first-ever holiday single. Source: Kazi Magazine, Dec. 20, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Matched Unrelated-Donor Transplants Improved Outcomes for Young Patients in a Pediatric Trial",
+   "body": "Among 53 patients under 25, failure-free survival at a median 14-month follow-up was 87.4% after a matched unrelated-donor transplant and 39.1% after immunosuppressive therapy, per Medical Xpress (Dec. 20, 2026) — a hopeful result suggesting more young patients may have a donor path when no family match exists. Sources: Medical Xpress, Dec. 20, 2026, via The Good News Brief, Dec. 20, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Volunteers Spotted Tiny Fossils in Portugal and Earned a Place in a Species' Name",
+   "body": "In Portugal, bones less than a millimetre wide helped scientists piece together the anatomy of an amphibian that lived 150 million years ago — and the volunteers who spotted the tiny fossils earned a place in the species' name, per GoodWorld (Dec. 20, 2026). Careful eyes, patient work, and a discovery named for the people who found it. Source: GoodWorld, Dec. 20, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Badger Found Collapsed in an East Sussex Field Is Recovering in Care",
+   "body": "A badger found collapsed in a field near Ninfield in East Sussex is recovering in care, per GoodWorld (Dec. 20, 2026) — a small, kind ending made possible by the people who stopped, called, and cared for a wild neighbor. Source: GoodWorld, Dec. 20, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "LOFAR Detects a Low-Frequency Radio Signal From Nearby Star GJ 725A",
+   "body": "The LOFAR radio telescope has detected a low-frequency radio signal from the nearby star GJ 725A, per iXBT (Dec. 20, 2026) — the kind of quiet listening that teaches astronomers how nearby stars behave and why patient instruments matter. Sources: iXBT, Dec. 20, 2026, via The Good News Brief, Dec. 20, 2026."
+  }
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-759-alexandria-youth-jobs",
+   "title": "🇺🇸 First Paycheck, Real Skills: Alexandria Opens Summer Youth Job Applications at $13.75 an Hour",
+   "block": "American Politics",
+   "desc": "Alexandria, Virginia's Summer Youth Employment Program opened applications Dec. 16, 2026 and they stay open through Jan. 31, 2027, per The Zebra Press (Dec. 20, 2026, opened in full). Students ages 14 to 21 can earn $13.75 an hour over six weeks, July 5 to Aug. 13, working with local employers, nonprofits and city agencies, with career exploration and workplace-skills workshops; the city pays the wages and hosts provide supervision and real assignments. Teaches: apply early, and let a summer job teach you what you love. Source: The Zebra Press, Dec. 20, 2026, reporting the City of Alexandria Workforce Development Center and the 2027 recruitment flyer.",
+   "src": "advt/seg-759-alexandria-youth-jobs.mp3",
+   "dur": 49,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-760-kid-laroi-film",
+   "title": "🎬 The Kid LAROI Turns His A Perfect World Tour Into a Concert Film, Out Now",
+   "block": "Entertainment",
+   "desc": "The Kid LAROI has turned his A Perfect World Tour into a concert film directed by Alex Lill, out now per the Dec. 18, 2026 announcement from his team, reported by Kazi Magazine (opened in full). Built around his sold-out show at the Greek Theatre in Los Angeles, it cuts in behind-the-scenes footage from the North American, Asian and European legs of the 2026 tour, and arrives one week after his first-ever holiday single, 'Tears In The Snow (Christmas Without You),' made with the West Los Angeles Children's Choir. Teaches: when you capture a moment well, one great night can keep inspiring people for years. Source: Kazi Magazine, Dec. 20, 2026.",
+   "src": "advt/seg-760-kid-laroi-film.mp3",
+   "dur": 44,
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "id": "seg-757-dan-da-dan",
+   "title": "🎬 'Dan Da Dan' Gets a Season 3 in July 2027 and Its First-Ever Movie, the Zuma Arc, in Theaters in 2028",
+   "block": "Entertainment",
+   "desc": "Announced at Jump Festa 2027 on Dec. 20, 2026: Dan Da Dan returns for Season 3 in July 2027 and gets its first standalone feature film, adapting the fan-favorite Zuma Arc, in theaters in 2028, per Business Wire (Dec. 19, 2026). Studio Science SARU animates both; Tetsuya Wakano directs the season, Fuga Yamashiro directs the film, and Konomi Kohara joins as the voice of Vamola. Teaches: a story people love can keep growing, one chapter at a time. Sources: Business Wire via Morningstar, Dec. 19, 2026; Polygon, Dec. 20, 2026; Gizmodo, Dec. 20, 2026.",
+   "src": "advt/seg-757-dan-da-dan.mp3",
+   "dur": 44,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-758-microneedle-wearable",
+   "title": "🪐 A Microneedle Wearable Tracks Five Biomarkers and Runs on Power From a Bicycle Ride",
+   "block": "Space & Science",
+   "desc": "Researchers have tested a microneedle wearable that monitors five biomarkers at once, per Medical Xpress via The Good News Brief (Dec. 20, 2026). In human tests it gave stable glucose and pH readings at rest and during cycling, and a bicycle-wheel generator powered its wireless data transmission — the workout powered the health check. Teaches: the best tools work with what you are already doing. Sources: Medical Xpress, Dec. 20, 2026, via The Good News Brief, Dec. 20, 2026.",
+   "src": "advt/seg-758-microneedle-wearable.mp3",
+   "dur": 38,
+   "video": "advt/tomorrow.mp4"
+  },
+  {
+   "id": "seg-755-ai-chip-controls",
+   "title": "🇺🇸 Senate Passes Bipartisan AI Chip Export Controls by Unanimous Consent; House Votes Monday",
+   "block": "American Politics",
+   "desc": "The Senate passed a bipartisan AI chip export package by unanimous consent early Sunday, Dec. 20, 2026, folding together the AI OVERWATCH Act (Banks and Warren), the Chip Security Act (Cotton) and the MATCH Act (Ricketts and Kim), per Tested Intelligence (Dec. 20, 2026). It tightens exports of advanced AI chips to countries of concern, adds anti-smuggling security features, and presses allies to align their controls; the House takes it up Monday. Teaches: rules written together, in public, tend to last. Sources: Tested Intelligence, Dec. 20, 2026.",
+   "src": "advt/seg-755-ai-chip-controls.mp3",
+   "dur": 50,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-756-strictly-tabby",
+   "title": "🎬 Olympic Champion Tabby Stoecker Wins Strictly Come Dancing in a Three-Way Tie Final",
+   "block": "Entertainment",
+   "desc": "Tabby Stoecker, 26, the Olympic skeleton racer who won mixed team gold at the Winter Olympics in Italy ten months ago, won Strictly Come Dancing 2026 on Saturday with partner Mark Karmalita, in his first year on the show, per the BBC (Dec. 20, 2026). All three final couples tied on 118 points, her Charleston scored a perfect 40, and the public vote decided the trophy. Teaches: skills travel — the bravery that learns one hard thing can learn the next. Sources: BBC, Dec. 20, 2026; Hello Magazine, Dec. 20, 2026; Radio Times, Dec. 19, 2026.",
+   "src": "advt/seg-756-strictly-tabby.mp3",
+   "dur": 43,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-753-minnesota-housing",
+   "title": "🇺🇸 Minnesota Housing Approves $170.8 Million for 2,341 Homes and About 3,800 Jobs",
+   "block": "American Politics",
+   "desc": "The Minnesota Housing board approved 56 projects totaling $170.8 million to create and preserve 2,341 homes across Minnesota, per Minnesota Housing (Dec. 20, 2026). The investments will support about 3,800 jobs, and young people in YouthBuild will gain hands-on construction experience helping build homes in their community. Teaches: a good project can shelter families today and train the builders of tomorrow. Sources: Minnesota Housing, Dec. 20, 2026, via Global Career Finder, Dec. 20, 2026.",
+   "src": "advt/seg-753-minnesota-housing.mp3",
+   "dur": 47,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-754-olivia-sixth-week",
+   "title": "🎬 Olivia Rodrigo Reclaims Billboard 200 No. 1 for a Sixth Week, Her Longest Run on Top",
+   "block": "Entertainment",
+   "desc": "Olivia Rodrigo's 'you seem pretty sad for a girl so in love' returned to No. 1 on the Billboard 200 for a sixth total week, becoming her longest-leading chart-topper, per ShowBiz.com (Dec. 20, 2026). It earned 80,000 equivalent album units in the U.S. in the latest tracking week. Teaches: a strong debut opens the door, but songs people return to are what keep you there. Sources: ShowBiz.com, Dec. 20, 2026, reporting Billboard 200.",
+   "src": "advt/seg-754-olivia-sixth-week.mp3",
+   "dur": 42,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-751-fostering-future",
+   "title": "🇺🇸 Fostering the Future Act Signed Into Law, Opening Education, Housing and Career Support to Foster Youth",
+   "block": "American Politics",
+   "desc": "President Trump signed the Fostering the Future Act, championed by First Lady Melania Trump, per The Sun (Dec. 20, 2026). The bipartisan law modernizes the 1999 John H. Chafee Foster Care Program and improves access to education, housing, employment, legal assistance, family support, savings and career opportunities for young people in the foster system. Teaches: a strong start is built, with help, at the right time. Sources: The Sun, Dec. 20, 2026 (AP/Reuters photos).",
+   "src": "advt/seg-751-fostering-future.mp3",
+   "dur": 46,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-752-elton-cmat",
+   "title": "🎬 Elton John and CMAT's 'Step Into Christmas' Reaches UK No. 1 After 53 Years",
+   "block": "Entertainment",
+   "desc": "Elton John's 1973 festive classic 'Step Into Christmas' reached No. 1 on the UK Official Singles Chart for the first time on Dec. 18, 2026, as a new duet with Irish singer-songwriter CMAT, beating Wham!'s 'Last Christmas' by 712 chart units, per The Table Read Magazine (Dec. 20, 2026). It sets three records: longest wait for a No. 1 (53 years), longest span between a solo artist's first and latest No. 1 (50 years, 5 months), and oldest artist to top the chart (79). Teaches: good work does not expire. Sources: The Table Read Magazine, Dec. 20, 2026, reporting Official Charts.",
+   "src": "advt/seg-752-elton-cmat.mp3",
+   "dur": 53,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-749-wifi-shelters",
+   "title": "🇺🇸 New York's WiFi for Homeless Act Brings Internet Access to Shelters Statewide",
+   "block": "American Politics",
+   "desc": "Governor Kathy Hochul signed the WiFi for Homeless Act (S.8026-A / A.1755-A) on Dec. 20, 2026, sponsored by Senator Kristen Gonzalez and Assemblymember Karines Reyes. It will require homeless facilities across New York State to provide residents with internet access — the gateway to job and housing applications, school, caseworkers and benefits. Teaches: give people the tools to apply, learn, and connect, and the next step gets closer. Sources: VOCAL-NY, Dec. 20, 2026; Sen. Gonzalez statement via VOCAL-NY, Dec. 20, 2026.",
+   "src": "advt/seg-749-wifi-shelters.mp3",
+   "dur": 44,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-750-mae-music-healer",
+   "title": "🎬 Mae Martin Headlines Birdsong's 'Mae the Music Be Your Healer' Christmas Fundraiser in Toronto Tonight",
+   "block": "Entertainment",
+   "desc": "Mae Martin headlines the Birdsong New Music Foundation's annual Christmas fundraiser, Mae the Music Be Your Healer, tonight, Dec. 20, 2026 at Lula Lounge in Toronto (doors 6:30 p.m., show 8 p.m.). The foundation, founded in 2018 by Margaret Konopacki in memory of her son David, helps musicians living with mental illness publish new, personal music for healing and hope; 20 musicians and eight Birdsong artists perform, and Martin joined its board in January 2026. Teaches: when we make room for honest songs, music can help carry people through. Sources: Birdsong New Music Foundation via HowDidIMissThat and Destination Toronto, Dec. 20, 2026; Blast Toronto, Dec. 2026; Cashbox Canada, Dec. 11, 2026.",
+   "src": "advt/seg-750-mae-music-healer.mp3",
+   "dur": 46,
+   "video": "advt/party.mp4"
+  }
+ ],
+ "station": "ADVT — Awake Dream Vision Team",
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "FIRST PAYCHECK, REAL SKILLS — ALEXANDRIA OPENS SUMMER YOUTH JOB APPLICATIONS AT $13.75 AN HOUR, APPLY BY JANUARY 31",
+  "THE KID LAROI TURNS HIS A PERFECT WORLD TOUR INTO A CONCERT FILM — OUT NOW",
+  "MATCHED UNRELATED-DONOR TRANSPLANTS IMPROVED OUTCOMES FOR YOUNG PATIENTS IN A PEDIATRIC TRIAL",
+  "VOLUNTEERS SPOTTED TINY FOSSILS IN PORTUGAL AND EARNED A PLACE IN A SPECIES' NAME",
+  "A BADGER FOUND COLLAPSED IN AN EAST SUSSEX FIELD IS RECOVERING IN CARE",
+  "LOFAR DETECTS A LOW-FREQUENCY RADIO SIGNAL FROM NEARBY STAR GJ 725A",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "updatedCT": "Dec 20, 2026, 9:35 PM CT"
 }
