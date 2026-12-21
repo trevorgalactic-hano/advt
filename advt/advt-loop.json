@@ -2,34 +2,34 @@
  "edition": "Hourly Update — Monday, December 21, 2026",
  "headlines": [
   {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "The Slow Climb Wins: Sienna Spiro's Debut Album 'Visitor' Reaches No. 1 in the UK",
+   "body": "Sienna Spiro's debut album Visitor is No. 1 on the UK Official Albums Chart, per Official Charts. Released in July, it opened at No. 2 and stayed in the Top 10 ever since; a deluxe unplugged edition lifted it to the top this week, and it also leads the Official Vinyl Albums Chart and the Official Record Store Chart. Her single Great Expectation spent three weeks at No. 1 in September. Source: Official Charts, Dec. 2026."
+  },
+  {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Making Room for the Next Crew: Crew-13's Dragon Redocks at a New Station Port",
-   "body": "NASA's Crew-13 Dragon redocked at 7:08 a.m. EST today at the space-facing port of the station's Harmony module, per NASA (Dec. 21, 2026) — the sixth port relocation of a crewed Dragon. The move frees Harmony's forward port for Boeing's Starliner-1 mission; Crew-13 returns to Earth in spring 2027. Source: NASA, Dec. 21, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Back on Top, Bigger Than Sour: Olivia Rodrigo's Album Earns a Sixth Week at No. 1",
-   "body": "Olivia Rodrigo's 'you seem pretty sad for a girl so in love' returns to No. 1 on the Billboard 200 for a sixth week, with 80,000 equivalent album units in the week ending Dec. 17, per Billboard reporting Luminate data (Dec. 20, 2026). Six weeks passes the five weeks of her debut, Sour, and is the most weeks at No. 1 of any album in 2026. Source: Billboard, Dec. 20, 2026."
+   "title": "A Christmas Tree Made of Stars: Chandra's Space Winter Festival",
+   "body": "NASA's Chandra X-ray Observatory and other telescopes released a winter-themed collection of four star-forming regions resembling icicles, a snow angel, a reindeer, and a Christmas tree, per the Chandra X-ray Center (Dec. 16, 2026). In NGC 2264, the Christmas Tree Nebula, Chandra's X-rays reveal a cluster of young stars about one to five million years old, shining like lights on blue branches. Source: NASA / Chandra X-ray Center, Dec. 16, 2026."
   },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Courts, Less Intimidating: Iowa Makes Its Volunteer Court Navigator Program Permanent",
-   "body": "The Iowa Supreme Court has made its court navigator program permanent, per the Des Moines Register (Dec. 21, 2026). Fifteen volunteer and intern navigators — including recent University of Iowa graduate Owen Weber — help people who cannot afford a lawyer understand forms and court steps, online, anywhere in the state. Source: Des Moines Register, Dec. 21, 2026."
+   "title": "Don't Toss It, Fix It: Austin Volunteers Have Repaired About 2,000 Items Since 2022",
+   "body": "Austin's Fix-It Austin workshops pair skilled volunteers with people bringing in broken items, from ripped shirts to electric toothbrushes, per The Bright Paper (Dec. 21, 2026), reporting KUT. Since 2022 the City of Austin program has repaired around 2,000 items and diverted 8,000 pounds from landfills — and visitors learn the repair skills themselves. Source: The Bright Paper, Dec. 21, 2026, via KUT."
   },
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "280 New Jobs: APAR Picks Spartanburg County for Its First U.S. Manufacturing Plant",
-   "body": "APAR Industries will build its first U.S. manufacturing operation in Spartanburg County, South Carolina — a $31 million investment creating 280 new jobs making power-line conductors and cables, per the Greenville News (Dec. 20, 2026), reporting the S.C. Department of Commerce. Operations are expected online in the third quarter of 2027. Source: Greenville News, Dec. 20, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Care Should Not Depend on a Wallet: Nepal's Supreme Court Orders Free Kidney Transplants for Poor Citizens",
+   "body": "Nepal's Supreme Court has ordered the government to provide kidney transplant and treatment services completely free of cost to poor and deprived citizens, per Patrukar (Dec. 21, 2026), reporting RatoPati. A joint bench of Justices Hariprasad Phuyal and Shantisinh Thapa issued the mandamus order in Kathmandu, so cost alone no longer shuts a patient out. Source: Patrukar, Dec. 21, 2026, reporting RatoPati."
   },
   {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Surprise Album for Christmas Week: MIKE's 'Hang in There, It Gets Worse' Arrives Today",
-   "body": "New York rapper-producer MIKE announced his 20-track album 'Hang in There, It Gets Worse' on Friday — and it arrives today, Dec. 21, via 10k, per Pitchfork and Stereogum reporting. A collaboration with Max B is already out. Source: Pitchfork and Stereogum, via VIREOM, Dec. 21, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Care at the Doorstep: 150 Village Women Bring Mental Health Support to More Than 4,000 Homes in India",
+   "body": "In Indian villages, where some mental health symptoms are mistaken for ghosts or curses and care is delayed, a group of 150 village women is bringing mental healthcare to more than 4,000 doorsteps, per The Bright Paper (Dec. 21, 2026), reporting The Better India. Connecting neighbours with care early helps counter misunderstandings. Source: The Bright Paper, Dec. 21, 2026, via The Better India."
   },
   {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Seeing the Grid Up Close: 65 Long Island Students Tour National Grid With STEMworks",
-   "body": "Sixty-five Long Island high school students from Roosevelt, Amityville and Longwood toured National Grid's Melville offices with Minority Millennials' STEMworks program, per EIN Presswire (Dec. 21, 2026) — visiting the Gas Control center and Materials Lab and hearing from engineers about energy careers. Source: EIN Presswire, Dec. 21, 2026."
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Paint, Plants, and a Safer Crossing: Bogotá's San Felipe Neighbourhood Slows the Street Down",
+   "body": "A junction in Bogotá's San Felipe neighbourhood that was once difficult for pedestrians, with reckless driving and few speed restrictions, has been changed with paint and plants, per The Bright Paper (Dec. 21, 2026), reporting Reasons to be Cheerful. A resident says traffic now feels more considerate — a safer crossing improving an ordinary trip. Source: The Bright Paper, Dec. 21, 2026, via Reasons to be Cheerful."
   }
  ],
  "segments": [
@@ -41,6 +41,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Sienna Spiro's debut album Visitor is No. 1 on the UK Official Albums Chart, per Official Charts — released in July, it opened at No. 2, stayed in the Top 10, and a deluxe unplugged edition lifted it to the top, also leading the Vinyl and Record Store charts. Her single Great Expectation spent three weeks at No. 1 in September. Teaches: a slow climb still reaches the top — keep showing up, week after week. Source: Official Charts, Dec. 2026.",
+   "dur": 42,
+   "id": "seg-779-sienna-visitor",
+   "src": "advt/seg-779-sienna-visitor.mp3",
+   "title": "🎬 The Slow Climb Wins: Sienna Spiro's Debut Album 'Visitor' Reaches No. 1 in the UK",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA's Chandra X-ray Observatory released a Space Winter Festival collection, per the Chandra X-ray Center (Dec. 16, 2026): four star-forming regions resembling icicles, a snow angel, a reindeer, and a Christmas tree — NGC 2264, where Chandra X-rays reveal young stars one to five million years old like lights on the branches. Teaches: look closely, and even deep space can feel familiar, and full of new life beginning. Source: NASA / Chandra X-ray Center, Dec. 16, 2026.",
+   "dur": 46,
+   "id": "seg-780-chandra-winter",
+   "src": "advt/seg-780-chandra-winter.mp3",
+   "title": "🪐 A Christmas Tree Made of Stars: Chandra's Space Winter Festival",
+   "video": "advt/jupiter.mp4"
   },
   {
    "id": "seg-777-dragon-redocks",
@@ -131,36 +149,18 @@
    "src": "advt/seg-770-shrek-shared-reality.mp3",
    "dur": 41,
    "video": "advt/tickets.mp4"
-  },
-  {
-   "id": "seg-767-harlem-film",
-   "title": "🎬 A Film Waited 50 Years: 'Once Upon a Time in Harlem' Opens Today With the Harlem Renaissance on Screen",
-   "block": "Entertainment",
-   "desc": "Once Upon a Time in Harlem opens today, Dec. 21, at the Cinema Arts Centre in Huntington, per the Long Island Wave (Dec. 21, 2026, opened in full). In 1972 William Greaves filmed surviving Harlem Renaissance artists at one party, four hours on 16mm; his son David finished it more than 50 years later. It runs 100 minutes and won the Library of Congress Lavine/Ken Burns Prize for Film in 2026. Teaches: culture survives when one generation hands its stories to the next, with love. Sources: Long Island Wave, Dec. 21, 2026; NEON; Cinema Arts Centre.",
-   "src": "advt/seg-767-harlem-film.mp3",
-   "dur": 41,
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "id": "seg-768-un-internships",
-   "title": "🌍 20 Fully Funded United Nations Internships Open for University Students: Apply by January 22",
-   "block": "Global Good News",
-   "desc": "Hong Kong's Home and Youth Affairs Bureau launched a new round of the HYAB - United Nations Volunteer Internship Programme today, Dec. 21, 2026. Twenty placements, six months each, July to December 2027, in UN agencies across Kazakhstan, Laos, Nepal, Thailand, Uzbekistan and Vietnam, covering health, education, environment and innovation. Full funding includes round-trip airfare, a monthly living allowance and pre-departure training; full-time undergraduates apply by noon, Jan. 22, 2027. Teaches: service can be a career's first chapter. Source: Hong Kong Home and Youth Affairs Bureau, info.gov.hk, Dec. 21, 2026.",
-   "src": "advt/seg-768-un-internships.mp3",
-   "dur": 44,
-   "video": "advt/tomorrow.mp4"
   }
  ],
  "station": "ADVT — Awake Dream Vision Team",
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "MAKING ROOM FOR THE NEXT CREW — CREW-13'S DRAGON REDOCKS AT A NEW STATION PORT",
-  "BACK ON TOP, BIGGER THAN SOUR — OLIVIA RODRIGO'S ALBUM EARNS A SIXTH WEEK AT NO. 1",
-  "COURTS, LESS INTIMIDATING — IOWA MAKES ITS VOLUNTEER COURT NAVIGATOR PROGRAM PERMANENT",
-  "280 NEW JOBS — APAR PICKS SPARTANBURG COUNTY FOR ITS FIRST U.S. PLANT",
-  "A SURPRISE ALBUM FOR CHRISTMAS WEEK — MIKE'S 'HANG IN THERE, IT GETS WORSE' ARRIVES TODAY",
-  "SEEING THE GRID UP CLOSE — 65 LONG ISLAND STUDENTS TOUR NATIONAL GRID WITH STEMWORKS",
+  "THE SLOW CLIMB WINS — SIENNA SPIRO'S DEBUT ALBUM 'VISITOR' REACHES NO. 1 IN THE UK",
+  "A CHRISTMAS TREE MADE OF STARS — CHANDRA'S SPACE WINTER FESTIVAL",
+  "DON'T TOSS IT, FIX IT — AUSTIN VOLUNTEERS HAVE REPAIRED ABOUT 2,000 ITEMS SINCE 2022",
+  "CARE SHOULD NOT DEPEND ON A WALLET — NEPAL'S SUPREME COURT ORDERS FREE KIDNEY TRANSPLANTS FOR POOR CITIZENS",
+  "CARE AT THE DOORSTEP — 150 VILLAGE WOMEN BRING MENTAL HEALTH SUPPORT TO MORE THAN 4,000 HOMES IN INDIA",
+  "PAINT, PLANTS, AND A SAFER CROSSING — BOGOTÁ'S SAN FELIPE NEIGHBOURHOOD SLOWS THE STREET DOWN",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
  ],
- "updatedCT": "Dec 21, 2026, 6:35 AM CT"
+ "updatedCT": "Dec 21, 2026, 7:35 AM CT"
 }
