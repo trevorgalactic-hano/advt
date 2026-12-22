@@ -1,166 +1,166 @@
 {
-    "station": "ADVT — Awake Dream Vision Team",
-    "edition": "Hourly Update — Monday, December 21, 2026",
-    "updatedCT": "Dec 21, 2026, 9:35 PM CT",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "The Fee Pays for the Checkpoint: House Gives Final Passage to the SAFEGUARDS Act",
-            "body": "The House gave final passage on Monday, December 21 to the SAFEGUARDS Act (H.R. 8770), completing congressional approval and sending the bipartisan bill to President Trump, per The Paycheck Report (Dec. 21, 2026), citing the House Committee on Homeland Security. The bill ends the diversion of the TSA's $5.60 one-way 9/11 Passenger Security Fee to deficit reduction once the current diversion expires after fiscal 2027 — about $15 billion of the fee has been diverted since 2014 — and directs $400 million a year to airport security capital projects and $250 million a year to checkpoint technology such as CT scanners through fiscal 2036. Teaches: money raised for a purpose works best when it stays on that purpose. Source: The Paycheck Report / House Committee on Homeland Security, Dec. 21, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "First Ever, Times Two: Mariah Carey's Christmas Classic Earns a 2x Diamond Certification",
-            "body": "Mariah Carey's 'All I Want for Christmas Is You' was certified 2x Diamond by the RIAA on December 21, 2026 — 20 million units in the United States — making Carey the first female artist in US history to earn that honor for a single, per InMusic Blog (Dec. 21, 2026). The same day, the 1994 song extended its Billboard Hot 100 reign to 25 weeks, the longest-running No. 1 Christmas song in chart history, and Carey thanked her fans, the Lambily. Teaches: a joyful song, shared with love every year, can keep breaking records for decades. Source: InMusic Blog / RIAA, Dec. 21, 2026."
-        },
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "No Betting on War or Death: Congress Passes the Bipartisan DEATH BETS Act",
-            "body": "Congress has passed the bipartisan DEATH BETS Act, explicitly banning prediction-market contracts tied to war, terrorism, assassinations and deaths under federal law, per Cointelegraph (Dec. 21, 2026), reporting an announcement from Representative Mike Levin. The House approved the bill on Monday after Senate passage on November 19, and it now heads to President Trump; it would amend the Commodity Exchange Act to put the CFTC's existing prohibitions into federal law, while stating that other event-contract categories, including gaming, are unchanged. Teaches: some things are too serious to be a wager, and lines can be drawn in law. Source: Cointelegraph / Rep. Mike Levin, Dec. 21, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "A First Chart Entry at No. 15: FKA twigs Lands on the Hot 100 With 'Vogue'",
-            "body": "British singer-songwriter FKA twigs has scored her first Billboard Hot 100 entry with 'Vogue,' her collaboration with Don Toliver and Tame Impala, debuting at No. 15, per HeadlinesXtra (Dec. 21, 2026), reporting RTTNews and Billboard chart data. The track is the lead Hot 100 entry from Toliver's album Nitrous, which debuted at No. 1 on the Billboard 200 with 207,000 equivalent album units and sent all 16 of its tracks onto the Hot 100. Teaches: a distinctive voice can wait years for its first chart door, then walk straight in near the top. Source: HeadlinesXtra / RTTNews, Dec. 21, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Land Restored, Step by Step: Mexico Returns 7,039 Hectares to the Yaqui People",
-            "body": "President Claudia Sheinbaum signed a presidential decree at Pótam, Sonora on December 19, 2026 restoring three properties totaling 7,039.84 hectares — El Tigre, El Rescate and Las Palomas (Cerro Tordillo), in Cajeme — to the Yaqui people, per La Jornada via Mexico Solidarity Project and the Presidency (Dec. 20, 2026). Federal land secretary Edna Vega Rangel said restitution under the Yaqui Justice Plan now reaches 53,140 hectares, with roughly 300 more hectares at La Cuchilla ready for handover while other parcels remain in the agrarian courts. Teaches: keeping a long promise takes paperwork, patience and showing up, parcel by parcel. Source: La Jornada / Mexico Solidarity Project, Dec. 20, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "Listening to the First Galaxies: ALMA's SERENADE Census Reads 74 Early Galaxies in Oxygen and Carbon Light",
-            "body": "The SERENADE program has published an ALMA census of the [OIII] 88-micron and [CII] 158-micron emission lines from 74 galaxies at redshifts 4 to 14, including 18 UV-luminous galaxies at redshift 5.8 to 6.3 newly observed, per Harikane et al., submitted to arXiv on December 18, 2026 and reported by Space Pulse (Dec. 21, 2026). The team finds the early galaxies' high oxygen-to-carbon line ratios can be explained mainly by a rising ionization parameter as the universe aged. Teaches: two faint lines of light can tell you the conditions inside galaxies from the universe's first chapters. Source: arXiv:2612.31147 / Space Pulse, Dec. 21, 2026."
-        }
-    ],
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "THE FEE PAYS FOR THE CHECKPOINT — HOUSE GIVES FINAL PASSAGE TO THE SAFEGUARDS ACT",
-        "FIRST EVER, TIMES TWO — MARIAH CAREY'S CHRISTMAS CLASSIC EARNS A 2X DIAMOND CERTIFICATION",
-        "NO BETTING ON WAR OR DEATH — CONGRESS PASSES THE BIPARTISAN DEATH BETS ACT",
-        "A FIRST CHART ENTRY AT NO. 15 — FKA TWIGS LANDS ON THE HOT 100 WITH 'VOGUE'",
-        "LAND RESTORED, STEP BY STEP — MEXICO RETURNS 7,039 HECTARES TO THE YAQUI PEOPLE",
-        "LISTENING TO THE FIRST GALAXIES — ALMA'S SERENADE CENSUS READS 74 EARLY GALAXIES",
-        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-807-safeguards-act",
-            "block": "American Politics",
-            "title": "🇺🇸 The Fee Pays for the Checkpoint: House Gives Final Passage to the SAFEGUARDS Act",
-            "desc": "The House gave final passage on Monday, December 21 to the SAFEGUARDS Act (H.R. 8770), completing congressional approval and sending the bipartisan bill to President Trump, per The Paycheck Report (Dec. 21, 2026), citing the House Committee on Homeland Security. The bill ends the diversion of the TSA's $5.60 one-way 9/11 Passenger Security Fee to deficit reduction once the current diversion expires after fiscal 2027 — about $15 billion of the fee has been diverted since 2014 — and directs $400 million a year to airport security capital projects and $250 million a year to checkpoint technology such as CT scanners through fiscal 2036. Teaches: money raised for a purpose works best when it stays on that purpose. Source: The Paycheck Report / House Committee on Homeland Security, Dec. 21, 2026.",
-            "src": "advt/seg-807-safeguards-act.mp3",
-            "dur": 54,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-808-mariah-diamond",
-            "block": "Entertainment",
-            "title": "🎬 First Ever, Times Two: Mariah Carey's Christmas Classic Earns a 2x Diamond Certification",
-            "desc": "Mariah Carey's 'All I Want for Christmas Is You' was certified 2x Diamond by the RIAA on December 21, 2026 — 20 million units in the United States — making Carey the first female artist in US history to earn that honor for a single, per InMusic Blog (Dec. 21, 2026). The same day, the 1994 song extended its Billboard Hot 100 reign to 25 weeks, the longest-running No. 1 Christmas song in chart history, and Carey thanked her fans, the Lambily. Teaches: a joyful song, shared with love every year, can keep breaking records for decades. Source: InMusic Blog / RIAA, Dec. 21, 2026.",
-            "src": "advt/seg-808-mariah-diamond.mp3",
-            "dur": 50,
-            "video": "advt/party.mp4"
-        },
-        {
-            "id": "seg-805-share-act",
-            "block": "American Politics",
-            "title": "🇺🇸 One License, More Doors Open: Congress Passes the SHARE Act for Workers Who Move",
-            "desc": "Congress has approved the States Handling Access to Reciprocity for Employment Act of 2026 (SHARE Act, H.R. 2332), now awaiting presidential action, per the American Academy of Audiology (Dec. 21, 2026). It clarifies the FBI's authority to provide criminal history records to state licensing agencies when background checks are required under interstate professional licensure compacts, with safeguards on use and sharing. Teaches: clear paperwork, done right, can open real first jobs across state lines. Source: American Academy of Audiology, Dec. 21, 2026.",
-            "src": "advt/seg-805-share-act.mp3",
-            "dur": 40,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-806-pitt-volleyball",
-            "block": "Entertainment",
-            "title": "🎬 First Title, Record Crowd: Pitt Beats Louisville for the NCAA Volleyball Crown",
-            "desc": "Pittsburgh beat Louisville 3–1 (25–15, 25–23, 19–25, 25–18) on Sunday, Dec. 20 in San Antonio to win its first NCAA women's volleyball national championship, finishing 35–1 with 21 straight wins, per NCAA.com and the ACC (Dec. 21, 2026). Olivia Babcock, AVCA National Player of the Year for a third straight season, had 23 kills and 13 digs and was Most Outstanding Player. The crowd of 30,694 was the largest ever for an indoor women's college sporting event. Teaches: keep showing up after near misses, and one day the door opens. Source: NCAA / ACC, Dec. 21, 2026.",
-            "src": "advt/seg-806-pitt-volleyball.mp3",
-            "dur": 40,
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "Congress has passed ten bills addressing priorities for Tribal Nations and Native communities, all heading to the President, per the Senate Committee on Indian Affairs (Dec. 21, 2026). The package strengthens Tribal self-determination, restores homelands and protects culturally significant lands: the Don Young Doug LaMalfa Indian Buffalo Management Act backs Tribal buffalo herds, about 860 acres go into trust for the Pechanga Band beside a sacred site, 72 acres of old-growth cedar return to the Quinault Indian Nation, and the Indian Health Service Emergency Claims Parity Act gives emergency-care patients a minimum 15 days to notify IHS. Teaches: listening for years, then finishing the work together, is how trust gets rebuilt. Source: Senate Committee on Indian Affairs, Dec. 21, 2026.",
-            "dur": 45,
-            "id": "seg-803-tribal-bills",
-            "src": "advt/seg-803-tribal-bills.mp3",
-            "title": "🇺🇸 Ten Bills, One Shared Direction: Congress Passes Tribal Priorities for the President's Desk",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Ariana Grande's '7 rings' has crossed 3 billion streams on Spotify, the most-streamed song in her catalogue, per Soap Central (Dec. 21, 2026), reporting Pop Crave and kworb.net data. The track stood at 2,999,925,439 streams on Dec. 20, 2026, gaining more than 782,000 streams a day, ahead of 'Save Your Tears (Remix)' at about 2.43 billion and 'thank u, next' at about 2.40 billion. The milestone lands days after her Eternal Sunshine tour diary film debuted Dec. 11 and its live album and concert film arrived Dec. 12. Teaches: a song you love and share, day after day, can keep growing for years. Source: Soap Central / Pop Crave / kworb.net, Dec. 21, 2026.",
-            "dur": 42,
-            "id": "seg-804-ariana-7rings",
-            "src": "advt/seg-804-ariana-7rings.mp3",
-            "title": "🎬 Three Billion Plays for One Song: Ariana Grande's '7 Rings' Tops Her Spotify Catalogue",
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "Polk State College in Florida reported $6,246,089 in grant funding awarded since July 2026, per Polk State College (Dec. 21, 2026). A $2 million FloridaCommerce Florida Job Growth Grant (Aug. 31) launches a Commercial Driver's License program with an 80,000-square-foot driving pad at Bartow, aimed at roughly 1,000 annual regional openings for heavy and tractor-trailer drivers. The total also includes $1,730,560 in federal TRiO Talent Search funding for middle and high school students, $1,168,384 in PIPELINE nursing funds, a $529,530 teacher registered apprenticeship award, and $496,546 in federal Perkins career and technical education funds. Teaches: a first career often starts with one funded seat, one real skill, and someone who opens the door. Source: Polk State College, Dec. 21, 2026.",
-            "dur": 49,
-            "id": "seg-801-polk-state-grants",
-            "src": "advt/seg-801-polk-state-grants.mp3",
-            "title": "🇺🇸 $6.2 Million in Doors Opening: Polk State College Funds Driving, Nursing, Teaching and Tech Careers",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "The Cure will release their Aug. 30, 2026 Rock En Seine headline set in Paris — the final night of their European summer — as a concert film on April 21, 2027, per NME and Far Out Magazine (Dec. 21, 2026). The full 29-track set will be recut, remixed and remastered and sold in various formats. The band announced it on Dec. 20, 2026, marking 50 years since Robert Smith first sang and played for a ticket-buying crowd with Malice, the band that became Easy Cure and then The Cure; more 2027 tour dates with new songs have been teased. Teaches: keep the memories, and keep making new ones. Source: NME / Far Out Magazine, Dec. 21, 2026.",
-            "dur": 45,
-            "id": "seg-802-cure-concert-film",
-            "src": "advt/seg-802-cure-concert-film.mp3",
-            "title": "🎬 Fifty Years On Stage, One Night in Paris: The Cure Turn Their Rock En Seine Finale Into a Concert Film",
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "The House unanimously passed S. 3923, the Weather Research and Forecasting Innovation Reauthorization Act of 2026, on Dec. 21, 2026, sending it to the President, per the House Science Committee and the Senate Commerce Committee (Dec. 21, 2026). Led by Senators Ted Cruz (R-Texas) and Maria Cantwell (D-Wash.), the bipartisan package incorporates more than a dozen bills, modernizes NOAA Weather Radio so warnings stay clear, timely and reachable in places with little or no cell service — gaps exposed by the July 2025 Texas Hill Country floods — and directs planning for next-generation radar by 2037. Teaches: a warning only saves lives if it reaches you, so build more than one way to hear it. Source: House Science Committee / Senate Commerce Committee, Dec. 21, 2026.",
-            "dur": 44,
-            "id": "seg-799-weather-act",
-            "src": "advt/seg-799-weather-act.mp3",
-            "title": "🇺🇸 Warnings That Reach You: Congress Sends the Weather Act to the President",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Space & Science",
-            "desc": "SpaceX launched Starship Flight 16 from Starbase, Texas at 3:14 p.m. CT on Dec. 21, 2026, a day after a ground-side propellant leak scrub, per FlightGlobal and SpacePolicyOnline (Dec. 21, 2026). About six and a half minutes after liftoff, the launch tower's Mechazilla arms caught Super Heavy Booster 23 — the first catch of a Version 3 booster, the fourth booster catch overall, and the first booster catch since Flight 8 in March 2025. Ship 43 continued in orbit deploying 24 Starlink V3 satellites, with its own tower catch planned for Tuesday, Dec. 22, if systems stay healthy. Teaches: reuse turns a single flight into a routine, and a careful retry can still make history. Source: FlightGlobal / SpacePolicyOnline, Dec. 21, 2026.",
-            "dur": 45,
-            "id": "seg-800-starship-booster-catch",
-            "src": "advt/seg-800-starship-booster-catch.mp3",
-            "title": "🪐 Caught at the Tower: Starship Flight 16's Booster Comes Home",
-            "video": "advt/jupiter.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "Texas House Bill 1564, filed Monday by Rep. Salman Bhojani, would direct the Texas Workforce Commission to run a Dallas-Fort Worth pilot training workers for energy-efficient technology jobs, in consultation with the Texas Education Agency and the Texas Higher Education Coordinating Board, per Denton.city reporting the bill text (Dec. 21, 2026). The commission would partner with public junior colleges, public technical institutes and employers; colleges could offer dual credit to high school students, and finishers could earn a certificate. By Dec. 1, 2032 the commission must evaluate whether the pilot raised entry into those careers and recommend on going statewide. Teaches: a pilot lets a state test a good idea small, measure who it helps, then decide. Source: Denton.city / Texas Capitol, Dec. 21, 2026.",
-            "dur": 43,
-            "id": "seg-797-texas-energy-pilot",
-            "src": "advt/seg-797-texas-energy-pilot.mp3",
-            "title": "🇺🇸 Test It Small in Dallas-Fort Worth: A Texas Pilot Would Train Workers for Energy-Efficient Tech Jobs",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Singer Hong Jin-young released the digital single 'Well Done' at 6 p.m. Korea time on Dec. 21, 2026, her first new song in about 18 months, per Star News Korea (Dec. 21, 2026). Hong wrote and composed the song herself as a warm year-end gift for fans and listeners who worked hard throughout 2026, saying she wanted tired listeners — heading home from class or closing up shop late — to hear they did well even on days that did not go as planned, and to rest briefly and take positive energy into 2027. Teaches: encouragement can be the music, and telling yourself well done is part of finishing the year strong. Source: Star News Korea, Dec. 21, 2026.",
-            "dur": 40,
-            "id": "seg-798-hong-well-done",
-            "src": "advt/seg-798-hong-well-done.mp3",
-            "title": "🎬 'Well Done': Hong Jin-young Returns After 18 Months With a Song That Tells You to Rest",
-            "video": "advt/tickets.mp4"
-        }
-    ]
+ "station": "ADVT — Awake Dream Vision Team",
+ "edition": "Hourly Update — Monday, December 21, 2026",
+ "updatedCT": "Dec 21, 2026, 10:35 PM CT",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "331 to Zero: House Gives Final Passage to the AI Chip Export Controls Package",
+   "body": "Congress has given final passage to the Export Controls Modernization Act, per the Associated Press (Dec. 21, 2026) and Wired (Dec. 21, 2026). The House voted 331-0 on Monday, Dec. 21 — the final day House lawmakers are expected in session before a new Congress begins Jan. 3 — after the Senate passed the 98-page bill without objection on Sunday in a rare weekend session; it now goes to President Trump. The bill, introduced by Sen. Tom Cotton with bipartisan cosponsors including Elizabeth Warren and Chuck Schumer and folding in the AI OVERWATCH, Chip Security and MATCH Acts, requires ping-based location verification or other means to ensure exported advanced chips are not diverted, creates a Commerce database of chips shipped overseas, quadruples the baseline maximum civil penalty from $300,000 to $1.2 million per violation, and doubles the statute of limitations to 10 years. This is the final-passage step, distinct from the Senate-passage segment (seg-755) aired Dec. 20. Teaches young adults: a rule works better when you can check where things went. Sources: Associated Press via WVLT, Dec. 21, 2026; Wired, Dec. 21, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "TWICE on the Biggest Screen: 'THIS IS FOR… YOU' Concert Film Heads to Theaters Worldwide",
+   "body": "TWICE are heading back to the big screen, per Live Nation (Dec. 21, 2026), reported by KekeKePop (Dec. 21, 2026). Live Nation shared the first-look poster for TWICE: THIS IS FOR… YOU on its official Instagram on Dec. 21; tickets and the trailer arrive Jan. 5, 2027, and the film opens in theaters worldwide, including IMAX, starting Feb. 5, 2027, with exact dates varying by location. Live Nation has not yet revealed the runtime, participating chains, or which concert stops are featured. The announcement drew 320,000 likes, with fans answering in Spanish, Japanese, French, Indonesian and more. Teaches: a live show can keep traveling when you film it for everyone. Source: Live Nation via KekeKePop, Dec. 21, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A First Career, Funded: South Korea Will Support 60,000 Students Into Their First Jobs",
+   "body": "South Korea's Education Ministry and the Korea Institute for Advancement of Technology announced the 2027 First Career Support Program on Dec. 21, 2026, per Aju Press (Dec. 21, 2026). The program invests 465 billion won next year to support 60,000 students — 40,000 from universities and 20,000 from vocational colleges — in standard internships over 2027-2029, breaking the cycle of no job without experience and no experience without a job. Eligible participants are unemployed youth aged 15 to 34 enrolled in a university or vocational college, for one to twelve months; they receive a monthly stipend of around 2.3 million won plus 100,000 won for transport and housing, earn academic credit, and receive a First Career Certificate. Universities apply Jan. 18-22, selections come in February, and internships start in March. Teaches young adults: a first step should be paid, credited, and certified. Source: Aju Press / Education Ministry, Dec. 21, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Restoration, Shared: IUCN Showcases 18 Projects Across 63 Countries and Territories",
+   "body": "The International Union for Conservation of Nature launched a new publication on Dec. 21, 2026 — 'IUCN and the UN Decade Ecosystem Restoration Hub: Showcasing and connecting restoration action from around the world' — produced with support from UNEP, per IUCN (Dec. 21, 2026). It features 18 restoration initiatives spanning 63 countries and territories, 10 geographic regions, and multiple ecosystem types, from Mekong Delta mangroves to Peruvian dry forests and Rwanda's forests and landscapes, as the UN Decade on Ecosystem Restoration passes its halfway point toward 2030. Teaches: what is possible when science, local knowledge, and collective action come together — in IUCN's Forest and Grasslands head Chetan Kumar's words. Source: IUCN, Dec. 21, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Carbon Dioxide on the Hottest Neptune: Webb Reads the Air of LTT 9779 b",
+   "body": "Webb has found strong carbon dioxide absorption and evidence for water vapor in the atmosphere of LTT 9779 b, the hottest known exo-Neptune, per Brande et al. (arXiv:2612.31088, submitted Dec. 18, 2026, accepted at The Astronomical Journal), reported by Cosmic Herald (Dec. 21, 2026). Using JWST's NIRSpec secondary-eclipse spectroscopy, the team studied a world about 4.7 times Earth's radius and 29 times its mass, orbiting in roughly 19 hours at about 2,000 K in the sparse 'hot Neptune desert'; modeling gives an atmosphere about 58 times the Sun's metallicity. Whether it kept its original atmosphere or is a stripped hot-Jupiter core is still to be determined. Teaches: even a planet that should have lost its air can teach us how atmospheres survive. Sources: Brande et al., arXiv, Dec. 18, 2026; Cosmic Herald, Dec. 21, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "$450 Million and 53 Sellouts: Usher and Chris Brown's R&B Tour Sets the Co-Headline Record",
+   "body": "Usher and Chris Brown's co-headlining R&B Tour has finished as the highest-grossing co-headline tour in Billboard Boxscore history, per Live Nation's final count (Dec. 15, 2026), reported by Star Scoop Daily (Dec. 19, 2026) and The Green Social (Dec. 2026). Live Nation puts the six-month North American stadium run at more than $450 million and more than 2.3 million tickets across 53 sold-out shows, from Denver on June 26 to back-to-back Tampa finales Dec. 11-12; Billboard Boxscore's reported figure is $425.1 million, passing Kendrick Lamar and SZA's Grand National Tour at $358.7 million. Gross is ticket revenue, not either artist's personal pay. It is Usher's first tour past $200 million and Brown's second. Sources: Live Nation / Billboard Boxscore, Dec. 15, 2026, via Star Scoop Daily, Dec. 19, 2026."
+  }
+ ],
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "331 TO ZERO — HOUSE GIVES FINAL PASSAGE TO THE AI CHIP EXPORT CONTROLS PACKAGE",
+  "TWICE ON THE BIGGEST SCREEN — 'THIS IS FOR… YOU' CONCERT FILM HEADS TO THEATERS WORLDWIDE",
+  "A FIRST CAREER, FUNDED — SOUTH KOREA WILL SUPPORT 60,000 STUDENTS INTO THEIR FIRST JOBS",
+  "RESTORATION, SHARED — IUCN SHOWCASES 18 PROJECTS ACROSS 63 COUNTRIES",
+  "CARBON DIOXIDE ON THE HOTTEST NEPTUNE — WEBB READS THE AIR OF LTT 9779 B",
+  "$450 MILLION AND 53 SELLOUTS — USHER AND CHRIS BROWN SET THE CO-HEADLINE RECORD",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congress has given final passage to the Export Controls Modernization Act, per the Associated Press (Dec. 21, 2026) and Wired (Dec. 21, 2026). The House voted 331-0 on Monday, Dec. 21, after the Senate passed the 98-page bill without objection on Sunday, and it now goes to President Trump. It requires location verification on exported advanced AI chips so they cannot be quietly diverted, quadruples the top civil penalty to $1.2 million per violation, and doubles the statute of limitations to 10 years. Teaches: a rule works better when you can check where things went. Sources: Associated Press via WVLT, Dec. 21, 2026; Wired, Dec. 21, 2026.",
+   "dur": 47,
+   "id": "seg-809-chip-controls-final",
+   "src": "advt/seg-809-chip-controls-final.mp3",
+   "title": "🇺🇸 331 to Zero: House Gives Final Passage to the AI Chip Export Controls Package",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "TWICE are heading back to the big screen, per Live Nation (Dec. 21, 2026), reported by KekeKePop (Dec. 21, 2026). Live Nation shared the first-look poster for the nine-member group's new concert film, TWICE: THIS IS FOR… YOU, on Dec. 21; tickets and the trailer arrive Jan. 5, 2027, and the film opens in theaters worldwide, including IMAX, starting Feb. 5, 2027, with exact dates varying by location. Fans in many countries answered in many languages, asking for their own cities. Teaches: a live show can keep traveling, long after the last stage lights go down, when you film it for everyone. Source: Live Nation via KekeKePop, Dec. 21, 2026.",
+   "dur": 41,
+   "id": "seg-810-twice-concert-film",
+   "src": "advt/seg-810-twice-concert-film.mp3",
+   "title": "🎬 TWICE on the Biggest Screen: 'THIS IS FOR… YOU' Concert Film Heads to Theaters Worldwide",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "id": "seg-807-safeguards-act",
+   "block": "American Politics",
+   "title": "🇺🇸 The Fee Pays for the Checkpoint: House Gives Final Passage to the SAFEGUARDS Act",
+   "desc": "The House gave final passage on Monday, December 21 to the SAFEGUARDS Act (H.R. 8770), completing congressional approval and sending the bipartisan bill to President Trump, per The Paycheck Report (Dec. 21, 2026), citing the House Committee on Homeland Security. The bill ends the diversion of the TSA's $5.60 one-way 9/11 Passenger Security Fee to deficit reduction once the current diversion expires after fiscal 2027 — about $15 billion of the fee has been diverted since 2014 — and directs $400 million a year to airport security capital projects and $250 million a year to checkpoint technology such as CT scanners through fiscal 2036. Teaches: money raised for a purpose works best when it stays on that purpose. Source: The Paycheck Report / House Committee on Homeland Security, Dec. 21, 2026.",
+   "src": "advt/seg-807-safeguards-act.mp3",
+   "dur": 54,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-808-mariah-diamond",
+   "block": "Entertainment",
+   "title": "🎬 First Ever, Times Two: Mariah Carey's Christmas Classic Earns a 2x Diamond Certification",
+   "desc": "Mariah Carey's 'All I Want for Christmas Is You' was certified 2x Diamond by the RIAA on December 21, 2026 — 20 million units in the United States — making Carey the first female artist in US history to earn that honor for a single, per InMusic Blog (Dec. 21, 2026). The same day, the 1994 song extended its Billboard Hot 100 reign to 25 weeks, the longest-running No. 1 Christmas song in chart history, and Carey thanked her fans, the Lambily. Teaches: a joyful song, shared with love every year, can keep breaking records for decades. Source: InMusic Blog / RIAA, Dec. 21, 2026.",
+   "src": "advt/seg-808-mariah-diamond.mp3",
+   "dur": 50,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-805-share-act",
+   "block": "American Politics",
+   "title": "🇺🇸 One License, More Doors Open: Congress Passes the SHARE Act for Workers Who Move",
+   "desc": "Congress has approved the States Handling Access to Reciprocity for Employment Act of 2026 (SHARE Act, H.R. 2332), now awaiting presidential action, per the American Academy of Audiology (Dec. 21, 2026). It clarifies the FBI's authority to provide criminal history records to state licensing agencies when background checks are required under interstate professional licensure compacts, with safeguards on use and sharing. Teaches: clear paperwork, done right, can open real first jobs across state lines. Source: American Academy of Audiology, Dec. 21, 2026.",
+   "src": "advt/seg-805-share-act.mp3",
+   "dur": 40,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-806-pitt-volleyball",
+   "block": "Entertainment",
+   "title": "🎬 First Title, Record Crowd: Pitt Beats Louisville for the NCAA Volleyball Crown",
+   "desc": "Pittsburgh beat Louisville 3–1 (25–15, 25–23, 19–25, 25–18) on Sunday, Dec. 20 in San Antonio to win its first NCAA women's volleyball national championship, finishing 35–1 with 21 straight wins, per NCAA.com and the ACC (Dec. 21, 2026). Olivia Babcock, AVCA National Player of the Year for a third straight season, had 23 kills and 13 digs and was Most Outstanding Player. The crowd of 30,694 was the largest ever for an indoor women's college sporting event. Teaches: keep showing up after near misses, and one day the door opens. Source: NCAA / ACC, Dec. 21, 2026.",
+   "src": "advt/seg-806-pitt-volleyball.mp3",
+   "dur": 40,
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Congress has passed ten bills addressing priorities for Tribal Nations and Native communities, all heading to the President, per the Senate Committee on Indian Affairs (Dec. 21, 2026). The package strengthens Tribal self-determination, restores homelands and protects culturally significant lands: the Don Young Doug LaMalfa Indian Buffalo Management Act backs Tribal buffalo herds, about 860 acres go into trust for the Pechanga Band beside a sacred site, 72 acres of old-growth cedar return to the Quinault Indian Nation, and the Indian Health Service Emergency Claims Parity Act gives emergency-care patients a minimum 15 days to notify IHS. Teaches: listening for years, then finishing the work together, is how trust gets rebuilt. Source: Senate Committee on Indian Affairs, Dec. 21, 2026.",
+   "dur": 45,
+   "id": "seg-803-tribal-bills",
+   "src": "advt/seg-803-tribal-bills.mp3",
+   "title": "🇺🇸 Ten Bills, One Shared Direction: Congress Passes Tribal Priorities for the President's Desk",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Ariana Grande's '7 rings' has crossed 3 billion streams on Spotify, the most-streamed song in her catalogue, per Soap Central (Dec. 21, 2026), reporting Pop Crave and kworb.net data. The track stood at 2,999,925,439 streams on Dec. 20, 2026, gaining more than 782,000 streams a day, ahead of 'Save Your Tears (Remix)' at about 2.43 billion and 'thank u, next' at about 2.40 billion. The milestone lands days after her Eternal Sunshine tour diary film debuted Dec. 11 and its live album and concert film arrived Dec. 12. Teaches: a song you love and share, day after day, can keep growing for years. Source: Soap Central / Pop Crave / kworb.net, Dec. 21, 2026.",
+   "dur": 42,
+   "id": "seg-804-ariana-7rings",
+   "src": "advt/seg-804-ariana-7rings.mp3",
+   "title": "🎬 Three Billion Plays for One Song: Ariana Grande's '7 Rings' Tops Her Spotify Catalogue",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Polk State College in Florida reported $6,246,089 in grant funding awarded since July 2026, per Polk State College (Dec. 21, 2026). A $2 million FloridaCommerce Florida Job Growth Grant (Aug. 31) launches a Commercial Driver's License program with an 80,000-square-foot driving pad at Bartow, aimed at roughly 1,000 annual regional openings for heavy and tractor-trailer drivers. The total also includes $1,730,560 in federal TRiO Talent Search funding for middle and high school students, $1,168,384 in PIPELINE nursing funds, a $529,530 teacher registered apprenticeship award, and $496,546 in federal Perkins career and technical education funds. Teaches: a first career often starts with one funded seat, one real skill, and someone who opens the door. Source: Polk State College, Dec. 21, 2026.",
+   "dur": 49,
+   "id": "seg-801-polk-state-grants",
+   "src": "advt/seg-801-polk-state-grants.mp3",
+   "title": "🇺🇸 $6.2 Million in Doors Opening: Polk State College Funds Driving, Nursing, Teaching and Tech Careers",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "The Cure will release their Aug. 30, 2026 Rock En Seine headline set in Paris — the final night of their European summer — as a concert film on April 21, 2027, per NME and Far Out Magazine (Dec. 21, 2026). The full 29-track set will be recut, remixed and remastered and sold in various formats. The band announced it on Dec. 20, 2026, marking 50 years since Robert Smith first sang and played for a ticket-buying crowd with Malice, the band that became Easy Cure and then The Cure; more 2027 tour dates with new songs have been teased. Teaches: keep the memories, and keep making new ones. Source: NME / Far Out Magazine, Dec. 21, 2026.",
+   "dur": 45,
+   "id": "seg-802-cure-concert-film",
+   "src": "advt/seg-802-cure-concert-film.mp3",
+   "title": "🎬 Fifty Years On Stage, One Night in Paris: The Cure Turn Their Rock En Seine Finale Into a Concert Film",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The House unanimously passed S. 3923, the Weather Research and Forecasting Innovation Reauthorization Act of 2026, on Dec. 21, 2026, sending it to the President, per the House Science Committee and the Senate Commerce Committee (Dec. 21, 2026). Led by Senators Ted Cruz (R-Texas) and Maria Cantwell (D-Wash.), the bipartisan package incorporates more than a dozen bills, modernizes NOAA Weather Radio so warnings stay clear, timely and reachable in places with little or no cell service — gaps exposed by the July 2025 Texas Hill Country floods — and directs planning for next-generation radar by 2037. Teaches: a warning only saves lives if it reaches you, so build more than one way to hear it. Source: House Science Committee / Senate Commerce Committee, Dec. 21, 2026.",
+   "dur": 44,
+   "id": "seg-799-weather-act",
+   "src": "advt/seg-799-weather-act.mp3",
+   "title": "🇺🇸 Warnings That Reach You: Congress Sends the Weather Act to the President",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "SpaceX launched Starship Flight 16 from Starbase, Texas at 3:14 p.m. CT on Dec. 21, 2026, a day after a ground-side propellant leak scrub, per FlightGlobal and SpacePolicyOnline (Dec. 21, 2026). About six and a half minutes after liftoff, the launch tower's Mechazilla arms caught Super Heavy Booster 23 — the first catch of a Version 3 booster, the fourth booster catch overall, and the first booster catch since Flight 8 in March 2025. Ship 43 continued in orbit deploying 24 Starlink V3 satellites, with its own tower catch planned for Tuesday, Dec. 22, if systems stay healthy. Teaches: reuse turns a single flight into a routine, and a careful retry can still make history. Source: FlightGlobal / SpacePolicyOnline, Dec. 21, 2026.",
+   "dur": 45,
+   "id": "seg-800-starship-booster-catch",
+   "src": "advt/seg-800-starship-booster-catch.mp3",
+   "title": "🪐 Caught at the Tower: Starship Flight 16's Booster Comes Home",
+   "video": "advt/jupiter.mp4"
+  }
+ ]
 }
