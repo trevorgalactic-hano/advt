@@ -1,166 +1,166 @@
 {
- "station": "ADVT — Awake Dream Vision Team",
- "edition": "Hourly Update — Tuesday, December 22, 2026",
- "updatedCT": "Dec 22, 2026, 1:35 AM CT",
- "headlines": [
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "One Cat, Two Screens: 'Dungeon Crawler Carl' Becomes a Film and TV Franchise",
-   "body": "NBCUniversal is expanding Matt Dinniman's 'Dungeon Crawler Carl' into a franchise, per Deadline, Variety and Polygon (Dec. 21, 2026). Taika Waititi will direct a Universal theatrical film following Carl and his talking cat Princess Donut, while the Peacock series from Seth MacFarlane's Fuzzy Door, written by Chris Yost, explores the wider Dungeon Crawler World. The film and series are being built in tandem, not in competition. Audiobook narrator Jeff Hays will voice Princess Donut in both. Eight of the planned ten books are out, with more than 27.5 million copies sold in the United States; no release date or Carl casting has been announced. Source: Deadline / Variety, Dec. 21, 2026, via Polygon, Dec. 21, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "One Tank to 2040: NASA's Moon Orbiter Learns to Fly on Sunlight and Gravity",
-   "body": "NASA's Lunar Reconnaissance Orbiter (LRO), launched for a three-year mission, has enough fuel left to keep exploring the Moon until about 2040, per NASA (Dec. 21, 2026). Since May 2023 engineers have virtually eliminated thruster firings for momentum unloads — a maneuver that once used about 4 pounds of fuel a year, about every 18 days. Instead the spacecraft reorients about twice a day so sunlight and lunar gravity help unwind its four reaction wheels. Dec. 17 marked one full year since LRO last used fuel for that task; it used only about a tablespoon twice in the past year for eclipse-related moves. Twenty pounds of fuel remain, though aging hardware could still shorten the mission. Source: NASA Science, Dec. 21, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "One Free Application, 150 Scholarships: North Carolina Opens Its Doors for Students in All 100 Counties",
-   "body": "The North Carolina Community Foundation (NCCF) has opened 150 college scholarships for students in all 100 North Carolina counties, per the Grand Strand Dispatch, reporting NCCF (Dec. 22, 2026). Applying is free: one universal application matches students by county, GPA or intended major, and non-traditional students and community college students are eligible. Most applications are due by 5 p.m. Eastern on March 2, 2027, with an optional virtual information session on Jan. 12, 2027. In 2026 NCCF awarded nearly $2 million in scholarships to 454 students. Source: Grand Strand Dispatch / North Carolina Community Foundation, Dec. 22, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Actors Talking to Actors, 240 Million Times: 'Actors on Actors' Season 24 Tops Social Views",
-   "body": "Variety and CNN's 'Actors on Actors' Season 24 drew more than 240 million views across Instagram, TikTok, X and Facebook, per Variety (Dec. 21, 2026). The season paired actors connected to this year's Oscar contenders in one-on-one conversations — 12 pairings in all, from Sylvester Stallone with Anthony Ippolito to Pedro Pascal with Penélope Cruz. Executive producer Ramin Setoodeh called a viral 'Saturday Night Live' spoof of the format, with Timothée Chalamet opposite Kenan Thompson as Colman Domingo, the highest compliment the season had received. Source: Variety, Dec. 21, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "A Family Tree in the Genes: Oman's Wild Olives Stand Apart From Mediterranean Cultivars",
-   "body": "Genome analysis distinguishes Oman's wild olives from Mediterranean cultivars, per Phys.org via The Good News Brief (Dec. 22, 2026). Sequencing 44 olive accessions identified 167,875 high-confidence genetic markers and substantial variation among the groups studied. Knowing how a wild population differs from farmed varieties helps researchers protect its unique diversity — the raw material future growers may need for resilience. Source: Phys.org, Dec. 22, 2026, via The Good News Brief, Dec. 22, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Tiny Lab in a Glass Tube: LabCap Detects Two Biomarkers Below 1 Nanogram per Millilitre",
-   "body": "A LabCap capillary device detected two biomarkers below 1 ng/mL in laboratory tests, per Phys.org via The Good News Brief (Dec. 22, 2026). Hydrogel rings divide a glass capillary into more than 20 reaction chambers, letting many small tests run inside a single tube. The work is at the laboratory stage — tests with patient samples have not yet been reported — so the next step is proving the detection holds up outside controlled conditions. Source: Phys.org, Dec. 22, 2026, via The Good News Brief, Dec. 22, 2026."
-  }
- ],
- "ticker": [
-  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "ONE CAT, TWO SCREENS — 'DUNGEON CRAWLER CARL' BECOMES A FILM AND TV FRANCHISE",
-  "ONE TANK TO 2040 — NASA'S MOON ORBITER LEARNS TO FLY ON SUNLIGHT AND GRAVITY",
-  "ONE FREE APPLICATION, 150 SCHOLARSHIPS — NORTH CAROLINA OPENS ITS DOORS FOR STUDENTS IN ALL 100 COUNTIES",
-  "'ACTORS ON ACTORS' SEASON 24 TOPS 240 MILLION SOCIAL VIEWS",
-  "OMAN'S WILD OLIVES STAND APART FROM MEDITERRANEAN CULTIVARS",
-  "A TINY LAB IN A GLASS TUBE — LABCAP DETECTS TWO BIOMARKERS BELOW 1 NG/ML",
-  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
- ],
- "segments": [
-  {
-   "block": "Station ID",
-   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-   "dur": 38,
-   "id": "seg-01-station-id",
-   "src": "advt/seg-01-station-id.mp3",
-   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "NBCUniversal is expanding Matt Dinniman's 'Dungeon Crawler Carl' into a franchise, per Deadline, Variety and Polygon (Dec. 21, 2026). Taika Waititi will direct a Universal theatrical film about Carl and his talking cat Princess Donut, while the Peacock series from Seth MacFarlane's Fuzzy Door explores the wider Dungeon Crawler World; the two are built in tandem. Audiobook narrator Jeff Hays voices Princess Donut in both, Dinniman helps steer them, eight of ten planned books are out, and the series has sold more than 27.5 million copies in the U.S. Teaches: a big story can grow by giving each part the screen it fits best. Source: Deadline / Variety, Dec. 21, 2026, via Polygon, Dec. 21, 2026.",
-   "dur": 51,
-   "id": "seg-815-dungeon-crawler",
-   "src": "advt/seg-815-dungeon-crawler.mp3",
-   "title": "🎬 One Cat, Two Screens: 'Dungeon Crawler Carl' Becomes a Film and TV Franchise",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Lunar Reconnaissance Orbiter was planned for three years; nearly two decades later it is still mapping the Moon, and its 20 pounds of fuel are now projected to last until about 2040, per NASA (Dec. 21, 2026). Since May 2023 engineers stopped firing thrusters for momentum unloads, which used about 4 pounds of fuel a year; instead, about twice a day, sunlight and gravity help unwind its reaction wheels. Dec. 17 marked a full year without fuel for that task, though aging hardware could still shorten the mission. Teaches: work with nature's forces, and a small supply can go much further. Source: NASA Science, Dec. 21, 2026.",
-   "dur": 44,
-   "id": "seg-816-lro-2040",
-   "src": "advt/seg-816-lro-2040.mp3",
-   "title": "🪐 One Tank to 2040: NASA's Moon Orbiter Learns to Fly on Sunlight and Gravity",
-   "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "Global Good News",
-   "desc": "South Korea's Education Ministry will invest 465 billion won in a new First Career Support Program, per Aju Press (Dec. 21, 2026). Announced Dec. 21 with the Korea Institute for Advancement of Technology (KIAT), the 2027 program funds standard internships for 60,000 students — 40,000 at universities and 20,000 at vocational colleges — open to unemployed youth aged 15 to 34 for one to twelve months. Students receive about 2.3 million won a month plus a 100,000-won monthly participation fee, earn academic credit, and receive a First Career Certificate; universities apply Jan. 18-22, 2027, with internships starting in March. Teaches young adults: a first career starts best with a real first step, paid and credited. Source: Aju Press, Dec. 21, 2026.",
-   "dur": 54,
-   "id": "seg-813-first-career",
-   "src": "advt/seg-813-first-career.mp3",
-   "title": "🌍 A First Paycheck, Planned: South Korea Puts 465 Billion Won Behind 60,000 Students' First Careers",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "ITZY will release their Japanese digital best album 'ALL IN' on Dec. 22, 2026, per KPOPWORLD, reporting JYP Entertainment. The six-track album arrives exactly five years after their Japanese debut album 'IT'z ITZY' (Dec. 22, 2021) and gathers their Japanese title tracks 'Voltage,' 'Blah Blah Blah,' 'RINGO,' 'Algorhythm' and 'ROCK & ROLL,' plus a new Japanese version of 'THAT'S A NO NO' — a B-side that surged again during the group's TUNNEL VISION world tour this year. Teaches: looking back with gratitude can be its own kind of comeback. Source: KPOPWORLD / JYP Entertainment, Dec. 2026.",
-   "dur": 42,
-   "id": "seg-814-itzy-all-in",
-   "src": "advt/seg-814-itzy-all-in.mp3",
-   "title": "🎬 Five Years in Japan, Six Songs to Celebrate: ITZY Release Best Album 'ALL IN' Today",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Pennsylvania's Grow PA Scholarship Grant Program is growing fast in its second year, per Senator Scott Martin (Dec. 21, 2026), reporting the Pennsylvania Higher Education Assistance Agency (PHEAA). More than 18,500 applications have been submitted for 2026-27 and more than 13,600 grants already awarded — up more than 7,000 applications and nearly 8,000 grants over last year. Created in 2024, Grow PA offers up to $5,000 a year for in-state students pursuing in-demand degrees who agree to work in Pennsylvania after graduation; top fields include nursing, early childhood and elementary education, business administration, and biology. Applications for this year stay open through Jan. 7, 2027. Teaches young adults: help with school works best when it leads straight to a real job at home. Source: Senator Scott Martin / PHEAA, Dec. 21, 2026.",
-   "dur": 45,
-   "id": "seg-811-grow-pa",
-   "src": "advt/seg-811-grow-pa.mp3",
-   "title": "🇺🇸 13,600 Grants and Counting: Pennsylvania's Grow PA Program Grows by Nearly 8,000 Awards in Year Two",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "ONF will release their 10th mini album 'NOCTURNE' on Jan. 11, 2027, at 6 PM KST, per allkpop (Dec. 21, 2026). The group revealed the comeback scheduler at midnight KST on Dec. 22: pre-orders open Dec. 22, the tracklist follows Dec. 23, concept photos start Dec. 25, an album preview arrives Dec. 31, a highlight medley lands Jan. 5, and music video teasers follow Jan. 7-8. Their solo concert '2027 ONF CONCERT CITY OF ONF: DAY and NIGHT' fills KBS Arena in Seoul on Jan. 9-10, the weekend before the album. Teaches: a comeback lands best when fans can hear it live first. Source: allkpop, Dec. 21, 2026.",
-   "dur": 43,
-   "id": "seg-812-onf-nocturne",
-   "src": "advt/seg-812-onf-nocturne.mp3",
-   "title": "🎬 A Concert Weekend, Then the Album: ONF Set 'NOCTURNE' for January 11",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Congress has given final passage to the Export Controls Modernization Act, per the Associated Press (Dec. 21, 2026) and Wired (Dec. 21, 2026). The House voted 331-0 on Monday, Dec. 21, after the Senate passed the 98-page bill without objection on Sunday, and it now goes to President Trump. It requires location verification on exported advanced AI chips so they cannot be quietly diverted, quadruples the top civil penalty to $1.2 million per violation, and doubles the statute of limitations to 10 years. Teaches: a rule works better when you can check where things went. Sources: Associated Press via WVLT, Dec. 21, 2026; Wired, Dec. 21, 2026.",
-   "dur": 47,
-   "id": "seg-809-chip-controls-final",
-   "src": "advt/seg-809-chip-controls-final.mp3",
-   "title": "🇺🇸 331 to Zero: House Gives Final Passage to the AI Chip Export Controls Package",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "TWICE are heading back to the big screen, per Live Nation (Dec. 21, 2026), reported by KekeKePop (Dec. 21, 2026). Live Nation shared the first-look poster for the nine-member group's new concert film, TWICE: THIS IS FOR… YOU, on Dec. 21; tickets and the trailer arrive Jan. 5, 2027, and the film opens in theaters worldwide, including IMAX, starting Feb. 5, 2027, with exact dates varying by location. Fans in many countries answered in many languages, asking for their own cities. Teaches: a live show can keep traveling, long after the last stage lights go down, when you film it for everyone. Source: Live Nation via KekeKePop, Dec. 21, 2026.",
-   "dur": 41,
-   "id": "seg-810-twice-concert-film",
-   "src": "advt/seg-810-twice-concert-film.mp3",
-   "title": "🎬 TWICE on the Biggest Screen: 'THIS IS FOR… YOU' Concert Film Heads to Theaters Worldwide",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "id": "seg-807-safeguards-act",
-   "block": "American Politics",
-   "title": "🇺🇸 The Fee Pays for the Checkpoint: House Gives Final Passage to the SAFEGUARDS Act",
-   "desc": "The House gave final passage on Monday, December 21 to the SAFEGUARDS Act (H.R. 8770), completing congressional approval and sending the bipartisan bill to President Trump, per The Paycheck Report (Dec. 21, 2026), citing the House Committee on Homeland Security. The bill ends the diversion of the TSA's $5.60 one-way 9/11 Passenger Security Fee to deficit reduction once the current diversion expires after fiscal 2027 — about $15 billion of the fee has been diverted since 2014 — and directs $400 million a year to airport security capital projects and $250 million a year to checkpoint technology such as CT scanners through fiscal 2036. Teaches: money raised for a purpose works best when it stays on that purpose. Source: The Paycheck Report / House Committee on Homeland Security, Dec. 21, 2026.",
-   "src": "advt/seg-807-safeguards-act.mp3",
-   "dur": 54,
-   "video": "advt/desk.mp4"
-  },
-  {
-   "id": "seg-808-mariah-diamond",
-   "block": "Entertainment",
-   "title": "🎬 First Ever, Times Two: Mariah Carey's Christmas Classic Earns a 2x Diamond Certification",
-   "desc": "Mariah Carey's 'All I Want for Christmas Is You' was certified 2x Diamond by the RIAA on December 21, 2026 — 20 million units in the United States — making Carey the first female artist in US history to earn that honor for a single, per InMusic Blog (Dec. 21, 2026). The same day, the 1994 song extended its Billboard Hot 100 reign to 25 weeks, the longest-running No. 1 Christmas song in chart history, and Carey thanked her fans, the Lambily. Teaches: a joyful song, shared with love every year, can keep breaking records for decades. Source: InMusic Blog / RIAA, Dec. 21, 2026.",
-   "src": "advt/seg-808-mariah-diamond.mp3",
-   "dur": 50,
-   "video": "advt/party.mp4"
-  },
-  {
-   "id": "seg-805-share-act",
-   "block": "American Politics",
-   "title": "🇺🇸 One License, More Doors Open: Congress Passes the SHARE Act for Workers Who Move",
-   "desc": "Congress has approved the States Handling Access to Reciprocity for Employment Act of 2026 (SHARE Act, H.R. 2332), now awaiting presidential action, per the American Academy of Audiology (Dec. 21, 2026). It clarifies the FBI's authority to provide criminal history records to state licensing agencies when background checks are required under interstate professional licensure compacts, with safeguards on use and sharing. Teaches: clear paperwork, done right, can open real first jobs across state lines. Source: American Academy of Audiology, Dec. 21, 2026.",
-   "src": "advt/seg-805-share-act.mp3",
-   "dur": 40,
-   "video": "advt/desk.mp4"
-  },
-  {
-   "id": "seg-806-pitt-volleyball",
-   "block": "Entertainment",
-   "title": "🎬 First Title, Record Crowd: Pitt Beats Louisville for the NCAA Volleyball Crown",
-   "desc": "Pittsburgh beat Louisville 3–1 (25–15, 25–23, 19–25, 25–18) on Sunday, Dec. 20 in San Antonio to win its first NCAA women's volleyball national championship, finishing 35–1 with 21 straight wins, per NCAA.com and the ACC (Dec. 21, 2026). Olivia Babcock, AVCA National Player of the Year for a third straight season, had 23 kills and 13 digs and was Most Outstanding Player. The crowd of 30,694 was the largest ever for an indoor women's college sporting event. Teaches: keep showing up after near misses, and one day the door opens. Source: NCAA / ACC, Dec. 21, 2026.",
-   "src": "advt/seg-806-pitt-volleyball.mp3",
-   "dur": 40,
-   "video": "advt/party.mp4"
-  }
- ]
+  "station": "ADVT — Awake Dream Vision Team",
+  "edition": "Hourly Update — Tuesday, December 22, 2026",
+  "updatedCT": "Dec 22, 2026, 2:35 AM CT",
+  "headlines": [
+    {
+      "desk": "🇺🇸 AMERICAN POLITICS",
+      "title": "Not Waiting for an Offer: More Graduates Are Creating Their Own First Jobs",
+      "body": "Instead of waiting for an employer, more new graduates are creating a job for themselves, per Entrepreneur via BusinessPro (Dec. 22, 2026). Only 43% of 2026 bachelor's recipients had a job offer before graduation (NACE), while about 6.4 million new businesses were formed in the first 11 months of 2026, up nearly 16% from the same period in 2025 (Registered Agents Inc.). In an Intuit QuickBooks survey, 43% of Gen Z respondents said they planned to start a business in 2026. The advice is practical: start with a skill, a handful of customers and low costs, and test the idea for six months. Source: Entrepreneur via BusinessPro, Dec. 22, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "A Month of Wrapping, 3,000 Christmases: Birmingham Volunteers Pack Four Presents for Every Child",
+      "body": "Volunteers have spent more than a month and over 100 hours wrapping presents for ToyLink, run by Birmingham City Mission, per the BBC (Dec. 22, 2026). Around 3,000 children up to age 15 will each receive a sack of four presents this Christmas, from donations collected from individuals, schools and churches. The project has been running since the 1970s, and project manager Jonathan Hackett called it a great privilege to help. Source: BBC, Dec. 22, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "240 People Rescued: Thailand Frees Migrants From Island Camps and Probes the Network Behind Them",
+      "body": "Thai authorities rescued 240 people from island camps and began unraveling a suspected trafficking network after two Bangladeshi men swam to a village in Krabi province to raise the alarm, per Apprised.news (Dec. 22, 2026), reporting DVB. Source: Apprised.news / DVB, Dec. 22, 2026."
+    },
+    {
+      "desk": "🌍 GLOBAL GOOD NEWS",
+      "title": "Clean Power, Safe Home: 38 Sand Gazelles Move Into a Solar Park in a World-First Rewilding Trial",
+      "body": "In a first effort of its kind, 38 vulnerable sand gazelles were introduced to a vast operational solar park in Saudi Arabia to establish a breeding herd for future release into the wild, per Only Good News Daily (Dec. 22, 2026). The 'rewilding voltaic' initiative uses space beneath and around the panels while they generate renewable electricity. The first offspring are expected this month, and the herd is projected to reach 600 by 2031. Source: Only Good News Daily, Dec. 22, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "Back Together After 15 Years: Gallows Reunite With Frank Carter, Release Two New Songs",
+      "body": "British band Gallows have reunited with original frontman Frank Carter, their first new material with him in 15 years, per NME via HeadlinesXtra (Dec. 22, 2026). The reunited line-up released the singles 'CHAOS' and 'ROT' through Venn Records, also planned as a limited double A-side seven-inch, and will headline London's O2 Academy Brixton on March 17, 2027, with general ticket sales beginning Dec. 22. Source: NME via HeadlinesXtra, Dec. 22, 2026."
+    },
+    {
+      "desk": "🎬 ENTERTAINMENT",
+      "title": "A Straight Path, Sung in Esperanto: Kris Fredi Releases New Album 'Rekta vojo' Today",
+      "body": "Esperanto-speaking artist Kris Fredi released his new eight-track digital album 'Rekta vojo' (Strait Path) on Dec. 22, 2026, per Vinilkosmo. A year after his first six-track EP 'La amo protektas nin' (Love Protects Us), the new album carries messages of hope, solidarity and peace in a vibrant Afrobeat and African pop sound, supported by Espéranto-France and the independent label Vinilkosmo. Source: Vinilkosmo, Dec. 22, 2026."
+    }
+  ],
+  "ticker": [
+    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+    "NOT WAITING FOR AN OFFER — MORE GRADUATES ARE CREATING THEIR OWN FIRST JOBS",
+    "A MONTH OF WRAPPING, 3,000 CHRISTMASES — BIRMINGHAM VOLUNTEERS PACK FOUR PRESENTS FOR EVERY CHILD",
+    "240 PEOPLE RESCUED — THAILAND FREES MIGRANTS FROM ISLAND CAMPS",
+    "CLEAN POWER, SAFE HOME — 38 SAND GAZELLES MOVE INTO A SOLAR PARK",
+    "BACK TOGETHER AFTER 15 YEARS — GALLOWS REUNITE WITH FRANK CARTER",
+    "A STRAIGHT PATH, SUNG IN ESPERANTO — KRIS FREDI RELEASES 'REKTA VOJO' TODAY",
+    "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+  ],
+  "segments": [
+    {
+      "block": "Station ID",
+      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+      "dur": 38,
+      "id": "seg-01-station-id",
+      "src": "advt/seg-01-station-id.mp3",
+      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "American Politics",
+      "desc": "Instead of waiting for a job offer, more new graduates are creating one for themselves, per Entrepreneur via BusinessPro (Dec. 22, 2026). Only 43% of 2026 bachelor's recipients had a job offer before graduation (NACE), and unemployment for graduates aged 22 to 27 reached 5.6% in Q2 2026 (Federal Reserve Bank of New York). About 6.4 million new businesses were formed in the first 11 months of 2026, up nearly 16% (Registered Agents Inc.), and 43% of Gen Z respondents planned to start a business in 2026 (Intuit QuickBooks). Teaches young adults: start small with a real skill, talk to customers first, and test an idea for six months. Source: Entrepreneur via BusinessPro, Dec. 22, 2026.",
+      "dur": 42,
+      "id": "seg-817-grads-build-jobs",
+      "src": "advt/seg-817-grads-build-jobs.mp3",
+      "title": "🇺🇸 Not Waiting for an Offer: More Graduates Are Creating Their Own First Jobs",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Global Good News",
+      "desc": "Volunteers in Birmingham, England have spent more than a month and over 100 hours wrapping presents for ToyLink, run by Birmingham City Mission, per the BBC (Dec. 22, 2026). Around 3,000 children up to age 15 will each receive a sack of four presents this Christmas, from donations by individuals, schools and churches. The project has run since the 1970s, and volunteer Alexandra Ciocirlan, who wrapped for six hours, called taking part a full circle moment after donating earlier in December. Teaches: small gifts, wrapped with care, can make a whole city feel like family. Source: BBC, Dec. 22, 2026.",
+      "dur": 43,
+      "id": "seg-818-toylink-birmingham",
+      "src": "advt/seg-818-toylink-birmingham.mp3",
+      "title": "🌍 A Month of Wrapping, 3,000 Christmases: Birmingham Volunteers Pack Four Presents for Every Child",
+      "video": "advt/party.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "NBCUniversal is expanding Matt Dinniman's 'Dungeon Crawler Carl' into a franchise, per Deadline, Variety and Polygon (Dec. 21, 2026). Taika Waititi will direct a Universal theatrical film about Carl and his talking cat Princess Donut, while the Peacock series from Seth MacFarlane's Fuzzy Door explores the wider Dungeon Crawler World; the two are built in tandem. Audiobook narrator Jeff Hays voices Princess Donut in both, Dinniman helps steer them, eight of ten planned books are out, and the series has sold more than 27.5 million copies in the U.S. Teaches: a big story can grow by giving each part the screen it fits best. Source: Deadline / Variety, Dec. 21, 2026, via Polygon, Dec. 21, 2026.",
+      "dur": 51,
+      "id": "seg-815-dungeon-crawler",
+      "src": "advt/seg-815-dungeon-crawler.mp3",
+      "title": "🎬 One Cat, Two Screens: 'Dungeon Crawler Carl' Becomes a Film and TV Franchise",
+      "video": "advt/tickets.mp4"
+    },
+    {
+      "block": "Space & Science",
+      "desc": "NASA's Lunar Reconnaissance Orbiter was planned for three years; nearly two decades later it is still mapping the Moon, and its 20 pounds of fuel are now projected to last until about 2040, per NASA (Dec. 21, 2026). Since May 2023 engineers stopped firing thrusters for momentum unloads, which used about 4 pounds of fuel a year; instead, about twice a day, sunlight and gravity help unwind its reaction wheels. Dec. 17 marked a full year without fuel for that task, though aging hardware could still shorten the mission. Teaches: work with nature's forces, and a small supply can go much further. Source: NASA Science, Dec. 21, 2026.",
+      "dur": 44,
+      "id": "seg-816-lro-2040",
+      "src": "advt/seg-816-lro-2040.mp3",
+      "title": "🪐 One Tank to 2040: NASA's Moon Orbiter Learns to Fly on Sunlight and Gravity",
+      "video": "advt/jupiter.mp4"
+    },
+    {
+      "block": "Global Good News",
+      "desc": "South Korea's Education Ministry will invest 465 billion won in a new First Career Support Program, per Aju Press (Dec. 21, 2026). Announced Dec. 21 with the Korea Institute for Advancement of Technology (KIAT), the 2027 program funds standard internships for 60,000 students — 40,000 at universities and 20,000 at vocational colleges — open to unemployed youth aged 15 to 34 for one to twelve months. Students receive about 2.3 million won a month plus a 100,000-won monthly participation fee, earn academic credit, and receive a First Career Certificate; universities apply Jan. 18-22, 2027, with internships starting in March. Teaches young adults: a first career starts best with a real first step, paid and credited. Source: Aju Press, Dec. 21, 2026.",
+      "dur": 54,
+      "id": "seg-813-first-career",
+      "src": "advt/seg-813-first-career.mp3",
+      "title": "🌍 A First Paycheck, Planned: South Korea Puts 465 Billion Won Behind 60,000 Students' First Careers",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "ITZY will release their Japanese digital best album 'ALL IN' on Dec. 22, 2026, per KPOPWORLD, reporting JYP Entertainment. The six-track album arrives exactly five years after their Japanese debut album 'IT'z ITZY' (Dec. 22, 2021) and gathers their Japanese title tracks 'Voltage,' 'Blah Blah Blah,' 'RINGO,' 'Algorhythm' and 'ROCK & ROLL,' plus a new Japanese version of 'THAT'S A NO NO' — a B-side that surged again during the group's TUNNEL VISION world tour this year. Teaches: looking back with gratitude can be its own kind of comeback. Source: KPOPWORLD / JYP Entertainment, Dec. 2026.",
+      "dur": 42,
+      "id": "seg-814-itzy-all-in",
+      "src": "advt/seg-814-itzy-all-in.mp3",
+      "title": "🎬 Five Years in Japan, Six Songs to Celebrate: ITZY Release Best Album 'ALL IN' Today",
+      "video": "advt/tickets.mp4"
+    },
+    {
+      "block": "American Politics",
+      "desc": "Pennsylvania's Grow PA Scholarship Grant Program is growing fast in its second year, per Senator Scott Martin (Dec. 21, 2026), reporting the Pennsylvania Higher Education Assistance Agency (PHEAA). More than 18,500 applications have been submitted for 2026-27 and more than 13,600 grants already awarded — up more than 7,000 applications and nearly 8,000 grants over last year. Created in 2024, Grow PA offers up to $5,000 a year for in-state students pursuing in-demand degrees who agree to work in Pennsylvania after graduation; top fields include nursing, early childhood and elementary education, business administration, and biology. Applications for this year stay open through Jan. 7, 2027. Teaches young adults: help with school works best when it leads straight to a real job at home. Source: Senator Scott Martin / PHEAA, Dec. 21, 2026.",
+      "dur": 45,
+      "id": "seg-811-grow-pa",
+      "src": "advt/seg-811-grow-pa.mp3",
+      "title": "🇺🇸 13,600 Grants and Counting: Pennsylvania's Grow PA Program Grows by Nearly 8,000 Awards in Year Two",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "ONF will release their 10th mini album 'NOCTURNE' on Jan. 11, 2027, at 6 PM KST, per allkpop (Dec. 21, 2026). The group revealed the comeback scheduler at midnight KST on Dec. 22: pre-orders open Dec. 22, the tracklist follows Dec. 23, concept photos start Dec. 25, an album preview arrives Dec. 31, a highlight medley lands Jan. 5, and music video teasers follow Jan. 7-8. Their solo concert '2027 ONF CONCERT CITY OF ONF: DAY and NIGHT' fills KBS Arena in Seoul on Jan. 9-10, the weekend before the album. Teaches: a comeback lands best when fans can hear it live first. Source: allkpop, Dec. 21, 2026.",
+      "dur": 43,
+      "id": "seg-812-onf-nocturne",
+      "src": "advt/seg-812-onf-nocturne.mp3",
+      "title": "🎬 A Concert Weekend, Then the Album: ONF Set 'NOCTURNE' for January 11",
+      "video": "advt/tickets.mp4"
+    },
+    {
+      "block": "American Politics",
+      "desc": "Congress has given final passage to the Export Controls Modernization Act, per the Associated Press (Dec. 21, 2026) and Wired (Dec. 21, 2026). The House voted 331-0 on Monday, Dec. 21, after the Senate passed the 98-page bill without objection on Sunday, and it now goes to President Trump. It requires location verification on exported advanced AI chips so they cannot be quietly diverted, quadruples the top civil penalty to $1.2 million per violation, and doubles the statute of limitations to 10 years. Teaches: a rule works better when you can check where things went. Sources: Associated Press via WVLT, Dec. 21, 2026; Wired, Dec. 21, 2026.",
+      "dur": 47,
+      "id": "seg-809-chip-controls-final",
+      "src": "advt/seg-809-chip-controls-final.mp3",
+      "title": "🇺🇸 331 to Zero: House Gives Final Passage to the AI Chip Export Controls Package",
+      "video": "advt/desk.mp4"
+    },
+    {
+      "block": "Entertainment",
+      "desc": "TWICE are heading back to the big screen, per Live Nation (Dec. 21, 2026), reported by KekeKePop (Dec. 21, 2026). Live Nation shared the first-look poster for the nine-member group's new concert film, TWICE: THIS IS FOR… YOU, on Dec. 21; tickets and the trailer arrive Jan. 5, 2027, and the film opens in theaters worldwide, including IMAX, starting Feb. 5, 2027, with exact dates varying by location. Fans in many countries answered in many languages, asking for their own cities. Teaches: a live show can keep traveling, long after the last stage lights go down, when you film it for everyone. Source: Live Nation via KekeKePop, Dec. 21, 2026.",
+      "dur": 41,
+      "id": "seg-810-twice-concert-film",
+      "src": "advt/seg-810-twice-concert-film.mp3",
+      "title": "🎬 TWICE on the Biggest Screen: 'THIS IS FOR… YOU' Concert Film Heads to Theaters Worldwide",
+      "video": "advt/tickets.mp4"
+    },
+    {
+      "id": "seg-807-safeguards-act",
+      "block": "American Politics",
+      "title": "🇺🇸 The Fee Pays for the Checkpoint: House Gives Final Passage to the SAFEGUARDS Act",
+      "desc": "The House gave final passage on Monday, December 21 to the SAFEGUARDS Act (H.R. 8770), completing congressional approval and sending the bipartisan bill to President Trump, per The Paycheck Report (Dec. 21, 2026), citing the House Committee on Homeland Security. The bill ends the diversion of the TSA's $5.60 one-way 9/11 Passenger Security Fee to deficit reduction once the current diversion expires after fiscal 2027 — about $15 billion of the fee has been diverted since 2014 — and directs $400 million a year to airport security capital projects and $250 million a year to checkpoint technology such as CT scanners through fiscal 2036. Teaches: money raised for a purpose works best when it stays on that purpose. Source: The Paycheck Report / House Committee on Homeland Security, Dec. 21, 2026.",
+      "src": "advt/seg-807-safeguards-act.mp3",
+      "dur": 54,
+      "video": "advt/desk.mp4"
+    },
+    {
+      "id": "seg-808-mariah-diamond",
+      "block": "Entertainment",
+      "title": "🎬 First Ever, Times Two: Mariah Carey's Christmas Classic Earns a 2x Diamond Certification",
+      "desc": "Mariah Carey's 'All I Want for Christmas Is You' was certified 2x Diamond by the RIAA on December 21, 2026 — 20 million units in the United States — making Carey the first female artist in US history to earn that honor for a single, per InMusic Blog (Dec. 21, 2026). The same day, the 1994 song extended its Billboard Hot 100 reign to 25 weeks, the longest-running No. 1 Christmas song in chart history, and Carey thanked her fans, the Lambily. Teaches: a joyful song, shared with love every year, can keep breaking records for decades. Source: InMusic Blog / RIAA, Dec. 21, 2026.",
+      "src": "advt/seg-808-mariah-diamond.mp3",
+      "dur": 50,
+      "video": "advt/party.mp4"
+    }
+  ]
 }
