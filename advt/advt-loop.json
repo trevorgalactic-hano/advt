@@ -1,164 +1,164 @@
 {
- "edition": "Hourly Update — Thursday, December 24, 2026",
- "headlines": [
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "A Song of Her Own: Elle Varner Releases 'Sweet December' on Her Own Label",
-   "body": "Grammy-nominated R&B singer-songwriter Elle Varner released her new holiday single 'Sweet December' on Dec. 22, 2026, via her own label, 212 Enterprises, YouKnowIGotSoul reported Dec. 24, 2026; the warm, festive track is available now across major streaming platforms. Teaches young creators: you can build your own door, release your own song, and still bring the whole season a little warmth. Source: YouKnowIGotSoul, Dec. 24, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "Progress in Orbit: Astronauts Complete the Christmas Eve Spacewalk",
-   "body": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk concluded their Christmas Eve spacewalk at 1:42 p.m. EST Dec. 24, 2026, NASA reported. The 6-hour, 20-minute outing — the 287th spacewalk in station history — removed two of four fluid lines from a failed cooling pump, disconnected three electrical connectors, and loosened bolts on both pumps; engineers will plan a new approach for one stuck clamp, and additional spacewalks will finish the swap. Teaches young adults: good repair work is patient. Source: NASA Space Station Blog, Dec. 24, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Certainty Worth Celebrating: Grocers, Dairy and Soy Farmers Welcome the New Farm Bill",
-   "body": "Food and agriculture groups welcomed the Farm, Food, and National Security Act of 2026, signed Dec. 23, 2026, The Shelby Report reported Dec. 24, 2026. The National Grocers Association called it important certainty for independent grocers and farmers; the National Milk Producers Federation said dairy farmers finally have a full five-year bill after three years and three extensions, and the American Soybean Association praised its long-awaited stability. Teaches young adults: when a law lasts five years, families and farms can plan beyond next month. Source: The Shelby Report, Dec. 24, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Sixty Giant Reindeer: A Georgia Street Lights Up for Gordy, Age 9",
-   "body": "More than 60 homes in Brookhaven, Georgia's Drew Valley neighborhood now sport the same 14-foot inflatable reindeer for Gordy, a 9-year-old neighbor battling cancer, Morning Sift reported Dec. 24, 2026, citing ABC News. The display began last year with about 20 households when a neighbor wanted to brighten the mood; this year it has roughly tripled. Teaches young adults: a neighborhood that agrees on one kind act can make it sixty feet — and sixty homes — tall. Source: Morning Sift / ABC News, Dec. 24, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Paid in Full by Strangers: A Mystery Family Covers Firefighters' Christmas Shop",
-   "body": "A Birmingham, England fire crew from King's Norton left their supermarket trolley mid-checkout on Dec. 22 to answer an emergency; three hours later they found their Christmas dinner shopping bagged, paid for, and waiting, with a note from a mystery family, Morning Sift reported Dec. 24, 2026, citing Birmingham Now. West Midlands Fire Service has appealed to find the family so the crew can thank them in person. Teaches young adults: kindness can quietly finish what duty interrupted. Source: Morning Sift / Birmingham Now, Dec. 24, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Home for Christmas With a New Heart: A 7-Year-Old's 1,044-Day Wait Ends",
-   "body": "A 7-year-old from Salem, Indiana is home for Christmas with a new heart after 1,044 days of waiting, Morning Sift reported Dec. 24, 2026, citing WLKY. Teaches young adults: some Christmas gifts take a thousand days of patience, doctors, and donors — and they are worth every day. Source: Morning Sift / WLKY, Dec. 24, 2026."
-  }
- ],
- "segments": [
-  {
-   "block": "Station ID",
-   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-   "dur": 38,
-   "id": "seg-01-station-id",
-   "src": "advt/seg-01-station-id.mp3",
-   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Grammy-nominated R&B singer-songwriter Elle Varner released her new holiday single 'Sweet December' on Dec. 22, 2026, via her own label, 212 Enterprises, YouKnowIGotSoul reported Dec. 24, 2026; the warm, festive track is available now across major streaming platforms. Teaches young creators: you can build your own door, release your own song, and still bring the whole season a little warmth. Source: YouKnowIGotSoul, Dec. 24, 2026.",
-   "dur": 34,
-   "id": "seg-921-elle-varner",
-   "src": "advt/seg-921-elle-varner.mp3",
-   "title": "🎬 A Song of Her Own: Elle Varner Releases 'Sweet December' on Her Own Label",
-   "video": "advt/party.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed their Christmas Eve spacewalk at 1:42 p.m. EST Dec. 24, 2026, NASA reported. In 6 hours 20 minutes — the 287th spacewalk in station history — they removed two of four fluid lines from a failed cooling pump, disconnected three of five electrical connectors, and loosened bolts on both pumps; one stuck clamp needs a new plan, and more spacewalks will finish the swap. Teaches young adults: good repair work is patient — solve what you can today, and plan carefully for the rest. Source: NASA Space Station Blog, Dec. 24, 2026.",
-   "dur": 41,
-   "id": "seg-922-spacewalk-complete",
-   "src": "advt/seg-922-spacewalk-complete.mp3",
-   "title": "🪐 Progress in Orbit: Astronauts Complete the Christmas Eve Spacewalk",
-   "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The John A. Hauser Mental Health in Aviation Act is now law, AvWeb and Sen. John Hoeven's office reported Dec. 24, 2026. President Trump signed the bipartisan bill led by Sens. Hoeven (R-N.D.) and Tammy Duckworth (D-Ill.); it gives the FAA 18 months to modernize mental health rules so pilots and air traffic controllers can seek care early, and authorizes up to $15 million a year to train more medical examiners and clear certification backlogs. Teaches young adults: a system that welcomes treatment early protects everyone it serves. Source: AvWeb / Office of Sen. Hoeven, Dec. 24, 2026.",
-   "dur": 46,
-   "id": "seg-919-hauser-aviation-law",
-   "src": "advt/seg-919-hauser-aviation-law.mp3",
-   "title": "🇺🇸 Care First, Skies Safer: Aviation Mental Health Act Is Now Law",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The race for Britain's 75th Christmas Number One closes at 11:59 p.m. GMT on Dec. 24, 2026, with Wham!'s Last Christmas leading the final Official Charts update, ahead of Elton John and CMAT's Step Into Christmas and Mariah Carey's All I Want For Christmas Is You, the Official Charts Company and NME reported. If it holds, Last Christmas becomes the first song ever crowned Christmas Number One three times; the winner is revealed Christmas Day on BBC Radio 1. Teaches young creators: a song families truly love can come back and win, decade after decade. Source: Official Charts / NME, Dec. 24, 2026.",
-   "dur": 42,
-   "id": "seg-920-wham-christmas-race",
-   "src": "advt/seg-920-wham-christmas-race.mp3",
-   "title": "🎬 Final Hours: Wham! Leads the Race for a Record Third Christmas Number One",
-   "video": "advt/party.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The Recruiting Families Using Data Act (S. 162), sponsored by Sen. Chuck Grassley (R-Iowa), passed the Senate unanimously in June 2026 and the House 382–42 on Dec. 2, 2026, and now awaits the President's signature, Congress.gov reported. It requires state child welfare plans to build a family partnership plan using data to recruit and retain foster and adoptive families, improve placement stability and increase kinship placements, especially for teens and sibling groups. Teaches young adults: good data, used kindly, can match a waiting child with a family ready to welcome them home. Source: Congress.gov / Sen. Grassley; House vote Dec. 2, 2026.",
-   "dur": 46,
-   "id": "seg-917-foster-families-bill",
-   "src": "advt/seg-917-foster-families-bill.mp3",
-   "title": "🇺🇸 More Homes for Waiting Kids: Foster Families Bill Clears Congress, Awaits Signature",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Nintendo and Sony Pictures revealed the first trailer for the live-action The Legend of Zelda film during a Nintendo Direct on Dec. 22, 2026, Polygon, IGN and Entertainment Weekly reported. Benjamin Evan Ainsworth plays Link, Bo Bragason plays Princess Zelda, and Uli Latukefu plays Ganondorf; creator Shigeru Miyamoto said the film is in final editing, and it reaches theaters April 30, 2027, forty years after the games first invited players into Hyrule. Teaches young creators: a story tended with care for forty years can still open a brand-new door. Source: Polygon / IGN / Entertainment Weekly, Dec. 22, 2026.",
-   "dur": 46,
-   "id": "seg-918-zelda-trailer",
-   "src": "advt/seg-918-zelda-trailer.mp3",
-   "title": "🎬 Hyrule on the Big Screen: First 'Legend of Zelda' Trailer Arrives",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The President signed H.R. 11270, the Farm, Food, and National Security Act of 2026, into law on Dec. 23, 2026 — the first full five-year Farm Bill since 2018, the White House reported. It passed the Senate 88–9 and the House 376–43 and runs through fiscal year 2031, covering SNAP, farm payments, crop insurance, conservation, credit assistance, agricultural trade assistance, research and international food aid. Teaches young adults: when both parties build together, beginning farmers get credit help and every family gets a steadier food system to plan on. Source: The White House, Dec. 23, 2026; vote margins via Senate/House reporting Dec. 24, 2026.",
-   "dur": 45,
-   "id": "seg-915-farm-bill-signed",
-   "src": "advt/seg-915-farm-bill-signed.mp3",
-   "title": "🇺🇸 The First Farm Bill in Eight Years Is Now Law",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Global Good News",
-   "desc": "An international team led by researchers in Chile and at UC Berkeley used whole-genome sequences from 64 gentoo penguins across 10 breeding colonies and found gentoos are four separate species, including one on the remote Kerguelen Islands never formally recognised — the first new penguin species named in more than 100 years, ScienceDaily reported Dec. 24, 2026 via And The Good News Is. Teaches young adults: naming something is the first step to protecting it, and careful science can still surprise us. Source: ScienceDaily via And The Good News Is, Dec. 24, 2026.",
-   "dur": 42,
-   "id": "seg-916-newest-penguin",
-   "src": "advt/seg-916-newest-penguin.mp3",
-   "title": "🌍 Meet the World's Newest Penguin — the First Named in Over 100 Years",
-   "video": "advt/tomorrow.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The Protect College Sports Act has cleared Congress and reached the President's desk, with signature imminent, after the Senate passed it 71–27, USA TODAY reported Dec. 24, 2026. Senators Ted Cruz (R-TX), Maria Cantwell (D-WA) and Eric Schmitt (R-MO) built it together; college athletes gain a federal legal right to be paid for their name, image and likeness and a share of revenue including ticket sales and media, and the law protects roster spots and scholarships for women's and Olympic sports. Teaches young adults: bipartisanship can turn a temporary settlement into lasting federal law. Source: USA TODAY, Dec. 24, 2026.",
-   "dur": 42,
-   "id": "seg-913-college-sports",
-   "src": "advt/seg-913-college-sports.mp3",
-   "title": "🇺🇸 A Bill That Wouldn't Die: Senate Passes the Protect College Sports Act 71–27",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "U2's Bono and The Edge join David Letterman for a surprise Christmas Eve special, 'Bono & The Edge: A Sort Of Christmas Homecoming with David Letterman,' premiering Dec. 24, 2026 on U2's YouTube channel at 11:30 a.m. PT / 2:30 p.m. ET / 7:30 p.m. GMT, ANI reported Dec. 24, 2026. The trailer shows a winter's night in a Dublin pub — music and friends, songs and stories. The special is dedicated to the memory of Irish singer Glen Hansard, who died earlier this year, and supports the Dublin Simon Community. Teaches young creators: the best holiday entertainment gathers people together and leaves room to help a neighbor. Source: ANI, Dec. 24, 2026.",
-   "dur": 38,
-   "id": "seg-914-u2-homecoming",
-   "src": "advt/seg-914-u2-homecoming.mp3",
-   "title": "🎬 A Sort Of Christmas Homecoming: Bono and The Edge Join David Letterman on YouTube Today",
-   "video": "advt/party.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Applications are open for Youth Ambassadors U.S.A. 2027, a U.S. Department of State program administered by World Learning, Opportunity Desk reported Dec. 24, 2026. The program connects high school students and adult mentors with peers around the world; full scholarships cover meals, lodging and travel. Youth must be U.S. citizens aged 15 to 17 with at least one semester of school left after the exchange. Applications opened Dec. 16, 2026; spring exchanges close Jan. 15, 2027, and summer and fall exchanges close Feb. 12, 2027. Teaches young adults: leadership can start in high school, and one application can open the whole world. Source: World Learning / Opportunity Desk, Dec. 24, 2026.",
-   "dur": 47,
-   "id": "seg-911-youth-ambassadors",
-   "src": "advt/seg-911-youth-ambassadors.mp3",
-   "title": "🇺🇸 Apply by January 15: Youth Ambassadors U.S.A. 2027 Offers Full Scholarships for High School Students",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The Tamil musical comedy 'Moonwalk' opened in theaters on Christmas Eve, Dec. 24, 2026, Filmibeat and Zoom TV Entertainment reported. Prabhudeva stars as Babootty, a cheerful young film choreographer, with Yogi Babu, Aju Varghese and Arjun Ashokan. Composer A. R. Rahman reunites with Prabhudeva after 30 years, composed the soundtrack, and makes his acting debut playing a film director in the story, in a family comedy built around music and dance. Teaches young creators: great partnerships can return stronger, and joyful work shared at the right moment becomes a holiday gift. Source: Filmibeat / Zoom TV Entertainment, Dec. 24, 2026.",
-   "dur": 45,
-   "id": "seg-912-moonwalk-film",
-   "src": "advt/seg-912-moonwalk-film.mp3",
-   "title": "🎬 A Reunion 30 Years in the Making: 'Moonwalk' Opens on Christmas Eve",
-   "video": "advt/tickets.mp4"
-  }
- ],
- "station": "ADVT — Awake Dream Vision Team",
- "ticker": [
-  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "ELLE VARNER RELEASES 'SWEET DECEMBER' ON HER OWN LABEL",
-  "ASTRONAUTS COMPLETE THE CHRISTMAS EVE SPACEWALK — 6 HOURS, 20 MINUTES",
-  "GROCERS, DAIRY AND SOY FARMERS WELCOME THE NEW FARM BILL'S CERTAINTY",
-  "SIXTY GIANT REINDEER LIGHT UP A GEORGIA STREET FOR GORDY, AGE 9",
-  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
- ],
- "updatedCT": "Dec 24, 2026, 1:35 PM CT"
+    "edition": "Hourly Update — Thursday, December 24, 2026",
+    "headlines": [
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "A Town Gets Its Water Back: Crystal Reservoir Act Signed Into Law",
+            "body": "The Crystal Reservoir Conveyance Act has been signed into law, Senators Michael Bennet and John Hickenlooper (D-Colo.) and Rep. Jeff Hurd (R-Colo.) announced Dec. 24, 2026. It transfers about 45 acres — Crystal Reservoir, Full Moon Dam and Full Moon Ditch — from the U.S. Forest Service to the City of Ouray, Colorado, at no cost; the city takes over dam operations, maintenance and repairs, commercial development is prohibited, and public access stays open. The reservoir, drained in January 2024, can now be repaired and refilled for water rights, hot springs, downstream agriculture, recreation and wildfire response. Teaches young adults: when local leaders and both parties solve one problem together, a whole community can plan again. Source: Office of Sen. Michael Bennet, Dec. 24, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "The Knights of Good Ride Again: 'The Guild' Reunites for 'Ren Faire'd'",
+            "body": "Felicia Day has turned her web series The Guild into a feature film, The Guild: Ren Faire'd, for the show's 20th anniversary, Deadline reported Dec. 24, 2026, via Pop Culture Pit. Day returns as Codex alongside Jeff Lewis, Vince Caso, Sandeep Parikh, Robin Thorsen and Amy Okuda — the original cast together for the first time since the series ended in 2013 — in a new adventure at a Renaissance Faire, directed by Sean Becker from Day's script. Its Kickstarter raised $6.82 million in its main campaign and passed $7 million with late pledges from 46,655 backers, the most-funded film in Kickstarter history; no release date has been announced. Teaches young creators: build a community that loves the work, and twenty years later they may help you build its next chapter. Source: Deadline via Pop Culture Pit, Dec. 24, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Four Ships, 400 Gifts: Carnival Crews Bring Christmas to Island Children",
+            "body": "Crew from four Carnival Cruise Line ships are delivering about 400 Christmas gifts to children in Vanuatu and New Caledonia from Dec. 22 to 24, 2026, finishing in Port Vila on Christmas Eve, Gordon Cruises reported Dec. 24, 2026, citing Carnival. Stops included Lifou, Mystery Island and Santo; the mostly practical gifts are backpacks with school supplies, colouring books, pencils, games and craft activities, given back to the island communities that welcome the ships all year. Teaches young adults: gratitude travels best when it shows up in person. Source: Gordon Cruises / Carnival Cruise Line, Dec. 24, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Happy Tears in Dallas: A Judge Tells King, 10, His Foster Parents Will Adopt Him",
+            "body": "A Dallas judge told 10-year-old King that his foster parents want to adopt him, and he cried happy tears, Morning Sift reported Dec. 24, 2026. Teaches young adults: some of the best news a child can hear is simply, you are chosen, and you are home. Source: Morning Sift, Dec. 24, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "First Power: Hornsea 3 Wind Farm Delivers Its First Electricity to Britain's Grid",
+            "body": "The Hornsea 3 offshore wind farm has delivered its first electricity to Britain's grid, GoodWorld reported Dec. 24, 2026. Teaches young adults: big clean-energy projects become real one first delivery at a time. Source: GoodWorld, Dec. 24, 2026."
+        },
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "Home for the Holidays, 570 Million Hours: 'Home Alone' Is Disney+'s Most-Streamed Holiday Movie Ever",
+            "body": "Disney+ has revealed its most-streamed holiday movie of all time: Home Alone, with 570 million hours watched, Just Jared reported Dec. 24, 2026. Teaches young creators: a family story told with heart can become a tradition families return to every single year. Source: Just Jared, Dec. 24, 2026."
+        }
+    ],
+    "segments": [
+        {
+            "block": "Station ID",
+            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+            "dur": 38,
+            "id": "seg-01-station-id",
+            "src": "advt/seg-01-station-id.mp3",
+            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The Crystal Reservoir Conveyance Act has been signed into law, Senators Michael Bennet and John Hickenlooper (D-Colo.) and Rep. Jeff Hurd (R-Colo.) announced Dec. 24, 2026. It transfers about 45 acres — Crystal Reservoir, Full Moon Dam and Full Moon Ditch — from the U.S. Forest Service to the City of Ouray, Colorado, at no cost; the city takes over dam operations, maintenance and repairs, commercial development is prohibited, and public access stays open. The reservoir, drained in January 2024, can now be repaired and refilled for water rights, hot springs, downstream agriculture, recreation and wildfire response. Teaches young adults: when local leaders and both parties solve one problem together, a whole community can plan again. Source: Office of Sen. Michael Bennet, Dec. 24, 2026.",
+            "dur": 54,
+            "id": "seg-923-crystal-reservoir-law",
+            "src": "advt/seg-923-crystal-reservoir-law.mp3",
+            "title": "🇺🇸 A Town Gets Its Water Back: Crystal Reservoir Act Signed Into Law",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "Felicia Day has turned her web series The Guild into a feature film, The Guild: Ren Faire'd, for the show's 20th anniversary, Deadline reported Dec. 24, 2026, via Pop Culture Pit. Day returns as Codex alongside Jeff Lewis, Vince Caso, Sandeep Parikh, Robin Thorsen and Amy Okuda — the original cast together for the first time since the series ended in 2013 — in a new adventure at a Renaissance Faire, directed by Sean Becker from Day's script. Its Kickstarter raised $6.82 million in its main campaign and passed $7 million with late pledges from 46,655 backers, the most-funded film in Kickstarter history; no release date has been announced. Teaches young creators: build a community that loves the work, and twenty years later they may help you build its next chapter. Source: Deadline via Pop Culture Pit, Dec. 24, 2026.",
+            "dur": 52,
+            "id": "seg-924-guild-reunion",
+            "src": "advt/seg-924-guild-reunion.mp3",
+            "title": "🎬 The Knights of Good Ride Again: 'The Guild' Reunites for 'Ren Faire'd'",
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "Grammy-nominated R&B singer-songwriter Elle Varner released her new holiday single 'Sweet December' on Dec. 22, 2026, via her own label, 212 Enterprises, YouKnowIGotSoul reported Dec. 24, 2026; the warm, festive track is available now across major streaming platforms. Teaches young creators: you can build your own door, release your own song, and still bring the whole season a little warmth. Source: YouKnowIGotSoul, Dec. 24, 2026.",
+            "dur": 34,
+            "id": "seg-921-elle-varner",
+            "src": "advt/seg-921-elle-varner.mp3",
+            "title": "🎬 A Song of Her Own: Elle Varner Releases 'Sweet December' on Her Own Label",
+            "video": "advt/party.mp4"
+        },
+        {
+            "block": "Space & Science",
+            "desc": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed their Christmas Eve spacewalk at 1:42 p.m. EST Dec. 24, 2026, NASA reported. In 6 hours 20 minutes — the 287th spacewalk in station history — they removed two of four fluid lines from a failed cooling pump, disconnected three of five electrical connectors, and loosened bolts on both pumps; one stuck clamp needs a new plan, and more spacewalks will finish the swap. Teaches young adults: good repair work is patient — solve what you can today, and plan carefully for the rest. Source: NASA Space Station Blog, Dec. 24, 2026.",
+            "dur": 41,
+            "id": "seg-922-spacewalk-complete",
+            "src": "advt/seg-922-spacewalk-complete.mp3",
+            "title": "🪐 Progress in Orbit: Astronauts Complete the Christmas Eve Spacewalk",
+            "video": "advt/jupiter.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The John A. Hauser Mental Health in Aviation Act is now law, AvWeb and Sen. John Hoeven's office reported Dec. 24, 2026. President Trump signed the bipartisan bill led by Sens. Hoeven (R-N.D.) and Tammy Duckworth (D-Ill.); it gives the FAA 18 months to modernize mental health rules so pilots and air traffic controllers can seek care early, and authorizes up to $15 million a year to train more medical examiners and clear certification backlogs. Teaches young adults: a system that welcomes treatment early protects everyone it serves. Source: AvWeb / Office of Sen. Hoeven, Dec. 24, 2026.",
+            "dur": 46,
+            "id": "seg-919-hauser-aviation-law",
+            "src": "advt/seg-919-hauser-aviation-law.mp3",
+            "title": "🇺🇸 Care First, Skies Safer: Aviation Mental Health Act Is Now Law",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "The race for Britain's 75th Christmas Number One closes at 11:59 p.m. GMT on Dec. 24, 2026, with Wham!'s Last Christmas leading the final Official Charts update, ahead of Elton John and CMAT's Step Into Christmas and Mariah Carey's All I Want For Christmas Is You, the Official Charts Company and NME reported. If it holds, Last Christmas becomes the first song ever crowned Christmas Number One three times; the winner is revealed Christmas Day on BBC Radio 1. Teaches young creators: a song families truly love can come back and win, decade after decade. Source: Official Charts / NME, Dec. 24, 2026.",
+            "dur": 42,
+            "id": "seg-920-wham-christmas-race",
+            "src": "advt/seg-920-wham-christmas-race.mp3",
+            "title": "🎬 Final Hours: Wham! Leads the Race for a Record Third Christmas Number One",
+            "video": "advt/party.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The Recruiting Families Using Data Act (S. 162), sponsored by Sen. Chuck Grassley (R-Iowa), passed the Senate unanimously in June 2026 and the House 382–42 on Dec. 2, 2026, and now awaits the President's signature, Congress.gov reported. It requires state child welfare plans to build a family partnership plan using data to recruit and retain foster and adoptive families, improve placement stability and increase kinship placements, especially for teens and sibling groups. Teaches young adults: good data, used kindly, can match a waiting child with a family ready to welcome them home. Source: Congress.gov / Sen. Grassley; House vote Dec. 2, 2026.",
+            "dur": 46,
+            "id": "seg-917-foster-families-bill",
+            "src": "advt/seg-917-foster-families-bill.mp3",
+            "title": "🇺🇸 More Homes for Waiting Kids: Foster Families Bill Clears Congress, Awaits Signature",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "Nintendo and Sony Pictures revealed the first trailer for the live-action The Legend of Zelda film during a Nintendo Direct on Dec. 22, 2026, Polygon, IGN and Entertainment Weekly reported. Benjamin Evan Ainsworth plays Link, Bo Bragason plays Princess Zelda, and Uli Latukefu plays Ganondorf; creator Shigeru Miyamoto said the film is in final editing, and it reaches theaters April 30, 2027, forty years after the games first invited players into Hyrule. Teaches young creators: a story tended with care for forty years can still open a brand-new door. Source: Polygon / IGN / Entertainment Weekly, Dec. 22, 2026.",
+            "dur": 46,
+            "id": "seg-918-zelda-trailer",
+            "src": "advt/seg-918-zelda-trailer.mp3",
+            "title": "🎬 Hyrule on the Big Screen: First 'Legend of Zelda' Trailer Arrives",
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The President signed H.R. 11270, the Farm, Food, and National Security Act of 2026, into law on Dec. 23, 2026 — the first full five-year Farm Bill since 2018, the White House reported. It passed the Senate 88–9 and the House 376–43 and runs through fiscal year 2031, covering SNAP, farm payments, crop insurance, conservation, credit assistance, agricultural trade assistance, research and international food aid. Teaches young adults: when both parties build together, beginning farmers get credit help and every family gets a steadier food system to plan on. Source: The White House, Dec. 23, 2026; vote margins via Senate/House reporting Dec. 24, 2026.",
+            "dur": 45,
+            "id": "seg-915-farm-bill-signed",
+            "src": "advt/seg-915-farm-bill-signed.mp3",
+            "title": "🇺🇸 The First Farm Bill in Eight Years Is Now Law",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Global Good News",
+            "desc": "An international team led by researchers in Chile and at UC Berkeley used whole-genome sequences from 64 gentoo penguins across 10 breeding colonies and found gentoos are four separate species, including one on the remote Kerguelen Islands never formally recognised — the first new penguin species named in more than 100 years, ScienceDaily reported Dec. 24, 2026 via And The Good News Is. Teaches young adults: naming something is the first step to protecting it, and careful science can still surprise us. Source: ScienceDaily via And The Good News Is, Dec. 24, 2026.",
+            "dur": 42,
+            "id": "seg-916-newest-penguin",
+            "src": "advt/seg-916-newest-penguin.mp3",
+            "title": "🌍 Meet the World's Newest Penguin — the First Named in Over 100 Years",
+            "video": "advt/tomorrow.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The Protect College Sports Act has cleared Congress and reached the President's desk, with signature imminent, after the Senate passed it 71–27, USA TODAY reported Dec. 24, 2026. Senators Ted Cruz (R-TX), Maria Cantwell (D-WA) and Eric Schmitt (R-MO) built it together; college athletes gain a federal legal right to be paid for their name, image and likeness and a share of revenue including ticket sales and media, and the law protects roster spots and scholarships for women's and Olympic sports. Teaches young adults: bipartisanship can turn a temporary settlement into lasting federal law. Source: USA TODAY, Dec. 24, 2026.",
+            "dur": 42,
+            "id": "seg-913-college-sports",
+            "src": "advt/seg-913-college-sports.mp3",
+            "title": "🇺🇸 A Bill That Wouldn't Die: Senate Passes the Protect College Sports Act 71–27",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "U2's Bono and The Edge join David Letterman for a surprise Christmas Eve special, 'Bono & The Edge: A Sort Of Christmas Homecoming with David Letterman,' premiering Dec. 24, 2026 on U2's YouTube channel at 11:30 a.m. PT / 2:30 p.m. ET / 7:30 p.m. GMT, ANI reported Dec. 24, 2026. The trailer shows a winter's night in a Dublin pub — music and friends, songs and stories. The special is dedicated to the memory of Irish singer Glen Hansard, who died earlier this year, and supports the Dublin Simon Community. Teaches young creators: the best holiday entertainment gathers people together and leaves room to help a neighbor. Source: ANI, Dec. 24, 2026.",
+            "dur": 38,
+            "id": "seg-914-u2-homecoming",
+            "src": "advt/seg-914-u2-homecoming.mp3",
+            "title": "🎬 A Sort Of Christmas Homecoming: Bono and The Edge Join David Letterman on YouTube Today",
+            "video": "advt/party.mp4"
+        }
+    ],
+    "station": "ADVT — Awake Dream Vision Team",
+    "ticker": [
+        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+        "CRYSTAL RESERVOIR ACT SIGNED — OURAY, COLORADO GETS ITS WATER BACK",
+        "THE GUILD REUNITES — FELICIA DAY'S 'REN FAIRE'D' FUNDED BY 46,655 FANS",
+        "CARNIVAL CREWS DELIVER 400 CHRISTMAS GIFTS ACROSS VANUATU AND NEW CALEDONIA",
+        "HOME ALONE IS DISNEY+'S MOST-STREAMED HOLIDAY MOVIE EVER — 570 MILLION HOURS",
+        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+    ],
+    "updatedCT": "Dec 24, 2026, 2:35 PM CT"
 }
