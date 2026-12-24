@@ -1,164 +1,164 @@
 {
-    "edition": "Hourly Update — Thursday, December 24, 2026",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "A Beach That Stays Public: Florida Buys Mandalay Point for Caladesi Island State Park",
-            "body": "Florida closed its $20.5 million purchase of Mandalay Point on Dec. 22, 2026 — about 30 acres at the northern tip of Clearwater Beach bought through the Florida Forever conservation program, the St. Pete Catalyst reported Dec. 23, 2026. Gov. Ron DeSantis and the Florida Cabinet approved the deal unanimously on Nov. 17. The land sits across Dunedin Pass from Caladesi Island State Park, with roughly six-tenths of a mile of shoreline on the Gulf and Clearwater Harbor, and joins a network of protected barrier islands spanning nearly 18 miles, including Honeymoon Island and Anclote Key Preserve; officials say it may expand public access to Caladesi Island. Teaches young adults: protecting a shoreline today keeps it open for the next generation. Source: St. Pete Catalyst, Dec. 23, 2026; Tampa Bay Chronicle, Dec. 23, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "Sang Back to the Singer: Carolers Surprise Kem With His Own Christmas Song",
-            "body": "A crew of carolers surprised R&B singer Kem in Atlanta by singing his own holiday hit 'Be Mine For Christmas' back to him, Pop Culture Pit reported Dec. 24, 2026. The song, featuring Ledisi, comes from Kem's 2012 Christmas album What Christmas Means; the original clip posted Dec. 23 passed 193,000 likes, and a Dec. 24 repost added roughly 49,000 more. Kem laughed, clapped and joined in, and Interview Magazine notes the song is finding a large new audience of young fans this season. Teaches young creators: a song made with love can find a whole new generation. Source: Pop Culture Pit, Dec. 24, 2026; Interview Magazine, Dec. 17, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "1,100 Toys, Delivered by a 7-Year-Old: Abraham's Fifth Christmas Drive",
-            "body": "Abraham Smith, 7, of Kansas City delivered more than 1,100 toys to patients at Children's Mercy Hospital on Dec. 24, 2026, KSHB reported via Morning Sift. It is the fifth year of his Christmas toy drive, which began when Abraham was a toddler and a patient himself: he received a bear at the hospital, asked his mother Nichole whether everyone did, and decided everyone should. His five-year total is now more than 5,000 items; this year's goal was 1,600, and Abraham says 1,100 is still pretty good — and next year's goal is 1,600 again. Teaches young adults: a small question — does everyone get one? — can grow into five years of giving. Source: KSHB via Morning Sift 'The Bright Side,' Dec. 24, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "275 Donors, One Van: A Community Carries the Revel Family",
-            "body": "Brenda Revel thought she was test-driving a van — instead she was told it was hers, WXII reported via Morning Sift on Dec. 24, 2026. Brenda and Bernard Revel, a Forsyth County, North Carolina couple in their 70s, adopted four siblings; Joyce White, who met the family and became like family herself, started a GoFundMe with help from Steve Swayne of St. Francis Springs Prayer Center, and 275 donors covered the purchase, revealed at Flow Honda in Winston-Salem. 'I got my heart's desire,' Brenda said. 'I'm bubbling over joy.' Teaches young adults: six people need a bigger vehicle than two do — a community did the math, then paid it. Source: WXII via Morning Sift 'The Bright Side,' Dec. 24, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Coffee for Christmas: A Waco Cafe Gives Its Profits to a Family of Seven",
-            "body": "The Cauldron Cafe in Waco, Texas turned its profits into Christmas for the Erickson family, KWTX reported via Morning Sift on Dec. 24, 2026. Eric Erickson has adenocarcinoma; complications, surgeries and medical costs piled up, and his wife Jaylin told her friend Dakota Wimberly, the cafe's owner, that Christmas might not happen for their five children. Wimberly scrapped his annual Disney-or-Universal trip giveaway and donated the coming weeks' profits instead; the fundraiser brought in thousands of dollars, the children opened some presents early on Wednesday, and more gifts are on the way. Teaches young adults: a small business can turn an ordinary week of coffee into a neighbor's Christmas. Source: KWTX via Morning Sift 'The Bright Side,' Dec. 24, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "This Week, Tickets Became Gifts: Troy Police and an 'Honorary Santa' Pay It Forward",
-            "body": "Troy, New York police spent the week paying for strangers' gas, bills and dinners, with help from Steven Conklin, who calls himself 'Honorary Santa,' NEWS10 reported Dec. 23, 2026, via Morning Sift. Conklin has partnered with local officials for more than a decade; he says his house was destroyed in a fire a few years ago, and the help he received that day shaped his giving. Officers and Conklin filled tanks, paid bills and handed out toys, dinner and massage gift certificates, and handmade cards from kindergartners. Teaches young adults: help you once received can become a decade of helping others. Source: NEWS10 via Morning Sift 'The Bright Side,' Dec. 24, 2026."
-        }
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-927-mandalay-point",
-            "title": "🇺🇸 A Beach That Stays Public: Florida Buys Mandalay Point for Caladesi Island State Park",
-            "block": "American Politics",
-            "desc": "Florida closed its $20.5 million purchase of Mandalay Point on Dec. 22, 2026 — about 30 acres at the northern tip of Clearwater Beach bought through the Florida Forever conservation program, the St. Pete Catalyst reported Dec. 23, 2026. Gov. Ron DeSantis and the Florida Cabinet approved the deal unanimously on Nov. 17. The land sits across Dunedin Pass from Caladesi Island State Park, with roughly six-tenths of a mile of shoreline on the Gulf and Clearwater Harbor, and joins a network of protected barrier islands spanning nearly 18 miles, including Honeymoon Island and Anclote Key Preserve; officials say it may expand public access to Caladesi Island. Teaches young adults: protecting a shoreline today keeps it open for the next generation. Source: St. Pete Catalyst, Dec. 23, 2026; Tampa Bay Chronicle, Dec. 23, 2026.",
-            "src": "advt/seg-927-mandalay-point.mp3",
-            "dur": 51,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-928-kem-carolers",
-            "title": "🎬 Sang Back to the Singer: Carolers Surprise Kem With His Own Christmas Song",
-            "block": "Entertainment",
-            "desc": "A crew of carolers surprised R&B singer Kem in Atlanta by singing his own holiday hit 'Be Mine For Christmas' back to him, Pop Culture Pit reported Dec. 24, 2026. The song, featuring Ledisi, comes from Kem's 2012 Christmas album What Christmas Means; the original clip posted Dec. 23 passed 193,000 likes, and a Dec. 24 repost added roughly 49,000 more. Kem laughed, clapped and joined in, and Interview Magazine notes the song is finding a large new audience of young fans this season. Teaches young creators: a song made with love can find a whole new generation. Source: Pop Culture Pit, Dec. 24, 2026; Interview Magazine, Dec. 17, 2026.",
-            "src": "advt/seg-928-kem-carolers.mp3",
-            "dur": 42,
-            "video": "advt/party.mp4"
-        },
-        {
-            "id": "seg-925-offshoring-memo",
-            "title": "🇺🇸 Protecting the First Office Job: White House Orders a Review of White-Collar Offshoring",
-            "block": "American Politics",
-            "desc": "President Donald J. Trump signed a Presidential Memorandum on Dec. 24, 2026 directing his administration to identify the presidential authorities available to defend American white-collar jobs from offshoring, the White House announced. The Council of Economic Advisers, with the Labor and Commerce Departments, will assess the extent, causes and economic consequences of offshoring — including through overseas Global Capability Centers, which U.S. corporations now operate nearly 1,800 of, employing an estimated 2 million people — and estimate the jobs and wages at stake; Reuters reports the assessment is due in 45 days, with recommendations within 90 days. Teaches young adults: study the facts first, then act — and build skills that are in demand right here at home. Source: The White House, Dec. 24, 2026; Reuters, Dec. 24, 2026.",
-            "src": "advt/seg-925-offshoring-memo.mp3",
-            "dur": 51,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-926-leo-presents",
-            "title": "🌍 From Patient to Elf: Leo, 3, Delivers Christmas Presents to the Hospital That Helped Him",
-            "block": "Global Good News",
-            "desc": "Pippa Rogan's son Leo spent Christmas in hospital as a baby, receiving a bone marrow transplant at Great Ormond Street Hospital for Wiskott-Aldrich syndrome, a rare immune condition affecting around 100 children in the UK; on Christmas Eve his immune system began developing the cells he needed, and presents from strangers touched his family, London Ambulance Service reported Dec. 24, 2026. Now three, Leo is joining his mum — a London Ambulance Service team manager — to deliver presents at Tunbridge Wells Hospital through Operation Christmas Present, the appeal paramedic Nigel Flanagan founded in 2009, whose volunteers have delivered more than 70,000 presents to over 700 hospitals, hospices and refuges in 18 years. Teaches young adults: kindness you receive can become kindness you pass on. Source: London Ambulance Service, Dec. 24, 2026.",
-            "src": "advt/seg-926-leo-presents.mp3",
-            "dur": 51,
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "The Crystal Reservoir Conveyance Act has been signed into law, Senators Michael Bennet and John Hickenlooper (D-Colo.) and Rep. Jeff Hurd (R-Colo.) announced Dec. 24, 2026. It transfers about 45 acres — Crystal Reservoir, Full Moon Dam and Full Moon Ditch — from the U.S. Forest Service to the City of Ouray, Colorado, at no cost; the city takes over dam operations, maintenance and repairs, commercial development is prohibited, and public access stays open. The reservoir, drained in January 2024, can now be repaired and refilled for water rights, hot springs, downstream agriculture, recreation and wildfire response. Teaches young adults: when local leaders and both parties solve one problem together, a whole community can plan again. Source: Office of Sen. Michael Bennet, Dec. 24, 2026.",
-            "dur": 54,
-            "id": "seg-923-crystal-reservoir-law",
-            "src": "advt/seg-923-crystal-reservoir-law.mp3",
-            "title": "🇺🇸 A Town Gets Its Water Back: Crystal Reservoir Act Signed Into Law",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Felicia Day has turned her web series The Guild into a feature film, The Guild: Ren Faire'd, for the show's 20th anniversary, Deadline reported Dec. 24, 2026, via Pop Culture Pit. Day returns as Codex alongside Jeff Lewis, Vince Caso, Sandeep Parikh, Robin Thorsen and Amy Okuda — the original cast together for the first time since the series ended in 2013 — in a new adventure at a Renaissance Faire, directed by Sean Becker from Day's script. Its Kickstarter raised $6.82 million in its main campaign and passed $7 million with late pledges from 46,655 backers, the most-funded film in Kickstarter history; no release date has been announced. Teaches young creators: build a community that loves the work, and twenty years later they may help you build its next chapter. Source: Deadline via Pop Culture Pit, Dec. 24, 2026.",
-            "dur": 52,
-            "id": "seg-924-guild-reunion",
-            "src": "advt/seg-924-guild-reunion.mp3",
-            "title": "🎬 The Knights of Good Ride Again: 'The Guild' Reunites for 'Ren Faire'd'",
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Grammy-nominated R&B singer-songwriter Elle Varner released her new holiday single 'Sweet December' on Dec. 22, 2026, via her own label, 212 Enterprises, YouKnowIGotSoul reported Dec. 24, 2026; the warm, festive track is available now across major streaming platforms. Teaches young creators: you can build your own door, release your own song, and still bring the whole season a little warmth. Source: YouKnowIGotSoul, Dec. 24, 2026.",
-            "dur": 34,
-            "id": "seg-921-elle-varner",
-            "src": "advt/seg-921-elle-varner.mp3",
-            "title": "🎬 A Song of Her Own: Elle Varner Releases 'Sweet December' on Her Own Label",
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "Space & Science",
-            "desc": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed their Christmas Eve spacewalk at 1:42 p.m. EST Dec. 24, 2026, NASA reported. In 6 hours 20 minutes — the 287th spacewalk in station history — they removed two of four fluid lines from a failed cooling pump, disconnected three of five electrical connectors, and loosened bolts on both pumps; one stuck clamp needs a new plan, and more spacewalks will finish the swap. Teaches young adults: good repair work is patient — solve what you can today, and plan carefully for the rest. Source: NASA Space Station Blog, Dec. 24, 2026.",
-            "dur": 41,
-            "id": "seg-922-spacewalk-complete",
-            "src": "advt/seg-922-spacewalk-complete.mp3",
-            "title": "🪐 Progress in Orbit: Astronauts Complete the Christmas Eve Spacewalk",
-            "video": "advt/jupiter.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "The John A. Hauser Mental Health in Aviation Act is now law, AvWeb and Sen. John Hoeven's office reported Dec. 24, 2026. President Trump signed the bipartisan bill led by Sens. Hoeven (R-N.D.) and Tammy Duckworth (D-Ill.); it gives the FAA 18 months to modernize mental health rules so pilots and air traffic controllers can seek care early, and authorizes up to $15 million a year to train more medical examiners and clear certification backlogs. Teaches young adults: a system that welcomes treatment early protects everyone it serves. Source: AvWeb / Office of Sen. Hoeven, Dec. 24, 2026.",
-            "dur": 46,
-            "id": "seg-919-hauser-aviation-law",
-            "src": "advt/seg-919-hauser-aviation-law.mp3",
-            "title": "🇺🇸 Care First, Skies Safer: Aviation Mental Health Act Is Now Law",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "The race for Britain's 75th Christmas Number One closes at 11:59 p.m. GMT on Dec. 24, 2026, with Wham!'s Last Christmas leading the final Official Charts update, ahead of Elton John and CMAT's Step Into Christmas and Mariah Carey's All I Want For Christmas Is You, the Official Charts Company and NME reported. If it holds, Last Christmas becomes the first song ever crowned Christmas Number One three times; the winner is revealed Christmas Day on BBC Radio 1. Teaches young creators: a song families truly love can come back and win, decade after decade. Source: Official Charts / NME, Dec. 24, 2026.",
-            "dur": 42,
-            "id": "seg-920-wham-christmas-race",
-            "src": "advt/seg-920-wham-christmas-race.mp3",
-            "title": "🎬 Final Hours: Wham! Leads the Race for a Record Third Christmas Number One",
-            "video": "advt/party.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "The Recruiting Families Using Data Act (S. 162), sponsored by Sen. Chuck Grassley (R-Iowa), passed the Senate unanimously in June 2026 and the House 382–42 on Dec. 2, 2026, and now awaits the President's signature, Congress.gov reported. It requires state child welfare plans to build a family partnership plan using data to recruit and retain foster and adoptive families, improve placement stability and increase kinship placements, especially for teens and sibling groups. Teaches young adults: good data, used kindly, can match a waiting child with a family ready to welcome them home. Source: Congress.gov / Sen. Grassley; House vote Dec. 2, 2026.",
-            "dur": 46,
-            "id": "seg-917-foster-families-bill",
-            "src": "advt/seg-917-foster-families-bill.mp3",
-            "title": "🇺🇸 More Homes for Waiting Kids: Foster Families Bill Clears Congress, Awaits Signature",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Nintendo and Sony Pictures revealed the first trailer for the live-action The Legend of Zelda film during a Nintendo Direct on Dec. 22, 2026, Polygon, IGN and Entertainment Weekly reported. Benjamin Evan Ainsworth plays Link, Bo Bragason plays Princess Zelda, and Uli Latukefu plays Ganondorf; creator Shigeru Miyamoto said the film is in final editing, and it reaches theaters April 30, 2027, forty years after the games first invited players into Hyrule. Teaches young creators: a story tended with care for forty years can still open a brand-new door. Source: Polygon / IGN / Entertainment Weekly, Dec. 22, 2026.",
-            "dur": 46,
-            "id": "seg-918-zelda-trailer",
-            "src": "advt/seg-918-zelda-trailer.mp3",
-            "title": "🎬 Hyrule on the Big Screen: First 'Legend of Zelda' Trailer Arrives",
-            "video": "advt/tickets.mp4"
-        }
-    ],
-    "station": "ADVT — Awake Dream Vision Team",
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "FLORIDA BUYS MANDALAY POINT — 30 ACRES OF CLEARWATER BEACH JOIN CALADESI ISLAND STATE PARK",
-        "CAROLERS SURPRISE KEM IN ATLANTA BY SINGING HIS OWN CHRISTMAS SONG BACK TO HIM",
-        "ABRAHAM, 7, DELIVERS 1,100 TOYS TO CHILDREN'S MERCY — HIS FIFTH CHRISTMAS DRIVE",
-        "275 DONORS BUY A VAN FOR THE REVEL FAMILY, WHO ADOPTED FOUR SIBLINGS",
-        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
-    ],
-    "updatedCT": "Dec 24, 2026, 4:35 PM CT"
+ "edition": "Hourly Update — Thursday, December 24, 2026",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Paying Their Own Way: New York Sets Green Rules for Big Data Centers",
+   "body": "New York Gov. Kathy Hochul signed the Responsible Data Center Development Act (S.10642/A.11560) on Dec. 24, 2026, according to her office's release. Data centers of 20 megawatts or more must procure at least 70 percent of their energy from renewable sources by 2040 and no longer receive state sales tax breaks; facilities of 36 megawatts or more must hold at least two public hearings in each host community and sign a binding community benefits agreement before permits are approved, and hyperscale operators contribute at least $1 million per megawatt to a community investment fund. The law extends the state's hyperscale moratorium by six more months — sponsors say through the end of 2027 — and directs NYSERDA, with the Department of Public Service, to set energy efficiency standards. Teaches young adults: new technology grows best when it pays its own bills and listens to the community it joins. Source: Office of Gov. Kathy Hochul release, Dec. 24, 2026, via Let's Data Science; The Verge, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Christmas With Chris: A College Star Shops With 200 Hometown Kids",
+   "body": "Georgia Bulldogs linebacker Chris Cole, a junior All-American, spent Christmas Eve back home in Virginia hosting 'Christmas with Chris' — a holiday giveaway for 200 local children, 100 in his hometown of Salem at 11 a.m. and 100 in Roanoke at 1 p.m. on Dec. 24, 2026, EssentiallySports reported. Working through the Chris S. Cole Foundation alongside the Roanoke City and Salem sheriff's offices, Cole greeted families with hot meals and gift cards so every child could pick out their own Christmas presents at Walmart, and he spent the morning visiting patients at Carilion Roanoke Memorial Hospital. Cole, a biology major, earlier this month became the first SEC player ever to win both the Butkus Award and the Chuck Bednarik Award in the same season, and his foundation's Thanksgiving drive donated 500 turkeys. Teaches young adults: a bigger platform is a chance to pour back into the community that raised you. Source: EssentiallySports, Dec. 24, 2026, reporting SEC Country and WDBJ7."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "$475 Million for Gary Steel: U.S. Steel Upgrades Its Indiana Mill",
+   "body": "U.S. Steel has approved $475 million to upgrade its Gary Works mill in Gary, Indiana, The Upbeat Daily reported Dec. 24, 2026. The investment adds a second Ruhrstahl-Heraeus degasser, slated to start in the second quarter of 2028, to expand domestic ultra-low-carbon steel output for U.S. automakers and industry. Teaches young adults: the steel in American cars increasingly gets made — and improved — at home. Source: The Upbeat Daily, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "The Lights Came Back: Buchanan Neighbors Rebuild a Christmas Eve Tradition",
+   "body": "When Buchanan's old luminaries were discarded, residents feared losing a Christmas Eve tradition dating to the 1985 flood, WDBJ7 reported via Positopian on Dec. 24, 2026. About 35 volunteers answered a call for help, cutting milk jugs and filling them with sand and candles — a job they expected to take all day was nearly done in 90 minutes. Teaches young adults: neighbors keeping a shared ritual alive only need simple materials and a little time, given together. Source: WDBJ7 via The Positopian Daily, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Quilts at 89: Jim Woods Sews Christmas Comfort for Children in Hospital",
+   "body": "Jim Woods, 89, arrived at Townsville Hospital with bags of colorful patchwork quilts for young patients spending Christmas in hospital, ABC News reported via Positopian on Dec. 24, 2026. Woods learned needlework beside his mother as a small boy and now knits, crochets and sews at home; he has made so many quilts for hospital patients that he has lost count. Teaches young adults: a familiar craft, practiced for a lifetime, becomes a soft, personal gift for a child facing a lonely hospital stay. Source: ABC News via The Positopian Daily, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Village Pub Reopens for Christmas: Nearly 400 Supporters Bring Back the Brockweir Inn",
+   "body": "After seven years closed, the Brockweir Inn is welcoming neighbors back with Christmas opening sessions, the Monmouthshire Beacon reported via Positopian on Dec. 24, 2026. Residents and nearly 400 supporters raised more than £450,000 to buy the historic building, then helped restore its bar and community space through donations, fundraising and volunteer work; a commercial kitchen and guest accommodation still need further funding in the phased reopening. Teaches young adults: a community-owned gathering place gives a small village somewhere to meet again. Source: Monmouthshire Beacon via The Positopian Daily, Dec. 24, 2026."
+  }
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-929-data-center-law",
+   "block": "American Politics",
+   "title": "🇺🇸 Paying Their Own Way: New York Sets Green Rules for Big Data Centers",
+   "desc": "New York Gov. Kathy Hochul signed the Responsible Data Center Development Act (S.10642/A.11560) on Dec. 24, 2026, according to her office's release. Data centers of 20 megawatts or more must procure at least 70 percent of their energy from renewable sources by 2040 and no longer receive state sales tax breaks; facilities of 36 megawatts or more must hold at least two public hearings in each host community and sign a binding community benefits agreement before permits are approved, and hyperscale operators contribute at least $1 million per megawatt to a community investment fund. The law extends the state's hyperscale moratorium by six more months — sponsors say through the end of 2027 — and directs NYSERDA, with the Department of Public Service, to set energy efficiency standards. Teaches young adults: new technology grows best when it pays its own bills and listens to the community it joins. Source: Office of Gov. Kathy Hochul release, Dec. 24, 2026, via Let's Data Science; The Verge, Dec. 24, 2026.",
+   "src": "advt/seg-929-data-center-law.mp3",
+   "dur": 49,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-930-chris-cole-christmas",
+   "block": "Global Good News",
+   "title": "🌍 Christmas With Chris: A College Star Shops With 200 Hometown Kids",
+   "desc": "Georgia Bulldogs linebacker Chris Cole, a junior All-American, spent Christmas Eve back home in Virginia hosting 'Christmas with Chris' — a holiday giveaway for 200 local children, 100 in his hometown of Salem at 11 a.m. and 100 in Roanoke at 1 p.m. on Dec. 24, 2026, EssentiallySports reported. Working through the Chris S. Cole Foundation alongside the Roanoke City and Salem sheriff's offices, Cole greeted families with hot meals and gift cards so every child could pick out their own Christmas presents at Walmart, and he spent the morning visiting patients at Carilion Roanoke Memorial Hospital. Cole, a biology major, earlier this month became the first SEC player ever to win both the Butkus Award and the Chuck Bednarik Award in the same season, and his foundation's Thanksgiving drive donated 500 turkeys. Teaches young adults: a bigger platform is a chance to pour back into the community that raised you. Source: EssentiallySports, Dec. 24, 2026, reporting SEC Country and WDBJ7.",
+   "src": "advt/seg-930-chris-cole-christmas.mp3",
+   "dur": 43,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-927-mandalay-point",
+   "title": "🇺🇸 A Beach That Stays Public: Florida Buys Mandalay Point for Caladesi Island State Park",
+   "block": "American Politics",
+   "desc": "Florida closed its $20.5 million purchase of Mandalay Point on Dec. 22, 2026 — about 30 acres at the northern tip of Clearwater Beach bought through the Florida Forever conservation program, the St. Pete Catalyst reported Dec. 23, 2026. Gov. Ron DeSantis and the Florida Cabinet approved the deal unanimously on Nov. 17. The land sits across Dunedin Pass from Caladesi Island State Park, with roughly six-tenths of a mile of shoreline on the Gulf and Clearwater Harbor, and joins a network of protected barrier islands spanning nearly 18 miles, including Honeymoon Island and Anclote Key Preserve; officials say it may expand public access to Caladesi Island. Teaches young adults: protecting a shoreline today keeps it open for the next generation. Source: St. Pete Catalyst, Dec. 23, 2026; Tampa Bay Chronicle, Dec. 23, 2026.",
+   "src": "advt/seg-927-mandalay-point.mp3",
+   "dur": 51,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-928-kem-carolers",
+   "title": "🎬 Sang Back to the Singer: Carolers Surprise Kem With His Own Christmas Song",
+   "block": "Entertainment",
+   "desc": "A crew of carolers surprised R&B singer Kem in Atlanta by singing his own holiday hit 'Be Mine For Christmas' back to him, Pop Culture Pit reported Dec. 24, 2026. The song, featuring Ledisi, comes from Kem's 2012 Christmas album What Christmas Means; the original clip posted Dec. 23 passed 193,000 likes, and a Dec. 24 repost added roughly 49,000 more. Kem laughed, clapped and joined in, and Interview Magazine notes the song is finding a large new audience of young fans this season. Teaches young creators: a song made with love can find a whole new generation. Source: Pop Culture Pit, Dec. 24, 2026; Interview Magazine, Dec. 17, 2026.",
+   "src": "advt/seg-928-kem-carolers.mp3",
+   "dur": 42,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-925-offshoring-memo",
+   "title": "🇺🇸 Protecting the First Office Job: White House Orders a Review of White-Collar Offshoring",
+   "block": "American Politics",
+   "desc": "President Donald J. Trump signed a Presidential Memorandum on Dec. 24, 2026 directing his administration to identify the presidential authorities available to defend American white-collar jobs from offshoring, the White House announced. The Council of Economic Advisers, with the Labor and Commerce Departments, will assess the extent, causes and economic consequences of offshoring — including through overseas Global Capability Centers, which U.S. corporations now operate nearly 1,800 of, employing an estimated 2 million people — and estimate the jobs and wages at stake; Reuters reports the assessment is due in 45 days, with recommendations within 90 days. Teaches young adults: study the facts first, then act — and build skills that are in demand right here at home. Source: The White House, Dec. 24, 2026; Reuters, Dec. 24, 2026.",
+   "src": "advt/seg-925-offshoring-memo.mp3",
+   "dur": 51,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-926-leo-presents",
+   "title": "🌍 From Patient to Elf: Leo, 3, Delivers Christmas Presents to the Hospital That Helped Him",
+   "block": "Global Good News",
+   "desc": "Pippa Rogan's son Leo spent Christmas in hospital as a baby, receiving a bone marrow transplant at Great Ormond Street Hospital for Wiskott-Aldrich syndrome, a rare immune condition affecting around 100 children in the UK; on Christmas Eve his immune system began developing the cells he needed, and presents from strangers touched his family, London Ambulance Service reported Dec. 24, 2026. Now three, Leo is joining his mum — a London Ambulance Service team manager — to deliver presents at Tunbridge Wells Hospital through Operation Christmas Present, the appeal paramedic Nigel Flanagan founded in 2009, whose volunteers have delivered more than 70,000 presents to over 700 hospitals, hospices and refuges in 18 years. Teaches young adults: kindness you receive can become kindness you pass on. Source: London Ambulance Service, Dec. 24, 2026.",
+   "src": "advt/seg-926-leo-presents.mp3",
+   "dur": 51,
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Crystal Reservoir Conveyance Act has been signed into law, Senators Michael Bennet and John Hickenlooper (D-Colo.) and Rep. Jeff Hurd (R-Colo.) announced Dec. 24, 2026. It transfers about 45 acres — Crystal Reservoir, Full Moon Dam and Full Moon Ditch — from the U.S. Forest Service to the City of Ouray, Colorado, at no cost; the city takes over dam operations, maintenance and repairs, commercial development is prohibited, and public access stays open. The reservoir, drained in January 2024, can now be repaired and refilled for water rights, hot springs, downstream agriculture, recreation and wildfire response. Teaches young adults: when local leaders and both parties solve one problem together, a whole community can plan again. Source: Office of Sen. Michael Bennet, Dec. 24, 2026.",
+   "dur": 54,
+   "id": "seg-923-crystal-reservoir-law",
+   "src": "advt/seg-923-crystal-reservoir-law.mp3",
+   "title": "🇺🇸 A Town Gets Its Water Back: Crystal Reservoir Act Signed Into Law",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Felicia Day has turned her web series The Guild into a feature film, The Guild: Ren Faire'd, for the show's 20th anniversary, Deadline reported Dec. 24, 2026, via Pop Culture Pit. Day returns as Codex alongside Jeff Lewis, Vince Caso, Sandeep Parikh, Robin Thorsen and Amy Okuda — the original cast together for the first time since the series ended in 2013 — in a new adventure at a Renaissance Faire, directed by Sean Becker from Day's script. Its Kickstarter raised $6.82 million in its main campaign and passed $7 million with late pledges from 46,655 backers, the most-funded film in Kickstarter history; no release date has been announced. Teaches young creators: build a community that loves the work, and twenty years later they may help you build its next chapter. Source: Deadline via Pop Culture Pit, Dec. 24, 2026.",
+   "dur": 52,
+   "id": "seg-924-guild-reunion",
+   "src": "advt/seg-924-guild-reunion.mp3",
+   "title": "🎬 The Knights of Good Ride Again: 'The Guild' Reunites for 'Ren Faire'd'",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Grammy-nominated R&B singer-songwriter Elle Varner released her new holiday single 'Sweet December' on Dec. 22, 2026, via her own label, 212 Enterprises, YouKnowIGotSoul reported Dec. 24, 2026; the warm, festive track is available now across major streaming platforms. Teaches young creators: you can build your own door, release your own song, and still bring the whole season a little warmth. Source: YouKnowIGotSoul, Dec. 24, 2026.",
+   "dur": 34,
+   "id": "seg-921-elle-varner",
+   "src": "advt/seg-921-elle-varner.mp3",
+   "title": "🎬 A Song of Her Own: Elle Varner Releases 'Sweet December' on Her Own Label",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed their Christmas Eve spacewalk at 1:42 p.m. EST Dec. 24, 2026, NASA reported. In 6 hours 20 minutes — the 287th spacewalk in station history — they removed two of four fluid lines from a failed cooling pump, disconnected three of five electrical connectors, and loosened bolts on both pumps; one stuck clamp needs a new plan, and more spacewalks will finish the swap. Teaches young adults: good repair work is patient — solve what you can today, and plan carefully for the rest. Source: NASA Space Station Blog, Dec. 24, 2026.",
+   "dur": 41,
+   "id": "seg-922-spacewalk-complete",
+   "src": "advt/seg-922-spacewalk-complete.mp3",
+   "title": "🪐 Progress in Orbit: Astronauts Complete the Christmas Eve Spacewalk",
+   "video": "advt/jupiter.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The John A. Hauser Mental Health in Aviation Act is now law, AvWeb and Sen. John Hoeven's office reported Dec. 24, 2026. President Trump signed the bipartisan bill led by Sens. Hoeven (R-N.D.) and Tammy Duckworth (D-Ill.); it gives the FAA 18 months to modernize mental health rules so pilots and air traffic controllers can seek care early, and authorizes up to $15 million a year to train more medical examiners and clear certification backlogs. Teaches young adults: a system that welcomes treatment early protects everyone it serves. Source: AvWeb / Office of Sen. Hoeven, Dec. 24, 2026.",
+   "dur": 46,
+   "id": "seg-919-hauser-aviation-law",
+   "src": "advt/seg-919-hauser-aviation-law.mp3",
+   "title": "🇺🇸 Care First, Skies Safer: Aviation Mental Health Act Is Now Law",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "The race for Britain's 75th Christmas Number One closes at 11:59 p.m. GMT on Dec. 24, 2026, with Wham!'s Last Christmas leading the final Official Charts update, ahead of Elton John and CMAT's Step Into Christmas and Mariah Carey's All I Want For Christmas Is You, the Official Charts Company and NME reported. If it holds, Last Christmas becomes the first song ever crowned Christmas Number One three times; the winner is revealed Christmas Day on BBC Radio 1. Teaches young creators: a song families truly love can come back and win, decade after decade. Source: Official Charts / NME, Dec. 24, 2026.",
+   "dur": 42,
+   "id": "seg-920-wham-christmas-race",
+   "src": "advt/seg-920-wham-christmas-race.mp3",
+   "title": "🎬 Final Hours: Wham! Leads the Race for a Record Third Christmas Number One",
+   "video": "advt/party.mp4"
+  }
+ ],
+ "station": "ADVT — Awake Dream Vision Team",
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "NEW YORK SIGNS DATA CENTER LAW — 70 PERCENT RENEWABLE BY 2040 AND A COMMUNITY FUND FOR THE BIGGEST CENTERS",
+  "GEORGIA STAR CHRIS COLE HOSTS CHRISTMAS SHOPPING FOR 200 KIDS IN SALEM AND ROANOKE",
+  "BUCHANAN NEIGHBORS REBUILD THE CHRISTMAS EVE LUMINARIES IN 90 MINUTES",
+  "U.S. STEEL COMMITS $475 MILLION TO UPGRADE ITS GARY WORKS MILL IN INDIANA",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "updatedCT": "Dec 24, 2026, 5:35 PM CT"
 }
