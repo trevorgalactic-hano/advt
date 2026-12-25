@@ -1,166 +1,165 @@
 {
-  "edition": "Hourly Update — Friday, December 25, 2026",
-  "headlines": [
-    {
-      "desk": "🎬 ENTERTAINMENT",
-      "title": "Before It All Comes Into Focus: Jisoo Announces Debut Solo Album 'Blur'",
-      "body": "BLACKPINK's Jisoo announced her first full-length solo studio album Blur on Christmas Eve, Dec. 24, 2026, Pop Culture Pit reported Dec. 25, 2026, per Billboard. Blur arrives April 2, 2027 through Blissoo, the label Jisoo founded in February 2024, with the teaser line \"Before it all comes into focus.\" Two singles, \"CLICK\" and \"ADDICTED,\" released in September and October 2026, are already out, pre-orders for two physical editions opened Dec. 24, and no tracklist has been announced. The album lands one week before her Coachella sets on April 9 and 16, 2027. Teaches young artists: build patiently, own your work, and when your moment comes, step onto the biggest stage ready. Source: Pop Culture Pit, Dec. 25, 2026, per Billboard."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Three Times What Was Stolen: North Texans Save Christmas for 1,700 Dallas Kids",
-      "body": "Burglars stole more than 1,000 gifts from Dallas International Street Church days before Christmas, and North Texans flooded the warehouse in 24 hours with nearly three times as many toys, saving Christmas for more than 1,700 children, CBS Texas reported Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026. The church's Christmas Eve giveaway served about 1,700 children who might otherwise have gone without gifts. Teaches young adults: when something precious is taken, a community that answers together can give back far more than was lost. Source: CBS Texas, Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026."
-    },
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "Built in America, Paid Fairly: New York's Data Center Law Sets Wage, Steel and Training Rules",
-      "body": "A New York law signed Dec. 23, 2026 puts prevailing-wage, U.S.-made iron and steel, and apprenticeship or workforce-training requirements on data centers of 5 megawatts or more, including expansions, Construction AI Brief reported Dec. 25, 2026, reading the signed bill text. The labor and steel rules take effect immediately; a separate permit pause in the signed text covers sites of 20 megawatts and up, and lawmakers plan an amendment in January 2027 to change that pause threshold to 36 megawatts through 2027. Jobs built under a qualifying project labor agreement are exempt from the wage rule. Teaches young adults starting out: the newest industries still run on skilled hands — an apprenticeship is a paycheck and a credential at the same time. Source: Construction AI Brief, Dec. 25, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "Christmas on Comstock: 13 Gilbert Homes Link 110,000 Lights Into One Street of Wonder",
-      "body": "A 13-house stretch of East Comstock Drive in Gilbert, Arizona's Morrison Ranch neighborhood is drawing thousands of winter visitors with a coordinated display of more than 110,000 holiday lights, known locally as 'Christmas on Comstock,' the Associated Press reported Dec. 25, 2026, via Both Sides First. Neighbors link their homes into one annual tradition visitors can walk and drive through together. Teaches young adults: one house shining is nice — a whole street agreeing to shine together becomes a landmark. Source: Associated Press (on X), Dec. 25, 2026, via Both Sides First, Dec. 25, 2026."
-    },
-    {
-      "desk": "🌍 GLOBAL GOOD NEWS",
-      "title": "An 8-Year-Old's Wish Grows Up: Mackenzie Fills Stockings for First Responders Working Christmas Day",
-      "body": "Eight-year-old Mackenzie of Royal Palm Beach, Florida set out to fill 80 Christmas stockings and collect 262 handmade thank-you cards for firefighters and deputies working Christmas Day in Royal Palm Beach and Wellington, WPTV reported, via the Fremont Post, Dec. 25, 2026. After her story aired, donations poured in: she raised $825 and received 442 vouchers and small gift cards from local businesses, with neighbors dropping off cards and supplies at her family's home to stuff stockings with snacks, essentials and messages of thanks. Her mother Lauren Black said the family hopes to run the drive again next year, starting earlier. Teaches young adults: start with one person you want to thank — a whole community may join you. Source: WPTV via Fremont Post, Dec. 25, 2026."
-    },
-    {
-      "desk": "🇺🇸 AMERICAN POLITICS",
-      "title": "Toys Across the Arctic: Marines and Air Force Airlift Christmas to Remote Alaska",
-      "body": "U.S. Marines from the 4th Law Enforcement Battalion and Air Force airmen from Joint Base Elmendorf-Richardson airlifted thousands of pounds of Christmas toys to remote Alaskan communities including Kotzebue, Utqiagvik and Atqasuk, Navy Times reported Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026. The flights reach villages that winter roads cannot, delivering the holiday across the Arctic. Teaches young adults: service can look like logistics done with love — the right gift, delivered to the hardest place to reach. Source: Navy Times, Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026."
-    }
-  ],
-  "segments": [
-    {
-      "block": "Station ID",
-      "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-      "dur": 38,
-      "id": "seg-01-station-id",
-      "src": "advt/seg-01-station-id.mp3",
-      "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "BLACKPINK's Jisoo announced her first full-length solo studio album Blur on Christmas Eve, Dec. 24, 2026, Pop Culture Pit reported Dec. 25, 2026, per Billboard. Blur arrives April 2, 2027 through Blissoo, the label Jisoo founded in February 2024, with the teaser line \"Before it all comes into focus.\" Two singles, \"CLICK\" and \"ADDICTED,\" released in September and October 2026, are already out, pre-orders for two physical editions opened Dec. 24, and no tracklist has been announced. The album lands one week before her Coachella sets on April 9 and 16, 2027. Teaches young artists: build patiently, own your work, and when your moment comes, step onto the biggest stage ready. Source: Pop Culture Pit, Dec. 25, 2026, per Billboard.",
-      "dur": 46,
-      "id": "seg-959-jisoo-blur",
-      "src": "advt/seg-959-jisoo-blur.mp3",
-      "title": "🎬 Before It All Comes Into Focus: Jisoo Announces 'Blur'",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "Burglars stole more than 1,000 gifts from Dallas International Street Church days before Christmas, and North Texans flooded the warehouse in 24 hours with nearly three times as many toys, saving Christmas for more than 1,700 children, CBS Texas reported Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026. The church's Christmas Eve giveaway served about 1,700 children who might otherwise have gone without gifts. Teaches young adults: when something precious is taken, a community that answers together can give back far more than was lost. Source: CBS Texas, Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026.",
-      "dur": 40,
-      "id": "seg-960-dallas-toys",
-      "src": "advt/seg-960-dallas-toys.mp3",
-      "title": "🌍 Three Times What Was Stolen: North Texans Save Christmas",
-      "video": "advt/phoenix.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "The artist Two Feet released his new album Two Feet (Part 2), a 10-song set on 477 Records, on Christmas Day, Dec. 25, 2026, On Air Austin reported Dec. 25, 2026. The album follows his Two Feet (Part 1) EP from earlier this year and includes the song \"I Don't Think You Love Me.\" Two Feet is the artist behind \"I Feel Like I'm Drowning,\" which went to No. 1 on Billboard's Alternative Songs chart. Teaches young artists: when everyone else goes quiet, one clear voice gets heard — choose your moment and let your work stand out. Source: On Air Austin, Dec. 25, 2026.",
-      "dur": 43,
-      "id": "seg-957-two-feet-christmas",
-      "src": "advt/seg-957-two-feet-christmas.mp3",
-      "title": "🎬 A Full Album Under the Tree: Two Feet Drops 'Two Feet (Part 2)'",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "American Politics",
-      "desc": "Governor Josh Stein's Council on Workforce and Apprenticeships released its progress report, the North Carolina Department of Commerce announced (release dated Dec. 22, 2026; added to The State & Nation Dec. 25, 2026). Apprentices and pre-apprentices supported through NCWorks rose 20% and work-based learning grew about 10%; the unified NC Workforce Credentials list grew from 182 to 485 vetted non-degree credentials; and an estimated 1,722,433 North Carolinians ages 25 to 44 held a postsecondary degree or industry-valued credential as of December 2025, up 272,000 since the \"2 million by 2030\" goal was enacted in 2019. North Carolina also certified 65 training programs across 26 community colleges for Workforce Pell Grant eligibility, with 17 programs holding full federal approval — more than any other state. Teaches young adults: a skill you can show is a door you can open, and training that pays while you learn can start a career. Source: North Carolina Department of Commerce, Dec. 22, 2026, via The State & Nation, Dec. 25, 2026.",
-      "dur": 55,
-      "id": "seg-958-nc-workforce",
-      "src": "advt/seg-958-nc-workforce.mp3",
-      "title": "🇺🇸 Earn While You Learn: North Carolina Apprenticeships Rise 20%",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "SEVENTEEN's Hoshi surprise-released his new song TTEOKBOKKI at 6 p.m. KST on Christmas Day, Dec. 25, 2026, along with its music video, Soompi reported Dec. 25, 2026, reporting PLEDIS Entertainment. Hoshi co-wrote and co-composed the track and finished recording it in August 2025, before enlisting, with the heartfelt intention of sharing it with fans who would be waiting for him. The song cleverly compares gradually falling for someone to sweet and spicy tteokbokki, a dish that keeps coming to mind after just one taste. Teaches young creators: make something heartfelt now, and it can still arrive as a gift right when people need it most. Source: Soompi, Dec. 25, 2026, reporting PLEDIS Entertainment.",
-      "dur": 46,
-      "id": "seg-955-hoshi-tteokbokki",
-      "src": "advt/seg-955-hoshi-tteokbokki.mp3",
-      "title": "🎬 A Gift Recorded Last Year: Hoshi Surprise-Releases 'TTEOKBOKKI'",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "Potluck in the Park will serve its 32nd annual free Christmas dinner at the Portland Art Museum on Christmas Day, Dec. 25, 2026, from noon to 3 p.m. in the Fred and Suzanne Fields Ballroom, We Are Portland reported Dec. 25, 2026. Organizers expect about 1,500 guests, with help from more than 300 volunteers. The all-volunteer nonprofit's primary mission is a free hot meal at noon every Sunday in the North Park Blocks, and it serves more than 20,000 hot meals every year. Teaches young adults: show up every week, in every season, and a whole community learns it can count on you. Source: We Are Portland, Dec. 25, 2026.",
-      "dur": 44,
-      "id": "seg-956-potluck-portland",
-      "src": "advt/seg-956-potluck-portland.mp3",
-      "title": "🌍 1,500 Guests, 300 Volunteers: Portland's 32nd Free Christmas Dinner",
-      "video": "advt/phoenix.mp4"
-    },
-    {
-      "block": "American Politics",
-      "desc": "Hawaii Governor Josh Green granted a historic blanket pardon on Dec. 24, 2026 to more than 10,000 people convicted of low-level drug offenses from Jan. 1, 1973 to the present, the Office of the Governor of Hawaii announced Dec. 24, 2026. The pardon covers promoting a detrimental drug in the third degree and excludes anyone also convicted of serious felonies such as murder, sexual assault or domestic violence. A pardon does not erase a conviction — the Hawaii Criminal Justice Data Center will add a pardon notation to each eligible record — but the governor's office says it may reduce barriers to housing and employment. Green, a physician, said accountability matters, and so do rehabilitation, redemption and a second chance. Teaches young adults: a past mistake, answered for, does not have to define a whole future. Source: Office of the Governor of Hawaii via Marijuana Moment / GreenArk, Dec. 24-25, 2026.",
-      "dur": 49,
-      "id": "seg-953-hawaii-blanket-pardon",
-      "src": "advt/seg-953-hawaii-blanket-pardon.mp3",
-      "title": "🇺🇸 Second Chances for 10,000: Hawaii's Blanket Pardon",
-      "video": "advt/desk.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "I Am A Gentleman, a youth mentorship program on Chicago's South Side, held its 12th annual Christmas Eve giveaway in Bronzeville and helped 350 local families with toys and food, Morning Chicago News reported Dec. 25, 2026, reporting CBS Chicago and NBC Chicago. More than 70 helpers pitched in at the National Association of Letter Carriers hall. Each child chose three toys, or a bike, and the first 200 families also took home groceries donated by Mariano's for a full Christmas dinner. It was the program's third holiday giveaway this year, after a coat drive this month. Teaches young adults: leadership looks like showing up for your own neighborhood first. Source: Morning Chicago News, Dec. 25, 2026.",
-      "dur": 47,
-      "id": "seg-954-chicago-gentleman-giveaway",
-      "src": "advt/seg-954-chicago-gentleman-giveaway.mp3",
-      "title": "🌍 350 Families, 70 Helpers: Chicago Mentors' Christmas Eve Giveaway",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "Two young people who were not in education, employment or training are spending their first Christmas in a job through the Jobs Army campaign, Briefzora reported Dec. 23, 2026. Lara Ostle, 23, of Manchester, applied for more than 500 jobs over about two years before training and paid work experience through Hatch, the KFC Youth Foundation programme, led to a KFC job — she is now a team leader. Herbie Smith, 21, joined Amazon's Weybridge delivery station on a supported internship run with DFN Project SEARCH and Ambitious about Autism, and is now permanent as a sortation associate. The campaign's digital jobs board lists 120,000 work experience opportunities, with free mentoring offered to young job seekers. Teaches young adults: one chance plus support after it can change a life — keep going and find a workplace that supports you. Source: Briefzora, Dec. 23, 2026.",
-      "dur": 52,
-      "id": "seg-951-jobs-army-first-jobs",
-      "src": "advt/seg-951-jobs-army-first-jobs.mp3",
-      "title": "🌍 First Jobs This Christmas: Two Young People, One Chance Each",
-      "video": "advt/phoenix.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "Producer The Alchemist released The Alchemist Museum Of Sound to streaming on Christmas Day, Dec. 25, 2026, through his own ALC label, Stupid Dope reported Dec. 25, 2026. The eight-track, roughly 17-minute project first appeared only as limited vinyl at his Museum of Sound exhibit at Camp Flog Gnaw in Los Angeles on Nov. 14-15, 2026. Four songs carry guest verses — Larry June and 2 Chainz on 'Big Sur,' Prodigy on 'Still Living It,' Earl Sweatshirt on 'Service Dog' and Boldy James on 'Tetris' — then the same four beats play again as instrumentals in the same order and at the same lengths. Teaches young creators: showing your process can be the exhibit itself — first the finished painting, then the sketch beside it. Source: Stupid Dope, Dec. 25, 2026.",
-      "dur": 48,
-      "id": "seg-952-alchemist-museum",
-      "src": "advt/seg-952-alchemist-museum.mp3",
-      "title": "🎬 An Exhibit You Can Hear: The Alchemist Opens His Museum Of Sound",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "Global Good News",
-      "desc": "Three hundred fifty people facing homelessness, poverty or loneliness shared a three-course Christmas Eve meal at Birmingham New Street station in England, BBC News reported Dec. 24, 2026, via The Kind Bulletin, Dec. 25, 2026. The Midland Langar Seva Society ran its ninth annual dinner with Network Rail, with gifts, carol singers and a visit from Santa. A 10,000 pound donation from Sharon Osbourne helped pay for it, beside the station bull named Ozzy for her late husband. Founded in 2013 on the Sikh principle of Seva, selfless service, the charity serves about 30,000 hot meals every week across 16 towns. Teaches young adults: selfless service, repeated weekly, becomes a welcome anyone can count on. Source: BBC News, Dec. 24, 2026.",
-      "dur": 52,
-      "id": "seg-949-birmingham-meal",
-      "src": "advt/seg-949-birmingham-meal.mp3",
-      "title": "🌍 350 at the Station: Birmingham's Christmas Eve Meal",
-      "video": "advt/party.mp4"
-    },
-    {
-      "block": "Entertainment",
-      "desc": "Filmmaker Bimbo Ademoye has moved her new film, A Child Called Stay, to 2 p.m. Christmas Day on her YouTube channel, Bimbo Ademoye TV, Pop Culture Pit reported Dec. 25, 2026, from Ademoye's own Christmas Eve announcement. It was set for Christmas Eve, but one last song in the film had not been cleared in time. Ademoye took full responsibility for the oversight and sincerely apologized to fans. She calls it a beautiful, faith-filled movie, and leads a cast with John Ekanem, BamBam Olawunmi and Ekama Etim-Inyang. Teaches young creators: clear your music before you release, own a mistake out loud, and keep the new promise you make. Source: Pop Culture Pit, Dec. 25, 2026.",
-      "dur": 43,
-      "id": "seg-950-bimbo-christmas-film",
-      "src": "advt/seg-950-bimbo-christmas-film.mp3",
-      "title": "🎬 She Owned the Delay: 'A Child Called Stay' Opens Christmas Day",
-      "video": "advt/tickets.mp4"
-    }
-  ],
-  "station": "ADVT — Awake Dream Vision Team",
-  "ticker": [
-    "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-    "BEFORE IT ALL COMES INTO FOCUS — JISOO ANNOUNCES DEBUT SOLO ALBUM 'BLUR'",
-    "THREE TIMES WHAT WAS STOLEN — NORTH TEXANS SAVE CHRISTMAS FOR 1,700 DALLAS KIDS",
-    "BUILT IN AMERICA, PAID FAIRLY — NEW YORK DATA CENTER LAW SETS WAGE, STEEL AND TRAINING RULES",
-    "CHRISTMAS ON COMSTOCK — 13 GILBERT HOMES LINK 110,000 LIGHTS",
-    "AN 8-YEAR-OLD'S WISH — STOCKINGS FOR FIRST RESPONDERS WORKING CHRISTMAS DAY",
-    "TOYS ACROSS THE ARCTIC — MARINES AND AIR FORCE AIRLIFT CHRISTMAS TO REMOTE ALASKA",
-    "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
-  ],
-  "updatedCT": "Dec 25, 2026, 8:35 AM CT"
+ "edition": "Hourly Update — Friday, December 25, 2026",
+ "headlines": [
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "All Solo, All His: Bishop Nehru's Christmas Day Album",
+   "body": "Bishop Nehru released Moments Before Forever 2: The Vinny Man on Christmas Day, Dec. 25, 2026, through his own Nehruvia LLC imprint, Stupid Dope reported Dec. 25, 2026. The 14-track, 44-minute album carries no featured artists at all and is built as a framed story: it opens with a 55-second piece, 'The Vinny Man, Master of Darkness,' and closes with a 56-second counterpart, 'The Vinny Man, Servant of Light,' with 12 full songs between the bookends. Nehru, born Markel Scott, is a rapper from Rockland County, New York. Teaches young creators: you do not need a crowd to make a complete work — own your label, tell one honest story from darkness to light, and let the work speak. Source: Stupid Dope, Dec. 25, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Child's Smile Is a Miracle: Goma's First Santa Village",
+   "body": "Children in Goma, in eastern Democratic Republic of the Congo, got two days of Christmas at the city's first Santa Claus Village in the Mawe Hai neighborhood on Dec. 23 and 24, 2026, the Associated Press reported Dec. 25, 2026, via Both Sides First, with Euronews reporting via News101. Michel Beganya, a 26-year-old entrepreneur with albinism, played Father Christmas, arriving in a decorated vehicle to hand out sweets and dance; the program organized by local activist Lyiliane Sharanguza offered Christmas baking, painting and coloring, photographs with Father Christmas, elf performances and a Nutcracker show. Beganya described a child's smile amid war as 'a miracle.' Goma has been under M23 control since January 2025. Teaches young adults: joy carried on purpose, by neighbors, can hold a community together even in a hard season. Source: Associated Press via Both Sides First, Dec. 25, 2026; Euronews via News101, Dec. 25, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Breakfast for 250 Shelter Dogs: A 10-Year Kansas City Tradition",
+   "body": "Scott Poore and his nonprofit On A Mission KC delivered a Christmas Eve breakfast to the shelter animals at KC Pet Project in Kansas City on Dec. 24, 2026, KCTV5 reported Dec. 25, 2026, via We Are Kansas City. Poore started the tradition 10 years ago; the scrambled eggs and dog-friendly treats were expected to reach more than 250 shelter dogs, partners Camp Bow Wow, Tiki Taco and Westlake Ace Hardware helped support the event, and the shelter staff working Christmas Eve were recognized. Poore urges adoption, and says even a short foster stay helps: 'How about from Christmas to New Year's?' Teaches young adults: kindness scales when it becomes a tradition, and there is a size of helping that fits every home. Source: KCTV5 via We Are Kansas City, Dec. 25, 2026; Stare News, Dec. 25, 2026."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "One Direction for Learning: Alabama Names Its First Secretary of Education",
+   "body": "Governor-elect Tommy Tuberville named Greg Reed on Dec. 21, 2026 as Alabama's first Secretary of Education, a new post in the Governor's Office covering pre-K through college and workforce training, Noble Street Strategies reported Dec. 24, 2026. Under the plan, the State Department of Education, the Department of Early Childhood Education, the Department of Workforce, career and technical education, and higher education would report through one portfolio with one line of accountability, and the Legislature must approve authorizing the governor to create and carry out a statewide education plan. Teaches young adults: the road from a first classroom to a first career works better when someone is responsible for the whole road. Source: Noble Street Strategies, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "450 Christmas Meals, and a Winter Kit for Every Guest, in Vancouver",
+   "body": "The Salvation Army's Vancouver Harbour Light prepared 450 meals for its annual Community Christmas Meal Service today, Christmas Day, Dec. 25, 2026, at 119 East Cordova Street, the Salvation Army announced Dec. 23, 2026 via Newswire. More than 60 volunteers serve a traditional dinner of roast turkey with cranberry sauce, seasonal vegetables, mashed potatoes, stuffing, gravy and assorted pies from 11 a.m. to 1 p.m., and every guest also receives a sunshine gift bag with practical winter essentials: a toothbrush and toothpaste, plus scarves, toques and mitts. Teaches young adults: a warm welcome feeds people twice — once at the table, and again on the cold walk home. Source: The Salvation Army, Vancouver Harbour Light, Dec. 23, 2026, via Newswire; The Upbeat Daily, Dec. 24, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "200 Toys From One Store, 1,000-Plus Across a City: Bury Shoppers Fill a Children's Hospital",
+   "body": "Shoppers at the Tesco Bury Superstore in England collected 200 toys through its Christmas Toy Appeal for young patients at the Royal Manchester Children's Hospital, the Bury Times reported Dec. 25, 2026. The donations are part of a wider appeal organized by the Small Boat in a Big Ocean project, which collected more than 1,000 toys at community donation points across Greater Manchester. The project was inspired by a book written by Sam Price after his granddaughter Sorrelle was diagnosed with leukaemia at just 10 months old, and it continues to support children and families affected by cancer. Teaches young adults: one store's trolley can become a whole city's gift when a family's own hard story becomes a reason to give. Source: Bury Times, Dec. 25, 2026."
+  }
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Bishop Nehru released Moments Before Forever 2: The Vinny Man on Christmas Day, Dec. 25, 2026, through his own Nehruvia LLC imprint, Stupid Dope reported Dec. 25, 2026. The 14-track, 44-minute album carries no featured artists at all and is built as a framed story: it opens with a 55-second piece, 'The Vinny Man, Master of Darkness,' and closes with a 56-second counterpart, 'The Vinny Man, Servant of Light,' with 12 full songs between the bookends. Nehru, born Markel Scott, is a rapper from Rockland County, New York. Teaches young creators: you do not need a crowd to make a complete work — own your label, tell one honest story from darkness to light, and let the work speak. Source: Stupid Dope, Dec. 25, 2026.",
+   "dur": 47,
+   "id": "seg-961-bishop-nehru-solo",
+   "src": "advt/seg-961-bishop-nehru-solo.mp3",
+   "title": "🎬 All Solo, All His: Bishop Nehru's Christmas Day Album",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Scott Poore and his nonprofit On A Mission KC delivered a Christmas Eve breakfast to the shelter animals at KC Pet Project in Kansas City on Dec. 24, 2026, KCTV5 reported Dec. 25, 2026, via We Are Kansas City. Poore started the tradition 10 years ago; the scrambled eggs and dog-friendly treats were expected to reach more than 250 shelter dogs, partners Camp Bow Wow, Tiki Taco and Westlake Ace Hardware helped support the event, and the shelter staff working Christmas Eve were recognized. Poore urges adoption, and says even a short foster stay helps: 'How about from Christmas to New Year's?' Teaches young adults: kindness scales when it becomes a tradition, and there is a size of helping that fits every home. Source: KCTV5 via We Are Kansas City, Dec. 25, 2026; Stare News, Dec. 25, 2026.",
+   "dur": 50,
+   "id": "seg-962-kc-pet-breakfast",
+   "src": "advt/seg-962-kc-pet-breakfast.mp3",
+   "title": "🌍 Breakfast for 250 Shelter Dogs: A 10-Year Kansas City Tradition",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "BLACKPINK's Jisoo announced her first full-length solo studio album Blur on Christmas Eve, Dec. 24, 2026, Pop Culture Pit reported Dec. 25, 2026, per Billboard. Blur arrives April 2, 2027 through Blissoo, the label Jisoo founded in February 2024, with the teaser line \"Before it all comes into focus.\" Two singles, \"CLICK\" and \"ADDICTED,\" released in September and October 2026, are already out, pre-orders for two physical editions opened Dec. 24, and no tracklist has been announced. The album lands one week before her Coachella sets on April 9 and 16, 2027. Teaches young artists: build patiently, own your work, and when your moment comes, step onto the biggest stage ready. Source: Pop Culture Pit, Dec. 25, 2026, per Billboard.",
+   "dur": 46,
+   "id": "seg-959-jisoo-blur",
+   "src": "advt/seg-959-jisoo-blur.mp3",
+   "title": "🎬 Before It All Comes Into Focus: Jisoo Announces 'Blur'",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Burglars stole more than 1,000 gifts from Dallas International Street Church days before Christmas, and North Texans flooded the warehouse in 24 hours with nearly three times as many toys, saving Christmas for more than 1,700 children, CBS Texas reported Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026. The church's Christmas Eve giveaway served about 1,700 children who might otherwise have gone without gifts. Teaches young adults: when something precious is taken, a community that answers together can give back far more than was lost. Source: CBS Texas, Dec. 24, 2026, via The Upbeat Daily, Dec. 25, 2026.",
+   "dur": 40,
+   "id": "seg-960-dallas-toys",
+   "src": "advt/seg-960-dallas-toys.mp3",
+   "title": "🌍 Three Times What Was Stolen: North Texans Save Christmas",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "The artist Two Feet released his new album Two Feet (Part 2), a 10-song set on 477 Records, on Christmas Day, Dec. 25, 2026, On Air Austin reported Dec. 25, 2026. The album follows his Two Feet (Part 1) EP from earlier this year and includes the song \"I Don't Think You Love Me.\" Two Feet is the artist behind \"I Feel Like I'm Drowning,\" which went to No. 1 on Billboard's Alternative Songs chart. Teaches young artists: when everyone else goes quiet, one clear voice gets heard — choose your moment and let your work stand out. Source: On Air Austin, Dec. 25, 2026.",
+   "dur": 43,
+   "id": "seg-957-two-feet-christmas",
+   "src": "advt/seg-957-two-feet-christmas.mp3",
+   "title": "🎬 A Full Album Under the Tree: Two Feet Drops 'Two Feet (Part 2)'",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Governor Josh Stein's Council on Workforce and Apprenticeships released its progress report, the North Carolina Department of Commerce announced (release dated Dec. 22, 2026; added to The State & Nation Dec. 25, 2026). Apprentices and pre-apprentices supported through NCWorks rose 20% and work-based learning grew about 10%; the unified NC Workforce Credentials list grew from 182 to 485 vetted non-degree credentials; and an estimated 1,722,433 North Carolinians ages 25 to 44 held a postsecondary degree or industry-valued credential as of December 2025, up 272,000 since the \"2 million by 2030\" goal was enacted in 2019. North Carolina also certified 65 training programs across 26 community colleges for Workforce Pell Grant eligibility, with 17 programs holding full federal approval — more than any other state. Teaches young adults: a skill you can show is a door you can open, and training that pays while you learn can start a career. Source: North Carolina Department of Commerce, Dec. 22, 2026, via The State & Nation, Dec. 25, 2026.",
+   "dur": 55,
+   "id": "seg-958-nc-workforce",
+   "src": "advt/seg-958-nc-workforce.mp3",
+   "title": "🇺🇸 Earn While You Learn: North Carolina Apprenticeships Rise 20%",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "SEVENTEEN's Hoshi surprise-released his new song TTEOKBOKKI at 6 p.m. KST on Christmas Day, Dec. 25, 2026, along with its music video, Soompi reported Dec. 25, 2026, reporting PLEDIS Entertainment. Hoshi co-wrote and co-composed the track and finished recording it in August 2025, before enlisting, with the heartfelt intention of sharing it with fans who would be waiting for him. The song cleverly compares gradually falling for someone to sweet and spicy tteokbokki, a dish that keeps coming to mind after just one taste. Teaches young creators: make something heartfelt now, and it can still arrive as a gift right when people need it most. Source: Soompi, Dec. 25, 2026, reporting PLEDIS Entertainment.",
+   "dur": 46,
+   "id": "seg-955-hoshi-tteokbokki",
+   "src": "advt/seg-955-hoshi-tteokbokki.mp3",
+   "title": "🎬 A Gift Recorded Last Year: Hoshi Surprise-Releases 'TTEOKBOKKI'",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Potluck in the Park will serve its 32nd annual free Christmas dinner at the Portland Art Museum on Christmas Day, Dec. 25, 2026, from noon to 3 p.m. in the Fred and Suzanne Fields Ballroom, We Are Portland reported Dec. 25, 2026. Organizers expect about 1,500 guests, with help from more than 300 volunteers. The all-volunteer nonprofit's primary mission is a free hot meal at noon every Sunday in the North Park Blocks, and it serves more than 20,000 hot meals every year. Teaches young adults: show up every week, in every season, and a whole community learns it can count on you. Source: We Are Portland, Dec. 25, 2026.",
+   "dur": 44,
+   "id": "seg-956-potluck-portland",
+   "src": "advt/seg-956-potluck-portland.mp3",
+   "title": "🌍 1,500 Guests, 300 Volunteers: Portland's 32nd Free Christmas Dinner",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Hawaii Governor Josh Green granted a historic blanket pardon on Dec. 24, 2026 to more than 10,000 people convicted of low-level drug offenses from Jan. 1, 1973 to the present, the Office of the Governor of Hawaii announced Dec. 24, 2026. The pardon covers promoting a detrimental drug in the third degree and excludes anyone also convicted of serious felonies such as murder, sexual assault or domestic violence. A pardon does not erase a conviction — the Hawaii Criminal Justice Data Center will add a pardon notation to each eligible record — but the governor's office says it may reduce barriers to housing and employment. Green, a physician, said accountability matters, and so do rehabilitation, redemption and a second chance. Teaches young adults: a past mistake, answered for, does not have to define a whole future. Source: Office of the Governor of Hawaii via Marijuana Moment / GreenArk, Dec. 24-25, 2026.",
+   "dur": 49,
+   "id": "seg-953-hawaii-blanket-pardon",
+   "src": "advt/seg-953-hawaii-blanket-pardon.mp3",
+   "title": "🇺🇸 Second Chances for 10,000: Hawaii's Blanket Pardon",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "I Am A Gentleman, a youth mentorship program on Chicago's South Side, held its 12th annual Christmas Eve giveaway in Bronzeville and helped 350 local families with toys and food, Morning Chicago News reported Dec. 25, 2026, reporting CBS Chicago and NBC Chicago. More than 70 helpers pitched in at the National Association of Letter Carriers hall. Each child chose three toys, or a bike, and the first 200 families also took home groceries donated by Mariano's for a full Christmas dinner. It was the program's third holiday giveaway this year, after a coat drive this month. Teaches young adults: leadership looks like showing up for your own neighborhood first. Source: Morning Chicago News, Dec. 25, 2026.",
+   "dur": 47,
+   "id": "seg-954-chicago-gentleman-giveaway",
+   "src": "advt/seg-954-chicago-gentleman-giveaway.mp3",
+   "title": "🌍 350 Families, 70 Helpers: Chicago Mentors' Christmas Eve Giveaway",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Two young people who were not in education, employment or training are spending their first Christmas in a job through the Jobs Army campaign, Briefzora reported Dec. 23, 2026. Lara Ostle, 23, of Manchester, applied for more than 500 jobs over about two years before training and paid work experience through Hatch, the KFC Youth Foundation programme, led to a KFC job — she is now a team leader. Herbie Smith, 21, joined Amazon's Weybridge delivery station on a supported internship run with DFN Project SEARCH and Ambitious about Autism, and is now permanent as a sortation associate. The campaign's digital jobs board lists 120,000 work experience opportunities, with free mentoring offered to young job seekers. Teaches young adults: one chance plus support after it can change a life — keep going and find a workplace that supports you. Source: Briefzora, Dec. 23, 2026.",
+   "dur": 52,
+   "id": "seg-951-jobs-army-first-jobs",
+   "src": "advt/seg-951-jobs-army-first-jobs.mp3",
+   "title": "🌍 First Jobs This Christmas: Two Young People, One Chance Each",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Producer The Alchemist released The Alchemist Museum Of Sound to streaming on Christmas Day, Dec. 25, 2026, through his own ALC label, Stupid Dope reported Dec. 25, 2026. The eight-track, roughly 17-minute project first appeared only as limited vinyl at his Museum of Sound exhibit at Camp Flog Gnaw in Los Angeles on Nov. 14-15, 2026. Four songs carry guest verses — Larry June and 2 Chainz on 'Big Sur,' Prodigy on 'Still Living It,' Earl Sweatshirt on 'Service Dog' and Boldy James on 'Tetris' — then the same four beats play again as instrumentals in the same order and at the same lengths. Teaches young creators: showing your process can be the exhibit itself — first the finished painting, then the sketch beside it. Source: Stupid Dope, Dec. 25, 2026.",
+   "dur": 48,
+   "id": "seg-952-alchemist-museum",
+   "src": "advt/seg-952-alchemist-museum.mp3",
+   "title": "🎬 An Exhibit You Can Hear: The Alchemist Opens His Museum Of Sound",
+   "video": "advt/party.mp4"
+  }
+ ],
+ "station": "ADVT — Awake Dream Vision Team",
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "ALL SOLO, ALL HIS — BISHOP NEHRU'S CHRISTMAS DAY ALBUM",
+  "A CHILD'S SMILE IS A MIRACLE — GOMA'S FIRST SANTA VILLAGE",
+  "BREAKFAST FOR 250 SHELTER DOGS — A 10-YEAR KANSAS CITY TRADITION",
+  "ONE DIRECTION FOR LEARNING — ALABAMA NAMES ITS FIRST SECRETARY OF EDUCATION",
+  "450 CHRISTMAS MEALS IN VANCOUVER — AND A WINTER KIT FOR EVERY GUEST",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "updatedCT": "Dec 25, 2026, 9:35 AM CT"
 }
