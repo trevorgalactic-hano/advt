@@ -1,164 +1,164 @@
 {
- "station": "ADVT — Awake Dream Vision Team",
- "edition": "Hourly Update — Sunday, December 27, 2026",
- "updatedCT": "Dec 27, 2026, 6:35 AM CT",
- "headlines": [
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Five Hundred Young Guests at Carnegie Hall: Pianist Katya Grineva Welcomes Underserved Children Free",
-   "body": "Pianist Katya Grineva performs A Classical Holiday at Carnegie Hall's Stern Auditorium today, Dec. 27, 2026, her 24th appearance there — the most by any female solo artist — Musical America reported. Through her nonprofit Katya Concerts for Kids she is welcoming 500 underserved New York City children as special guests, students get half-price box-office tickets, and children under 18 attend free with an adult ticket. Teaches young adults: when you reach a big stage, bring someone with you. Source: Musical America, Dec. 27, 2026."
-  },
-  {
-   "desk": "🪐 SPACE & SCIENCE",
-   "title": "A Galaxy Out of Sync: Hubble Finds a Spiral Whose Heart Spins Sideways",
-   "body": "NASA's Hubble Space Telescope imaged NGC 4698, a spiral galaxy about 55 million light-years away in Virgo, NASA reported Dec. 27, 2026 via Mach Principle. Its central bulge extends at a right angle to its disk, and the stars and gas nearest the center rotate perpendicular to the rest of the galaxy — likely because it once drew in gas from outside, perhaps in a minor merger. Teaches young adults: being out of sync is not the end of the story; sometimes it is how a system grows rarer. Source: NASA via Mach Principle, Dec. 27, 2026."
-  },
-  {
-   "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Kentucky Erases $118 Million More in Medical Debt: $270 Million Total for 112,000 Residents",
-   "body": "Kentucky has erased over $118 million in medical debt in its latest action just before the holidays, bringing the state's total debt relief to $270 million for approximately 112,000 residents, the Times of India reported via Finally Some Good News' week roundup, updated Dec. 27, 2026. It is a new milestone for the relief program ADVT first aired in seg-47. Teaches young adults: a program's promise matters most when the follow-through keeps growing. Source: Times of India via Finally Some Good News, Dec. 27, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "All 718 Passengers Safe: Rescue Teams Clear a Grounded Ferry Off Lampung, Indonesia",
-   "body": "All 718 passengers aboard the KMP Tribuana 1 ferry were successfully evacuated after the vessel ran aground in waters off Lampung, Indonesia, Finally Some Good News reported in its Dec. 21–27, 2026 week roundup, updated Dec. 27, 2026. Rescue teams coordinated the safe transfer of everyone aboard. Teaches young adults: calm coordination is what turns a frightening night into a story where everyone goes home. Source: Finally Some Good News, Dec. 27, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Five Million People Hold Their Land Titles: Turkey Completes a Long Property-Rights Push",
-   "body": "Turkey's Ministry of Environment, Urbanization and Climate Change has finalized a long-running initiative granting legal land titles to citizens on former forest-designated lands, Finally Some Good News reported Dec. 27, 2026. Nearly 58,000 more residents received deeds in 2026 alone, bringing the total to 5 million people with secured property rights. Teaches young adults: paperwork can be protection — a title in hand is a foundation a family can build on. Source: Finally Some Good News, Dec. 27, 2026."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "1,500 Artists, 150 Countries, One Stage: Karachi Hosts the 2026 World Culture Festival",
-   "body": "The Arts Council of Pakistan has launched a month-long World Culture Festival in Karachi featuring over 1,500 artists from more than 150 countries, Finally Some Good News reported in its entertainment roundup, updated Dec. 27, 2026. Teaches young adults: culture travels best when a city opens its doors and lets the whole world perform. Source: Finally Some Good News, Dec. 27, 2026."
-  }
- ],
- "ticker": [
-  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "FIVE HUNDRED YOUNG GUESTS AT CARNEGIE HALL — PIANIST KATYA GRINEVA WELCOMES UNDERSERVED CHILDREN FREE",
-  "A GALAXY OUT OF SYNC — HUBBLE FINDS A SPIRAL WHOSE HEART SPINS SIDEWAYS",
-  "KENTUCKY ERASES $118 MILLION MORE IN MEDICAL DEBT — $270 MILLION TOTAL FOR 112,000 RESIDENTS",
-  "ALL 718 PASSENGERS SAFE — INDONESIA FERRY CREWS COMPLETE THE RESCUE",
-  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
- ],
- "segments": [
-  {
-   "block": "Station ID",
-   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-   "dur": 38,
-   "id": "seg-01-station-id",
-   "src": "advt/seg-01-station-id.mp3",
-   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Pianist Katya Grineva performs A Classical Holiday at Carnegie Hall today, Dec. 27, 2026 — her 24th Stern Auditorium appearance, the most by any female solo artist — and welcomes 500 underserved New York City children as special guests through her nonprofit Katya Concerts for Kids, Musical America reported. Children under 18 attend free with an adult ticket. Teaches young adults: when you reach a big stage, bring someone with you — open doors are part of the music. Source: Musical America, Dec. 27, 2026.",
-   "dur": 45,
-   "id": "seg-1051-grineva-carnegie",
-   "src": "advt/seg-1051-grineva-carnegie.mp3",
-   "title": "🎬 Five Hundred Young Guests at Carnegie Hall: Pianist Katya Grineva's 24th Holiday Concert Opens the Doors",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "Hubble's new image shows NGC 4698, a spiral galaxy about 55 million light-years away in Virgo, NASA reported Dec. 27, 2026 via Mach Principle. Its central bulge extends at a right angle to its disk, and the stars and gas nearest the center rotate perpendicular to the rest of the galaxy, likely because it once drew in gas from outside, perhaps in a minor merger. Teaches young adults: being out of sync is not the end of the story — sometimes it is how a system grows into something rarer. Source: NASA via Mach Principle, Dec. 27, 2026.",
-   "dur": 45,
-   "id": "seg-1052-ngc4698-sync",
-   "src": "advt/seg-1052-ngc4698-sync.mp3",
-   "title": "🪐 A Galaxy Out of Sync: Hubble Finds a Spiral Whose Heart Spins Sideways",
-   "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The University of Wisconsin-Madison is expanding Bucky's Tuition Promise, raising the family adjusted gross income limit from $65,000 to $100,000 for Wisconsin students entering in fall 2027, the university announced Dec. 22, 2026, reported by Good News Network. The promise covers tuition and required fees left after other grants and scholarships, applies to incoming first-year and transfer students pursuing a first bachelor's degree, and has helped 8,462 Wisconsin students since 2018. Teaches young adults: check the promise programs at your state university before assuming college is out of reach. Source: University of Wisconsin-Madison announcement, Dec. 22, 2026, via Good News Network.",
-   "dur": 51,
-   "id": "seg-1049-bucky-tuition",
-   "src": "advt/seg-1049-bucky-tuition.mp3",
-   "title": "🇺🇸 Free Tuition Reaches More Families: UW-Madison Raises Bucky's Promise to $100,000",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "Astronomers at the University of Warwick built an AI pipeline called RAVEN and applied it to NASA TESS data from more than 2.2 million stars, ScienceDaily reported Dec. 27, 2026. RAVEN validated 118 new planets and more than 2,000 high-quality candidates, nearly 1,000 of them entirely new, and the team found that about 9 to 10 percent of Sun-like stars host a close-in planet, releasing interactive catalogues for other scientists. Teaches young adults: sometimes discovery is not a bigger telescope — it is a better question asked of data already in hand. Source: ScienceDaily, Dec. 27, 2026.",
-   "dur": 54,
-   "id": "seg-1050-raven-planets",
-   "src": "advt/seg-1050-raven-planets.mp3",
-   "title": "🪐 118 New Worlds in Old Data: AI Pipeline RAVEN Confirms Planets Around Distant Stars",
-   "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "Florida Governor-elect Byron Donalds says university funding should weigh whether graduates find work in their own field, and he wants Florida to double the number of engineers it graduates, FOX 13 News reported Dec. 24, 2026. Engineering bachelor's degrees fell 10 percent in four years, a drop of 540 degrees, and his LaunchPad Florida plan would link high schools and community colleges with businesses for paid apprenticeships in construction, advanced manufacturing, and defense. Teaches young adults: choose a path where the training and the job are connected from the start. Source: FOX 13 News, Dec. 24, 2026.",
-   "dur": 46,
-   "id": "seg-1047-donalds-engineers",
-   "src": "advt/seg-1047-donalds-engineers.mp3",
-   "title": "🇺🇸 A Degree That Leads to a Job: Florida Pushes Engineers and Paid Apprenticeships",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The 29th Family Film and TV Awards, hosted by Julie Chen Moonves on CBS and Paramount+, named The Sheep Detectives Favorite Feature Film with Hugh Jackman accepting, PR Newswire reported Dec. 27, 2026. Dancing With the Stars won Best Family Entertainment Series, E.T. was named Favorite Iconic Family Film with Drew Barrymore accepting, and The Amazing Race received a special Award of Recognition for 25 years, with performances by Jordin Sparks, Debbie Gibson, and Emily Ann Roberts in tribute to Dolly Parton, and support for Toys for Tots. Teaches young adults: make something the whole family can gather around, and it can last for generations. Source: PR Newswire via Morningstar, Dec. 27, 2026.",
-   "dur": 48,
-   "id": "seg-1048-family-film-winners",
-   "src": "advt/seg-1048-family-film-winners.mp3",
-   "title": "🎬 The Winners Are In: Family Film and TV Awards Honor Sheep Detectives, E.T. and 25 Years of The Amazing Race",
-   "video": "advt/party.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "The U.S. Department of Labor announced Dec. 22, 2026 the launch of five new industry-based Registered Apprenticeship innovation networks in advanced manufacturing, agriculture, healthcare, shipbuilding, and transportation, the Department of Labor reported Dec. 22, 2026. Each network connects employers, sponsors, training providers, schools and workforce boards, sponsors can learn how to apply for direct payments of up to $6,000 per apprentice, and Secretary Keith Sonderling said the work supports reaching 1 million new active apprentices. Teaches young adults: a skilled trade learned on the job can be a first career step that pays from the start. Source: U.S. Department of Labor, Dec. 22, 2026.",
-   "dur": 42,
-   "id": "seg-1045-apprenticeship-networks",
-   "src": "advt/seg-1045-apprenticeship-networks.mp3",
-   "title": "🇺🇸 Five New Doors Into Paid Work: Labor Department Launches Five Apprenticeship Networks",
-   "video": "advt/desk.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "Shah Rukh Khan's King, directed by Siddharth Anand and released Dec. 24, crossed Rs. 100 crore at the Indian box office in just three days, Bollywood Hungama reported Dec. 27, 2026. It opened at Rs. 47.24 crore, Shah Rukh Khan's third-biggest opening ever, and by Saturday, Dec. 26, it became the 13th Indian film of 2026 to join the Rs. 100 crore club. Teaches young adults: a strong first step matters, and showing up big at the start can carry a whole season. Source: Bollywood Hungama, Dec. 27, 2026.",
-   "dur": 42,
-   "id": "seg-1046-king-100-crore",
-   "src": "advt/seg-1046-king-100-crore.mp3",
-   "title": "🎬 A King-Sized Opening: Shah Rukh Khan's 'King' Crosses Rs. 100 Crore in Three Days",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "A 100,000-square-foot Beatles-themed attraction is set to open in Liverpool by 2028, backed by Paul McCartney and Ringo Starr, Finally Some Good News reported in its entertainment roundup updated Dec. 27, 2026, citing the Times of India. A portion of ticket proceeds will be donated to a trust dedicated to providing opportunities for young local artists. Teaches young adults: when you succeed, build a door behind you — fame lasts longest when it funds someone else's beginning. Source: Finally Some Good News, Dec. 27, 2026, reporting the Times of India.",
-   "dur": 38,
-   "id": "seg-1043-beatles-young-artists",
-   "src": "advt/seg-1043-beatles-young-artists.mp3",
-   "title": "🎬 A Beatles Home That Helps the Next Band: Liverpool Attraction to Fund Young Artists",
-   "video": "advt/party.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Astronomy Picture of the Day for Dec. 27, 2026 shows more than 100 Geminid meteors streaking above Mangyu Waterfall in Yunnan Province, China, captured in successively added exposures across the night of Dec. 14 and 15, photographed by Luo Hongyang. Every streak traces back to a radiant point near the bright stars Castor and Pollux, and each meteor began as a sand-sized bit shed by asteroid 3200 Phaethon. Teaches young adults: tiny pieces, gathered patiently over one night, can reveal a pattern no single glance could show. Source: NASA Science, Astronomy Picture of the Day, Dec. 27, 2026.",
-   "dur": 46,
-   "id": "seg-1044-geminid-waterfall",
-   "src": "advt/seg-1044-geminid-waterfall.mp3",
-   "title": "🪐 One Hundred Meteors Over a Waterfall: NASA's Picture of the Day",
-   "video": "advt/jupiter.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The Six Kings Slam streams live worldwide on Netflix from today, Dec. 27, 2026, with Carlos Alcaraz and Novak Djokovic receiving semifinal byes, and Alexander Zverev, Daniil Medvedev, Casper Ruud and Lorenzo Musetti in the quarterfinals, playing for a reported $6 million winner's prize, ReelBuzz USA reported Dec. 27, 2026. Two-time champion Jannik Sinner withdrew following knee surgery. Teaches young adults: big stages are changing — when a global sport meets a global stream, a young fan anywhere can learn the game by watching the best prepare, compete, and recover. Source: ReelBuzz USA, Dec. 27, 2026.",
-   "dur": 49,
-   "id": "seg-1041-six-kings-slam",
-   "src": "advt/seg-1041-six-kings-slam.mp3",
-   "title": "🎬 Tennis Fit for Kings: Six Kings Slam Streams Live on Netflix Today",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Global Good News",
-   "desc": "A 66-year-old patient in the United States avoided leg amputation by using phage therapy, an innovative treatment that uses viruses to target and destroy antibiotic-resistant bacteria, Finally Some Good News reported in its roundup updated Dec. 27, 2026. The successful treatment provides a new path for recovery for patients facing life-threatening infections. Teaches young adults: science often wins by matching the right tiny tool to the right problem — ask precise questions, and new answers can save what once seemed lost. Source: Finally Some Good News, Dec. 27, 2026.",
-   "dur": 45,
-   "id": "seg-1042-phage-therapy",
-   "src": "advt/seg-1042-phage-therapy.mp3",
-   "title": "🌍 A Tiny Tool, a Limb Saved: Phage Therapy Beats a Resistant Infection",
-   "video": "advt/desk.mp4"
-  }
- ]
+    "station": "ADVT — Awake Dream Vision Team",
+    "edition": "Hourly Update — Sunday, December 27, 2026",
+    "updatedCT": "Dec 27, 2026, 7:35 AM CT",
+    "headlines": [
+        {
+            "desk": "🎬 ENTERTAINMENT",
+            "title": "Five Legends, One Stage: Kennedy Center Honors Air Tonight — and Two Honorees Perform",
+            "body": "The 49th Kennedy Center Honors air tonight, Sunday, Dec. 27, 2026, at 8:30 p.m. ET on CBS and Paramount+ Premium, honoring Paul Anka, David Foster, Andy Garcia, David Mamet, and Barbara Mandrell, Parade and The Union Star reported. Taped Dec. 7 at Capital One Arena, the gala saw Anka, 85, close the night singing My Way and Garcia join his tribute on drums and bongos. Teaches young adults: a lifetime honor is sweetest when you are still making music. Source: Parade / The Union Star, Dec. 27, 2026."
+        },
+        {
+            "desk": "🪐 SPACE & SCIENCE",
+            "title": "A Christmas Tree and a Snow Angel in Space: Chandra's Winter Festival Images",
+            "body": "NASA's Chandra X-ray Observatory released four images for its Space Winter Festival showing star-forming regions that look like a Christmas tree, a snow angel, a reindeer, and icicles, Parade reported Dec. 26, 2026. NGC 2264, the Christmas Tree Nebula about 2,500 light-years away, glows with young stars like ornaments. Teaches young adults: familiar shapes help us learn distant places. Source: Parade / NASA Chandra X-ray Observatory, Dec. 26, 2026."
+        },
+        {
+            "desk": "🇺🇸 AMERICAN POLITICS",
+            "title": "A Paid Path Into a Professional Career: Aon Expands Its Apprenticeship Program to Six New Markets",
+            "body": "Aon announced Dec. 23, 2026 it is expanding its U.S. Apprenticeship Program to six new markets — Denver, Tampa, Miami, Lake Mary, Southfield, and Berkeley Heights — bringing its footprint to 15 U.S. markets, Aon reported. Apprentices earn a salary and benefits, pursue an associate degree with tuition, books and fees paid by Aon, and get a dedicated Career Navigator; since 2024 nearly 90% have completed and converted to full-time employment. Teaches young adults: you can earn, learn, and graduate with a job — without starting with a four-year degree. Source: Aon, Dec. 23, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Japan Sets a Record for Giving Life: Organ Donations From Brain-Dead Donors Reach a New High",
+            "body": "Japan has recorded its highest-ever number of organ donations from brain-dead donors this year, Finally Some Good News reported in its Dec. 21–27, 2026 week roundup, updated Dec. 27, 2026. Teaches young adults: one generous decision, made in advance, can give several strangers a future. Source: Finally Some Good News, Dec. 27, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "3,355 New Homes Handed Over: Venezuela Rebuilds for Earthquake Survivors",
+            "body": "Venezuela's government has completed and handed over 3,355 new homes to families displaced by recent earthquakes, Finally Some Good News reported in its Dec. 21–27, 2026 week roundup, updated Dec. 27, 2026. Teaches young adults: recovery is measured in front doors — a home handed over is a family that can start again. Source: Finally Some Good News, Dec. 27, 2026."
+        },
+        {
+            "desk": "🌍 GLOBAL GOOD NEWS",
+            "title": "Kenya Declares the End of Its Ebola Outbreak",
+            "body": "Kenya's government officially declared the end of an Ebola epidemic on Dec. 23, 2026, Finally Some Good News reported in its Dec. 21–27, 2026 week roundup, updated Dec. 27, 2026. Teaches young adults: outbreaks end when communities, health workers, and clear information pull in the same direction. Source: Finally Some Good News, Dec. 27, 2026."
+        }
+    ],
+    "ticker": [
+        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+        "FIVE LEGENDS, ONE STAGE — KENNEDY CENTER HONORS AIR TONIGHT ON CBS",
+        "A CHRISTMAS TREE AND A SNOW ANGEL IN SPACE — NASA CHANDRA'S WINTER FESTIVAL",
+        "AON EXPANDS PAID APPRENTICESHIPS TO SIX NEW MARKETS — 15 ACROSS THE U.S.",
+        "JAPAN SETS A RECORD FOR ORGAN DONATIONS — GIVING LIFE AT A NEW HIGH",
+        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+    ],
+    "segments": [
+        {
+            "block": "Station ID",
+            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+            "dur": 38,
+            "id": "seg-01-station-id",
+            "src": "advt/seg-01-station-id.mp3",
+            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "The 49th Kennedy Center Honors air tonight, Sunday, Dec. 27, 2026, at 8:30 p.m. ET on CBS and Paramount+ Premium, honoring Paul Anka, David Foster, Andy Garcia, David Mamet, and Barbara Mandrell, Parade and The Union Star reported. The gala was taped Dec. 7 at Capital One Arena because the Kennedy Center is closed for renovations. Anka, 85, broke tradition to close the night singing My Way, and Garcia joined his tribute on drums and bongos. Teaches young adults: a lifetime honor is sweetest when you are still making music with the people who love it. Source: Parade / The Union Star, Dec. 27, 2026.",
+            "dur": 45,
+            "id": "seg-1053-kennedy-honors-tonight",
+            "src": "advt/seg-1053-kennedy-honors-tonight.mp3",
+            "title": "🎬 Five Legends, One Stage: Kennedy Center Honors Air Tonight — and Two Honorees Perform",
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "block": "Space & Science",
+            "desc": "NASA's Chandra X-ray Observatory released four images for its Space Winter Festival showing star-forming regions that look like a Christmas tree, a snow angel, a reindeer, and icicles, Parade reported Dec. 26, 2026. NGC 2264, the Christmas Tree Nebula about 2,500 light-years away, glows with young stars one to five million years old like ornaments, while Sharpless 2-106 forms a snow angel with wings of hot gas. Teaches young adults: familiar shapes help us learn distant places — look for the pattern, then ask what the science is really showing. Source: Parade / NASA Chandra X-ray Observatory, Dec. 26, 2026.",
+            "dur": 48,
+            "id": "seg-1054-chandra-winter",
+            "src": "advt/seg-1054-chandra-winter.mp3",
+            "title": "🪐 A Christmas Tree and a Snow Angel in Space: Chandra's Winter Festival Images",
+            "video": "advt/jupiter.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "Pianist Katya Grineva performs A Classical Holiday at Carnegie Hall today, Dec. 27, 2026 — her 24th Stern Auditorium appearance, the most by any female solo artist — and welcomes 500 underserved New York City children as special guests through her nonprofit Katya Concerts for Kids, Musical America reported. Children under 18 attend free with an adult ticket. Teaches young adults: when you reach a big stage, bring someone with you — open doors are part of the music. Source: Musical America, Dec. 27, 2026.",
+            "dur": 45,
+            "id": "seg-1051-grineva-carnegie",
+            "src": "advt/seg-1051-grineva-carnegie.mp3",
+            "title": "🎬 Five Hundred Young Guests at Carnegie Hall: Pianist Katya Grineva's 24th Holiday Concert Opens the Doors",
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "block": "Space & Science",
+            "desc": "Hubble's new image shows NGC 4698, a spiral galaxy about 55 million light-years away in Virgo, NASA reported Dec. 27, 2026 via Mach Principle. Its central bulge extends at a right angle to its disk, and the stars and gas nearest the center rotate perpendicular to the rest of the galaxy, likely because it once drew in gas from outside, perhaps in a minor merger. Teaches young adults: being out of sync is not the end of the story — sometimes it is how a system grows into something rarer. Source: NASA via Mach Principle, Dec. 27, 2026.",
+            "dur": 45,
+            "id": "seg-1052-ngc4698-sync",
+            "src": "advt/seg-1052-ngc4698-sync.mp3",
+            "title": "🪐 A Galaxy Out of Sync: Hubble Finds a Spiral Whose Heart Spins Sideways",
+            "video": "advt/jupiter.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The University of Wisconsin-Madison is expanding Bucky's Tuition Promise, raising the family adjusted gross income limit from $65,000 to $100,000 for Wisconsin students entering in fall 2027, the university announced Dec. 22, 2026, reported by Good News Network. The promise covers tuition and required fees left after other grants and scholarships, applies to incoming first-year and transfer students pursuing a first bachelor's degree, and has helped 8,462 Wisconsin students since 2018. Teaches young adults: check the promise programs at your state university before assuming college is out of reach. Source: University of Wisconsin-Madison announcement, Dec. 22, 2026, via Good News Network.",
+            "dur": 51,
+            "id": "seg-1049-bucky-tuition",
+            "src": "advt/seg-1049-bucky-tuition.mp3",
+            "title": "🇺🇸 Free Tuition Reaches More Families: UW-Madison Raises Bucky's Promise to $100,000",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Space & Science",
+            "desc": "Astronomers at the University of Warwick built an AI pipeline called RAVEN and applied it to NASA TESS data from more than 2.2 million stars, ScienceDaily reported Dec. 27, 2026. RAVEN validated 118 new planets and more than 2,000 high-quality candidates, nearly 1,000 of them entirely new, and the team found that about 9 to 10 percent of Sun-like stars host a close-in planet, releasing interactive catalogues for other scientists. Teaches young adults: sometimes discovery is not a bigger telescope — it is a better question asked of data already in hand. Source: ScienceDaily, Dec. 27, 2026.",
+            "dur": 54,
+            "id": "seg-1050-raven-planets",
+            "src": "advt/seg-1050-raven-planets.mp3",
+            "title": "🪐 118 New Worlds in Old Data: AI Pipeline RAVEN Confirms Planets Around Distant Stars",
+            "video": "advt/jupiter.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "Florida Governor-elect Byron Donalds says university funding should weigh whether graduates find work in their own field, and he wants Florida to double the number of engineers it graduates, FOX 13 News reported Dec. 24, 2026. Engineering bachelor's degrees fell 10 percent in four years, a drop of 540 degrees, and his LaunchPad Florida plan would link high schools and community colleges with businesses for paid apprenticeships in construction, advanced manufacturing, and defense. Teaches young adults: choose a path where the training and the job are connected from the start. Source: FOX 13 News, Dec. 24, 2026.",
+            "dur": 46,
+            "id": "seg-1047-donalds-engineers",
+            "src": "advt/seg-1047-donalds-engineers.mp3",
+            "title": "🇺🇸 A Degree That Leads to a Job: Florida Pushes Engineers and Paid Apprenticeships",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "The 29th Family Film and TV Awards, hosted by Julie Chen Moonves on CBS and Paramount+, named The Sheep Detectives Favorite Feature Film with Hugh Jackman accepting, PR Newswire reported Dec. 27, 2026. Dancing With the Stars won Best Family Entertainment Series, E.T. was named Favorite Iconic Family Film with Drew Barrymore accepting, and The Amazing Race received a special Award of Recognition for 25 years, with performances by Jordin Sparks, Debbie Gibson, and Emily Ann Roberts in tribute to Dolly Parton, and support for Toys for Tots. Teaches young adults: make something the whole family can gather around, and it can last for generations. Source: PR Newswire via Morningstar, Dec. 27, 2026.",
+            "dur": 48,
+            "id": "seg-1048-family-film-winners",
+            "src": "advt/seg-1048-family-film-winners.mp3",
+            "title": "🎬 The Winners Are In: Family Film and TV Awards Honor Sheep Detectives, E.T. and 25 Years of The Amazing Race",
+            "video": "advt/party.mp4"
+        },
+        {
+            "block": "American Politics",
+            "desc": "The U.S. Department of Labor announced Dec. 22, 2026 the launch of five new industry-based Registered Apprenticeship innovation networks in advanced manufacturing, agriculture, healthcare, shipbuilding, and transportation, the Department of Labor reported Dec. 22, 2026. Each network connects employers, sponsors, training providers, schools and workforce boards, sponsors can learn how to apply for direct payments of up to $6,000 per apprentice, and Secretary Keith Sonderling said the work supports reaching 1 million new active apprentices. Teaches young adults: a skilled trade learned on the job can be a first career step that pays from the start. Source: U.S. Department of Labor, Dec. 22, 2026.",
+            "dur": 42,
+            "id": "seg-1045-apprenticeship-networks",
+            "src": "advt/seg-1045-apprenticeship-networks.mp3",
+            "title": "🇺🇸 Five New Doors Into Paid Work: Labor Department Launches Five Apprenticeship Networks",
+            "video": "advt/desk.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "Shah Rukh Khan's King, directed by Siddharth Anand and released Dec. 24, crossed Rs. 100 crore at the Indian box office in just three days, Bollywood Hungama reported Dec. 27, 2026. It opened at Rs. 47.24 crore, Shah Rukh Khan's third-biggest opening ever, and by Saturday, Dec. 26, it became the 13th Indian film of 2026 to join the Rs. 100 crore club. Teaches young adults: a strong first step matters, and showing up big at the start can carry a whole season. Source: Bollywood Hungama, Dec. 27, 2026.",
+            "dur": 42,
+            "id": "seg-1046-king-100-crore",
+            "src": "advt/seg-1046-king-100-crore.mp3",
+            "title": "🎬 A King-Sized Opening: Shah Rukh Khan's 'King' Crosses Rs. 100 Crore in Three Days",
+            "video": "advt/tickets.mp4"
+        },
+        {
+            "block": "Entertainment",
+            "desc": "A 100,000-square-foot Beatles-themed attraction is set to open in Liverpool by 2028, backed by Paul McCartney and Ringo Starr, Finally Some Good News reported in its entertainment roundup updated Dec. 27, 2026, citing the Times of India. A portion of ticket proceeds will be donated to a trust dedicated to providing opportunities for young local artists. Teaches young adults: when you succeed, build a door behind you — fame lasts longest when it funds someone else's beginning. Source: Finally Some Good News, Dec. 27, 2026, reporting the Times of India.",
+            "dur": 38,
+            "id": "seg-1043-beatles-young-artists",
+            "src": "advt/seg-1043-beatles-young-artists.mp3",
+            "title": "🎬 A Beatles Home That Helps the Next Band: Liverpool Attraction to Fund Young Artists",
+            "video": "advt/party.mp4"
+        },
+        {
+            "block": "Space & Science",
+            "desc": "NASA's Astronomy Picture of the Day for Dec. 27, 2026 shows more than 100 Geminid meteors streaking above Mangyu Waterfall in Yunnan Province, China, captured in successively added exposures across the night of Dec. 14 and 15, photographed by Luo Hongyang. Every streak traces back to a radiant point near the bright stars Castor and Pollux, and each meteor began as a sand-sized bit shed by asteroid 3200 Phaethon. Teaches young adults: tiny pieces, gathered patiently over one night, can reveal a pattern no single glance could show. Source: NASA Science, Astronomy Picture of the Day, Dec. 27, 2026.",
+            "dur": 46,
+            "id": "seg-1044-geminid-waterfall",
+            "src": "advt/seg-1044-geminid-waterfall.mp3",
+            "title": "🪐 One Hundred Meteors Over a Waterfall: NASA's Picture of the Day",
+            "video": "advt/jupiter.mp4"
+        }
+    ]
 }
