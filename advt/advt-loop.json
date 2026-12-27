@@ -1,8 +1,18 @@
 {
  "station": "ADVT — Awake Dream Vision Team",
  "edition": "Hourly Update — Sunday, December 27, 2026",
- "updatedCT": "Dec 27, 2026, 12:35 PM CT",
+ "updatedCT": "Dec 27, 2026, 1:35 PM CT",
  "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Career Help Around the Clock: 18 Community Colleges Launch AI Career Labs for Pell Students",
+   "body": "Eighteen community colleges and three technology firms have launched Automated Career Readiness Labs for students receiving Pell Grants, Career Ahead reported Dec. 27, 2026. The labs offer 24-hour skill assessments, personalized learning paths, resume help and mock interviews with instant feedback. A 12-month pilot reported a 25 percent rise in job placement, backed by $42 million, with 15 more colleges joining in January 2027. Teaches young adults: help works best when it meets you on your schedule. Source: Career Ahead, Dec. 27, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Music That Pays the Rent: LaRussell's Giving Drive Reaches $82,000 for 351 Vallejo Families",
+   "body": "Vallejo artist LaRussell helped 351 families through 12 days of The Gift of Giving, reaching $82,000 in assistance by Dec. 26, 2026, DisnDat Radio reported Dec. 27, 2026. The drive began with Christmas trees for 50 households, then covered rent, utilities, food, fuel and gifts, funded by his own money and fans paying extra for his music. Teaches young adults: success shines brightest when it circles back home. Source: DisnDat Radio, Dec. 27, 2026."
+  },
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
    "title": "Momentum in Louisiana: 51,000 Jobs Gained, Schools Climbing, Worry Down",
@@ -15,18 +25,8 @@
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "One Gift, Five Lives: Kerala Organ Donation Saves Five Patients",
-   "body": "Following the passing of a 56-year-old designer in Kerala, his organs were donated through the Mrithasanjeevani program and provided life-saving transplants for five patients, Finally Some Good News reported in its Dec. 21-27, 2026 week roundup, citing The Hindu. Teaches young adults: one generous decision can become five fresh starts. Source: The Hindu, via Finally Some Good News, Dec. 27, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "First Aid on the Highway: Greek Taxi Driver Saves a Driver's Life With CPR",
-   "body": "A taxi driver on Greece's Egnatia Odos highway noticed a vehicle moving erratically, realized the driver was in distress, and performed CPR that saved the 50-year-old man's life, Finally Some Good News reported in its Dec. 21-27, 2026 week roundup. Teaches young adults: learning first aid means you can be ready anywhere. Source: Finally Some Good News, Dec. 27, 2026."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Training Meets Courage: Judoka and Brother Rescue Skiers From a French Alps Avalanche",
-   "body": "A judoka and his brother rescued skiers buried under an avalanche in the French Alps, Finally Some Good News reported in its Dec. 21-27, 2026 week roundup. Their quick actions helped ensure the safety of those trapped after the snow slide. Teaches young adults: strength is most valuable when it protects others. Source: Finally Some Good News, Dec. 27, 2026."
+   "title": "Day After Christmas, Full Tables: Bloomington Volunteers Hand Out 8,000 Pounds of Groceries",
+   "body": "Volunteers from St. Vincent de Paul's Nativity of Mary Conference and VEAP handed out 8,000 pounds of groceries — milk, eggs, protein and produce — in Bloomington, Minnesota, on Saturday morning, CBS Minnesota reported Dec. 26, 2026, via Both Sides First, Dec. 27, 2026. The biweekly giveaway typically serves about 250 families and has operated for more than five years. Teaches young adults: steady kindness, repeated for years, becomes a safety net a whole town can count on. Source: CBS Minnesota, Dec. 26, 2026."
   },
   {
    "desk": "🌍 GLOBAL GOOD NEWS",
@@ -36,10 +36,10 @@
  ],
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "CAREER HELP AROUND THE CLOCK — 18 COMMUNITY COLLEGES LAUNCH AI CAREER LABS, PILOT PLACEMENT UP 25 PERCENT",
+  "MUSIC THAT PAYS THE RENT — LARUSSELL'S GIVING DRIVE REACHES $82,000 FOR 351 VALLEJO FAMILIES",
   "MOMENTUM IN LOUISIANA — 51,000 JOBS GAINED SINCE 2023, SCHOOLS CLIMBING, WORRY DOWN",
-  "ONE YOUNG PATIENT, ONE EXPERT TEAM — ALGERIAN SURGEONS REMOVE A SPINAL TUMOR FROM AN 11-YEAR-OLD",
-  "ONE GIFT, FIVE LIVES — KERALA ORGAN DONATION SAVES FIVE PATIENTS",
-  "PROTECTION FOR MILLIONS — PERU LAUNCHES DENGUE VACCINATION FOR 2.18 MILLION PEOPLE",
+  "DAY AFTER CHRISTMAS, FULL TABLES — BLOOMINGTON VOLUNTEERS HAND OUT 8,000 POUNDS OF GROCERIES",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
  ],
  "segments": [
@@ -51,6 +51,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Eighteen community colleges and three technology firms have launched Automated Career Readiness Labs for students receiving Pell Grants, Career Ahead reported Dec. 27, 2026, reporting the National Association of Community College Trustees announcement of Dec. 12, 2026. The labs offer 24-hour AI-driven skill assessments, personalized learning paths, resume and portfolio help, and mock interviews with instant feedback. A 12-month pilot at three colleges reported a 25 percent rise in job placement; the consortium secured $42 million in federal workforce funds and matched private contributions, with 15 more colleges joining in January 2027. Teaches young adults: help works best when it meets you on your schedule. Source: Career Ahead, Dec. 27, 2026.",
+   "dur": 49,
+   "id": "seg-1065-ai-career-labs",
+   "src": "advt/seg-1065-ai-career-labs.mp3",
+   "title": "🇺🇸 Career Help Around the Clock: 18 Community Colleges Launch AI Career Labs for Pell Students",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Vallejo artist LaRussell helped 351 families through his Good Compenny team's 12 days of The Gift of Giving, reaching $82,000 in assistance by Dec. 26, 2026, DisnDat Radio reported Dec. 27, 2026, reporting Good Compenny and AllHipHop. The drive began Dec. 14 with Christmas trees for 50 households at Loma Vista Farm, then covered rent, utilities, food, fuel and gifts, funded by LaRussell's own money and fans paying extra for his music, with payouts verified by receipts. Teaches young adults: success shines brightest when it circles back home. Source: DisnDat Radio, Dec. 27, 2026.",
+   "dur": 49,
+   "id": "seg-1066-larussell-giving",
+   "src": "advt/seg-1066-larussell-giving.mp3",
+   "title": "🎬 Music That Pays the Rent: LaRussell's Giving Drive Reaches $82,000 for 351 Vallejo Families",
+   "video": "advt/party.mp4"
   },
   {
    "block": "American Politics",
@@ -141,24 +159,6 @@
    "src": "advt/seg-1056-burna-boy-record.mp3",
    "title": "🎬 Sixty Million Listeners: Burna Boy Is the First African Artist to Reach That Spotify Mark",
    "video": "advt/party.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The 49th Kennedy Center Honors air tonight, Sunday, Dec. 27, 2026, at 8:30 p.m. ET on CBS and Paramount+ Premium, honoring Paul Anka, David Foster, Andy Garcia, David Mamet, and Barbara Mandrell, Parade and The Union Star reported. The gala was taped Dec. 7 at Capital One Arena because the Kennedy Center is closed for renovations. Anka, 85, broke tradition to close the night singing My Way, and Garcia joined his tribute on drums and bongos. Teaches young adults: a lifetime honor is sweetest when you are still making music with the people who love it. Source: Parade / The Union Star, Dec. 27, 2026.",
-   "dur": 45,
-   "id": "seg-1053-kennedy-honors-tonight",
-   "src": "advt/seg-1053-kennedy-honors-tonight.mp3",
-   "title": "🎬 Five Legends, One Stage: Kennedy Center Honors Air Tonight — and Two Honorees Perform",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "Space & Science",
-   "desc": "NASA's Chandra X-ray Observatory released four images for its Space Winter Festival showing star-forming regions that look like a Christmas tree, a snow angel, a reindeer, and icicles, Parade reported Dec. 26, 2026. NGC 2264, the Christmas Tree Nebula about 2,500 light-years away, glows with young stars one to five million years old like ornaments, while Sharpless 2-106 forms a snow angel with wings of hot gas. Teaches young adults: familiar shapes help us learn distant places — look for the pattern, then ask what the science is really showing. Source: Parade / NASA Chandra X-ray Observatory, Dec. 26, 2026.",
-   "dur": 48,
-   "id": "seg-1054-chandra-winter",
-   "src": "advt/seg-1054-chandra-winter.mp3",
-   "title": "🪐 A Christmas Tree and a Snow Angel in Space: Chandra's Winter Festival Images",
-   "video": "advt/jupiter.mp4"
   }
  ]
 }
