@@ -1,166 +1,165 @@
 {
-    "edition": "Hourly Update — Saturday, December 26, 2026",
-    "headlines": [
-        {
-            "desk": "🇺🇸 AMERICAN POLITICS",
-            "title": "Faster Permits, Fairer Bills: Bipartisan Affordability and Jobs Act Is Law",
-            "body": "President Trump signed the Bipartisan American Affordability and Jobs Act on Dec. 3, 2026 — the Senate passed it 62-33 on Nov. 19 and the House passed it 249-176 on Dec. 1, JD Supra and Willkie reported. The law sets enforceable deadlines for federal permits, speeds energy and infrastructure reviews, and requires large data centers to pay their own power costs; the White House estimates $922 in annual wage gains and $366 in annual savings per American. Teaches young adults: clear deadlines and fair cost-sharing help communities build. Sources: White House fact sheet; JD Supra; Willkie, Dec. 4, 2026."
-        },
-        {
-            "desk": "🎬 ENTERTAINMENT",
-            "title": "A Voice Trained for Years: Shahzad Ali Breaks Through with 'Ro Len De' from King",
-            "body": "Singer Shahzad Ali is receiving attention for 'Ro Len De', an emotional track from Shah Rukh Khan's film King, Bollywood Hungama reported Dec. 26, 2026. Composed by Sachin-Jigar and written by Kumaar Paaji, the song has connected with listeners through its emotional composition. Shahzad, from Bikaner, Rajasthan, trained in the Dagar lineage under Abdul Sattar Bhiyani, and called the love for the song truly overwhelming. Teaches young adults: patient classical training prepares you for a big break. Source: Bollywood Hungama, Dec. 26, 2026."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "Second Spacewalk Sunday: Astronauts Return Outside to Replace ISS Cooling Pump",
-            "body": "NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk will take a second spacewalk on Sunday to continue replacing a failed ISS cooling pump, Phys.org reported Dec. 26, 2026, citing NASA. Their Christmas Eve spacewalk lasted more than six hours and freed two of four fluid lines before a stuck clamp paused the work; NASA says the seven-person crew is safe and the station's second cooling loop is operating normally. Teaches young adults: careful teamwork, step by step, fixes even problems in orbit. Source: Phys.org / NASA, Dec. 26, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Malaria-Free After Six Decades: WHO Certifies Bhutan",
-            "body": "The World Health Organization has certified Bhutan as malaria-free, WHO announced Dec. 16, 2026. Bhutan reported nearly 40,000 cases at the height of its burden in 1994 and recorded its last indigenous case in November 2021; it is now the 48th country certified malaria-free. Teaches young adults: sustained, patient public-health work, year after year, can end a disease nationwide. Source: WHO, Dec. 16, 2026."
-        },
-        {
-            "desk": "🌍 GLOBAL GOOD NEWS",
-            "title": "Home for Christmas: Houston Coat Giveaway Reunites Mother Missing 18 Months With Her Daughter",
-            "body": "Annie Allen, 67, missing from Dallas for 18 months, was reunited on Christmas Eve in Fayetteville, North Carolina, with her daughter Naomi Allen, an Army veteran, after Houston police met her during a coat giveaway on the Buffalo Bayou Trail, the New York Post reported Dec. 26, 2026, with FOX 26 and KPRC 2 reporting the reunion. Officers traced the Dallas missing-person report, sheltered her overnight, and helped her travel safely home. Teaches young adults: one extra check, done with care, can bring a family back together. Sources: New York Post, Dec. 26, 2026; FOX 26 / KPRC 2 via Houston reports."
-        },
-        {
-            "desk": "🪐 SPACE & SCIENCE",
-            "title": "Move More, Heart Calmer: Year-Long Exercise Cut Irregular-Heartbeat Time by 45%",
-            "body": "A clinical trial reported in The BMJ found that patients with atrial fibrillation who followed a structured exercise program for a year spent 45% less time in irregular heartbeat, Apprised.news reported in its Good News roundup for Dec. 26, 2026. Teaches young adults: steady, guided movement is powerful medicine you can build into everyday life. Source: The BMJ via Apprised.news, Dec. 26, 2026."
-        }
-    ],
-    "segments": [
-        {
-            "block": "Station ID",
-            "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
-            "dur": 38,
-            "id": "seg-01-station-id",
-            "src": "advt/seg-01-station-id.mp3",
-            "title": "🌅 ADVT Grand Open — The Dream Is Awake",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "President Trump signed the Bipartisan American Affordability and Jobs Act on Dec. 3, 2026 — the Senate passed it 62-33 on Nov. 19 and the House passed it 249-176 on Dec. 1, JD Supra and Willkie reported. The law sets enforceable deadlines for federal permits, speeds energy and infrastructure reviews, and requires large data centers to pay their own power costs; the White House estimates $922 in annual wage gains and $366 in annual savings per American and up to $1.5 trillion in investment. Teaches young adults: clear deadlines and fair cost-sharing help whole communities move forward together. Sources: White House fact sheet; JD Supra; Willkie, Dec. 4, 2026.",
-            "dur": 47,
-            "id": "seg-1025-affordability-jobs",
-            "src": "advt/seg-1025-affordability-jobs.mp3",
-            "title": "🇺🇸 Faster Permits, Fairer Bills: Bipartisan Affordability and Jobs Act Is Law",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Singer Shahzad Ali is receiving attention for 'Ro Len De', an emotional track from Shah Rukh Khan's film King, Bollywood Hungama reported Dec. 26, 2026. Composed by Sachin-Jigar and written by Kumaar Paaji, the song has connected with listeners through its emotional composition. Shahzad, from Bikaner, Rajasthan, trained for years in classical music in the Dagar lineage under Abdul Sattar Bhiyani, and called the love for the song truly overwhelming. Teaches young adults: deep training, practised patiently, prepares you when your big chance arrives. Source: Bollywood Hungama, Dec. 26, 2026.",
-            "dur": 43,
-            "id": "seg-1026-ro-len-de",
-            "src": "advt/seg-1026-ro-len-de.mp3",
-            "title": "🎬 A Voice Trained for Years: Shahzad Ali Breaks Through with 'Ro Len De' from King",
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "id": "seg-1023-college-sports",
-            "block": "American Politics",
-            "title": "🇺🇸 One Rulebook for College Sports: Congress Passes the Protect College Sports Act",
-            "desc": "Congress has passed the first comprehensive federal law for modern college sports — the Senate voted 71-27 on Dec. 20, 2026 after the House passed it 218-205 on Dec. 15, JD Supra reported, summarising Foster Swift, and Seyfarth Shaw reported Dec. 23, 2026. The Protect College Sports Act protects athletes' name, image and likeness rights, caps agent fees at 5%, requires disclosure of NIL deals over $600, and sets one national rulebook instead of a patchwork of state laws; it now goes to President Trump. Teaches young adults: clear, fair rules protect both the player and the game. Sources: JD Supra / Foster Swift; Seyfarth Shaw, Dec. 23, 2026.",
-            "src": "advt/seg-1023-college-sports.mp3",
-            "dur": 42,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-1024-simran-111",
-            "block": "Entertainment",
-            "title": "🎬 Film 111, and Producing It Too: Simran's 'Mary and Sons' Announced in Chennai",
-            "desc": "Actress Simran's 111th film is titled 'Mary and Sons', announced in Chennai on Dec. 26, 2026, Nation Press reported Dec. 26, 2026. Simran stars and also produces the film with her husband Deepak Bagga, directed by Lokesh Kumar, with music by veteran composer Ilaiyaraaja; actor Madhavan unveiled the title promo. Simran called it a special milestone made even more magical in the maestro's musical world. Teaches young adults: a long career grows when you keep learning new roles, on screen and behind it. Source: Nation Press, Dec. 26, 2026.",
-            "src": "advt/seg-1024-simran-111.mp3",
-            "dur": 43,
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "id": "seg-1021-farm-bill-signed",
-            "block": "American Politics",
-            "title": "🇺🇸 Certainty for the Farm Belt: First Comprehensive Five-Year Farm Bill Since 2018 Signed Into Law",
-            "desc": "President Trump has signed the first comprehensive five-year farm bill since 2018, at a signing ceremony at Mar-a-Lago, Newsmax reported Dec. 25, 2026. The Farm, Food and National Security Act of 2026 passed the House 376-43 on Dec. 11 and the Senate 88-9 on Dec. 18, Wyoming Livestock Roundup reported Dec. 25, 2026. It strengthens crop insurance, expands agricultural lending, authorizes year-round E15 sales, supports domestic fertilizer production, and invests in conservation, research, disaster relief and rural water, broadband and childcare access, covering USDA programs through Fiscal Year 2031. Teaches young adults: long-term certainty lets you plant, borrow and build with confidence. Sources: Newsmax, Dec. 25, 2026; Wyoming Livestock Roundup, Dec. 25, 2026.",
-            "src": "advt/seg-1021-farm-bill-signed.mp3",
-            "dur": 47,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-1022-lofgren-well",
-            "block": "Entertainment",
-            "title": "🎬 All Is Well: Nils Lofgren Doing Much Better After Christmas Health Scare",
-            "desc": "Nils Lofgren, 75, guitarist with Bruce Springsteen and the E Street Band since 1984, is doing much better, his wife Amy Aiello Lofgren shared Saturday, Dec. 26, 2026: 'Good news, (Nils Lofgren) is doing much better! All is well!' after asking for prayers on Christmas night, the Asbury Park Press reported Dec. 26, 2026. Lofgren also played with Neil Young and Crazy Horse and fronted Grin; his songs include 'Cry Tough' and 'Shine Silently.' Teaches young adults: when worry spreads fast, so can kindness — check in and celebrate good news together. Source: Asbury Park Press (app.com), Dec. 26, 2026.",
-            "src": "advt/seg-1022-lofgren-well.mp3",
-            "dur": 43,
-            "video": "advt/party.mp4"
-        },
-        {
-            "id": "seg-1019-retirement-relief",
-            "block": "American Politics",
-            "title": "🇺🇸 Retirement Plans That Fit Real Work: Bipartisan Multiemployer Relief Passes Congress",
-            "desc": "Congress has passed the bipartisan Multiemployer Plan Relief Act, led by Senators Amy Klobuchar (D-MN) and Bernie Moreno (R-OH) — House by voice vote, Senate by unanimous consent, now heading to the President, Senator Klobuchar's office reported Dec. 22, 2026. The act gives union retirement plans for construction, trucking and manufacturing workers a targeted exemption from SECURE 2.0 automatic enrollment rules that caused repeated enrollment when workers changed employers. Teaches young adults: retirement saving works best when the system fits how you actually work. Source: U.S. Senator Amy Klobuchar, Dec. 22, 2026.",
-            "src": "advt/seg-1019-retirement-relief.mp3",
-            "dur": 48,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-1020-kennedy-honors",
-            "block": "Entertainment",
-            "title": "🎬 Five Lifetime Legends, One Night: Kennedy Center Honors Air Sunday on CBS",
-            "desc": "The 49th Kennedy Center Honors air Sunday, Dec. 27, 2026 at 8:30 p.m. ET on CBS and Paramount+ Premium, honoring Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell, Parade reported Dec. 26, 2026. The ceremony was held Dec. 7 at Capital One Arena in Washington, D.C.; Garth Brooks and Trisha Yearwood honor Mandrell. Teaches young adults: a lifetime of steady craft earns the room. Source: Parade, Dec. 26, 2026.",
-            "src": "advt/seg-1020-kennedy-honors.mp3",
-            "dur": 47,
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "id": "seg-1017-hbcu-relief",
-            "block": "American Politics",
-            "title": "🇺🇸 $223 Million in Relief: Congress Passes Debt Relief for Six HBCUs",
-            "desc": "Congress has passed bipartisan legislation providing more than $223 million in federal debt relief to six historically Black institutions — Xavier University of Louisiana $91.5M, Alabama A&M $65.4M, Morgan State $39.9M, Meharry Medical College $19.8M, University of the Virgin Islands $4.5M and Morehouse School of Medicine $2.5M — Black Enterprise reported Dec. 26, 2026. The bill now awaits President Trump's signature. Teaches young adults: when a college spends less on old debt, it can invest more in teaching, labs and scholarships. Source: Black Enterprise Magazine, Dec. 26, 2026.",
-            "src": "advt/seg-1017-hbcu-relief.mp3",
-            "dur": 50,
-            "video": "advt/desk.mp4"
-        },
-        {
-            "id": "seg-1018-family-awards",
-            "block": "Entertainment",
-            "title": "🎬 A Night for the Whole Living Room: Family Film & TV Awards Air Tonight on CBS",
-            "desc": "The 29th annual Family Film and TV Awards air Saturday, Dec. 26, 2026 at 8 p.m. ET/PT on CBS and Paramount+ Premium, hosted by Julie Chen Moonves, ReelBuzzUSA reported Dec. 26, 2026, reporting CBS / Paramount Press Express, Dec. 21, 2026. The Amazing Race receives an Award of Recognition for 25 years, accepted by Phil Keoghan; Jordin Sparks, Debbie Gibson and Emily Ann Roberts perform a tribute to Dolly Parton; the show supports Toys for Tots. Teaches young adults: entertainment that brings generations together lasts. Source: ReelBuzzUSA / CBS, Dec. 26, 2026.",
-            "src": "advt/seg-1018-family-awards.mp3",
-            "dur": 47,
-            "video": "advt/tickets.mp4"
-        },
-        {
-            "block": "American Politics",
-            "desc": "President Trump signed the Home School Graduation Recognition Act, H.R. 6392, into law on Dec. 23, 2026, after it passed the House by voice vote and the Senate by unanimous consent, Answered Faith reported Dec. 26, 2026, reporting announcements by Rep. Mark Harris and Sen. Ashley Moody. The law says a student who finishes secondary school in a homeschool setting recognised under state law counts as a high school graduate for federal student aid. Teaches young adults: how you learned matters less than what you learned — check your state's rules, keep your records, and apply with confidence. Source: Answered Faith, Dec. 26, 2026.",
-            "dur": 47,
-            "id": "seg-1015-homeschool-aid",
-            "src": "advt/seg-1015-homeschool-aid.mp3",
-            "title": "🇺🇸 A Diploma Is a Diploma: New Law Recognises Homeschool Graduates for Federal Aid",
-            "video": "advt/desk.mp4"
-        },
-        {
-            "block": "Entertainment",
-            "desc": "Wham!'s Last Christmas is the UK Christmas number one for a third time — the first song ever to top the Christmas chart on three separate occasions — streamed 19.8 million times in seven days, on the tenth anniversary of George Michael's death, AnswerKB reported Dec. 26, 2026, summarising BBC News. Teaches young adults: make something honest and joyful, and it can return every year, finding new listeners who were not even born when it was written. Source: AnswerKB / BBC News, Dec. 26, 2026.",
-            "dur": 37,
-            "id": "seg-1016-wham-christmas",
-            "src": "advt/seg-1016-wham-christmas.mp3",
-            "title": "🎬 Three Christmases at Number One: Wham!'s 'Last Christmas' Makes Chart History",
-            "video": "advt/party.mp4"
-        }
-    ],
-    "station": "ADVT — Awake Dream Vision Team",
-    "ticker": [
-        "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-        "FASTER PERMITS, FAIRER BILLS — BIPARTISAN AFFORDABILITY AND JOBS ACT IS LAW",
-        "A VOICE TRAINED FOR YEARS — SHAHZAD ALI BREAKS THROUGH WITH 'RO LEN DE' FROM KING",
-        "SECOND SPACEWALK SUNDAY — ASTRONAUTS RETURN OUTSIDE TO REPLACE ISS COOLING PUMP",
-        "MALARIA-FREE AFTER SIX DECADES — WHO CERTIFIES BHUTAN",
-        "HOME FOR CHRISTMAS — HOUSTON COAT GIVEAWAY REUNITES MOTHER MISSING 18 MONTHS WITH HER DAUGHTER",
-        "MOVE MORE, HEART CALMER — YEAR-LONG EXERCISE CUT IRREGULAR-HEARTBEAT TIME BY 45%",
-        "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
-    ],
-    "updatedCT": "Dec 26, 2026, 5:35 PM CT"
+ "edition": "Hourly Update — Saturday, December 26, 2026",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Paid First Steps: Nebraska Opens Paid Internships for Students and New Graduates",
+   "body": "Nebraska has launched a paid summer internship pilot to connect college students and recent graduates with public service roles, the Nebraska Examiner reported Dec. 26, 2026, via The Breaking Daily. Governor Jim Pillen's administration plans to place 15 to 25 interns across state agencies in the 'Good Life. Great Possibilities. Internship,' crafted by state personnel director Sean Davis and his team to offer professional development, training and career resources, and to encourage students to stay in Nebraska. Teaches young adults: a first paid internship can be the bridge from classroom to career close to home. Source: Nebraska Examiner via The Breaking Daily, Dec. 26, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "2.7 Million Gather for Harry Potter: HBO's Biggest UK Night Since Game of Thrones",
+   "body": "HBO's Harry Potter series drew 2.7 million overnight UK viewers on Christmas Day, the biggest UK audience for an HBO series since the Game of Thrones finale in 2019, Entertainment Daily reported Dec. 26, 2026. Teaches young adults: when you retell a beloved story with care and patience, new audiences discover why it mattered and old fans can fall in love again. Source: Entertainment Daily, Dec. 26, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Move More, Heart Calmer: Year-Long Exercise Cut Irregular-Heartbeat Time by 45%",
+   "body": "A clinical trial in The BMJ found patients with atrial fibrillation who followed a structured year-long exercise program spent 45% less time in irregular heartbeat, Apprised.news and Today Got Better reported Dec. 26, 2026, citing the trial of 295 people monitored continuously. Teaches young adults: steady movement, kept up week after week, can measurably calm the heart. Sources: The BMJ via Apprised.news; Today Got Better / ScienceDaily, Dec. 26, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Home Again in the Wild: Rescued Gorilla Lulingu Released in Congo",
+   "body": "Lulingu, a Grauer's gorilla taken from her family at 18 months and sold into the illegal wildlife trade, was rescued, rehabilitated and released into a small population of her endangered species in Congo, Apprised.news reported Dec. 26, 2026. Teaches young adults: patient rescue and rehabilitation can give a wild life back its wild home. Source: Apprised.news, Dec. 26, 2026."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "A Christmas Tree in the Stars: NASA Spotlights NGC 2264",
+   "body": "NASA featured a cosmic Christmas tree in its Astronomy Picture of the Day — the star-forming region NGC 2264, where interstellar gas and dust form a tree shape and young stars one to five million years old shine like ornaments, Fox Weather reported Dec. 25, 2026. The image combines X-ray observations from NASA's Chandra X-ray Observatory with optical light from ground-based telescopes, in the constellation Monoceros, the Unicorn. Teaches young adults: combining different kinds of light reveals what one view alone cannot see. Source: Fox Weather / NASA Chandra, Dec. 25, 2026."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "The Little Train Returns: Georgia's Kukushka Railway Runs Again After Six Years",
+   "body": "Georgia's historic Borjomi-Bakuriani narrow-gauge railway, the century-old Kukushka line, resumed operations on December 25 after a six-year suspension that began during the COVID period, Apprised.news reported Dec. 26, 2026. Teaches young adults: restoring a beloved old line reconnects towns, visitors and memories. Source: Apprised.news, Dec. 26, 2026."
+  }
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Nebraska has launched a paid summer internship pilot to connect college students and recent graduates with public service roles, the Nebraska Examiner reported Dec. 26, 2026, via The Breaking Daily. Governor Jim Pillen's administration plans to place 15 to 25 interns across state agencies in the 'Good Life. Great Possibilities. Internship,' crafted by state personnel director Sean Davis and his team to offer professional development, training and career resources, and to encourage students to stay in Nebraska. Teaches young adults: a first paid internship can be the bridge from classroom to career close to home. Source: Nebraska Examiner via The Breaking Daily, Dec. 26, 2026.",
+   "dur": 45,
+   "id": "seg-1027-nebraska-interns",
+   "src": "advt/seg-1027-nebraska-interns.mp3",
+   "title": "🇺🇸 Paid First Steps: Nebraska Opens Paid Internships for Students and New Graduates",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "HBO's Harry Potter series drew 2.7 million overnight UK viewers on Christmas Day, the biggest UK audience for an HBO series since the Game of Thrones finale in 2019, Entertainment Daily reported Dec. 26, 2026. Teaches young adults: when you retell a beloved story with care and patience, new audiences discover why it mattered and old fans can fall in love again. Source: Entertainment Daily, Dec. 26, 2026.",
+   "dur": 41,
+   "id": "seg-1028-potter-christmas",
+   "src": "advt/seg-1028-potter-christmas.mp3",
+   "title": "🎬 2.7 Million Gather for Harry Potter: HBO's Biggest UK Night Since Game of Thrones",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "President Trump signed the Bipartisan American Affordability and Jobs Act on Dec. 3, 2026 — the Senate passed it 62-33 on Nov. 19 and the House passed it 249-176 on Dec. 1, JD Supra and Willkie reported. The law sets enforceable deadlines for federal permits, speeds energy and infrastructure reviews, and requires large data centers to pay their own power costs; the White House estimates $922 in annual wage gains and $366 in annual savings per American and up to $1.5 trillion in investment. Teaches young adults: clear deadlines and fair cost-sharing help whole communities move forward together. Sources: White House fact sheet; JD Supra; Willkie, Dec. 4, 2026.",
+   "dur": 47,
+   "id": "seg-1025-affordability-jobs",
+   "src": "advt/seg-1025-affordability-jobs.mp3",
+   "title": "🇺🇸 Faster Permits, Fairer Bills: Bipartisan Affordability and Jobs Act Is Law",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Singer Shahzad Ali is receiving attention for 'Ro Len De', an emotional track from Shah Rukh Khan's film King, Bollywood Hungama reported Dec. 26, 2026. Composed by Sachin-Jigar and written by Kumaar Paaji, the song has connected with listeners through its emotional composition. Shahzad, from Bikaner, Rajasthan, trained for years in classical music in the Dagar lineage under Abdul Sattar Bhiyani, and called the love for the song truly overwhelming. Teaches young adults: deep training, practised patiently, prepares you when your big chance arrives. Source: Bollywood Hungama, Dec. 26, 2026.",
+   "dur": 43,
+   "id": "seg-1026-ro-len-de",
+   "src": "advt/seg-1026-ro-len-de.mp3",
+   "title": "🎬 A Voice Trained for Years: Shahzad Ali Breaks Through with 'Ro Len De' from King",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "id": "seg-1023-college-sports",
+   "block": "American Politics",
+   "title": "🇺🇸 One Rulebook for College Sports: Congress Passes the Protect College Sports Act",
+   "desc": "Congress has passed the first comprehensive federal law for modern college sports — the Senate voted 71-27 on Dec. 20, 2026 after the House passed it 218-205 on Dec. 15, JD Supra reported, summarising Foster Swift, and Seyfarth Shaw reported Dec. 23, 2026. The Protect College Sports Act protects athletes' name, image and likeness rights, caps agent fees at 5%, requires disclosure of NIL deals over $600, and sets one national rulebook instead of a patchwork of state laws; it now goes to President Trump. Teaches young adults: clear, fair rules protect both the player and the game. Sources: JD Supra / Foster Swift; Seyfarth Shaw, Dec. 23, 2026.",
+   "src": "advt/seg-1023-college-sports.mp3",
+   "dur": 42,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-1024-simran-111",
+   "block": "Entertainment",
+   "title": "🎬 Film 111, and Producing It Too: Simran's 'Mary and Sons' Announced in Chennai",
+   "desc": "Actress Simran's 111th film is titled 'Mary and Sons', announced in Chennai on Dec. 26, 2026, Nation Press reported Dec. 26, 2026. Simran stars and also produces the film with her husband Deepak Bagga, directed by Lokesh Kumar, with music by veteran composer Ilaiyaraaja; actor Madhavan unveiled the title promo. Simran called it a special milestone made even more magical in the maestro's musical world. Teaches young adults: a long career grows when you keep learning new roles, on screen and behind it. Source: Nation Press, Dec. 26, 2026.",
+   "src": "advt/seg-1024-simran-111.mp3",
+   "dur": 43,
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "id": "seg-1021-farm-bill-signed",
+   "block": "American Politics",
+   "title": "🇺🇸 Certainty for the Farm Belt: First Comprehensive Five-Year Farm Bill Since 2018 Signed Into Law",
+   "desc": "President Trump has signed the first comprehensive five-year farm bill since 2018, at a signing ceremony at Mar-a-Lago, Newsmax reported Dec. 25, 2026. The Farm, Food and National Security Act of 2026 passed the House 376-43 on Dec. 11 and the Senate 88-9 on Dec. 18, Wyoming Livestock Roundup reported Dec. 25, 2026. It strengthens crop insurance, expands agricultural lending, authorizes year-round E15 sales, supports domestic fertilizer production, and invests in conservation, research, disaster relief and rural water, broadband and childcare access, covering USDA programs through Fiscal Year 2031. Teaches young adults: long-term certainty lets you plant, borrow and build with confidence. Sources: Newsmax, Dec. 25, 2026; Wyoming Livestock Roundup, Dec. 25, 2026.",
+   "src": "advt/seg-1021-farm-bill-signed.mp3",
+   "dur": 47,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-1022-lofgren-well",
+   "block": "Entertainment",
+   "title": "🎬 All Is Well: Nils Lofgren Doing Much Better After Christmas Health Scare",
+   "desc": "Nils Lofgren, 75, guitarist with Bruce Springsteen and the E Street Band since 1984, is doing much better, his wife Amy Aiello Lofgren shared Saturday, Dec. 26, 2026: 'Good news, (Nils Lofgren) is doing much better! All is well!' after asking for prayers on Christmas night, the Asbury Park Press reported Dec. 26, 2026. Lofgren also played with Neil Young and Crazy Horse and fronted Grin; his songs include 'Cry Tough' and 'Shine Silently.' Teaches young adults: when worry spreads fast, so can kindness — check in and celebrate good news together. Source: Asbury Park Press (app.com), Dec. 26, 2026.",
+   "src": "advt/seg-1022-lofgren-well.mp3",
+   "dur": 43,
+   "video": "advt/party.mp4"
+  },
+  {
+   "id": "seg-1019-retirement-relief",
+   "block": "American Politics",
+   "title": "🇺🇸 Retirement Plans That Fit Real Work: Bipartisan Multiemployer Relief Passes Congress",
+   "desc": "Congress has passed the bipartisan Multiemployer Plan Relief Act, led by Senators Amy Klobuchar (D-MN) and Bernie Moreno (R-OH) — House by voice vote, Senate by unanimous consent, now heading to the President, Senator Klobuchar's office reported Dec. 22, 2026. The act gives union retirement plans for construction, trucking and manufacturing workers a targeted exemption from SECURE 2.0 automatic enrollment rules that caused repeated enrollment when workers changed employers. Teaches young adults: retirement saving works best when the system fits how you actually work. Source: U.S. Senator Amy Klobuchar, Dec. 22, 2026.",
+   "src": "advt/seg-1019-retirement-relief.mp3",
+   "dur": 48,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-1020-kennedy-honors",
+   "block": "Entertainment",
+   "title": "🎬 Five Lifetime Legends, One Night: Kennedy Center Honors Air Sunday on CBS",
+   "desc": "The 49th Kennedy Center Honors air Sunday, Dec. 27, 2026 at 8:30 p.m. ET on CBS and Paramount+ Premium, honoring Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell, Parade reported Dec. 26, 2026. The ceremony was held Dec. 7 at Capital One Arena in Washington, D.C.; Garth Brooks and Trisha Yearwood honor Mandrell. Teaches young adults: a lifetime of steady craft earns the room. Source: Parade, Dec. 26, 2026.",
+   "src": "advt/seg-1020-kennedy-honors.mp3",
+   "dur": 47,
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "id": "seg-1017-hbcu-relief",
+   "block": "American Politics",
+   "title": "🇺🇸 $223 Million in Relief: Congress Passes Debt Relief for Six HBCUs",
+   "desc": "Congress has passed bipartisan legislation providing more than $223 million in federal debt relief to six historically Black institutions — Xavier University of Louisiana $91.5M, Alabama A&M $65.4M, Morgan State $39.9M, Meharry Medical College $19.8M, University of the Virgin Islands $4.5M and Morehouse School of Medicine $2.5M — Black Enterprise reported Dec. 26, 2026. The bill now awaits President Trump's signature. Teaches young adults: when a college spends less on old debt, it can invest more in teaching, labs and scholarships. Source: Black Enterprise Magazine, Dec. 26, 2026.",
+   "src": "advt/seg-1017-hbcu-relief.mp3",
+   "dur": 50,
+   "video": "advt/desk.mp4"
+  },
+  {
+   "id": "seg-1018-family-awards",
+   "block": "Entertainment",
+   "title": "🎬 A Night for the Whole Living Room: Family Film & TV Awards Air Tonight on CBS",
+   "desc": "The 29th annual Family Film and TV Awards air Saturday, Dec. 26, 2026 at 8 p.m. ET/PT on CBS and Paramount+ Premium, hosted by Julie Chen Moonves, ReelBuzzUSA reported Dec. 26, 2026, reporting CBS / Paramount Press Express, Dec. 21, 2026. The Amazing Race receives an Award of Recognition for 25 years, accepted by Phil Keoghan; Jordin Sparks, Debbie Gibson and Emily Ann Roberts perform a tribute to Dolly Parton; the show supports Toys for Tots. Teaches young adults: entertainment that brings generations together lasts. Source: ReelBuzzUSA / CBS, Dec. 26, 2026.",
+   "src": "advt/seg-1018-family-awards.mp3",
+   "dur": 47,
+   "video": "advt/tickets.mp4"
+  }
+ ],
+ "station": "ADVT — Awake Dream Vision Team",
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "PAID FIRST STEPS — NEBRASKA OPENS PAID INTERNSHIPS FOR STUDENTS AND NEW GRADUATES",
+  "2.7 MILLION GATHER FOR HARRY POTTER — HBO'S BIGGEST UK NIGHT SINCE GAME OF THRONES",
+  "MOVE MORE, HEART CALMER — YEAR-LONG EXERCISE CUT IRREGULAR-HEARTBEAT TIME BY 45%",
+  "HOME AGAIN IN THE WILD — RESCUED GORILLA LULINGU RELEASED IN CONGO",
+  "A CHRISTMAS TREE IN THE STARS — NASA SPOTLIGHTS NGC 2264",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "updatedCT": "Dec 26, 2026, 6:35 PM CT"
 }
