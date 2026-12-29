@@ -1,0 +1,165 @@
+{
+ "station": "ADVT — Awake Dream Vision Team",
+ "edition": "Hourly Update — Tuesday, December 29, 2026",
+ "updatedCT": "Dec 29, 2026, 11:35 AM CT",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "A Study Space for Student-Parents: SUNY Potsdam Plans Room for the Whole Family",
+   "body": "A statewide SUNY grant initiative announced earlier this month includes support for students caring for children while pursuing their education, the Watertown Post reported Dec. 29, 2026, reporting ClickNNY. SUNY Potsdam plans a central study and lounge space where student-parents and other adult learners can work while supervising their children; the program also supports family-friendly campus spaces, lactation and changing facilities. No Potsdam opening date is confirmed yet. Teaches young adults: a campus works better when it makes room for a student's whole life. Source: Watertown Post, Dec. 29, 2026 (opened in full), reporting ClickNNY."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Digging In Again: Amy Poehler's 'Dig' Renewed for Season 2 at Peacock",
+   "body": "Peacock renewed the comedy Dig, co-created by Amy Poehler and Mike Schur, for a second season after 709 million minutes viewed since its Nov. 23 premiere, TheWrap reported Dec. 28, 2026. Poehler leads a team of archaeologists on a summer site in Greece, with Hugh Laurie, Geraldine Viswanathan, Antonia Thomas and Fina Strazza; the show also gathered 47 million video views and ranked as the top streaming original comedy in its premiere week on preliminary Nielsen data. Teaches young adults: make something with heart and teamwork, and people will come back for more. Source: TheWrap, Dec. 28, 2026 (opened in full)."
+  },
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Studying AI's Effect on Work, Together: Bipartisan Bill Would Create a Commission on the American Workforce",
+   "body": "Congresswoman Shontel Brown and Congressman Dave Joyce announced the reintroduction of the Commission on the American Workforce Act, H.R. 11551, filed Dec. 17, 2026, eyeon.ai reported Dec. 28, 2026. The bipartisan bill would create a 12-member commission of experts, selected evenly by House and Senate Democratic and Republican leaders, to examine workforce challenges including AI's impact on job displacement, job creation, skills, wages and productivity, and recommend actions for Congress. It is a proposed bill, not yet law. Teaches young adults: before you fix the future of work, study it honestly, together. Source: eyeon.ai, Dec. 28, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Barrier Against the Tide: Keyhaven Renews Its Flood Defence for About 40 Homes",
+   "body": "Engineers replaced a badly corroded tidal outlet where Avon Water meets the Solent at Keyhaven Harbour in Hampshire, GoodWorld reported Dec. 29, 2026, reporting the Environment Agency. When the tide rises, water can back up toward homes upstream; the new outlet improves flood protection for about 40 properties, uses materials chosen to last longer in salt water, and was inspected by divers working around the tides. Teaches young adults: quiet infrastructure, maintained on time, protects whole neighbourhoods. Source: GoodWorld, Dec. 29, 2026 (opened in full), reporting the Environment Agency."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Smaller Than a Grain of Rice: A Chance X-Ray Scan Finds a 100-Million-Year-Old Flower in a Museum Rock",
+   "body": "Researchers examining a Kansas rock with micro-CT imaging identified a previously unknown fossil flower, Tomlinsoniella pedicellata, just 1.5 millimetres tall, GoodWorld reported Dec. 29, 2026, reporting ScienceDaily Archaeology. The Smithsonian specimen was collected more than 130 years ago; Steven Manchester was studying a different fossil when he noticed the hidden shape, a cavity left after the flower decayed. The team believes it may belong to an extinct palm lineage. Teaches young adults: new tools can find new discoveries hiding in old collections. Source: GoodWorld, Dec. 29, 2026 (opened in full), reporting ScienceDaily Archaeology; Royal Botanic Gardens, Kew announced the findings Nov. 23, 2026."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Six Wins for an Epic Voyage: 'The Odyssey' Takes Best Picture at the Georgia Film Critics Awards",
+   "body": "The Georgia Film Critics Association crowned Christopher Nolan's The Odyssey the year's best film on Dec. 28, 2026, handing the epic six awards: Best Picture, Best Director, Best Cinematography for Hoyte van Hoytema, Best Production Design, Best Original Score for Ludwig Göransson and Best Ensemble, TechnoSports reported Dec. 28, 2026. Inde Navarrette was the night's only double winner, taking Best Actress for Obsession and the Breakthrough Award. Teaches young adults: a classic story, crafted with care, can still lead the field. Source: TechnoSports, Dec. 28, 2026, via browser.search; corroborated by Next Best Picture, Dec. 28, 2026."
+  }
+ ],
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "A STUDY SPACE FOR STUDENT-PARENTS — SUNY POTSDAM PLANS ROOM FOR THE WHOLE FAMILY",
+  "DIGGING IN AGAIN — AMY POEHLER'S DIG RENEWED FOR SEASON 2 AT PEACOCK",
+  "STUDYING AI'S EFFECT ON WORK, TOGETHER — BIPARTISAN WORKFORCE COMMISSION BILL",
+  "A BARRIER AGAINST THE TIDE — KEYHAVEN RENEWS ITS FLOOD DEFENCE FOR ABOUT 40 HOMES",
+  "SMALLER THAN A GRAIN OF RICE — A 100-MILLION-YEAR-OLD FLOWER FOUND IN A MUSEUM ROCK",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "A statewide SUNY grant initiative announced earlier this month supports students caring for children while pursuing their education. SUNY Potsdam plans a central study and lounge space where student-parents and other adult learners can work while supervising their children, ClickNNY reported Dec. 28, via the Watertown Post, Dec. 29, 2026. The program also supports family-friendly campus spaces, lactation and changing facilities, and other resources for students with caregiving responsibilities; no Potsdam opening date is confirmed yet. Teaches young adults: a campus works better when it makes room for a student's whole life. Source: Watertown Post, Dec. 29, 2026 (opened in full), reporting ClickNNY.",
+   "dur": 48,
+   "id": "seg-1157-suny-parents",
+   "src": "advt/seg-1157-suny-parents.mp3",
+   "title": "🇺🇸 A Study Space for Student-Parents: SUNY Potsdam Plans Room for the Whole Family",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Peacock renewed the comedy Dig, co-created by Amy Poehler and Mike Schur, for a second season, TheWrap reported Dec. 28, 2026. Since its Nov. 23 premiere the series has gathered 709 million minutes viewed and 47 million video views across platforms, and ranked as the top streaming original comedy in its premiere week on preliminary Nielsen data. Poehler leads a team of archaeologists on a summer site in Greece, with Hugh Laurie, Geraldine Viswanathan, Antonia Thomas and Fina Strazza. Teaches young adults: make something with heart and teamwork, and people will come back for more. Source: TheWrap, Dec. 28, 2026 (opened in full).",
+   "dur": 47,
+   "id": "seg-1158-dig-season-two",
+   "src": "advt/seg-1158-dig-season-two.mp3",
+   "title": "🎬 Digging In Again: Amy Poehler's 'Dig' Renewed for Season 2 at Peacock",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "From Jan. 1 through June 30, 2027, everyone aged 24 and under gets free admission to the National Center for Civil and Human Rights in Atlanta, Morningstar reported Dec. 29, 2026 (opened in full), via ACCESS Newswire. The goal is at least 60,000 young visitors in six months; school field trips and chaperones are free too. Inside are Dr. King's papers, the lunch counter sit-in experience, and stories of young people who changed history. Teaches young adults: when cost stops blocking the door, curiosity can do the rest. Source: Morningstar, Dec. 29, 2026 (opened in full), via ACCESS Newswire.",
+   "dur": 48,
+   "id": "seg-1155-free-museum",
+   "src": "advt/seg-1155-free-museum.mp3",
+   "title": "🇺🇸 Enter Free, Leave Inspired: Atlanta's Civil Rights Center Opens Free to Everyone 24 and Under",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Actor Gong Yoo donated 100 million won (about $74,865) to the Korea Childhood Leukemia Foundation, Soompi reported Dec. 28, 2026 (opened in full). The foundation says the entire donation will pay medical expenses for children treated for cancer or rare and incurable diseases. It is his second gift of that size, after one in 2017, bringing his total to 200 million won; his fan club has also given every year since 2017. Teaches young adults: influence is worth most when it helps someone else keep going. Source: Soompi, Dec. 28, 2026 (opened in full).",
+   "dur": 47,
+   "id": "seg-1156-gong-yoo-giving",
+   "src": "advt/seg-1156-gong-yoo-giving.mp3",
+   "title": "🎬 A Star's Gift for Sick Children: Gong Yoo Gives 100 Million Won to Help Pay for Cancer Treatment",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Home Depot Foundation's Path to Pro Scholarship closes Tuesday, Dec. 29, 2026, Essential Trades reported (opened in full), reporting SKILLED Nation. It offers $2,500 toward tuition, tools and education expenses for high school seniors, graduates and GED holders in approved trade programs including carpentry, construction management, electrical, HVAC and plumbing; training must finish at least eight weeks after the deadline. Registered apprenticeships pay from day one, and Cape Fear Community College partners with 135 local employers across 19 registered pathways. Teaches young adults: check the deadline before it passes — a small scholarship can open a skilled career. Source: Essential Trades, Dec. 2026 (opened in full), reporting SKILLED Nation.",
+   "id": "seg-1153-path-to-pro",
+   "src": "advt/seg-1153-path-to-pro.mp3",
+   "title": "🇺🇸 Paid to Learn, Deadline Today: The $2,500 Path to Pro Trades Scholarship Closes Dec. 29",
+   "video": "advt/desk.mp4",
+   "dur": 50
+  },
+  {
+   "block": "Global Good News",
+   "desc": "A 2-millimeter eye implant is helping people with advanced macular degeneration read again, Today Got Better reported Dec. 29, 2026 (opened in full), reporting The Optimist Daily. In a trial of 38 people in five European countries, doctors placed the implant where light-sensing cells had died; a camera in special glasses sends it pictures using invisible light. After a year, 81% had useful central vision again and 84% could read numbers or words at home, gaining five lines on the eye chart on average. The company has applied for approval in Europe and the United States. Teaches young adults: tiny technology, patiently tested, can give back an everyday joy. Source: Today Got Better, Dec. 29, 2026.",
+   "id": "seg-1154-eye-implant",
+   "src": "advt/seg-1154-eye-implant.mp3",
+   "title": "🌍 Reading Again: A Tiny Eye Implant Brings Back Five Lines on the Eye Chart",
+   "video": "advt/phoenix.mp4",
+   "dur": 47
+  },
+  {
+   "block": "American Politics",
+   "desc": "Sen. Ron Wyden said he is pulling out all the stops to revive the Work Opportunity Tax Credit, which expired at the end of 2025, Central Wire Live reported Dec. 29, 2026 (opened in full), reporting States Newsroom. Wyden is slated to chair the Senate Finance Committee starting Jan. 3. The credit rewards employers who hire veterans, SNAP and TANF recipients, and others in 10 categories facing barriers to work; it has existed since 1996 and was reauthorized 14 times. Rep. Lloyd Smucker's House bill had 14 Republican and 17 Democratic co-sponsors, would extend it five years, raise it to 50% of qualifying wages, and index it to inflation; 1.58 million people were certified in fiscal 2023. Teaches young adults: the right incentive can turn a barrier into a beginning. Source: Central Wire Live, Dec. 29, 2026.",
+   "id": "seg-1151-wotc-revival",
+   "src": "advt/seg-1151-wotc-revival.mp3",
+   "title": "🇺🇸 A Second Chance at a First Job: Wyden Pushes to Revive the Work Opportunity Tax Credit",
+   "video": "advt/desk.mp4",
+   "dur": 47
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Netflix has confirmed the extended edition of Spider-Man: Brand New Day joins its U.S. library on Tuesday, Dec. 29, 2026, Collider reported Dec. 28, 2026 (opened in full). Tom Holland's fourth outing as Peter Parker, directed by Destin Daniel Cretton, adds seven to 10 minutes beyond the 145-minute theatrical cut, including Rosario Dawson restored as Claire Temple and new mid-credits and post-credits scenes tying into Avengers: Doomsday. According to The Numbers via Collider, it has earned $2.54 billion worldwide, with $968 million from North America, and holds 90% from critics and 97% on Rotten Tomatoes' Popcornmeter. Teaches young adults: a restored scene can reconnect a whole story — never throw away good work too soon. Source: Collider, Dec. 28, 2026.",
+   "id": "seg-1152-spiderman-netflix",
+   "src": "advt/seg-1152-spiderman-netflix.mp3",
+   "title": "🎬 More Web, More Heart: Spider-Man: Brand New Day Extended Cut Arrives on Netflix Today",
+   "video": "advt/party.mp4",
+   "dur": 51
+  },
+  {
+   "block": "American Politics",
+   "desc": "Sen. Adam Schiff said Dec. 29, 2026 he will revive in January the Motion Picture, Television and Entertainment Revitalization Act, a 20% to 30% federal tax credit on domestic labour costs for film and TV, FilmBunch reported Dec. 29, 2026 (opened in full), reporting Variety and The Hollywood Reporter. The bill missed year-end packages; its House version had more than 100 co-sponsors, with support named from President Trump and lawmakers in both parties. The Motion Picture Association estimates 143,500 jobs and $249.1 billion in economic activity over nine years. Teaches young adults: behind every screen story is a crew, and where we film decides who gets to build a career. Source: FilmBunch, Dec. 29, 2026.",
+   "id": "seg-1149-schiff-film-credit",
+   "src": "advt/seg-1149-schiff-film-credit.mp3",
+   "title": "🇺🇸 Bringing Film Jobs Home: Schiff Vows to Revive the Federal Film and TV Tax Credit in January",
+   "video": "advt/desk.mp4",
+   "dur": 50
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Common will headline the Jan. 2, 2027 Milwaukee inaugural gala at the Baird Center for Gov.-elect David Crowley, Wisconsin's first Black governor and its 47th governor, and Lt. Gov.-elect Sarah Godlewski, Roadblock Radio reported Dec. 29, 2026 (opened in full), reporting AllHipHop. Organizers All 72 Incorporated announced the booking Dec. 26; the ticketed gala sits alongside a free interfaith service and brunch that day, and Crowley takes office Jan. 4 at the Wisconsin State Capitol in Madison. Teaches young adults: when a milestone arrives, pair the spotlight with service and invite the whole community in. Source: Roadblock Radio, Dec. 29, 2026.",
+   "id": "seg-1150-common-wisconsin-gala",
+   "src": "advt/seg-1150-common-wisconsin-gala.mp3",
+   "title": "🎬 A Song for a New Chapter: Common Headlines Wisconsin's Historic Inaugural Gala in Milwaukee",
+   "video": "advt/party.mp4",
+   "dur": 47
+  },
+  {
+   "block": "Entertainment",
+   "desc": "Billboard reported Dec. 28, 2026 (via ReelBuzzUSA, opened in full) that Alex Warren's 'Ordinary' adds a 58th week at No. 1 on the Adult Contemporary chart dated Jan. 2, 2027, passing Miley Cyrus's 'Flowers' at 57 weeks. The chart dates to 1961, so no song in 65 years has spent more weeks on top. 'Ordinary,' released Feb. 7, 2025 on Atlantic as the lead single from Warren's debut album, is also the sole longest-leading hit on Adult Pop Airplay (30 weeks) and Pop Airplay (16 weeks), shares the Radio Songs record at 27 weeks, and topped the Hot 100 for 10 weeks. Teaches young adults: a simple song, sung honestly, can outlast every trend. Source: ReelBuzzUSA, Dec. 29, 2026 (opened in full), reporting Billboard, Dec. 28, 2026; also Parade, Dec. 28, 2026.",
+   "dur": 49,
+   "id": "seg-1147-alex-warren-ordinary",
+   "src": "advt/seg-1147-alex-warren-ordinary.mp3",
+   "title": "🎬 Ordinary, Extraordinary: Alex Warren Breaks a 65-Year Billboard Record With 58 Weeks at No. 1",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Sudan has extended the opening of the Adre border crossing with Chad for humanitarian aid deliveries from Jan. 1 through March 31, 2027, Sudan's Ministry of Foreign Affairs and International Cooperation said Dec. 28, 2026, Sudan Now reported (opened in full). UN agencies and international relief organizations can keep using the crossing, a major supply route into Darfur, where fighting, displacement and food insecurity have raised needs. The previous authorization was due to expire Dec. 31, 2026, so the extension leaves no gap at the new year. Teaches young adults: keeping a lifeline open is quiet, life-saving work — logistics can be love in action. Source: Sudan Now, Dec. 28, 2026 (opened in full), reporting the Sudan Foreign Ministry via SUNA; also Fana News and The Eastleigh Voice, Dec. 28-29, 2026.",
+   "dur": 48,
+   "id": "seg-1148-adre-aid-crossing",
+   "src": "advt/seg-1148-adre-aid-crossing.mp3",
+   "title": "🌍 An Aid Door Stays Open: Sudan Extends the Adre Crossing for Darfur Relief Through March 31",
+   "video": "advt/phoenix.mp4"
+  }
+ ]
+}
