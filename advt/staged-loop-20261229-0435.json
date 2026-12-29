@@ -1,0 +1,165 @@
+{
+ "station": "ADVT — Awake Dream Vision Team",
+ "edition": "Hourly Update — Tuesday, December 29, 2026",
+ "updatedCT": "Dec 29, 2026, 4:35 AM CT",
+ "headlines": [
+  {
+   "desk": "🇺🇸 AMERICAN POLITICS",
+   "title": "Campus Counselors in Every State: VetSuccess on Campus Expands Nationwide",
+   "body": "The Major Richard Star veterans law signed Dec. 28, 2026 expands VetSuccess on Campus counseling to all 50 states and U.S. territories, lets GI Bill benefits cover licensing and certification tests that translate military training into academic credit, and raises the housing allowance to the full rate for the first year of an apprenticeship, Student Veterans of America reported Dec. 28, 2026. It also starts a three-year pilot granting nonprofits funds for trained service dogs for veterans with PTSD and brain injuries. Teaches young adults: use every support you have earned. Source: Student Veterans of America, Dec. 28, 2026 (opened in full)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "Eleven Years Old and an Executive Producer: King Moore Invests $5,000 in His Own BET Film",
+   "body": "At 11, King Moore personally contributed $5,000 toward the roughly $10,000 budget of the holiday comedy Naughty or Nice, starred in it, earned an Executive Producer credit, helped pitch it to BET leadership, and wrote a scene featuring Paul Wall, EIN Presswire reported Dec. 28, 2026 via Advertising Industry Review. The film premiered on BET on Christmas Eve. His team is preparing a Guinness World Records submission; recognition is not official yet. Teaches young adults: start small, learn the business side, and own a piece of what you create. Source: EIN Presswire via Advertising Industry Review, Dec. 29, 2026 (opened in full)."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "A Fingerprint in a Dying Star's Light: Webb Finds a First Plausible Sign of Complex Carbon Molecules in the Jewel Bug Nebula",
+   "body": "Using NASA's James Webb Space Telescope, a team led by Chapman University chemist Vincent Esposito and NASA Ames researcher Christiaan Boersma reports the first plausible infrared detection of CN-PAHs, complex carbon-ring molecules, in NGC 7027, the Jewel Bug Nebula about 3,000 light-years away, IMXPA reported Dec. 29, 2026. The molecules were previously identified only in cold molecular clouds; the team matched a 4.5-micrometre Webb feature to laboratory fingerprints. The authors call the detection plausible, not confirmed. Teaches young adults: honest science names how sure it is. Source: IMXPA, Dec. 29, 2026 (opened in full), reporting Chapman University's Dec. 28, 2026 announcement."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "She Helped 74,000 Survivors Rebuild: Hasina Kharbhih Wins the First IOM Crossroads Award",
+   "body": "The International Organization for Migration has honoured Hasina Kharbhih with its first Crossroads Award for work that helped 74,000 survivors of human trafficking rebuild their lives, Apprised.news reported Dec. 29, 2026, citing the IOM. Teaches young adults: one person's steady work, year after year, can change tens of thousands of lives. Source: Apprised.news, Dec. 29, 2026 (opened in full), via IOM."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "The Missing Nutrients for Bees: a Discovery That Boosted Colonies Up to 15 Times",
+   "body": "Researchers have identified the missing nutrients bees need and reported colony boosts of up to 15 times, Apprised.news reported Dec. 29, 2026 in its good-news roundup. Teaches young adults: sometimes the breakthrough is finding the one missing ingredient a living system needs. Source: Apprised.news, Dec. 29, 2026 (opened in full)."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "A Second Chance, Served Fresh: a Seoul Cafe Gives People Leaving Homelessness a Start as Chefs and Staff",
+   "body": "A cafe in Seoul is giving people coming out of homelessness a start as chefs and staff, Apprised.news reported Dec. 29, 2026. Teaches young adults: a real first job, with real trust behind it, is a doorway back into community. Source: Apprised.news, Dec. 29, 2026 (opened in full)."
+  }
+ ],
+ "ticker": [
+  "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
+  "CAMPUS COUNSELORS IN EVERY STATE — VETSUCCESS ON CAMPUS EXPANDS NATIONWIDE",
+  "ELEVEN YEARS OLD AND AN EXECUTIVE PRODUCER — KING MOORE INVESTS IN HIS OWN BET FILM",
+  "A FINGERPRINT IN A DYING STAR'S LIGHT — WEBB FINDS COMPLEX CARBON MOLECULES IN THE JEWEL BUG NEBULA",
+  "SHE HELPED 74,000 SURVIVORS REBUILD — HASINA KHARBHIH WINS FIRST IOM CROSSROADS AWARD",
+  "THE MISSING NUTRIENTS FOR BEES — COLONIES BOOSTED UP TO 15 TIMES",
+  "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
+ ],
+ "segments": [
+  {
+   "block": "Station ID",
+   "desc": "Trevor Galactic and Isabella Muse Imagine sign the station on: what ADVT is, and how it was built.",
+   "dur": 38,
+   "id": "seg-01-station-id",
+   "src": "advt/seg-01-station-id.mp3",
+   "title": "🌅 ADVT Grand Open — The Dream Is Awake",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Student Veterans of America reported Dec. 28, 2026 (opened in full) that the Major Richard Star Take Care of America's Veterans Act (H.R. 9237), signed Dec. 28, expands VetSuccess on Campus counseling across all 50 states and U.S. territories (Section 205), lets GI Bill benefits cover approved licensing and certification tests that translate military training into academic credit (Section 206), raises the Monthly Housing Allowance to the 100 percent rate for the first year of apprenticeship or on-the-job training (Section 207, sunsetting in five years), and creates a three-year pilot granting nonprofits funds to provide trained service dogs to veterans with PTSD, traumatic brain injury and other qualifying conditions (Section 327). Teaches young adults: use every support you have earned, and ask what help exists before paying out of pocket. Source: Student Veterans of America, Dec. 28, 2026 (opened in full).",
+   "dur": 52,
+   "id": "seg-1144-vetsuccess-campus",
+   "src": "advt/seg-1144-vetsuccess-campus.mp3",
+   "title": "🇺🇸 Campus Counselors in Every State: VetSuccess on Campus Expands Nationwide",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "EIN Presswire reported Dec. 28, 2026, via Advertising Industry Review Dec. 29, 2026 (opened in full), that 11-year-old King Moore personally contributed $5,000 toward the roughly $10,000 independent budget of the holiday comedy Naughty or Nice, starred in it and received an Executive Producer credit, helped pitch it to BET leadership, and wrote a scene featuring Paul Wall. The film premiered on BET on Christmas Eve, Dec. 24, 2026, under the Paramount Skydance umbrella. His team is preparing a Guinness World Records submission; recognition is not official yet. Teaches young adults: start small, learn the business side, and own a piece of what you create. Source: EIN Presswire via Advertising Industry Review, Dec. 29, 2026 (opened in full).",
+   "dur": 50,
+   "id": "seg-1143-king-moore-film",
+   "src": "advt/seg-1143-king-moore-film.mp3",
+   "title": "🎬 Eleven Years Old and an Executive Producer: King Moore Invests $5,000 in His Own BET Film",
+   "video": "advt/tickets.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Improving Emerging Tech Opportunities for Veterans Act, signed Dec. 28, 2026 as part of the Major Richard Star Take Care of America's Veterans Act, expands the VA's VET TEC program to cover artificial intelligence and semiconductor manufacturing, JBizNews reported Dec. 29, 2026, reporting the White House signing. The VA must work with industry to identify high-demand technologies and training, with a faster approval process for qualifying courses and reporting on results; the Congressional Budget Office projects no increase in federal spending over 10 years. Teaches young adults: match your training to the work the future actually needs. Source: JBizNews, Dec. 29, 2026 (opened in full).",
+   "dur": 49,
+   "id": "seg-1141-vet-tec-tech",
+   "src": "advt/seg-1141-vet-tec-tech.mp3",
+   "title": "🇺🇸 From Service to Semiconductors: VET TEC Expands to AI and Chip Training for Veterans",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "Aislyn Bell and colleagues at Johns Hopkins used NASA's TESS satellite to find comets crossing two more stars, doubling the known transiting exocomet systems from two to four, Universe Today reported Dec. 29, 2026, via Echo Harbor (opened in full). One star showed 76 separate comets, about 0.71 per day, the smallest roughly 0.2 kilometers wide; a comet's transit dims its star in a lopsided shark-fin shape, unlike a planet's clean dip. The study is an arXiv pre-print, so peer review is still ahead. Teaches young adults: look for the right pattern, and tiny things far away become visible. Source: Universe Today via Echo Harbor, Dec. 29, 2026 (opened in full).",
+   "dur": 47,
+   "id": "seg-1142-exocomets",
+   "src": "advt/seg-1142-exocomets.mp3",
+   "title": "🪐 Seventy-Six Comets Around One Star: TESS Doubles the Known Exocomet Systems",
+   "video": "advt/jupiter.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "France Televisions will broadcast 'Lorie Party,' Lorie's concert filmed at the Zenith de Paris on May 23, 2026, in prime time on France 4 tonight, Dec. 29, 2026, at 9 PM, Sortiraparis reported Dec. 29, 2026. The tour launched in 2025, was extended into 2026, and played two sold-out Zenith shows on May 23 and 24; it celebrates 'Hyper Lorie' (2024), the project marking 20 years of her recording career, with hits including 'Pres de moi,' 'Je serai (ta meilleure amie)' and 'Sur un air latino,' from a career of more than 8 million albums sold. Teaches young adults: songs made with joy can become a shared home people return to together. Source: Sortiraparis, Dec. 29, 2026 (opened in full).",
+   "dur": 47,
+   "id": "seg-1139-lorie-party",
+   "src": "advt/seg-1139-lorie-party.mp3",
+   "title": "🎬 A Generation Sings Again: 'Lorie Party' Airs Tonight on France 4 From the Sold-Out Zenith de Paris",
+   "video": "advt/party.mp4"
+  },
+  {
+   "block": "Global Good News",
+   "desc": "An Australian mother donated her own kidney to a stranger as part of a four-donor paired exchange, enabling her three-year-old son to receive a compatible kidney from another donor and ending his need for nightly dialysis, Finally Some Good News reported Dec. 29, 2026, reporting the Times of India. In a paired exchange, families who are not a match for each other swap donors in a circle, so every patient in the chain can receive a living-donor kidney. Teaches young adults: sometimes the way to help your own family is to help another family too. Source: Finally Some Good News, Dec. 29, 2026 (opened in full), reporting the Times of India.",
+   "dur": 40,
+   "id": "seg-1140-kidney-swap",
+   "src": "advt/seg-1140-kidney-swap.mp3",
+   "title": "🌍 She Gave a Kidney to a Stranger — and the Circle Brought One Back to Her Three-Year-Old Son",
+   "video": "advt/phoenix.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "The Labor Department's Wage and Hour Division finalized its joint employer rule, filed for public inspection Dec. 28, 2026, scheduled for Federal Register publication Dec. 29 and effective 60 days later, Funded Weekly reported Dec. 29, 2026, reporting the Federal Register (document 2026-26468). It explains when several employers share responsibility for one worker under minimum wage and overtime, family and medical leave, and migrant and seasonal farmworker protections; in vertical cases four factors matter and no single factor decides. Teaches young adults: know, in writing, who is responsible for your wages before you start. Source: Funded Weekly, Dec. 29, 2026, reporting the Federal Register (opened in full).",
+   "dur": 52,
+   "id": "seg-1137-joint-employer-rule",
+   "src": "advt/seg-1137-joint-employer-rule.mp3",
+   "title": "🇺🇸 Who Owes Your Paycheck? Labor Department Finalizes the Joint Employer Rule for Three Workplace Laws",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "NASA's Astronomy Picture of the Day for Dec. 29, 2026, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light, NASA Science reported Dec. 29, 2026. Most of Uranus's moons are named for characters from Shakespeare and Alexander Pope, and NASA notes all moons and planets move by Kepler's three laws of planetary motion, which describe stable orbits and how speed and period depend on distance. Teaches young adults: even a sideways planet keeps dependable orbits — gravity writes rules the whole solar system follows. Source: NASA Science, Dec. 29, 2026 (opened in full).",
+   "dur": 46,
+   "id": "seg-1138-uranus-rings",
+   "src": "advt/seg-1138-uranus-rings.mp3",
+   "title": "🪐 Vertical Rings and Poets' Moons: Webb Shows Uranus With Nine of Its Twenty-Nine Moons",
+   "video": "advt/jupiter.mp4"
+  },
+  {
+   "block": "Entertainment",
+   "desc": "MJ took $2,956,142.70 over nine performances in the week ending Dec. 27, 2026, the highest weekly gross yet at the Neil Simon Theatre, News From Broadway reported Dec. 29, 2026, reporting BroadwayWorld (Dec. 28, 2026). BroadwayWorld counts it as the 13th time the musical has broken the house record; the show passed 2,000 performances in November, and Tony winner Myles Frost, who created the title role, returns Jan. 5, 2027 for three months. Teaches young adults: a great show keeps raising its own bar, and welcomes its stars home. Source: News From Broadway, Dec. 29, 2026, reporting BroadwayWorld (opened in full).",
+   "id": "seg-1135-mj-house-record",
+   "src": "advt/seg-1135-mj-house-record.mp3",
+   "title": "🎬 Thirteenth Record: 'MJ' Takes $2.96 Million in One Week at the Neil Simon Theatre",
+   "video": "advt/tickets.mp4",
+   "dur": 42
+  },
+  {
+   "block": "Global Good News",
+   "desc": "A church community in Astoria, Oregon collected 500 stuffed animals for Silver Rail Elementary in Bend, reaching its goal, KTVZ reported Dec. 29, 2026. Pastor Paul Davidson of First Presbyterian Church of Astoria helped lead the drive, so every student, faculty and staff member has a plushie — something soft to hold and hug. The group drove from Astoria to Bend to deliver the donations in person. Teaches young adults: kindness travels — a small, soft gift can tell a whole school they are not forgotten. Source: KTVZ, Dec. 29, 2026 (opened in full).",
+   "id": "seg-1136-stuffed-animals",
+   "src": "advt/seg-1136-stuffed-animals.mp3",
+   "title": "🌍 Five Hundred Plushies, Delivered in Person: Astoria Sends Love to Silver Rail Elementary",
+   "video": "advt/phoenix.mp4",
+   "dur": 40
+  },
+  {
+   "block": "Entertainment",
+   "desc": "SM Entertainment announced on Dec. 28, 2026 that its new nine-member boy group XTNS will debut on Jan. 11, 2027, KPOP.link reported Dec. 28, 2026. XTNS — eXtreme, TeeNage, Spirit — is SM's first new male group in about three years, since NCT WISH in February 2024. Members Hanbi, Songha, Daniel, Hyunjun, Hamin, Justin, Haruta and Charlie trained as SMTR25; Yeowoon completes the lineup. The group's TikTok opened at midnight Dec. 28, with more content through Dec. 31. Teaches young adults: a debut is not day one — it is years of practice, finally shared. Source: KPOP.link, Dec. 28, 2026 (opened in full).",
+   "id": "seg-1133-xtns-debut",
+   "src": "advt/seg-1133-xtns-debut.mp3",
+   "title": "🎬 Nine Voices, One Spirit: SM's New Boy Group XTNS Debuts January 11",
+   "video": "advt/party.mp4",
+   "dur": 53
+  },
+  {
+   "block": "Global Good News",
+   "desc": "Fans and alumni of Oklahoma State and Clemson packed 50,000 meals for children in Central Florida ahead of the Pop-Tarts Bowl in Orlando, News 9 reported Dec. 28, 2026. Clemson invited Oklahoma State to join its bowl-week tradition of giving back to the host community, working with No Child Hungry. The rice and vegetable meals each provide a full day's nutrition; No Child Hungry says it passed 77 million meals distributed this year and aims for 1 billion over the next 10 years. Teaches young adults: the best competition makes room to serve the place that hosts you. Source: News 9, Dec. 28, 2026 (opened in full).",
+   "id": "seg-1134-meals-packed",
+   "src": "advt/seg-1134-meals-packed.mp3",
+   "title": "🌍 Rivals First, Teammates Against Hunger: Two Schools Pack 50,000 Meals in Orlando",
+   "video": "advt/phoenix.mp4",
+   "dur": 41
+  }
+ ]
+}
