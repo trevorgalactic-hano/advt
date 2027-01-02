@@ -1,40 +1,46 @@
 {
  "station": "ADVT — Awake Dream Vision Team",
  "edition": "Hourly Update — Friday, January 1, 2027",
- "updatedCT": "Jan 1, 2027, 9:35 PM CT",
+ "updatedCT": "Jan 1, 2027, 10:35 PM CT",
  "headlines": [
   {
    "desk": "🇺🇸 AMERICAN POLITICS",
-   "title": "Start at 15, Practice Longer: Ohio Rewrites Driver's Education",
-   "body": "Governor Mike DeWine signed House Bill 463, lowering Ohio's permit age from 15½ to 15 while requiring teens to hold the permit a full year instead of six months — so no license before 16 — The Columbus Dispatch reported Jan. 1, 2027 (opened in full). Practice hours for drivers under 21 rise from 50 to 75, with 15 at night, up from 10; proponents say a full year of practice covers all four seasons, and DeWine said, 'I am convinced we'll save lives. Experience is the most important thing.' The changes apply to Ohioans younger than 15 as of April 2027. Teaches young adults: skill grows with supervised time, never with shortcuts. Source: The Columbus Dispatch, Jan. 1, 2027 (opened in full)."
-  },
-  {
-   "desk": "🎬 ENTERTAINMENT",
-   "title": "Waltzes for the World: Vienna's New Year Concert Honors Josef Strauss at 200",
-   "body": "Tugan Sokhiev conducted the Vienna Philharmonic's New Year's Concert for the first time on January 1 — the 87th edition, in the Golden Hall of the Musikverein, reaching about 50 million viewers in more than 150 countries, The Arts Shelf reported Jan. 1, 2027 (opened in full). The program honored Josef Strauss, born 200 years ago, featured four works never played at the concert before, including the first music by French composer Cécile Chaminade, and welcomed back the Vienna Girls Choir. Teaches young musicians: a tradition stays alive when it keeps making room for new voices. Source: The Arts Shelf, Jan. 1, 2027 (opened in full), with the Vienna Philharmonic's official program."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "In Force Today: The UN Plastics Treaty Starts Its Work",
-   "body": "The United Nations Treaty to End Plastic Pollution officially entered into legal force on January 1, 2027, Blogza reported Jan. 1, 2027 (opened in full), following ratifications through 2025 and 2026. Nations must now track and report primary polymer production against a 2027 baseline, a blacklist of sixteen high-risk chemical additives takes effect, and a Just Transition fund capitalized at $14.5 billion opens to help municipal waste systems, developing island states and waste-picker cooperatives, with a targeted 15% reduction in primary virgin polymer production by 2032. Teaches young adults: big agreements matter when they start counting from day one. Source: Blogza, Jan. 1, 2027 (opened in full), reporting Reuters and the UN Environment Programme."
-  },
-  {
-   "desk": "🌍 GLOBAL GOOD NEWS",
-   "title": "Hello, 2027: New Year's Day Babies Arrive Around the World",
-   "body": "Hospitals around the world welcomed 2027 babies at the stroke of midnight, including two exact-midnight arrivals at Burjeel Hospital in Abu Dhabi and two babies born one minute apart at NYC Health + Hospitals/Kings County in Brooklyn, Particle News reported Jan. 1, 2027 (opened in full). Trillium Health Partners' Credit Valley Hospital confirmed its first 2027 baby, Jakub, born at 12:00:01 a.m., mother and baby healthy; South African provinces reported at least 580 births across seven provinces and will deploy 241 new health professionals to the Frances Baard District beginning January 11. Teaches young adults: every new year literally begins with new life — and with the people on duty to welcome it. Source: Particle News, Jan. 1, 2027 (opened in full)."
+   "title": "Teen Doulas in Training: Arkansas Students Help Mothers Deliver",
+   "body": "Bentonville, Arkansas public schools added a doula course in 2025, and 22 students have finished it, Reasons to be Cheerful reported, via Today Got Better, Jan. 1, 2027 (opened in full). Senior Addie Johnston worked on a labor and delivery floor helping mothers breathe, change position and understand the nurses, and spoke up so one mother received the skin-to-skin moment she had asked for, in a state with one of the country's highest maternal death rates. Teaches young adults: calm, caring presence is skilled work — and school can open that door early. Source: Reasons to be Cheerful via Today Got Better, Jan. 1, 2027 (opened in full)."
   },
   {
    "desk": "🪐 SPACE & SCIENCE",
-   "title": "Seen for the First Time: Where a Quasar's Wind Begins",
-   "body": "Using VLTI/GRAVITY+ interferometry, astronomers resolved the launch zone of a galactic outflow in quasar J0351-1219, at redshift 3.30, down to 0.1 parsec scales — directly probing for the first time where luminous quasars drive winds from their inner accretion regions, Space Pulse reported in its Jan. 1, 2027 evening edition (opened in full), citing arXiv astro-ph; findings are preliminary until peer-reviewed. Teaches young adults: sharper instruments turn 'somewhere out there' into a place you can measure. Source: Space Pulse, Jan. 1, 2027, 22:00 UTC (opened in full), citing arXiv."
+   "title": "Spotted Less Than Two Hours Before It Burned Up: A Tiny Asteroid Over the Pacific",
+   "body": "An asteroid about a metre across, temporarily labelled C4755C1, was recorded by the Catalina Sky Survey in Arizona on January 1, 2027, and very probably entered the atmosphere north of Hawaii about an hour and three quarters later, MonoScoops reported Jan. 1, 2027 (opened in full), working from primary data: NASA/JPL Scout computed mostly Earth-impacting orbits, GOES-18 registered a flash about 1,000 kilometres north of Kauai, and infrasound stations in Hawaii and Midway heard fitting arrivals. At roughly 0.6 to 1.5 metres it was never dangerous, and official confirmation is still pending. Teaches young adults: watching early is how we learn to protect our skies. Source: MonoScoops, Jan. 1, 2027 (opened in full)."
+  },
+  {
+   "desk": "🎬 ENTERTAINMENT",
+   "title": "4.4 Million Tickets: Shakira's Tour Becomes the Highest-Grossing by a Latin Artist",
+   "body": "Shakira's Las Mujeres Ya No Lloran world tour has sold 4.4 million tickets across 124 concerts, becoming the highest-grossing tour by a Latin artist, Finally Some Good.News reported Jan. 1, 2027. Teaches young artists: a career built song by song, city by city, can fill the whole world. Source: Finally Some Good.News, Jan. 1, 2027."
+  },
+  {
+   "desk": "🌍 GLOBAL GOOD NEWS",
+   "title": "Malaria Deaths Down by More Than Half: Senegal Counts Its 2025 Progress",
+   "body": "Malaria deaths in Senegal fell by over 51% in 2025, Finally Some Good.News reported Jan. 1, 2027 in its week-in-review of positive stories. Teaches young adults: steady prevention, counted honestly, saves lives year after year. Source: Finally Some Good.News, Jan. 1, 2027."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "A Ring of New Stars in an Ancient Galaxy: Webb Watches Leviathan",
+   "body": "Astronomers studying the dusty galaxy RUBIES-166691, nicknamed Leviathan, found most of its active star formation concentrated in a broad ring rather than its dense center, in Webb observations reported Jan. 1, 2027 by The Automated Daily (opened in full). We see Leviathan as it was when the universe was only about one and a half billion years old; a passing or colliding galaxy may have pushed gas outward and triggered the wave of star birth — a tentative, preprint reading that, if confirmed, would make it the most distant collisional ring galaxy known. Teaches young adults: even ancient galaxies were still becoming something new. Source: The Automated Daily, Jan. 1, 2027 (opened in full)."
+  },
+  {
+   "desk": "🪐 SPACE & SCIENCE",
+   "title": "Sunlight's Ghost Particles, Caught in Argon for the First Time",
+   "body": "Researchers with Canada's DEAP-3600 experiment reported the first evidence of solar electron neutrinos being absorbed by argon nuclei, The Automated Daily reported Jan. 1, 2027 (opened in full): six candidate events where less than one background event was expected, a small sample with substantial uncertainty. The result shows liquid argon can register this interaction, knowledge future observatories will use to read neutrinos from exploding stars. Teaches young adults: a tiny, careful count can open a whole new way of listening to the universe. Source: The Automated Daily, Jan. 1, 2027 (opened in full)."
   }
  ],
  "ticker": [
   "ADVT HOURLY UPDATE — the Awake Dream Vision Team, broadcasting around the clock",
-  "START AT 15, PRACTICE LONGER — OHIO REWRITES DRIVER'S EDUCATION",
-  "WALTZES FOR THE WORLD — VIENNA'S NEW YEAR CONCERT HONORS JOSEF STRAUSS AT 200",
-  "IN FORCE TODAY — THE UN PLASTICS TREATY STARTS ITS WORK",
-  "HELLO, 2027 — NEW YEAR'S DAY BABIES ARRIVE AROUND THE WORLD",
+  "TEEN DOULAS IN TRAINING — ARKANSAS STUDENTS HELP MOTHERS DELIVER",
+  "SPOTTED LESS THAN TWO HOURS BEFORE IT BURNED UP — A TINY ASTEROID OVER THE PACIFIC",
+  "4.4 MILLION TICKETS — SHAKIRA'S TOUR BECOMES THE HIGHEST-GROSSING BY A LATIN ARTIST",
+  "MALARIA DEATHS DOWN BY MORE THAN HALF — SENEGAL COUNTS ITS 2025 PROGRESS",
+  "A RING OF NEW STARS IN AN ANCIENT GALAXY — WEBB WATCHES LEVIATHAN",
   "SPACE CADET — TREVOR GALACTIC'S NEW ALBUM, PLAYING NOW AT TREVORGALACTIC.COM"
  ],
  "segments": [
@@ -46,6 +52,24 @@
    "src": "advt/seg-01-station-id.mp3",
    "title": "🌅 ADVT Grand Open — The Dream Is Awake",
    "video": "advt/desk.mp4"
+  },
+  {
+   "block": "American Politics",
+   "desc": "Bentonville, Arkansas public schools added a doula course in 2025, and 22 students have finished it, Reasons to be Cheerful reported, via Today Got Better, Jan. 1, 2027 (opened in full). Senior Addie Johnston, who had never heard the word doula when her teachers suggested training, worked on a labor and delivery floor helping mothers breathe, change position and understand the nurses, and spoke up so one mother received the skin-to-skin moment she had asked for, in a state with one of the country's highest maternal death rates. Teaches young adults: calm, caring presence is skilled work — and school can open that door early. Source: Reasons to be Cheerful via Today Got Better, Jan. 1, 2027 (opened in full).",
+   "dur": 47,
+   "id": "seg-1323-arkansas-doulas",
+   "src": "advt/seg-1323-arkansas-doulas.mp3",
+   "title": "🇺🇸 Teen Doulas in Training: Arkansas Students Help Mothers Deliver",
+   "video": "advt/desk.mp4"
+  },
+  {
+   "block": "Space & Science",
+   "desc": "An asteroid about a metre across, temporarily labelled C4755C1, was recorded by the Catalina Sky Survey in Arizona in four observations between 07:09 and 07:19 UTC on January 1, 2027, and very probably entered the atmosphere north of Hawaii about an hour and three quarters later, MonoScoops reported Jan. 1, 2027 (opened in full), working from primary data. NASA's Scout system computed mostly Earth-impacting orbits by 07:35, the GOES-18 weather satellite registered a 0.6-second flash about 1,000 kilometres north of Kauai at 08:56:46 UTC, and infrasound stations in Hawaii and Midway heard arrivals fitting that place; at roughly 0.6 to 1.5 metres it was never dangerous, and official confirmation is still pending. Teaches young adults: watching early is how we learn to protect our skies. Source: MonoScoops, Jan. 1, 2027 (opened in full), citing Catalina Sky Survey / Minor Planet Center, NASA/JPL Scout, NOAA GOES-18 and ESA impactor lists.",
+   "dur": 44,
+   "id": "seg-1324-asteroid-watch",
+   "src": "advt/seg-1324-asteroid-watch.mp3",
+   "title": "🪐 Spotted Less Than Two Hours Before It Burned Up: A Tiny Asteroid Over the Pacific",
+   "video": "advt/jupiter.mp4"
   },
   {
    "id": "seg-1322-vienna-newyear",
@@ -135,24 +159,6 @@
    "id": "seg-1314-patti-smith-horses",
    "src": "advt/seg-1314-patti-smith-horses.mp3",
    "title": "🎬 Back on the Big Screen at 80: Patti Smith's Year of Horses Opens February 12",
-   "video": "advt/tickets.mp4"
-  },
-  {
-   "block": "American Politics",
-   "desc": "President Trump signed the America the Beautiful Act (H.R. 6703) on Dec. 26, restarting the Great American Outdoors Act repair fund at up to $1.8 billion a year for fiscal 2027 and 2028, PolicyQuant reported Jan. 1, 2027 (opened in full), citing AP. The House passed it 408-15 on Dec. 16 and the Senate by unanimous consent Dec. 17. Seventy percent goes to the National Park Service; AP put the parks backlog at $24 billion, with about 1,500 projects waiting including road, trail and water work at Yellowstone, Yosemite and the Grand Canyon. Teaches young adults: caring for shared places is work you fund, year after year. Source: PolicyQuant / AP, Jan. 1, 2027 (opened in full).",
-   "dur": 44,
-   "id": "seg-1311-america-beautiful-parks",
-   "src": "advt/seg-1311-america-beautiful-parks.mp3",
-   "title": "🇺🇸 $1.8 Billion a Year to Fix the Parks: America the Beautiful Act Is Law",
-   "video": "advt/phoenix.mp4"
-  },
-  {
-   "block": "Entertainment",
-   "desc": "The 2027 Grammys named five nominees for Best Score Soundtrack for Video Games and Other Interactive Media: Avatar: Frontiers of Pandora - From the Ashes, 007: First Light, Ghost of Yotei, Marvel's Wolverine, and Star Wars: Zero Company, GRAMMY.com reported Jan. 1, 2027 via TLDRadar Entertainment (opened in full). The scores span orchestral and electronic production, jazz, Bond musical elements, Japanese instruments, and Western sounds. Teaches young creators: composing for games is a real musical craft, honored on music's biggest night. Source: GRAMMY.com via TLDRadar Entertainment, Jan. 1, 2027 (opened in full).",
-   "dur": 46,
-   "id": "seg-1312-grammys-game-score",
-   "src": "advt/seg-1312-grammys-game-score.mp3",
-   "title": "🎬 Games Take the Grammy Stage: Five Scores Nominated for Best Video Game Score",
    "video": "advt/tickets.mp4"
   }
  ]
